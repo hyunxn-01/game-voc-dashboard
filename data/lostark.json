@@ -59692,6 +59692,14 @@
      "url": "https://arca.live/b/lostark/190475949"
     },
     {
+     "comments": 11,
+     "date": "2026-11-26",
+     "group": "추천 상위",
+     "recommends": 0,
+     "title": "큐브는 안돌아도 카던은 열심히 돌던새끼",
+     "url": "https://arca.live/b/lostark/190381678"
+    },
+    {
      "comments": 4,
      "date": "2026-11-25",
      "group": "무작위",
@@ -59714,55 +59722,63 @@
      "recommends": 0,
      "title": "아이씨 큐브 다 털어야하네 언제다터노",
      "url": "https://arca.live/b/lostark/190231341"
+    },
+    {
+     "comments": 1,
+     "date": "2026-11-29",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "큐브 입장권도 없어지나보네",
+     "url": "https://arca.live/b/lostark/190629073"
     }
    ],
-   "read_at": "2026-11-30T02:54:59+09:00",
+   "read_at": "2026-12-01T23:14:49+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "다음 주 큐브 티켓 폐지 예정 발표에 따른 잔여 티켓 소진 수요 증가 (게시글 내 언급 기준)"
+      "hypothesis": "다음 주 큐브 티켓 폐지 예고에 따른 소진 수요 증가"
      },
      {
       "event": "없음",
-      "hypothesis": "공명 비약 폐지 등 동반 시스템 변경 예고에 따른 관련 논의 증가"
+      "hypothesis": "공명 비약 폐지 언급과 함께 보상 체계 개편 관련 관심 증가"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 소진 부담 불만·드랍 중단 의문 중심, 무작위 게시글은 소진 여부 판단과 n배수 입장 요청 중심으로 동일 맥락",
+    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 티켓 소진 부담 호소, 추천 상위 게시글은 매칭 급증·드랍 중단 의문까지 포함",
     "subissues": [
      {
-      "count": 3,
-      "name": "큐브 티켓 소멸 예정에 따른 잔여 티켓 소진 부담",
-      "quote": "아이씨 큐브 다 털어야하네 언제다터노",
-      "quote_post": 6
+      "count": 5,
+      "name": "큐브 티켓 폐지 예고에 따른 잔여 티켓 소진 부담",
+      "quote": "이걸 씨발 어떻게 다 털어",
+      "quote_post": 1
      },
      {
       "count": 1,
-      "name": "소진 이용자 증가로 매칭 속도 상승",
+      "name": "폐지 전 소진과 교환 중 유불리 고민",
+      "quote": "교환전에 도는게 이득아니었나",
+      "quote_post": 5
+     },
+     {
+      "count": 1,
+      "name": "큐브 매칭 이용자 급증",
       "quote": "매ㅑ칭 1초컷",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "카오스 던전 큐브 티켓 드랍 중단 의문",
+      "name": "카던 보상 큐브 티켓 미드랍 의문",
       "quote": "큐브 티켓 하나도 안 나옴",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "큐브 다회 입장(n배수) 기능 요청",
+      "name": "큐브 일괄 입장(n배수) 기능 요구",
       "quote": "큐브 n배수로 빼게 해주시면 안댈까요.",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "교환 전 소진 유불리 판단",
-      "quote": "교환전에 도는게 이득아니었나",
-      "quote_post": 4
+      "quote_post": 6
      }
     ],
-    "summary": "다음 주 큐브 티켓 사라진다는 언급에 따른 잔여 티켓 소진 부담 호소\n큐브 매칭 1초 수준으로 소진 이용자 증가 언급\n큐브 n배수 입장 요청 등 반복 플레이 불편 제기\n티켓 소멸 예정이 언급 비중 급증의 주된 배경으로 추정"
+    "summary": "큐브 티켓 폐지 예고로 남은 티켓 소진 부담 호소 증가\n교환 전 티켓 소진 여부 고민 및 매칭 몰림 언급\n카던 보상에서 큐브 티켓 미드랍 의문 제기\n일괄 입장(n배수) 기능 요구 게시"
    }
   },
   "2026-11-23/arca/signal:복귀 · 신규 표현": {
@@ -59777,10 +59793,10 @@
      "url": "https://arca.live/b/lostark/190364552"
     },
     {
-     "comments": 55,
+     "comments": 67,
      "date": "2026-11-29",
      "group": "추천 상위",
-     "recommends": 17,
+     "recommends": 21,
      "title": "뉴비 힘겹게 전재산 모아서 샀다",
      "url": "https://arca.live/b/lostark/190660558"
     },
@@ -59793,12 +59809,28 @@
      "url": "https://arca.live/b/lostark/190183607"
     },
     {
+     "comments": 3,
+     "date": "2026-11-23",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "로아 오랜만에 복귀했는데 왤케 재밌징...",
+     "url": "https://arca.live/b/lostark/189984557"
+    },
+    {
      "comments": 1,
      "date": "2026-11-23",
      "group": "무작위",
      "recommends": 0,
-     "title": "젠슨황이 복귀했다고????",
-     "url": "https://arca.live/b/lostark/190054417"
+     "title": "머야 젠슨황 복귀하고 엔비디아 개떡상하잖아",
+     "url": "https://arca.live/b/lostark/190056840"
+    },
+    {
+     "comments": 1,
+     "date": "2026-11-23",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "뭐야 젠슨황 복귀했다늗데",
+     "url": "https://arca.live/b/lostark/190053391"
     },
     {
      "comments": 9,
@@ -59809,61 +59841,67 @@
      "url": "https://arca.live/b/lostark/190052988"
     },
     {
-     "comments": 3,
-     "date": "2026-11-23",
+     "comments": 7,
+     "date": "2026-11-27",
      "group": "무작위",
-     "recommends": 1,
-     "title": "로아 오랜만에 복귀했는데 왤케 재밌징...",
-     "url": "https://arca.live/b/lostark/189984557"
+     "recommends": 0,
+     "title": "로아 뉴비가 해야 할 캐릭은 바드인데",
+     "url": "https://arca.live/b/lostark/190498930"
     }
    ],
-   "read_at": "2026-11-30T02:50:57+09:00",
+   "read_at": "2026-12-01T23:16:07+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "게임 외 인물 '젠슨황 복귀' 화제로 복귀 표현 증가 가능성"
+      "hypothesis": "젠슨황 복귀 관련 외부 화제로 '복귀' 단어 포함 게시글 증가"
      },
      {
       "event": "없음",
-      "hypothesis": "신규 · 복귀 이용자의 자연 유입에 따른 질문 · 후기 증가 가능성"
+      "hypothesis": "커뮤니티 내 저점 복귀 심리로 복귀·뉴비 게시글 증가 가능성"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 뉴비 질문 · 인증 중심, 무작위 게시글은 젠슨황 화제와 복귀 후기 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 뉴비·복귀 이용자의 실제 게임 질문과 소감 중심, 무작위 게시글은 젠슨황 복귀 등 게임 외 화제 중심",
     "subissues": [
      {
-      "count": 1,
-      "name": "뉴비의 덱 구성 질문(거던 의미 불분명)",
-      "quote": "같은 덱으로 3번 돌면 효율이 안좋아져서 그런거야?",
-      "quote_post": 1
+      "count": 4,
+      "name": "젠슨황 복귀 관련 게임 외 화제",
+      "quote": "머야 젠슨황 복귀하고 엔비디아 개떡상하잖아",
+      "quote_post": 5
      },
      {
       "count": 1,
-      "name": "뉴비의 첫 10겁 보석 구매 인증",
-      "quote": "인생 첫 10겁이다",
-      "quote_post": 2
-     },
-     {
-      "count": 3,
-      "name": "젠슨황 복귀 언급 등 게임 외 화제",
-      "quote": "바로 주식챈 구경가야지",
+      "name": "복귀 이용자 적응 및 긍정 소감",
+      "quote": "로아 오랜만에 복귀했는데 왤케 재밌징",
       "quote_post": 4
      },
      {
       "count": 1,
-      "name": "복귀 이용자의 긍정적 체감 및 재시작",
-      "quote": "저점매수의 심정으로 복커함",
-      "quote_post": 6
+      "name": "복귀 시 스토리 보상 장비상자 등 변경점 인지",
+      "quote": "대륙별로 스토리 다 밀면 그냥 장비상자를 주더라",
+      "quote_post": 4
      },
      {
       "count": 1,
-      "name": "스토리 진행 시 장비상자 지급 등 변경점 체감",
-      "quote": "대륙별로 스토리 다 밀면 그냥 장비상자를 주더라??",
-      "quote_post": 6
+      "name": "뉴비 카드 덱 구성 질문(거던 의미 불분명)",
+      "quote": "그거말고도 쓸수있는 덱이 있을까?",
+      "quote_post": 1
+     },
+     {
+      "count": 1,
+      "name": "뉴비 보석 구매 인증",
+      "quote": "인생 첫 10겁이다",
+      "quote_post": 2
+     },
+     {
+      "count": 1,
+      "name": "뉴비 추천 직업",
+      "quote": "쉽고 재미있는 바드를",
+      "quote_post": 8
      }
     ],
-    "summary": "뉴비의 덱 질문 · 10겁 보석 구매 인증 게시글 게시\n복귀 이용자의 긍정적 재적응 후기 게시\n'젠슨황 복귀' 등 게임 외 화제 게시글이 키워드에 포함\n게임 외 '복귀' 언급이 비중 증가에 일부 기여 추정"
+    "summary": "'복귀' 키워드에 젠슨황 복귀 관련 게임 외 화제 게시글 다수 포함\n엘가시아 이후 복귀 이용자의 적응기 및 긍정 소감 게시\n뉴비의 카드 덱 질문, 첫 10겁 보석 구매 인증 게시\n이 주 업데이트·사건 없음, 비중 증가 일부는 외부 화제 영향 추정"
    }
   },
   "2026-11-23/dcinside/group:골드 · 거래소": {
@@ -59894,6 +59932,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2888435"
     },
     {
+     "comments": 9,
+     "date": "2026-11-26",
+     "group": "추천 상위",
+     "recommends": 2,
+     "title": "쌀먹 전부 막으면 유저 몇% 날아감?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890880"
+    },
+    {
      "comments": 0,
      "date": "2026-11-25",
      "group": "무작위",
@@ -59910,51 +59956,59 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889525"
     },
     {
-     "comments": 5,
+     "comments": 1,
      "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "생각해보니까 유통골드 안쌓아둘거면 이제 성당3 안가도 되지않음?",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2891195"
+     "title": "아직도 경매장 엄거래 보석값 차이가 1.4배는 나네",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2891236"
+    },
+    {
+     "comments": 2,
+     "date": "2026-11-26",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "골드 쌓이니까 자꾸 이상한 곳에 쓰고 있음",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890656"
     }
    ],
-   "read_at": "2026-11-30T02:50:44+09:00",
+   "read_at": "2026-12-01T23:15:55+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "레이드 골드 지급 구조 변경 예고에 따른 쌀먹·유통 골드 논의 증가 추정"
+      "hypothesis": "레이드 골드 지급 구조 변경 예고에 따른 쌀먹·유통 골드 논의 증가"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 쌀먹 견제 패치 옹호, 무작위 게시글은 골드 보상 변경의 구체적 영향 질문 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 쌀먹 대응 패치 찬반 논쟁, 무작위 게시글은 골드 보상 변경·시세 등 실무적 질문 중심",
     "subissues": [
      {
-      "count": 2,
-      "name": "쌀먹 적대 패치 옹호",
+      "count": 4,
+      "name": "쌀먹 대응 패치 옹호 및 정당성 논쟁",
       "quote": "죽인게 아니다. 정상화다.",
       "quote_post": 1
      },
      {
+      "count": 2,
+      "name": "레이드 골드 지급 대상 축소 우려",
+      "quote": "성당/세르카/벨가 빼고 골드 안주잖음",
+      "quote_post": 6
+     },
+     {
       "count": 1,
-      "name": "쌀먹의 로아 공격 이유 분석",
-      "quote": "다른 쌀먹되는 게임으로도 퍼져나갈 게 뻔하기 때문임",
-      "quote_post": 3
+      "name": "경매장·거래 보석 가격 차이",
+      "quote": "1.5배 아슬아슬하게 안됨",
+      "quote_post": 7
      },
      {
-      "count": 2,
-      "name": "레이드 골드 보상 축소 불만",
-      "quote": "소모처를 그렇게 늘려놓고...?",
-      "quote_post": 4
-     },
-     {
-      "count": 2,
-      "name": "성당 유통 골드 전환 및 입장 필요성 의문",
-      "quote": "그럼 성당 유통골드로 바뀌나..?",
-      "quote_post": 5
+      "count": 1,
+      "name": "누적 골드 사용처 잡담",
+      "quote": "골드 모으는게 맞는데 못모으는 병에 걸렷으",
+      "quote_post": 8
      }
     ],
-    "summary": "쌀먹 대상 패치를 정상화로 보는 옹호 게시글 다수 게시\n종막 등 레이드 골드 보상 축소 소식에 대한 반응 증가\n성당 유통 골드 전환 여부 및 성당3 입장 필요성 질문 게시\n공식 업데이트 목록에 관련 사건 없음, 예고 내용 기반 논의로 추정"
+    "summary": "쌀먹 대상 패치를 정상화로 보는 추천 상위 게시글 다수\n종막 등 레이드 골드 지급 축소 관련 문의 게시\n경매장·거래 보석 시세 차이, 골드 사용처 잡담 혼재\n관련 업데이트 기록 없어 예고된 보상 변경 논의로 추정"
    }
   },
   "2026-11-23/dcinside/group:유산 업적": {
@@ -59985,6 +60039,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889840"
     },
     {
+     "comments": 1,
+     "date": "2026-11-26",
+     "group": "추천 상위",
+     "recommends": 3,
+     "title": "흠 천리안이뭔데 씹덕들아",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890911"
+    },
+    {
      "comments": 7,
      "date": "2026-11-25",
      "group": "무작위",
@@ -59993,12 +60055,12 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890373"
     },
     {
-     "comments": 2,
+     "comments": 4,
      "date": "2026-11-27",
      "group": "무작위",
      "recommends": 0,
-     "title": "업적 개비싸네",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2891274"
+     "title": "솔직히 유산업적 돌려주는거 화남..",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2891315"
     },
     {
      "comments": 7,
@@ -60007,45 +60069,59 @@
      "recommends": 0,
      "title": "세상에 하다하다 업적정공도 나오네",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890237"
+    },
+    {
+     "comments": 7,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "업적충들을 위한 태초의섬 업적 정리..",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889469"
     }
    ],
-   "read_at": "2026-11-30T02:54:51+09:00",
+   "read_at": "2026-12-01T23:14:42+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "유산 업적 점수 환급 및 천리안 반영 발표 추정, 이번 주 목록에 해당 항목 없음"
+      "hypothesis": "유산 업적 점수 환급 발표에 따른 천리안 논쟁 증가 추정, 목록상 해당 사건 미확인"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 뉴비 장벽 주장 반박 및 반대 여론 비난 중심, 무작위 게시글은 점수 부족·비용 부담 등 개인 체감 중심",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 환급 반대론·뉴비 장벽론 비판 중심, 무작위 게시글은 개인 점수 부족·형평성 불만·공략 등 개인 사례 중심",
     "subissues": [
      {
-      "count": 2,
-      "name": "유산 점수 환급과 천리안 달성 기준",
+      "count": 3,
+      "name": "유산 점수 환급과 천리안 도달 난이도",
       "quote": "유산환급받아도 천점 부족하네",
-      "quote_post": 4
+      "quote_post": 5
      },
      {
       "count": 3,
-      "name": "유산 점수 반영 시 뉴비 진입장벽 논쟁",
-      "quote": "유산점수 포함시키면 뉴비다뒤진다고!!",
+      "name": "뉴비 진입장벽 주장과 이에 대한 반발",
+      "quote": "이젠 업적도 뉴비 유입을 생각해서 바꿔야돼?",
+      "quote_post": 3
+     },
+     {
+      "count": 1,
+      "name": "기존 고득점 달성자의 형평성 불만",
+      "quote": "유산업적 점수롤백 철회하라!",
       "quote_post": 6
      },
      {
       "count": 1,
-      "name": "버그 이용 업적 획득자 공식 홍보 불만",
+      "name": "주년섬 업적 달성자 공식 언급 및 트리시온 버그 논란",
       "quote": "업적 회수를 해야지 공식 올려치기를 쳐하잖아",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "업적 달성 골드 비용 부담",
-      "quote": "크리업적 30만골+@",
-      "quote_post": 5
+      "name": "태초의섬 업적 공략 공유",
+      "quote": "업적충디코 들어가서 티~밍 하셈",
+      "quote_post": 8
      }
     ],
-    "summary": "유산 업적 점수 환급 및 천리안 반영 관련 논쟁 집중\n유산 점수 포함 시 뉴비 진입장벽 확대 주장과 반박 대립\n환급 후에도 천리안 점수 부족, 업적 달성 비용 부담 언급\n관련 업데이트 목록 없음, 원인 소식 출처 불분명"
+    "summary": "유산 업적 점수 환급 소식에 따른 천리안 칭호 논쟁 집중\n뉴비 진입장벽 주장과 이를 비판하는 게시글 대립\n기존 달성자의 형평성 불만 및 롤백 철회 요구 게시\n이 주 업데이트 목록에 관련 항목 없음, 환급 발표 시점 불분명"
    }
   },
   "2026-11-23/dcinside/group:큐브 입장권": {
@@ -60078,69 +60154,91 @@
     {
      "comments": 0,
      "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "큐브 몇백릴에 중생기 몇백개 털 생각하니 심신미약",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889917"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
      "title": "삭제전날에 큐브회랑돌던애들 생각나네",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889763"
     },
     {
-     "comments": 2,
+     "comments": 0,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
-     "title": "시발... 큐브 60수 언제하냐...? 누적 180장 있음",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890257"
+     "title": "큐브 언제 사라짐?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890273"
     },
     {
-     "comments": 1,
+     "comments": 0,
      "date": "2026-11-29",
      "group": "무작위",
      "recommends": 0,
-     "title": "지금 큐브 ㅈㄴ 팅기네",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2893391"
+     "title": "큐브 털다가 정신 나가겠다",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2893478"
+    },
+    {
+     "comments": 8,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "큐브 아래꺼도 해야해?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2890199"
     }
    ],
-   "read_at": "2026-11-30T02:55:17+09:00",
+   "read_at": "2026-12-01T23:15:09+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "큐브 개편 또는 삭제 가능성 언급에 따른 티켓 소진 화제 증가 추정, 관련 공지 확인 불가"
+      "hypothesis": "큐브 콘텐츠 삭제 또는 개편 예고에 따른 티켓 소진 수요 증가 추정"
      },
      {
       "event": "없음",
-      "hypothesis": "'할모시', '60수'의 의미 불분명, 소진 계기와의 관련 여부 확인 불가"
+      "hypothesis": "겨울 업데이트 이전 소진 기한 관련 질문 증가 추정"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 티켓 누적 조롱과 디렉터 비판 중심, 무작위 게시글은 소진 시점 문의와 접속 끊김 제보 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 대량 보유자 조롱·편의 기능 부재 비판 중심, 무작위 게시글은 소멸 시점·소진 범위 질문 중심이며 동일한 큐브 소진 맥락",
     "subissues": [
      {
-      "count": 4,
-      "name": "큐브 티켓 대량 누적 및 소진 시점 고민",
-      "quote": "누적 180장 있음",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "과거 큐브 삭제 전 일괄 소진 회상 및 이번 누적량 추정",
-      "quote": "그러게 진작 털지 그랬어..",
+      "count": 3,
+      "name": "큐브 티켓 대량 보유 및 일괄 소진 부담",
+      "quote": "큐브 몇백릴에 중생기 몇백개 털 생각하니 심신미약",
       "quote_post": 4
      },
      {
+      "count": 2,
+      "name": "큐브 소멸 시점 및 소진 기한 문의",
+      "quote": "겨울 업뎃 전에만 돌아두면 됨?",
+      "quote_post": 6
+     },
+     {
       "count": 1,
-      "name": "단계 연속 진입 기능 미구현 및 디렉터 비판",
-      "quote": "지나고보니 헛웃음만나오는 디렉터",
+      "name": "큐브 진행 편의 기능 미구현 불만(1단계 후 2단계 연속 진입)",
+      "quote": "그 화면에서 2단계진입 결국 안만들었네",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "큐브 진행 중 접속 끊김",
-      "quote": "나포함 2스테에서 4명째 팅김;;",
-      "quote_post": 6
+      "name": "하위 단계 큐브 소진 필요 여부 질문",
+      "quote": "큐브 아래꺼도 해야해?",
+      "quote_post": 8
+     },
+     {
+      "count": 2,
+      "name": "티켓 즉시 소진 습관 비교",
+      "quote": "그러게 진작 털지 그랬어..",
+      "quote_post": 5
      }
     ],
-    "summary": "큐브 티켓 수백 장 단위 누적 보유 사례 언급 증가\n대량 소진 시점 문의와 과거 큐브 삭제 전 일괄 소진 회상 게시\n1단계 후 2단계 바로 진입 기능 미구현 관련 디렉터 비판\n큐브 2스테이지 접속 끊김 제보"
+    "summary": "큐브 삭제 또는 개편 예정 관련 티켓 일괄 소진 언급 증가\n수백 장 단위 티켓 보유 및 일괄 소진 부담 호소 다수\n큐브 소멸 시점·겨울 업데이트 전 소진 여부 질문 게시\n이 주 목록상 관련 업데이트·공지 없음, 예고 내용은 게시글로만 추정"
    }
   },
   "2026-11-23/dcinside/signal:복귀 · 신규 표현": {
@@ -60171,6 +60269,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2888342"
     },
     {
+     "comments": 5,
+     "date": "2026-11-24",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "로마갤도 전원 찬성시 학디 복귀 가능성 있습니다",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2888259"
+    },
+    {
      "comments": 3,
      "date": "2026-11-24",
      "group": "무작위",
@@ -60183,8 +60289,8 @@
      "date": "2026-11-24",
      "group": "무작위",
      "recommends": 0,
-     "title": "[공지] 나이스단 복귀시 문제없습니다",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889014"
+     "title": "겨울에 파릇파릇 갓스무살된 생뉴비들 많이왓음조캣네",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889042"
     },
     {
      "comments": 2,
@@ -60193,55 +60299,67 @@
      "recommends": 0,
      "title": "복귀 기준으론 이미 딴겜이긴함",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2887798"
+    },
+    {
+     "comments": 2,
+     "date": "2026-11-29",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "뉴비 본캐는 1775 올 20강 해놨는데",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2893172"
     }
    ],
-   "read_at": "2026-11-30T02:50:11+09:00",
+   "read_at": "2026-12-01T23:15:24+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "라이브 방송의 개인거래 신뢰도 적용 발표에 따른 복귀 논의 증가 (목록에 해당 사건 없음)"
+      "hypothesis": "전 디렉터 복귀 밈의 커뮤니티 내 확산"
      },
      {
       "event": "없음",
-      "hypothesis": "아크랜드 콘텐츠 공개 이후 복귀 검토 게시글 증가 (목록에 해당 사건 없음)"
+      "hypothesis": "라방 발표 개인거래 신뢰도 정책에 대한 복귀 이용자 반응 증가(목록 외 사건)"
+     },
+     {
+      "event": "없음",
+      "hypothesis": "겨울철 신규·복귀 이용자 유입 체감"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 디렉터 복귀 풍자와 신뢰도 정책 비판 중심, 무작위 게시글은 복귀자 손익·숙제 변화 등 정보성 내용 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 디렉터 복귀 밈과 신뢰도 정책 비판 중심, 무작위 게시글은 실제 복귀·신규 이용자 경험과 육성 질문 중심",
     "subissues": [
      {
+      "count": 4,
+      "name": "전 디렉터 복귀 요구 밈(학디·재스학, 의미 일부 불분명)",
+      "quote": "다시한번 기회를 줘 감사. 이번엔 잘해보겠다",
+      "quote_post": 1
+     },
+     {
       "count": 1,
-      "name": "개인거래 신뢰도 적용 및 페온 차감 비판",
-      "quote": "신뢰도 모자라면 페온으로 떼간다는거 듣고 헛웃음 나오더라",
+      "name": "개인거래 신뢰도 적용 발표에 대한 복귀 이용자 반발 및 재이탈 의사",
+      "quote": "개인거래 모두에 신뢰도 적용때린다는거.",
       "quote_post": 2
      },
      {
-      "count": 3,
-      "name": "디렉터 복귀 요구 풍자 (재스학·학디 의미 불분명)",
-      "quote": "나도 학디 복귀를위해 LTK 불매운동할라고",
-      "quote_post": 4
-     },
-     {
       "count": 1,
-      "name": "아크랜드 콘텐츠 평가 및 조롱 인식",
+      "name": "아크랜드 콘텐츠 후기(완성도 평가와 조롱 인식 혼재)",
       "quote": "먼저 아크랜드 잘 만들었더라",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "원정대 보석화에 따른 복귀자 손해 여부 (나이스단 의미 불분명)",
-      "quote": "기존 나이스단은 손해는 없음",
-      "quote_post": 5
+      "name": "복귀 이용자의 숙제 구조 변화 체감",
+      "quote": "일숙 2수씩 안하는거부터 ㅈㄴ 놀라던데 원시인같음",
+      "quote_post": 7
      },
      {
-      "count": 1,
-      "name": "복귀자 체감 숙제 변화",
-      "quote": "일숙 2수씩 안하는거부터 ㅈㄴ 놀라던데",
-      "quote_post": 6
+      "count": 2,
+      "name": "신규 이용자 유입 언급 및 1750 미만 배럭 육성 질문",
+      "quote": "1750 미만 배럭들은 어케함",
+      "quote_post": 8
      }
     ],
-    "summary": "라이브 방송 이후 복귀 여부 논의 게시 증가\n개인거래 신뢰도 전면 적용 발표에 복귀 포기 의견\n디렉터 복귀 요구 등 풍자성 게시글 다수\n원정대 보석화·숙제 변화 등 복귀자 관점 정보 공유"
+    "summary": "전 디렉터(학디·재스학) 복귀 밈 게시글 다수 게시\n라방 발표 개인거래 신뢰도 적용에 대한 복귀 이용자 불만\n복귀·신규 이용자의 숙제 변화 체감 및 배럭 육성 질문\n업데이트 목록 없음, 밈 확산과 라방 반응이 비중 증가 요인 추정"
    }
   },
   "2026-11-23/dcinside/topic:economy": {
@@ -60257,6 +60375,14 @@
     },
     {
      "comments": 8,
+     "date": "2026-11-28",
+     "group": "추천 상위",
+     "recommends": 17,
+     "title": "로아 쌀숭이는 존나 악질임",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2892230"
+    },
+    {
+     "comments": 8,
      "date": "2026-11-25",
      "group": "추천 상위",
      "recommends": 17,
@@ -60264,12 +60390,12 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2889651"
     },
     {
-     "comments": 8,
+     "comments": 5,
      "date": "2026-11-28",
      "group": "추천 상위",
-     "recommends": 16,
-     "title": "로아 쌀숭이는 존나 악질임",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2892230"
+     "recommends": 14,
+     "title": "쌀먹 적대적패치 하는게 뭔상관이지",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2892253"
     },
     {
      "comments": 5,
@@ -60294,55 +60420,63 @@
      "recommends": 0,
      "title": "개새기들아 상비도스 매수햌ㅅ늨데 뭐냐고",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2891075"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-28",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "거래",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2892211"
     }
    ],
-   "read_at": "2026-11-30T02:50:21+09:00",
+   "read_at": "2026-12-01T23:15:31+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "교환비·이관 수치 관련 발표 또는 예고에 따른 시세 우려 증가 가능성"
+      "hypothesis": "쌀먹 대상 패치 또는 정책 관련 논쟁 확산 추정, 목록상 해당 사건 없음"
      },
      {
       "event": "없음",
-      "hypothesis": "쌀먹 수익 감소 체감에 따른 커뮤니티 내 쌀먹 논쟁 확대 가능성"
+      "hypothesis": "교환비·이관 수치 비공개 관련 시세 우려 증가 추정, 목록상 해당 사건 없음"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 쌀먹 이용자 비난 집중, 무작위 게시글은 교환비 비공개·시세·매수 손실 등 개별 거래 관심사 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 쌀먹 비난·적대 패치 옹호 집중, 무작위 게시글은 시세·이관·작업장 등 개별 거래 화제 분산",
     "subissues": [
      {
-      "count": 2,
-      "name": "쌀먹 이용자에 대한 비난 및 게임 흥행 기여 부정",
-      "quote": "게임이 흥해서 쌀숭이가 들러붙음 - o",
+      "count": 3,
+      "name": "쌀먹 이용자 비난 및 게임 악영향 주장",
+      "quote": "게임이 흥해서 쌀숭이가 들러붙음",
       "quote_post": 1
      },
      {
-      "count": 1,
-      "name": "쌀먹 감소를 정상화로 보는 시각",
+      "count": 2,
+      "name": "쌀먹 적대적 패치 옹호",
       "quote": "죽인게 아니다. 정상화다.",
-      "quote_post": 2
+      "quote_post": 3
      },
      {
       "count": 1,
-      "name": "교환비·이관 수치 비공개와 시세 악화 우려",
-      "quote": "효율 따져서 주차준비하고 시세 곱창낼까봐",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "특정 아이템 매수 후 손실 불만 (상비도스 의미 불분명)",
-      "quote": "좀 강화해라",
+      "name": "교환비·이관 수치 비공개와 시세 우려",
+      "quote": "교환비랑 이관 수치 꽁꽁 싸매는 이유는",
       "quote_post": 6
      },
      {
       "count": 1,
-      "name": "쌀먹 이용자 대상 질문 (성당 의미 불분명)",
-      "quote": "성당 돌음?",
-      "quote_post": 4
+      "name": "작업장 골드 판매 광고 의심",
+      "quote": "이게 작업장골드임? 작업장이머임",
+      "quote_post": 8
+     },
+     {
+      "count": 1,
+      "name": "거래소 매수 아이템 관련 불만",
+      "quote": "상비도스 매수햌ㅅ늨데 뭐냐고",
+      "quote_post": 7
      }
     ],
-    "summary": "쌀먹 이용자(쌀숭이)에 대한 비난 게시글 다수 게시\n쌀먹 감소를 '정상화'로 보는 반응 존재\n교환비·이관 수치 비공개와 시세 변동 우려 게시\n관련 업데이트 없음, 쌀먹 논쟁이 비중 증가의 주된 원인으로 추정"
+    "summary": "쌀먹(골드 판매 목적 이용자) 비난 게시글 다수 게시\n쌀먹 적대적 패치 옹호 및 정상화 주장\n교환비·이관 수치 비공개, 작업장 골드 의심 게시글 일부\n관련 업데이트 없음, 쌀먹 논쟁 자체가 비중 증가 원인 추정"
    }
   },
   "2026-11-23/inven/group:유산 업적": {
@@ -60373,12 +60507,20 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4339848"
     },
     {
-     "comments": 0,
+     "comments": 35,
      "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 33,
+     "title": "2026 2부 업데이트(이관)에 따른 달성불가(예상)되는 업적 및 관련 정리",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4339736"
+    },
+    {
+     "comments": 13,
+     "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "업적 유산 점수 패치는 롤백해야하는 거 아니냐",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4340850"
+     "title": "애초에 업적안하던애들은 업적보다 선원에 불태워야할건데...",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4340871"
     },
     {
      "comments": 1,
@@ -60389,67 +60531,83 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4339554"
     },
     {
-     "comments": 27,
+     "comments": 3,
      "date": "2026-11-25",
      "group": "무작위",
-     "recommends": 2,
-     "title": "업적 디코방 싸움났누",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4339766"
+     "recommends": 0,
+     "title": "천리안부럽다....",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4339802"
+    },
+    {
+     "comments": 46,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 4,
+     "title": "유산 역류로 천리안 찍기 싫은데",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4339339"
     }
    ],
-   "read_at": "2026-11-30T02:54:38+09:00",
+   "read_at": "2026-12-01T23:14:28+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "게임사의 유산 업적 점수 복구 방침 발표에 따른 논쟁 증가 추정, 목록 내 해당 사건 없음"
-     },
-     {
-      "event": "없음",
-      "hypothesis": "2부 업적 및 천리안 이후 등급 추가 예상에 따른 격차 우려 확산 추정"
+      "hypothesis": "유산 업적 점수 복구 및 2부 업적 이관 방침 발표에 따른 논쟁 증가 추정, 목록 내 해당 사건 없음"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 격차 문제와 대안·수평 콘텐츠 개선을 장문으로 논의, 무작위 게시글은 롤백 요구·디코방 갈등 등 짧은 반응 위주",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 복구 방침의 찬반 논리와 업적 목록 정리 중심, 무작위 게시글은 천리안 관련 개인 감정과 선원 개편 언급 중심",
     "subissues": [
      {
-      "count": 3,
-      "name": "유산 업적 점수 복구 방침 찬반",
-      "quote": "하지만 게임사는 올드비 대우로 노선을 선택 했다",
-      "quote_post": 1
-     },
-     {
       "count": 2,
-      "name": "후발 이용자와의 업적 점수 격차 및 의욕 저하",
-      "quote": "유산이라는 벽이 있었다면 지금처럼 굳이 하드하게 안 했을 것 같음",
+      "name": "유산 점수 복구에 따른 올드비·신규 간 점수 격차 우려",
+      "quote": "따라잡을 수 없는 격차가 생김",
       "quote_post": 3
      },
      {
-      "count": 2,
-      "name": "삼라만상·천리안 커트라인 하향 등 대안 제시",
-      "quote": "앞으로 업적은 계속 추가 될 거고 신규 유입은 천천히 따라오면 되는 거임",
+      "count": 1,
+      "name": "올드비 대우 방침 지지 및 수평 콘텐츠 관점 옹호",
+      "quote": "이번 패치는 그런 올드비를 위한 대우성 패치임",
       "quote_post": 1
      },
      {
-      "count": 1,
-      "name": "초각성기 업적 버그 미롤백 및 캐릭터 스킬 업적 난이도",
-      "quote": "아무리 그래도 롤백은 하셨어야죠",
-      "quote_post": 2
+      "count": 2,
+      "name": "점수 복구로 인한 천리안 일괄 달성 및 칭호 희소성 저하 불만",
+      "quote": "어느날 갑자기 점수 역류해서 천리안 달성은 좀 그렇네",
+      "quote_post": 8
      },
      {
       "count": 1,
-      "name": "항해 협동·갈망의 섬 등 수평 콘텐츠 보상 체계 불만",
+      "name": "천리안 커트라인 하향 등 대안 제시",
+      "quote": "삼라만상, 천리안 커트라인을 지금보다 낮추는 것",
+      "quote_post": 3
+     },
+     {
+      "count": 1,
+      "name": "2부 이관 시 유산행 예상 업적 정리 및 사전 준비 안내",
+      "quote": "유산으로 갈 예정인 업적들을 미리 준비하시면 됩니다",
+      "quote_post": 4
+     },
+     {
+      "count": 1,
+      "name": "캐릭터 스킬 업적 버그 미롤백 및 높은 달성 허들 비판",
+      "quote": "다음 시즌에는 캐릭터 업적 난이도 낮춰주세요",
+      "quote_post": 2
+     },
+     {
+      "count": 2,
+      "name": "항해 협동·선원 개편 등 업적 외 수평 콘텐츠 불만",
       "quote": "노력에 비해 난이도에 비해 보상이 구리다 못해 이상합니다",
       "quote_post": 2
      },
      {
-      "count": 2,
-      "name": "업적 커뮤니티 내 갈등 및 2부 업적 전망",
-      "quote": "관리자 등판함ㅋㅋ",
-      "quote_post": 6
+      "count": 1,
+      "name": "천리안 달성까지 잔여 점수 부족에 대한 아쉬움",
+      "quote": "점수돌려받고 3000점 남는데",
+      "quote_post": 7
      }
     ],
-    "summary": "유산 업적 점수 복구 방침에 대한 찬반 논쟁 집중\n올드비 대우 지지와 후발 이용자 격차 우려 대립\n천리안 이후 등급 추가 시 격차 고착 우려 제기\n관련 업데이트 목록 부재, 방침 발표 시점 불명확"
+    "summary": "유산 업적 점수를 업적 점수로 복구하는 방침에 대한 논쟁 집중\n올드비 대우 찬성 의견과 후발 이용자 격차 우려 의견 대립\n복구로 인한 천리안 일괄 달성에 대한 허탈감 표출\n2부 이관 시 유산행 예상 업적 정리 게시글 게시"
    }
   },
   "2026-11-23/inven/group:재련 · 장비 강화": {
@@ -60480,6 +60638,14 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4343994"
     },
     {
+     "comments": 13,
+     "date": "2026-11-29",
+     "group": "추천 상위",
+     "recommends": 0,
+     "title": "요즘 필보에서 숨결 왜 귀속만 줌?",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4347431"
+    },
+    {
      "comments": 8,
      "date": "2026-11-26",
      "group": "무작위",
@@ -60502,51 +60668,63 @@
      "recommends": 0,
      "title": "2부로 바껴도 숨결이랑 아비도스는 현상유지 인거지?",
      "url": "https://www.inven.co.kr/board/lostark/6271/4340393"
+    },
+    {
+     "comments": 2,
+     "date": "2026-11-27",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "상재랑 카르마 아무것도 안돼있는캐릭은",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4344571"
     }
    ],
-   "read_at": "2026-11-30T02:50:38+09:00",
+   "read_at": "2026-12-01T23:15:49+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "신규 장비 강화 및 장비 이관 예고 공개에 따른 재련 재료 · 시점 문의 증가 가능성"
+      "hypothesis": "신규 장비 이관 예고에 따른 재련 시점 · 재료 가치 불확실성 증가"
+     },
+     {
+      "event": "없음",
+      "hypothesis": "2부 업데이트 전 부캐 육성 보류 여부 판단 수요 증가"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 이관 예고에 따른 재련 시점 · 재료 처분 고민 중심, 추천 상위 게시글은 재료 비교 분석 비중 높음",
+    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 이관 대비 재련 시점 · 재료 관리 질문 중심, 추천 상위 게시글은 재료 비용 비교 정보 비중 우세",
     "subissues": [
      {
-      "count": 2,
-      "name": "이관 전 재련 재료 판매 · 보유 판단",
-      "quote": "지금 파는게 맞을까??",
-      "quote_post": 1
-     },
-     {
-      "count": 1,
-      "name": "이관 전후 재련 재료 · 골드 비용 비교",
+      "count": 3,
+      "name": "이관 전후 재련 비용 비교 및 재련 시점 선택",
       "quote": "골드는 2450골드 1565골드로 이관떄 하는게 이득",
       "quote_post": 3
      },
      {
       "count": 2,
-      "name": "재련 시점 선택(이관 후 재련 여부)",
-      "quote": "재련할거면 이관후에 허리띠하는게 맞지 않나",
-      "quote_post": 5
+      "name": "아비도스 · 숨결 · 중생기 등 보유 재료 처분 여부",
+      "quote": "캐릭한개 아비도스 3000개 쌓여있어서 고민중",
+      "quote_post": 7
      },
      {
-      "count": 1,
-      "name": "상급 재련 단계별 효과 의문",
-      "quote": "상재 1단계만 올려놓으면 상재 5단계 한거랑 똑같은 효과",
+      "count": 2,
+      "name": "상재 미진행 부캐 육성 방향 문의",
+      "quote": "상재 1단계만 올려놓으면 상재 5단계 한거랑 똑같은 효과 받는거아님?",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "무기 강화 지속 여부 고민",
-      "quote": "무기강화 이제 멈춰야함?",
+      "name": "필보 숨결 귀속 지급 의문(필보 의미 미확인)",
+      "quote": "최근에 안 주는 것 같은데..",
       "quote_post": 4
+     },
+     {
+      "count": 1,
+      "name": "무기강화 25강 지속 여부 고민",
+      "quote": "다 30퍼대임,, 이제 멈춰..?",
+      "quote_post": 5
      }
     ],
-    "summary": "신규 장비 강화 및 장비 이관 예고에 따른 재련 재료 처분 고민 게시\n현재 장비와 이관 장비의 12강 재료 비교 분석 게시\n숨결 · 아비도스 등 재료 보유 유지 여부 질문 증가\n이 주 업데이트 · 사건 목록에 관련 항목 없음"
+    "summary": "신규 장비 이관 예고 이후 재련 시점 고민 게시글 증가\n이관 전후 재련 재료 · 골드 비용 비교 게시\n아비도스 · 숨결 등 보유 재료 처분 여부 질문 증가\n상재 미진행 부캐 육성 시점 문의 다수"
    }
   },
   "2026-11-23/inven/group:큐브 입장권": {
@@ -60577,6 +60755,14 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4341345"
     },
     {
+     "comments": 6,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "아 큐브 티켓 언제 다 쓰지",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4338941"
+    },
+    {
      "comments": 2,
      "date": "2026-11-24",
      "group": "무작위",
@@ -60585,59 +60771,77 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4336031"
     },
     {
-     "comments": 4,
+     "comments": 0,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
-     "title": "디코하면서 큐브 500수 같이 돌 여성유저 없나",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4339604"
+     "title": "큐브 언제다털지..",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4339621"
     },
     {
-     "comments": 4,
+     "comments": 5,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "짜잘한 큐브입장권은 걍 버리는게 나은가",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4339037"
+    },
+    {
+     "comments": 0,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 1,
-     "title": "큐브 털어야되남",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4338989"
+     "title": "아 지옥보다 큐브 ㅈ된듯",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4338689"
     }
    ],
-   "read_at": "2026-11-30T02:55:05+09:00",
+   "read_at": "2026-12-01T23:15:01+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "큐브·카던·혈석상점 개편 예고에 따른 패치 전 입장권 소진 수요 증가"
+      "hypothesis": "큐브 입장권 성장 재료 전환 예고에 따른 패치 전 소진 수요 증가 추정"
+     },
+     {
+      "event": "없음",
+      "hypothesis": "혈석상점 개편 예고에 따른 배럭 운영 재검토 논의 증가 추정"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 소진 완료·재미·캐릭터 정리 중심, 무작위 게시글은 패치 시점과 보석 획득량 확인 중심으로 동일 맥락 내 강조점 차이",
+    "endorsed_vs_common": "추천 상위 게시글은 개편 영향·배럭 정리 논의 중심, 무작위 게시글은 입장권 소진 시점·처리 방법 질문 중심",
     "subissues": [
      {
-      "count": 4,
-      "name": "패치 전 큐브 입장권 소진",
-      "quote": "저거 패치전에 다 돌수잇는거ㅏ 맞냐",
+      "count": 5,
+      "name": "보유 큐브 입장권 소진 부담",
+      "quote": "무조건 쓰라는거네",
       "quote_post": 4
      },
      {
       "count": 2,
-      "name": "큐브 보상(보석) 획득 기대",
-      "quote": "큐브 다돌면 9겁작 2개 나오는대",
+      "name": "큐브 입장권 성장 재료 전환 시 가치 하락 우려",
+      "quote": "성장 재료로 바꿔주는거면 분명 쓸모 없어진다는건데",
       "quote_post": 4
      },
      {
       "count": 1,
-      "name": "카던·큐브용 캐릭터 가치 하락 및 삭제 고민",
+      "name": "패치 적용 시점 불확실",
+      "quote": "패치 언제하지",
+      "quote_post": 5
+     },
+     {
+      "count": 1,
+      "name": "배럭 캐릭터 및 카던 의미 감소",
       "quote": "이제 안하는 케릭은 다 삭제해도 무방한 수준이 되는건가",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "큐브 콘텐츠 재미 긍정 평가",
+      "name": "큐브 콘텐츠 재미 재평가",
       "quote": "이 재밌는걸 왜 미루고있었지",
       "quote_post": 2
      }
     ],
-    "summary": "예정 패치 전 보유 큐브 입장권 소진 언급 증가\n큐브 소진 시 보석(9겁작) 획득 기대 언급\n큐브 없어질 가능성·카던 의미 상실 우려 게시\n관련 업데이트 공지는 이 주 목록에 없음"
+    "summary": "큐브 입장권 성장 재료 전환 예정 언급 및 가치 하락 우려\n패치 전 보유 입장권 소진 부담 관련 게시글 다수 게시\n배럭 캐릭터·카던 존재 의미 감소 의견 게시\n이번 주 목록상 업데이트 없음, 예고된 개편 영향 추정"
    }
   },
   "2026-11-23/inven/topic:other": {
@@ -60652,6 +60856,14 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4338699"
     },
     {
+     "comments": 179,
+     "date": "2026-11-28",
+     "group": "추천 상위",
+     "recommends": 136,
+     "title": "어떻게 게임이 2년만에 이렇게 될수가있는거지",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4345651"
+    },
+    {
      "comments": 45,
      "date": "2026-11-27",
      "group": "추천 상위",
@@ -60660,12 +60872,12 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4343509"
     },
     {
-     "comments": 177,
-     "date": "2026-11-28",
+     "comments": 74,
+     "date": "2026-11-23",
      "group": "추천 상위",
-     "recommends": 129,
-     "title": "어떻게 게임이 2년만에 이렇게 될수가있는거지",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4345651"
+     "recommends": 124,
+     "title": "30추에 피시방 흡연 어쩌구 있는데 난 개인적으로 흡연충들 사람 취급안함",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4334821"
     },
     {
      "comments": 2,
@@ -60676,36 +60888,48 @@
      "url": "https://www.inven.co.kr/board/lostark/6271/4333811"
     },
     {
-     "comments": 2,
+     "comments": 7,
      "date": "2026-11-23",
      "group": "무작위",
      "recommends": 0,
-     "title": "오늘 대풀숏 의 기운이 느껴지는데?",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4335632"
+     "title": "물이 얼마나 위험한건줄 아냐",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4335633"
     },
     {
-     "comments": 4,
+     "comments": 8,
      "date": "2026-11-27",
      "group": "무작위",
      "recommends": 0,
-     "title": "갑자기든 생각이 있다.",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4344056"
+     "title": "쿠팡이츠 쿠폰 마니뿌리네",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4344005"
+    },
+    {
+     "comments": 6,
+     "date": "2026-11-23",
+     "group": "무작위",
+     "recommends": 1,
+     "title": "피방 안씻기 vs 흡연냄새라지만",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4334369"
     }
    ],
-   "read_at": "2026-11-30T02:50:31+09:00",
+   "read_at": "2026-12-01T23:15:38+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "이 주 등록된 업데이트·사건 없음, 운영 불만과 잡담 게시글 증가로 기타 주제 비중 상승 추정"
+      "hypothesis": "업데이트 없는 주간의 커뮤니티 잡담 비중 증가 추정"
+     },
+     {
+      "event": "없음",
+      "hypothesis": "피시방 흡연 화제 확산에 따른 잡담 게시글 증가 가능성"
      }
     ],
     "confidence": "low",
-    "endorsed_vs_common": "추천 상위 게시글은 골드 보상 구조·운영 비판 중심, 무작위 게시글은 게임과 무관한 잡담 중심으로 서로 다른 내용",
+    "endorsed_vs_common": "추천 상위 게시글 일부는 게임 불만(골드 지정, 운영 비판) 포함, 무작위 게시글은 전부 게임 무관 잡담",
     "subissues": [
      {
       "count": 1,
-      "name": "골드 획득 지정 외 캐릭터의 귀속골드·레이드 순서 강제 불만",
+      "name": "귀속골드·골드 획득 지정 캐릭터 레이드 순서 불편",
       "quote": "왜 내 캐릭터 레이드 순서를 니들이 정해",
       "quote_post": 1
      },
@@ -60713,22 +60937,22 @@
       "count": 1,
       "name": "게임 쇠퇴 및 운영 책임자 비판",
       "quote": "한사람의 무능으로 인해 이렇게까지 망할수있다는게 신기하네",
-      "quote_post": 3
-     },
-     {
-      "count": 1,
-      "name": "출장 동행 기자 관련 게시글, 맥락 및 대상 불분명",
-      "quote": "아, 일하는 모습 찍고싶다고",
       "quote_post": 2
      },
      {
-      "count": 3,
-      "name": "게임과 무관한 잡담·낚시성 게시글 ('대풀숏' 의미 불분명)",
-      "quote": "숏신사님들 오늘도 축제 입니까…?",
-      "quote_post": 5
+      "count": 2,
+      "name": "피시방 흡연 관련 잡담",
+      "quote": "진짜 심연은 안씻었는데 흡연충임",
+      "quote_post": 8
+     },
+     {
+      "count": 4,
+      "name": "게임 무관 잡담·농담",
+      "quote": "늦은 점심 추천좀 뭐먹으까",
+      "quote_post": 7
      }
     ],
-    "summary": "게임 외 잡담·운영 불만 게시글이 섞인 기타 주제 비중 증가\n골드 획득 지정 외 캐릭터의 귀속골드·더보기 순서 불만 게시\n게임 쇠퇴 원인을 특정 인물의 무능으로 돌리는 비판 게시글 추천 상위\n무작위 게시글은 게임과 무관한 잡담 위주, 상승 원인 설명력 부족"
+    "summary": "게임 외 잡담 게시글(피시방 흡연, 쿠폰, 농담) 다수 게시\n일부 추천 상위 게시글에 골드 획득 지정 방식 불만 존재\n운영진 무능 비판, 게임 쇠퇴 체감 게시글 게시\n관련 업데이트 없음, 비중 증가 원인 불분명"
    }
   }
  },
@@ -61404,7 +61628,7 @@
    "minutes_apart": 76
   }
  },
- "generated_at": "2026-12-01T21:12:48+09:00",
+ "generated_at": "2026-12-01T23:20:29+09:00",
  "holiday_excluded_weeks": [],
  "holidays": {
   "2025-12-22": [
@@ -61917,12 +62141,12 @@
   },
   "single": null,
   "spend": {
-   "본문 정독": 4.92,
+   "본문 정독": 5.36,
    "분류": 144.05,
    "새 이슈 찾기": 0.22,
    "시범 · 모델 비교": 2.11,
    "주제 설명": 0.33,
-   "통합 이슈 요약": 0.62,
+   "통합 이슈 요약": 0.65,
    "판단 초안": 2.34
   }
  },
@@ -370171,9 +370395,9 @@
      "2026-11-23/dcinside/topic:economy"
     ],
     "issue_summaries": {
-     "group:유산 업적": "유산 업적 점수 복구 · 환급 방침과 천리안 반영을 두고 찬반 논쟁 집중\n유산 점수 반영 시 후발 · 뉴비 이용자 격차와 진입장벽 확대 우려, 반박 의견도 대립\n천리안 이후 등급 추가 · 2부 업적 시 격차 고착 우려, 커트라인 하향 등 대안 제시\n환급 후에도 천리안 점수 부족, 업적 달성 골드 비용 부담 언급\n초각성기 업적 버그 미롤백 · 버그 이용 업적 획득자 홍보 불만 제기",
-     "group:큐브 입장권": "큐브 입장권 소멸 · 개편 예정 언급에 따른 패치 전 잔여 티켓 소진 게시글 증가\n수백 장 단위 누적 보유와 소진 부담 · 소진 시점 고민 다수\n큐브 n배수 입장 · 단계 연속 진입 기능 요청, 미구현 관련 디렉터 비판\n보석(9겁작) 획득 기대와 카던 · 큐브용 캐릭터 가치 하락 우려 공존\n카오스 던전 티켓 드랍 중단 의문, 큐브 2스테이지 접속 끊김 제보",
-     "signal:복귀 · 신규 표현": "라이브 방송 이후 복귀 여부 논의 게시글 증가\n개인거래 신뢰도 전면 적용 · 페온 차감 비판과 복귀 포기 의견\n디렉터 복귀 요구 풍자, '젠슨황 복귀' 등 게임 외 화제도 다수 포함\n원정대 보석화 · 숙제 변화 · 장비상자 지급 등 복귀자 관점 정보 공유\n뉴비 덱 질문 · 10겁 보석 구매 인증, 복귀 이용자 긍정적 재적응 후기"
+     "group:유산 업적": "유산 업적 점수의 업적 점수 복구 · 환급 방침을 둘러싼 논쟁 집중\n천리안 칭호 일괄 달성에 따른 허탈감 및 칭호 희소성 저하 불만\n올드비 대우 지지와 후발 이용자 격차 우려로 의견 대립\n뉴비 진입장벽 주장과 이에 대한 반발, 기존 달성자의 형평성 불만 게시\n2부 이관 시 유산행 예상 업적 정리 및 천리안 커트라인 하향 등 대안 제시",
+     "group:큐브 입장권": "큐브 입장권 폐지 · 전환 예고에 따른 보유 티켓 소진 부담 호소 집중\n수백 장 단위 대량 보유자의 일괄 소진 부담 및 큐브 매칭 이용자 급증 언급\n소멸 시점 · 소진 기한 문의 및 교환 대비 소진 유불리 고민 게시\n일괄 입장(n배수) · 연속 진입 등 편의 기능 부재 불만\n성장 재료 전환 시 가치 하락 및 배럭 캐릭터 · 카던 의미 감소 우려",
+     "signal:복귀 · 신규 표현": "전 디렉터(학디 · 재스학) 복귀 밈 및 젠슨황 복귀 등 게임 외 화제 게시글 다수\n라방 발표 개인거래 신뢰도 적용에 대한 복귀 이용자 반발 및 재이탈 의사\n복귀 이용자의 숙제 구조 · 스토리 보상 등 변경점 체감 및 긍정 소감 게시\n신규 이용자의 배럭 육성 · 카드 덱 · 추천 직업 질문 및 보석 구매 인증"
     },
     "items": [
      {
@@ -370197,7 +370421,7 @@
        "response": "trigger",
        "title": "장비 이관 앞 재련 재료 처분 고민"
       },
-      "facts": "0.4%(평시 0.1%) · 50건 · 본문 정독 6건",
+      "facts": "0.4%(평시 0.1%) · 50건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "인벤 재련 · 장비 강화 언급",
@@ -370250,7 +370474,7 @@
        "response": "trigger",
        "title": "현금화 목적 이용자 비난 논쟁"
       },
-      "facts": "7.0%(평시 4.0%) · 412건 · 본문 정독 6건",
+      "facts": "7.0%(평시 4.0%) · 412건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "디시인사이드 거래 · 경제 게시글",
@@ -370303,7 +370527,7 @@
        "response": "trigger",
        "title": "큐브 입장권 소멸 전 소진 부담"
       },
-      "facts": "1.1%(평시 0.1%) · 49건 · 본문 정독 6건",
+      "facts": "1.1%(평시 0.1%) · 49건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 17.3배",
        "lead": "아카라이브 큐브 입장권 언급",
@@ -370356,7 +370580,7 @@
        "response": "trigger",
        "title": "유산 업적 점수 반영 찬반 논쟁"
       },
-      "facts": "1.1%(평시 0.1%) · 134건 · 본문 정독 6건",
+      "facts": "1.1%(평시 0.1%) · 134건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 11.9배",
        "lead": "인벤 유산 업적 언급",
@@ -370409,7 +370633,7 @@
        "response": "trigger",
        "title": "유산 점수 반영 신규 장벽 논쟁"
       },
-      "facts": "1.6%(평시 0.1%) · 91건 · 본문 정독 6건",
+      "facts": "1.6%(평시 0.1%) · 91건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 11.0배",
        "lead": "디시인사이드 유산 업적 언급",
@@ -370462,7 +370686,7 @@
        "response": "trigger",
        "title": "거래 신뢰도 적용에 복귀 포기"
       },
-      "facts": "1.5%(평시 0.7%) · 87건 · 본문 정독 6건",
+      "facts": "1.5%(평시 0.7%) · 87건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 2.1배",
        "lead": "디시인사이드 복귀 · 신규 표현",
@@ -370515,7 +370739,7 @@
        "response": "trigger",
        "title": "종막 등 레이드 골드 삭제 불만"
       },
-      "facts": "2.2%(평시 1.3%) · 129건 · 본문 정독 6건",
+      "facts": "2.2%(평시 1.3%) · 129건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 1.7배",
        "lead": "디시인사이드 골드 · 거래소 언급",
@@ -370568,7 +370792,7 @@
        "response": "trigger",
        "title": "큐브 입장권 누적 · 연속 입장 비판"
       },
-      "facts": "0.9%(평시 0.1%) · 51건 · 본문 정독 6건",
+      "facts": "0.9%(평시 0.1%) · 51건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 13.5배",
        "lead": "디시인사이드 큐브 입장권 언급",
@@ -370621,7 +370845,7 @@
        "response": "trigger",
        "title": "개편 전 큐브 입장권 소진"
       },
-      "facts": "0.5%(평시 0.1%) · 66건 · 본문 정독 6건",
+      "facts": "0.5%(평시 0.1%) · 66건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 5.8배",
        "lead": "인벤 큐브 입장권 언급",
@@ -370670,7 +370894,7 @@
        "response": "none",
        "title": "게임 외 잡담 · 운영 비판 증가"
       },
-      "facts": "49.5%(평시 29.5%) · 6,292건 · 본문 정독 6건",
+      "facts": "49.5%(평시 29.5%) · 6,292건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 1.7배",
        "lead": "인벤 기타 게시글",
@@ -370719,7 +370943,7 @@
        "response": "none",
        "title": "신규 · 복귀 이용자 질문과 후기"
       },
-      "facts": "0.9%(평시 0.6%) · 43건 · 본문 정독 6건",
+      "facts": "0.9%(평시 0.6%) · 43건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 1.6배",
        "lead": "아카라이브 복귀 · 신규 표현",

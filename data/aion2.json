@@ -64647,12 +64647,20 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3167335"
     },
     {
-     "comments": 0,
+     "comments": 32,
+     "date": "2026-11-24",
+     "group": "추천 상위",
+     "recommends": 3,
+     "title": "1인던전 반대하는 유저는 누구일까",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3155852"
+    },
+    {
+     "comments": 2,
      "date": "2026-11-27",
      "group": "무작위",
-     "recommends": 1,
-     "title": "1인모드는 문앞에서 10초기다리는거 없애줘",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166374"
+     "recommends": 0,
+     "title": "신규 원정 탱거 왜 부족한지 알겠다... 걍 1인모드가 빠르네 ㅋㅋ 4분30초안에 끝남 800딱 투인데",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166427"
     },
     {
      "comments": 3,
@@ -64669,61 +64677,63 @@
      "recommends": 3,
      "title": "1인던전 호평인거에서 남준이는 느끼는게 없나?",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3155811"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "호법은 1인던전 힐도 안 되는데 이제",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3157143"
     }
    ],
-   "read_at": "2026-11-30T03:13:52+09:00",
+   "read_at": "2026-12-01T23:19:13+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트로 1인모드 던전 추가 후 호평 및 확대 요구 증가 추정"
+      "hypothesis": "신규 원정(에라쿠스 추정) 1인모드 도입 이후 기존 던전 확대 요구 증가 추정"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 노트상 노이란 1인모드 미포함에 따른 불만 게시 증가 추정"
+      "hypothesis": "업데이트 직전 1인던전 추가 여부에 대한 기대성 게시글 증가 추정"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 1인던전 확대 요구로 동일, 무작위 게시글은 대기 시간 등 편의 개선과 PD 대상 요구 비중 높음",
+    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 1인던전 확대 지지, 무작위 게시글은 개발진 비판·클래스 성능 언급 비중 높음",
     "subissues": [
      {
-      "count": 2,
-      "name": "1인던전 다른 던전으로 확대 요구",
-      "quote": "다른던전으로도 확대되야된다고봄",
-      "quote_post": 2
-     },
-     {
-      "count": 3,
-      "name": "노이란 1인모드 미출시 불만",
-      "quote": "근데 노이란은 1인모드내야지..",
+      "count": 5,
+      "name": "노이란 등 기존 던전 1인모드 확대 요구",
+      "quote": "노이란은 1인모드내야지..",
       "quote_post": 1
      },
      {
       "count": 3,
-      "name": "파티 강제 시 작업장·비매너 이용자 동행 문제",
+      "name": "파티 강제에 대한 불만 및 혼자 플레이 선택지 요구(작업장·비매너 파티원 회피)",
       "quote": "적어도 선택지를 줘야지 혼자할수있다는 선택지",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "성역 쉬움 1인모드로 패턴 학습 환경 요구",
+      "name": "성역 쉬움·초월 1단계 1인모드를 통한 패턴 학습 및 신규 유입 지원 제안",
       "quote": "성역 쉬움은 1인모드로 내서 패턴 학습시키게 만들어라",
-      "quote_post": 6
-     },
-     {
-      "count": 1,
-      "name": "1인모드 입장 대기 시간 개선 요구",
-      "quote": "1인모드는 문앞에서 10초기다리는거 없애줘",
-      "quote_post": 4
+      "quote_post": 7
      },
      {
       "count": 2,
-      "name": "PD 대상 1인던전 추가 출시 요구",
-      "quote": "남준아 오늘 1인던전 재도 내놔라",
-      "quote_post": 5
+      "name": "1인던전 반대층 논쟁 및 1인모드 클리어 효율 언급",
+      "quote": "1인 할사람은 하고 파티할사람은 파티 하는거지",
+      "quote_post": 4
+     },
+     {
+      "count": 1,
+      "name": "호법성 1인던전 성능 불만",
+      "quote": "속도도 느려",
+      "quote_post": 8
      }
     ],
-    "summary": "11/25 업데이트 이후 1인던전 호평 및 확대 요구 게시 증가\n노이란 1인모드 미출시에 대한 불만 집중\n초월·성역 쉬움 난이도까지 1인모드 추가 요구\n작업장·비매너 이용자 회피 수단으로 1인던전 선호"
+    "summary": "1인던전 호평 및 타 던전 확대 요구 게시글 다수 게시\n노이란 등 기존 던전 1인모드 미도입에 대한 불만\n작업장·비매너 파티원 회피 수단으로 1인던전 지지\n11/25 업데이트 전후 1인모드 관련 기대·요구 집중"
    }
   },
   "2026-11-23/dcinside/group:강화 · 돌파 · 계승": {
@@ -64754,12 +64764,20 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3167144"
     },
     {
-     "comments": 2,
+     "comments": 6,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "지금 2천만 걸린애들보면 다 상급돌파석 판 새끼들임",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3160828"
+    },
+    {
+     "comments": 0,
      "date": "2026-11-27",
      "group": "무작위",
      "recommends": 0,
-     "title": "7돌파 때문에 pvp 손대지를 못하겠네",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166767"
+     "title": "나중 9돌파 12돌파 막 이렇게 된다는건",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166799"
     },
     {
      "comments": 2,
@@ -64770,61 +64788,75 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3153293"
     },
     {
-     "comments": 5,
+     "comments": 8,
      "date": "2026-11-27",
      "group": "무작위",
      "recommends": 0,
-     "title": "팬던트 강화 못해서 공캡 못 뚫는다는 말이 무슨뜻임??",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166112"
+     "title": "3돌 반지에 5돌 계승하면 그대로 5돌임?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166133"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "혈투 계승 꿀팁 이거 씨발",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3155426"
     }
    ],
-   "read_at": "2026-11-30T03:13:38+09:00",
+   "read_at": "2026-12-01T23:18:51+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 이후 혈투 유일계승 관련 패치 가능성 우려로 계승 언급 증가 추정"
+      "hypothesis": "업데이트로 계승·돌파 관련 변경 예고 또는 적용 가능성"
      },
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "블랙 프라이데이 상품의 강화·돌파 재료 포함 가능성에 따른 언급 증가 추정, 게시글 내 직접 언급 없음"
+      "hypothesis": "할인 상품에 강화·돌파 재료 포함 가능성"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 뉴비 계승 질문·혈투 돌파 후기 중심, 무작위 게시글은 7돌파 비용 부담·계승 패치 우려 중심으로 유사 주제 내 강조점 차이",
+    "endorsed_vs_common": "추천 상위 게시글은 계승 재료 의문·PvP 투자 후기 중심, 무작위 게시글은 혈투 5돌파 계승 방법·팁 중심",
     "subissues": [
      {
-      "count": 1,
-      "name": "계승재료 필요성 의문 및 유물 계승 장벽",
+      "count": 3,
+      "name": "혈투 장비 5돌파 계승 방법 및 막히기 전 계승 권유",
+      "quote": "막히기전에 빨리 부캐에 5돌 계승끝내놔라",
+      "quote_post": 6
+     },
+     {
+      "count": 2,
+      "name": "계승 재료 필요성 의문 및 계승 진입 장벽",
       "quote": "계승재료 << 이거 왜 있는지 모르겠음",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "뉴비 영웅 방어구 계승 부위 선택 질문",
-      "quote": "투구 망토 + 이속 할까?",
-      "quote_post": 3
+      "name": "혈투 5돌파 PvP 투자 대비 효과 불만",
+      "quote": "다시는 pvp에 투자안함",
+      "quote_post": 2
      },
      {
-      "count": 2,
-      "name": "혈투 돌파 투자 대비 PvP 효용 부족 및 비용 부담",
-      "quote": "둘다 하는건 이제 부자들의 스포츠가 된거 같은데",
+      "count": 1,
+      "name": "상급돌파석 판매자와 작업장·암거래 연관 의혹",
+      "quote": "작업장 → 엄거래사먹충 → 상급돌파석 판매자",
       "quote_post": 4
      },
      {
       "count": 1,
-      "name": "혈투 유일계승 막힘 우려와 선제 계승 권유",
-      "quote": "막히기전에 빨리 부캐에 5돌 계승끝내놔라",
+      "name": "돌파 단계 확장에 따른 키나 소모 증가 우려",
+      "quote": "키나 사용처는 미친듯이 늘려놓고",
       "quote_post": 5
      },
      {
       "count": 1,
-      "name": "펜던트 강화와 공캡 의미 질문",
-      "quote": "공캡을 못 뚫는말이 뭐지",
-      "quote_post": 6
+      "name": "강화석 부족",
+      "quote": "강화석 완자 당해서 강화석이 없다",
+      "quote_post": 8
      }
     ],
-    "summary": "계승재료·영웅 방어구 계승 등 뉴비 계승 질문 게시\n혈투 5돌파·7돌파 투자 부담과 PvP 포기 의견 다수\n혈투 유일계승 패치 전 부캐 계승 권유 게시글 게시\n11/25 업데이트·상품 안내와 직접 연결 근거 부족"
+    "summary": "혈투 장비 5돌파 계승 관련 질문·팁 게시 증가\n계승 재료의 필요성에 대한 뉴비 의문 제기\n상급돌파석 판매와 작업장 연관 의혹 제기\n돌파 단계 확장에 따른 키나 부담 우려"
    }
   },
   "2026-11-23/dcinside/group:과금 · 큐나": {
@@ -64855,20 +64887,28 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163763"
     },
     {
-     "comments": 0,
-     "date": "2026-11-26",
-     "group": "무작위",
-     "recommends": 0,
-     "title": "오늘 5군단올렸는데 풀강하고싶어서 현질마려워..",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3164209"
+     "comments": 49,
+     "date": "2026-11-24",
+     "group": "추천 상위",
+     "recommends": 7,
+     "title": "역시 이중과금은 NC발럼 ㅋㅋ",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3157752"
     },
     {
-     "comments": 3,
+     "comments": 10,
+     "date": "2026-11-26",
+     "group": "무작위",
+     "recommends": 1,
+     "title": "큐나 통나무 들어주던 고래들 니네가 조롱해서 내쫓아놓고",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3164292"
+    },
+    {
+     "comments": 0,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
-     "title": "클스 패키지 캐릭당 3만원 신년패키지 캐릭당 3만원 지지하면 개5추 ㅋㅋ",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161306"
+     "title": "작년 전강 패키지 꽹과리 생각나네요 ㅇㅇ..",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161317"
     },
     {
      "comments": 1,
@@ -64877,65 +64917,73 @@
      "recommends": 0,
      "title": "큐나 소모처가 패스말고 있던가",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3157188"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-26",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "외형같은거 큐나로우회구매되게하고 앞으로패스현금해주면안되나",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163783"
     }
    ],
-   "read_at": "2026-11-30T03:12:03+09:00",
+   "read_at": "2026-12-01T23:16:54+09:00",
    "result": {
     "causes": [
      {
+      "event": "[안내] 11/25(수) 업데이트 노트",
+      "hypothesis": "업데이트 시점 유료 패스 결제 수단의 현금 전환 추정에 따른 큐나 언급 증가"
+     },
+     {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "블랙 프라이데이 상품 중 현금 판매 패스·패키지 포함 가능성"
+      "hypothesis": "블랙 프라이데이 상품 출시에 따른 과금 상품 및 큐나 구매 논의 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "앙코르 콜렉션 판매 상품에 대한 과금 반발 가능성"
-     },
-     {
-      "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트에 따른 패스 구매 방식 변경 가능성"
+      "hypothesis": "앙코르 콜렉션 외형 상품 출시에 따른 큐나 구매 방식 논의 증가"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 패스 현금화와 발언 번복 비판 중심, 무작위 게시글은 패키지 가격·큐나 용도·개인 과금 고민 등 분산된 내용",
+    "endorsed_vs_common": "추천 상위 게시글은 공식 답변 번복과 이중과금 비판 중심, 무작위 게시글은 큐나 소모처와 구매 방식 등 실사용 문제 중심",
     "subissues": [
      {
-      "count": 2,
-      "name": "패스 현금 판매 전환 및 운영진 발언 번복 비판",
-      "quote": "본인들의 말을 번복해놓고 아무말없이 얼버무리면서 넘기는 태도",
+      "count": 1,
+      "name": "큐나 관련 기존 공식 답변 번복 비판",
+      "quote": "큐나는 현금이 아니고요 네",
       "quote_post": 2
      },
      {
       "count": 2,
-      "name": "큐나의 성격 논쟁(현금 재화 여부)",
+      "name": "월정액 게임 내 유료 패스 판매에 대한 이중과금 비판",
+      "quote": "이때다 싶어서 유료패스 ㅇㅈㄹ ㅋㅋㅋ",
+      "quote_post": 4
+     },
+     {
+      "count": 2,
+      "name": "큐나의 현금 재화 성격 및 키나 교환 구조 논쟁",
       "quote": "큐나도 현금으로 생산하는 재화인데",
       "quote_post": 3
      },
      {
-      "count": 1,
-      "name": "패스 현금화 이후 큐나 소모처 의문",
+      "count": 2,
+      "name": "패스 현금화 이후 큐나 소모처 부재 우려",
       "quote": "패스까지 현금되면 큐나는 어따씀?",
+      "quote_post": 7
+     },
+     {
+      "count": 1,
+      "name": "외형 상품 큐나 구매 우회 허용 및 충전 비율 불만",
+      "quote": "원래큐나충전해서사는데 비율도 똥망이였고",
+      "quote_post": 8
+     },
+     {
+      "count": 2,
+      "name": "기존 과금 상품 및 운영 전반 불만 표출",
+      "quote": "좆도아닌걸로 꽹과리 존나치기~~",
       "quote_post": 6
-     },
-     {
-      "count": 1,
-      "name": "캐릭터당 과금 패키지 가격 반발",
-      "quote": "캐릭당 3만원 신년패키지 캐릭당 3만원",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "강화 목적 현질 및 키나 시세 문의",
-      "quote": "풀강하고싶어서 현질마려워",
-      "quote_post": 4
-     },
-     {
-      "count": 1,
-      "name": "한국인 인증 게임 내 현질 비판(맥락 불분명)",
-      "quote": "과자 이름 대면서 한국인 인증해야하는 겜에 현질이라",
-      "quote_post": 1
      }
     ],
-    "summary": "패스의 현금 판매 전환에 대한 비판 게시글 다수 게시\n'큐나는 현금이 아님' 기존 공식 답변 번복 지적\n패스 현금화 이후 큐나 소모처 의문 제기\n캐릭터당 3만원 패키지 등 과금 상품 반발 증가"
+    "summary": "유료 패스의 큐나 결제에서 현금 결제 전환 추정 관련 반발 집중\n'큐나는 현금이 아님' 기존 공식 답변 번복에 대한 비판\n월정액 게임 내 유료 패스 판매를 이중과금으로 규정하는 비판\n패스 현금화 이후 큐나 소모처 및 키나-큐나 교환 구조 논쟁 증가"
    }
   },
   "2026-11-23/dcinside/group:날개": {
@@ -64966,12 +65014,20 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3153197"
     },
     {
+     "comments": 2,
+     "date": "2026-11-28",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "정령 시즌날개 어때?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3167009"
+    },
+    {
      "comments": 0,
      "date": "2026-11-28",
      "group": "무작위",
      "recommends": 0,
-     "title": "시즌날개 바로 산다고 초월 2 한판돌았더니 좆됐네",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3167670"
+     "title": "드쫀쿠날개가 많이풀렸넴",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3168084"
     },
     {
      "comments": 4,
@@ -64988,59 +65044,73 @@
      "recommends": 0,
      "title": "너네 배럭들도 날개다사줌?",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3152842"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-23",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "시즌날개 비니루같아서 맘에드노",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3152854"
     }
    ],
-   "read_at": "2026-11-30T03:13:45+09:00",
+   "read_at": "2026-12-01T23:18:59+09:00",
    "result": {
     "causes": [
      {
+      "event": "[안내] 11/25(수) 업데이트 노트",
+      "hypothesis": "신규 시즌날개 추가에 따른 가격·성능 논의 증가"
+     },
+     {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "블랙 프라이데이 상품 내 토끼 외형날개 판매에 따른 언급 증가 가능성"
+      "hypothesis": "외형날개 등 상품 판매에 따른 구매 후기 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "앙코르 콜렉션 상품 내 외형날개 재판매 가능성"
-     },
-     {
-      "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "시즌날개 관련 변경 또는 획득 경로 추가에 따른 가격 논의 증가 가능성"
+      "hypothesis": "재판매 외형 상품 관련 언급 가능성"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 외형날개 호평과 시즌날개 가격 비판 중심, 무작위 게시글은 배럭 구매·아이템 처리 등 실사용 문의 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 시즌날개 가격·성능과 외형날개 중심, 무작위 게시글은 배럭 날개 구매·시세와 처리 문제 중심",
     "subissues": [
      {
       "count": 1,
-      "name": "외형 토끼날개 호평",
-      "quote": "토끼날개+토끼펫+토끼발바닥까지 끼고다니면",
-      "quote_post": 1
-     },
-     {
-      "count": 2,
       "name": "시즌날개 가격 부담",
       "quote": "솔직히 시즌날개 0하나빼야된다고봄",
       "quote_post": 2
      },
      {
       "count": 2,
-      "name": "배럭·부캐 날개 구매 여부",
-      "quote": "600 700 배럭 이런애들도 날개다사줌?",
-      "quote_post": 6
+      "name": "시즌날개 성능·외형 평가",
+      "quote": "우루구구 전피날개보다 빨라질려나?",
+      "quote_post": 4
+     },
+     {
+      "count": 1,
+      "name": "외형날개(토끼날개) 구매 후기",
+      "quote": "토끼날개+토끼펫+토끼발바닥까지 끼고다니면",
+      "quote_post": 1
+     },
+     {
+      "count": 2,
+      "name": "배럭 날개 구매 여부 및 시세",
+      "quote": "드쫀쿠 날개가 오드보다 많이 싸게 풀려있넴",
+      "quote_post": 5
      },
      {
       "count": 1,
       "name": "서포트 지급 날개 처리 불가",
       "quote": "잡화점에 팔기도안되고 물질변환도안되고 버리기도안됨",
-      "quote_post": 5
+      "quote_post": 6
      },
      {
       "count": 1,
       "name": "무스펠 날개 구간 공략 문의",
-      "quote": "검성 무스펠 날개때 1층꼴박하는 돌진기있음?",
+      "quote": "검성은 그런거 있음?",
       "quote_post": 3
      }
     ],
-    "summary": "외형 토끼날개 귀여움 호평 및 부캐 구매 사례 게시\n시즌날개 가격 과다 지적 및 구매 위한 초월 천장 부담 언급\n배럭 날개 구매 여부, 서포트 지급 날개 처리 문의 게시\n무스펠 '날개' 구간 공략 문의 등 동음 용례 혼재"
+    "summary": "신규 시즌날개 가격 부담 및 성능 문의 게시\n토끼날개 등 외형날개 구매 후기 게시\n배럭 날개 구매 여부·시세 관련 게시글 다수\n11/25 업데이트·상품 판매와 언급 증가 시기 일치"
    }
   },
   "2026-11-23/dcinside/group:멤버십 · 패스": {
@@ -65071,12 +65141,20 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163790"
     },
     {
-     "comments": 27,
+     "comments": 18,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 37,
+     "title": "2.5 패스 혜자내 ㅋㅋㅋㅋ",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3159521"
+    },
+    {
+     "comments": 1,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
-     "title": "큐나패스->현금패스 전환이 꼽다는건 이해함",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3160785"
+     "title": "계정패스가 왜 캐릭패스로 바꼈나 이거 중복으로 열면 또먹네",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3160791"
     },
     {
      "comments": 0,
@@ -65087,59 +65165,73 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158085"
     },
     {
-     "comments": 1,
+     "comments": 0,
      "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "아 엄거래막아서 지금 패스 난리난거임?",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163828"
+     "title": "갤은 아직도 패스때문에 싸우는 중임?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163831"
+    },
+    {
+     "comments": 4,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "패스 꼬우면 쳐접어 그냥",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161562"
     }
    ],
-   "read_at": "2026-11-30T03:11:36+09:00",
+   "read_at": "2026-12-01T23:16:18+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "패스 판매 방식이 큐나에서 현금 결제로 변경된 상품 출시 가능성"
+      "hypothesis": "현금 결제 패스 신규 판매에 따른 반발 및 논쟁 증가"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 노트 내 엄거래 처벌 등 거래 정책 변경 반영 가능성"
+      "hypothesis": "패스 구매 단위의 캐릭터당 1회 변경 등 상품 구조 변경 관련 문의 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "동시 출시 상품으로 과금 관련 반응 확대 가능성"
+      "hypothesis": "동시 판매 상품과 함께 과금 상품 전반에 대한 관심 증가 가능성"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 현금 전환과 운영 불신 비판 중심, 무작위 게시글은 전환 이유·엄거래 영향 질문과 구매 제한 사실 확인 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 현금 패스 전환 비판·운영 불신 중심, 무작위 게시글은 구매 단위 문의와 비판 측 조롱 등 구매 수용 의견 중심",
     "subissues": [
      {
-      "count": 3,
-      "name": "큐나 패스의 현금 패스 전환 비판",
+      "count": 2,
+      "name": "큐나 판매에서 현금 판매로의 전환 반발",
       "quote": "멀쩡하게 큐나로 팔던거 갑자기 현금팔이로 간보기를 한다?",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "라방 발언 불이행 및 운영 불신",
-      "quote": "출시 1년만에 라방에서 온갖 변명과 가려운건 긁어 주지도 못하고",
+      "name": "라방 발언 불이행 및 매칭 문제와 겹친 운영 불신",
+      "quote": "역대급 재앙 매칭을 성사시킴과 동시에 현금패스를 출시함",
       "quote_post": 2
      },
      {
       "count": 2,
-      "name": "엄거래 처벌로 키나→큐나 패스 구매 경로 차단",
-      "quote": "오늘부터 엄거래 처벌제도 도입되기도 하고",
+      "name": "가격 단계적 인상 우려 및 혜자 논리 풍자",
+      "quote": "20패스 혜자내? 어?",
       "quote_post": 4
      },
      {
+      "count": 3,
+      "name": "패스 비판 측과 구매 측 간 상호 비난",
+      "quote": "패스 꼬우면 쳐접어 그냥",
+      "quote_post": 8
+     },
+     {
       "count": 2,
-      "name": "전환 비판에 대한 반박 및 캐릭터당 1회 구매 제한",
-      "quote": "패스 캐릭터당 1회는 기존에 큐나패스도 캐릭터당1회였음",
+      "name": "계정 패스에서 캐릭터 패스로의 구매 단위 변경",
+      "quote": "계정패스가 왜 캐릭패스로 바꼈나",
       "quote_post": 5
      }
     ],
-    "summary": "기존 큐나 구매 패스의 현금 결제 전환에 대한 비판 집중\n라방 발언 불이행·매칭 문제와 겹친 운영 불신 표출\n엄거래 처벌 도입으로 키나→큐나 구매 경로 차단 언급\n블랙 프라이데이 상품 출시 시점과 맞물린 언급 급증"
+    "summary": "기존 큐나 판매 패스의 현금 판매 전환에 대한 반발 집중\n라방 발언 불이행·매칭 문제와 겹친 시점에 대한 불신 표출\n패스 혜자 여부와 구매자 비난을 둘러싼 갤러리 내 논쟁 증가\n캐릭터당 1회 구매 구조 변경 관련 문의 및 반론 게시"
    }
   },
   "2026-11-23/dcinside/group:무스펠 쉬움 난이도": {
@@ -65170,20 +65262,12 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158960"
     },
     {
-     "comments": 2,
-     "date": "2026-11-26",
-     "group": "무작위",
+     "comments": 22,
+     "date": "2026-11-24",
+     "group": "추천 상위",
      "recommends": 0,
-     "title": "무스펠 쉬움 해봣어",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3164380"
-    },
-    {
-     "comments": 5,
-     "date": "2026-11-25",
-     "group": "무작위",
-     "recommends": 0,
-     "title": "어째 비탄쉬움이 무스펠쉬움보다 더 쉬운거같노 ㅋ",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161968"
+     "title": "무보통엔 앞뒤를 없애고 무쉬움엔 신호등없어야함",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3156410"
     },
     {
      "comments": 0,
@@ -65192,34 +65276,70 @@
      "recommends": 0,
      "title": "첨에 무쉬움 비각인 키나보고 존나 걱정했는데",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3164927"
+    },
+    {
+     "comments": 3,
+     "date": "2026-11-26",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "노이란1 , 무스펠 쉬움~보통 <- 뉴비분쇄기",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163372"
+    },
+    {
+     "comments": 3,
+     "date": "2026-11-26",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "무스펠 쉬움을 왜 감?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3164930"
+    },
+    {
+     "comments": 5,
+     "date": "2026-11-27",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "무쉬움은 얼마나 쉬운거임? 거기도 비쉬움 처럼 대충받아서 좀비런으로 깨짐??",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3165293"
     }
    ],
-   "read_at": "2026-11-30T03:14:11+09:00",
+   "read_at": "2026-12-01T23:19:29+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "무스펠 쉬움 난이도 추가 또는 조정에 따른 첫 체험 후기 증가"
+      "hypothesis": "업데이트 이후 무스펠 쉬움 첫 트라이 체감 후기 증가 가능성"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "어려움 버스 차단 관련 변경으로 쉬움 트라이 수요 증가"
+      "hypothesis": "어려움 버스 차단 관련 변경으로 쉬움 트라이 수요 증가 가능성"
      }
     ],
-    "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 쉬움 난이도 과다 주장, 추천 상위 게시글은 보상 불만·버스 차단까지 언급",
+    "confidence": "medium",
+    "endorsed_vs_common": "추천 상위 게시글은 난이도 과다·보상 부족 불만 중심, 무작위 게시글은 작업장 혼입과 쉬움 필요성 의문 중심",
     "subissues": [
      {
       "count": 3,
-      "name": "무스펠 쉬움 체감 난이도 과다",
+      "name": "무스펠 쉬움 난이도 과다 체감",
       "quote": "어려움보다 더 어려운거아니냐이거?",
       "quote_post": 2
      },
      {
       "count": 2,
-      "name": "보상 대비 난이도 불균형",
+      "name": "쉬움 보상 대비 효율 부족",
       "quote": "2달 돌아야 정가 한짝이고 로또 드랍 가능성 제로",
       "quote_post": 1
+     },
+     {
+      "count": 2,
+      "name": "뉴비 진입 장벽 및 기믹 개선 요구",
+      "quote": "무보통엔 앞뒤를 없애고 무쉬움엔 신호등없어야함",
+      "quote_post": 4
+     },
+     {
+      "count": 2,
+      "name": "쉬움 파티 내 작업장 혼입",
+      "quote": "검사안하는방은 죄다 중꿔 똥남아 작업장임",
+      "quote_post": 6
      },
      {
       "count": 1,
@@ -65229,18 +65349,12 @@
      },
      {
       "count": 2,
-      "name": "비탄 쉬움 대비 무스펠 쉬움 난이도 비교",
-      "quote": "무스펠은 왜 계속 터지냐",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "외국인 이용자 동반 시 공략 진행 언급(비하 표현 포함)",
-      "quote": "복붙공략이 가능하다는거임",
-      "quote_post": 6
+      "name": "쉬움 난이도 필요성 의문",
+      "quote": "성장 서포트로만 키워도 보통 갈 스펙은 나오는데",
+      "quote_post": 7
      }
     ],
-    "summary": "무스펠 쉬움 난이도가 이름과 달리 높다는 체감 게시글 다수\n저스펙 파티 기준 어려움보다 어렵다는 주장 반복\n보상 대비 난이도 과다 불만 및 비탄 쉬움과의 비교\n어려움 버스 차단 소식에 쉬움 트라이 전환 고민 증가"
+    "summary": "무스펠 쉬움 난이도가 이름과 달리 높다는 불만 다수\n모든 패턴 숙지 필요, 저스펙 파티 전멸 사례 게시\n쉬움 보상 부족 지적 및 작업장 파티 혼입 문제 제기\n어려움 버스 차단 소식으로 쉬움 트라이 고민 증가"
    }
   },
   "2026-11-23/dcinside/group:서버 이전": {
@@ -65271,6 +65385,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3154534"
     },
     {
+     "comments": 18,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 4,
+     "title": "[개추내놔] 섭이전 안한사람 필독",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161941"
+    },
+    {
      "comments": 2,
      "date": "2026-11-24",
      "group": "무작위",
@@ -65293,55 +65415,75 @@
      "recommends": 0,
      "title": "섭 이전 고민 질문좀",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3155039"
+    },
+    {
+     "comments": 3,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "오늘 자버려서 섭이전 몬햇는데 이런거 자주 함?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158565"
     }
    ],
-   "read_at": "2026-11-30T03:14:33+09:00",
+   "read_at": "2026-12-01T23:19:44+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 시점 서버 이전 신청 진행에 따른 정원 마감 불만 증가 추정"
+      "hypothesis": "업데이트와 함께 서버이전 신청 진행 및 정원 마감으로 언급 증가 가능성"
      },
      {
-      "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "이전 이후 서버 매칭 공개 일정 관련 관심 증가 추정"
+      "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
+      "hypothesis": "이전 관련 특수탭 상품 구매 이슈로 언급 증가 가능성"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 업자 의혹·정원 축소 등 운영 비판 중심, 무작위 게시글은 매칭 공개 일정·이전 서버 선택 질문 중심",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 정원 배분·업자·중복구매 등 운영 비판 중심, 무작위 게시글은 신청 놓침·서버 선택 질문 등 개인 상황 중심",
     "subissues": [
      {
       "count": 1,
-      "name": "이전 업자의 대리 이전 및 편법 자리 선점 의혹",
-      "quote": "서버이전 업자는 뭐고 3400만원어치 이전??",
-      "quote_post": 1
-     },
-     {
-      "count": 1,
-      "name": "서버별 이전 정원 불균형 및 정원 공개 요구",
+      "name": "서버별 이전 정원(티오) 배분 불만 및 공개 요구",
       "quote": "서버 인원수 티오 공개해라",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "PvP 인원 유출에 따른 전출 제한 발동",
+      "name": "서버이전 업자·대리 이전 의혹",
+      "quote": "서버이전 업자는 뭐고 3400만원어치 이전??",
+      "quote_post": 1
+     },
+     {
+      "count": 2,
+      "name": "PvP 인원 유출에 따른 전출제한",
       "quote": "pvp인원 죄다 탈출해서 전출제한 걸림",
       "quote_post": 3
      },
      {
-      "count": 2,
-      "name": "이전 지표 확인 후 매칭 공개 일정 및 신뢰도 시스템 언급(의미 불분명)",
-      "quote": "섭이전 지표 보고 늦게 매칭공개 한다매",
-      "quote_post": 5
+      "count": 1,
+      "name": "이전 특수탭 재화 중복구매 손해",
+      "quote": "섭이전 특수탭 재화 중복구매로 엄청난 손해 발생함",
+      "quote_post": 4
      },
      {
       "count": 1,
-      "name": "PvP 매칭 상대 기준 이전 서버 선택 고민",
-      "quote": "성장할라면 시이지 안만나는 서버를 갈까싶은데",
+      "name": "이전 신청 시점 놓침 및 이전 주기 문의",
+      "quote": "오늘 자버려서 섭이전 몬햇는데 이런거 자주 함?",
+      "quote_post": 8
+     },
+     {
+      "count": 2,
+      "name": "이전 지표와 매칭·신뢰도 시스템 연관 추측",
+      "quote": "섭이전 지표 보고 늦게 매칭공개 한다매",
       "quote_post": 6
+     },
+     {
+      "count": 1,
+      "name": "PvP 목적 이전 대상 서버 선택 질문",
+      "quote": "시이지 안만나는 서버를 갈까싶은데",
+      "quote_post": 7
      }
     ],
-    "summary": "서버 이전 정원 마감 및 신청 실패 불만 게시 증가\n이전 업자의 대리 이전 판매 의혹 제기(3400만원 언급)\n천족 일부 서버 이전 정원 축소 및 정원 비공개 비판\nPvP 매칭 상대 기준 이전 대상 서버 문의 게시"
+    "summary": "서버이전 신청 진행에 따른 언급 증가 추정\n천족 일부 서버 이전 정원 축소 및 정원 비공개 불만\n서버이전 업자·대리 이전 의혹 제기\n이전 특수탭 재화 중복구매 손해 제보"
    }
   },
   "2026-11-23/dcinside/group:스티그마": {
@@ -65372,6 +65514,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3164124"
     },
     {
+     "comments": 3,
+     "date": "2026-11-27",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "치유스티 25 대징이 우선임 포토캐논이 우선임?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3165083"
+    },
+    {
      "comments": 0,
      "date": "2026-11-24",
      "group": "무작위",
@@ -65394,51 +65544,59 @@
      "recommends": 0,
      "title": "마도성 신규스티그마 점멸 무적권 받아야됨",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158893"
+    },
+    {
+     "comments": 3,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "[신규스티그마] 정령성 예상",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3160640"
     }
    ],
-   "read_at": "2026-11-30T03:12:23+09:00",
+   "read_at": "2026-12-01T23:17:09+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 노트 내 신규 스티그마 관련 내용 또는 예고 영상 공개에 따른 성능 추측 증가 가능성"
+      "hypothesis": "신규 스티그마 추가 또는 예고에 따른 직업별 예상 게시글 증가"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 성능 예상·돌파 부담 우려 중심, 무작위 게시글은 짧은 기대·불만 표현 중심으로 동일 주제",
+    "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 신규 스티그마 예상 중심, 추천 상위 게시글은 지원 직업 밸런스 우려 비중 높음",
     "subissues": [
      {
       "count": 4,
-      "name": "클래스별 신규 스티그마 성능 예상",
+      "name": "직업별 신규 스티그마 성능 예상",
       "quote": "화기버프때 추가 딜 있을거같음",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "신규 스티그마 성능에 따른 추가 돌파 부담 우려",
-      "quote": "애매하게 딜 챙겨주면 6돌 7돌 이지랄하고 있을거라",
+      "name": "지원 직업 신규 스티그마 성능 보강 우려",
+      "quote": "신규스티로 부족한 부분 채워줄거란게 공포임",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "힐러·서포터 신규 스티그마 과도한 성능 우려",
-      "quote": "호치는 5돌로 천장 막아놔라",
-      "quote_post": 1
+      "name": "마도성 생존기 요구",
+      "quote": "마도성 신규스티그마 점멸 무적권 받아야됨",
+      "quote_post": 7
      },
      {
       "count": 1,
-      "name": "과거 신규 스티그마 관련 불만 회상('자부' 의미 불분명)",
-      "quote": "그때 진짜 억울해서 울뻔함",
+      "name": "치유성 스티그마 우선순위 질문",
+      "quote": "치유스티 25 대징이 우선임 포토캐논이 우선임?",
       "quote_post": 4
      },
      {
       "count": 1,
-      "name": "PvP 대응용 마도성 이동기 무적 요구",
-      "quote": "점멸쓰고 빠르게 전방 잡아야됨",
-      "quote_post": 6
+      "name": "과거 신규 스티그마 불만 회상",
+      "quote": "그때 진짜 억울해서 울뻔함",
+      "quote_post": 5
      }
     ],
-    "summary": "클래스별 신규 스티그마 성능 예상 게시글 다수 게시\n공개 영상 기반 스킬 추측 언급 존재(마도성)\n신규 스티그마 성능에 따른 돌파 부담 우려\n신규 스티그마 공개 전후 기대·추측 증가가 상승 원인으로 추정"
+    "summary": "신규 스티그마 직업별 예상 게시글 다수 게시\n호법·치유 등 지원 직업 성능 보강 우려 제기\n마도성·정령성·검성 신규 스티그마 추측 게시\n11/25 업데이트 노트 전후 신규 스티그마 관심 증가 추정"
    }
   },
   "2026-11-23/dcinside/group:신뢰도 시스템": {
@@ -65469,6 +65627,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3155561"
     },
     {
+     "comments": 6,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 1,
+     "title": "신뢰도 기준이 병22신임",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3160371"
+    },
+    {
      "comments": 5,
      "date": "2026-11-23",
      "group": "무작위",
@@ -65491,54 +65657,82 @@
      "recommends": 0,
      "title": "찬오가격 떨어지는 이유? 신뢰도? 작업장?ㄴㄴㄴ",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3156082"
+    },
+    {
+     "comments": 1,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 1,
+     "title": "신뢰도 시스템을 이해못했다는새끼보면 존나패고싶네",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158845"
     }
    ],
-   "read_at": "2026-11-30T03:14:22+09:00",
+   "read_at": "2026-12-01T23:19:36+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "신뢰도 시스템 적용 패치에 따른 반응 및 문의 증가 추정"
+      "hypothesis": "업데이트 노트의 신뢰도 시스템 도입·적용으로 언급 증가 추정"
      },
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "큐나 구매 대안 언급과 연결된 상품 출시 영향 가능성 낮음"
+      "hypothesis": "큐나 사용과 신뢰도 연동 인식으로 유료 상품 안내와 함께 논란 확대 가능성"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 도입 찬반 논쟁 중심, 무작위 게시글은 기준·적용 시점 문의와 시세 분석 중심",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 신뢰도 기준 비판·옹호 논쟁 중심, 무작위 게시글은 기준·적용 시점 문의 중심",
     "subissues": [
      {
       "count": 2,
-      "name": "운영 불신에 따른 신뢰도 도입 비판",
-      "quote": "여태 보여준거 보면 신뢰가 안가는데 뭔 신뢰도",
-      "quote_post": 2
+      "name": "신뢰도 기준 불합리 비판",
+      "quote": "신뢰도 기준이 병22신임",
+      "quote_post": 4
+     },
+     {
+      "count": 2,
+      "name": "큐나 사용만 신뢰도 반영 논란",
+      "quote": "키나써도 안올려주고 큐나써야 올려준다고",
+      "quote_post": 8
+     },
+     {
+      "count": 2,
+      "name": "신뢰도 하락 조건 및 적용 시점 문의",
+      "quote": "3단계에서 뭘하면 내려가는거임?",
+      "quote_post": 5
      },
      {
       "count": 1,
-      "name": "작업장·쌀먹 견제 및 키나 가치 상승 근거 옹호",
+      "name": "작업장·쌀먹 억제 및 키나 가치 상승 옹호",
       "quote": "그대로 키나 값어치 상승해서 니 계정 값어치도 오르는거임",
       "quote_post": 3
      },
      {
-      "count": 2,
-      "name": "신뢰도 하락 기준 및 사전 적용 여부 문의",
-      "quote": "신뢰도 내려가는 기준은 뭐임?",
-      "quote_post": 4
+      "count": 1,
+      "name": "운영진 불신",
+      "quote": "여태 보여준거 보면 신뢰가 안가는데",
+      "quote_post": 2
      },
      {
       "count": 1,
-      "name": "재료(찬오, 의미 불분명) 시세 하락 원인 논쟁",
+      "name": "재료 시세 하락 원인 논쟁",
       "quote": "가장 큰 이유는 앞으로 큰 소비처가 없음",
-      "quote_post": 6
+      "quote_post": 7
      }
     ],
-    "summary": "신뢰도 시스템 패치 전후 관련 게시글 증가\n운영 불신에 따른 신뢰도 도입 비판 게시\n작업장·쌀먹 견제 효과를 근거로 한 옹호 의견 존재\n하락 기준·적용 시점 문의 등 정보 부족 반영"
+    "summary": "11/25 업데이트 전후 신뢰도 시스템 언급 증가\n신뢰도 기준 및 하락 조건·적용 시점 문의 다수\n큐나 사용 위주 산정과 정산 제한(2000만) 불만\n작업장·쌀먹 억제 효과 옹호 의견 공존"
    }
   },
   "2026-11-23/dcinside/group:어비스 서버 매칭": {
    "model": "claude-opus-5-5",
    "read": [
+    {
+     "comments": 68,
+     "date": "2026-11-28",
+     "group": "추천 상위",
+     "recommends": 45,
+     "title": "서버 매칭 황밸구조만들어옴 (남준팔독)",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3168137"
+    },
     {
      "comments": 56,
      "date": "2026-11-24",
@@ -65546,14 +65740,6 @@
      "recommends": 43,
      "title": "전서버 매칭 진찬위/군단/무기점수",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158650"
-    },
-    {
-     "comments": 64,
-     "date": "2026-11-28",
-     "group": "추천 상위",
-     "recommends": 42,
-     "title": "서버 매칭 황밸구조만들어옴 (남준팔독)",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3168137"
     },
     {
      "comments": 46,
@@ -65564,12 +65750,20 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3169960"
     },
     {
-     "comments": 0,
+     "comments": 9,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 4,
+     "title": "어비스 불균형 매칭 피해자 목록",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3162525"
+    },
+    {
+     "comments": 1,
      "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "박살난 새끼들끼리 매칭하려고 하나",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163499"
+     "title": "서버 매칭 문제로 불편 문의사항이 온적이 별로없대",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163513"
     },
     {
      "comments": 6,
@@ -65580,67 +65774,81 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3159647"
     },
     {
-     "comments": 1,
+     "comments": 3,
      "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "매칭담당자는 ㄹㅇ 사표써야하는급아님?",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163768"
+     "title": "근데 니들이 내부지표있는 매칭 담당자보다 잘앎?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163812"
+    },
+    {
+     "comments": 3,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "매칭담당자 애미가디짐?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3158602"
     }
    ],
-   "read_at": "2026-11-30T03:18:38+09:00",
+   "read_at": "2026-12-01T23:17:31+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "11/25 업데이트 전후 신규 어비스 서버 매칭 공개에 따른 불만 집중 가능성"
+      "hypothesis": "11/25 업데이트 전후 신규 어비스 서버 매칭 편성 공개로 불균형 논란 증가 추정"
      },
      {
       "event": "없음",
-      "hypothesis": "상품 안내와 매칭 불만 간 연관성 미확인"
+      "hypothesis": "블랙 프라이데이·앙코르 콜렉션 상품과 매칭 언급 연관성 없음"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 서버별 지표 자료와 개선안 중심, 무작위 게시글은 담당자 비난과 의도 의혹 중심으로 불균형 매칭 비판 주장은 동일",
+    "endorsed_vs_common": "추천 상위 게시글은 지표 근거 매칭 비판·개선안 중심, 무작위 게시글은 의도성 의심·반박·욕설 등 감정적 반응 중심",
     "subissues": [
      {
-      "count": 4,
-      "name": "장비 지표 격차가 큰 서버 간 매칭 불균형",
-      "quote": "코치룽 무닌은 그냥 겜알못이봐도 매 아티때마다 6대떡각인거 100퍼 확실인데",
-      "quote_post": 6
-     },
-     {
-      "count": 1,
-      "name": "인구수 대신 활동 인구·참여율·무기지수 기준 매칭 제안",
-      "quote": "평소활동인구+ 아티쟁참여율+무기지수대로하면됨",
-      "quote_post": 2
-     },
-     {
       "count": 3,
-      "name": "매칭 담당자 역량 비판",
-      "quote": "니네 매칭관리자가 얼마나 겜알못인지",
+      "name": "장비지수 격차 무시한 매칭 구조 비판",
+      "quote": "90프로이상은 장비지수 좋은쪽이 다이겼네요",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "서버이전 연계 의도적 불균형 매칭 의혹",
-      "quote": "의도적으로 우세 열세 매칭 붙이는거",
-      "quote_post": 5
+      "name": "매칭 기준 개선안 제시(활동인구·아티쟁 참여율·무기지수)",
+      "quote": "평소활동인구+ 아티쟁참여율+무기지수대로하면됨",
+      "quote_post": 1
      },
      {
       "count": 2,
-      "name": "불리한 매칭 지속에 따른 이용자 이탈 우려",
-      "quote": "접속 줄다가 결국에는 겜도 접는다니까?",
-      "quote_post": 4
+      "name": "서버별 진친위·군단·무기지표 매칭표 공유",
+      "quote": "30개이상 차이나는 서버는 100퍼질거임",
+      "quote_post": 2
+     },
+     {
+      "count": 3,
+      "name": "서버이전 이후 서버 간 격차 심화",
+      "quote": "서버이전으로 서버십창내놓고 이게뭐노",
+      "quote_post": 8
      },
      {
       "count": 1,
-      "name": "과거 우세 서버의 현재 불만에 대한 반론",
-      "quote": "니네 한테 당한 시골섭들이 더 노답이었어",
+      "name": "의도적 우세·열세 매칭 및 유료 서버이전 연계 의심",
+      "quote": "다음 섭이는 유료니까 그때 또 뽑아먹기 위한 사전작업",
+      "quote_post": 6
+     },
+     {
+      "count": 2,
+      "name": "피해 서버 사과 요구 및 운영 무관심 지적",
+      "quote": "남준이는 조속히 이서버 유저들에게 사과해야댐",
+      "quote_post": 4
+     },
+     {
+      "count": 2,
+      "name": "우세 서버 유저의 반박 및 서버 간 갈등",
+      "quote": "매칭 밸런스 타령하면서 징징거리네",
       "quote_post": 3
      }
     ],
-    "summary": "서버별 진친위·군단·무기지표 격차 대비 매칭표 게시\n무기지표 우위 서버의 90% 이상 승리 주장\n매칭 담당자 비판 및 의도적 불균형 의혹 제기\n신규 매칭표 공개 시점과 맞물린 언급 증가 추정"
+    "summary": "어비스 서버 매칭 불균형 비판 게시글 다수 게시\n진친위·군단·무기지표 격차 큰 매칭 사례 공유\n서버이전 이후 인구·장비 쏠림이 매칭 불만 확대\n매칭 담당자·PD 대상 욕설 섞인 비판 증가"
    }
   },
   "2026-11-23/dcinside/group:키나 · 거래소": {
@@ -65671,12 +65879,20 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3166893"
     },
     {
-     "comments": 4,
+     "comments": 32,
+     "date": "2026-11-24",
+     "group": "추천 상위",
+     "recommends": 21,
+     "title": "하우징 쌀먹완료",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3156072"
+    },
+    {
+     "comments": 8,
      "date": "2026-11-25",
      "group": "무작위",
-     "recommends": 0,
-     "title": "거래소에 내다판게 많으면 걸리나본데..",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161736"
+     "recommends": 1,
+     "title": "거래소에 저번주만 16억키나치 팔았는대",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161747"
     },
     {
      "comments": 0,
@@ -65693,65 +65909,79 @@
      "recommends": 0,
      "title": "각인키나 불편한거 딱 1가지 있음",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3152896"
+    },
+    {
+     "comments": 4,
+     "date": "2026-11-23",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "결정 120만개 태우는데 키나 얼마나 듬?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3152548"
     }
    ],
-   "read_at": "2026-11-30T03:12:45+09:00",
+   "read_at": "2026-12-01T23:17:47+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "작업장 키나 구매자 대상 키나 회수·마이너스 처리 조치 시행 가능성, '마통' 의미 불분명"
+      "hypothesis": "업데이트 시점 전후 비정상 재화 이동 계정 대상 키나 회수 조치 시행 가능성"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "7돌 등 성장 상한 확장에 따른 키나 수요 증가 가능성"
+      "hypothesis": "업데이트로 강화 단계(7돌) 확대 및 키나 소모 증가 가능성"
      },
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "패스 등 유료 상품 출시와 키나 수요 관련 언급 가능성"
+      "hypothesis": "유료 상품 출시로 큐나 대비 키나 구매 가치 비교 언급 증가 가능성"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 작업장 방치 비판과 약한 제재 조롱 중심, 무작위 게시글은 제재 기준 확인과 키나 공급 의문 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 키나 회수 제재와 작업장 방치 비판 중심, 무작위 게시글은 판매자 무관 주장과 키나 비용 질문 등 단발성 내용 중심",
     "subissues": [
      {
       "count": 3,
-      "name": "작업장 키나 구매 제재(키나 회수·마이너스 처리)",
+      "name": "불법 구매 키나 회수 및 마이너스 처리",
       "quote": "기존 가지고 있던 19억을 가져가고 2억이 추가로 마이너스된거임",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "제재 수위가 낮다는 비판 및 구매 지속 의사",
-      "quote": "150억사고 2억키나 증발이면 큐나로 왜사냐??",
+      "name": "제재 수위가 약하다는 조롱 및 구매 지속 언급",
+      "quote": "마통되었다 개솜방망이네 앞으로도 키나는 계속 산다",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "작업장 방치 및 키나 소모를 이용자에게 전가했다는 운영 비판",
-      "quote": "부랴부랴 7돌까지 쳐늘려서 유저한테",
+      "name": "작업장 방치·새싹 지원으로 인한 키나 가치 하락 비판",
+      "quote": "작업장 스타터팩 넣어서 키나 씹창내더니",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "제재 기준(거래소 판매액 대비 스펙업 사용액) 혼란",
-      "quote": "스펙업에 쓴거는 노상관인가봥",
-      "quote_post": 4
+      "name": "'7돌' 확대에 따른 키나 소각 부담 전가 불만(7돌 의미 불분명, 돌파 관련 추정)",
+      "quote": "부랴부랴 7돌까지 쳐늘려서 유저한테 떠넘겨버리기",
+      "quote_post": 1
      },
      {
       "count": 1,
-      "name": "'마통' 도입 이후 키나 공급처 의문",
-      "quote": "패스 출시만으로 수요 감당이 됨?",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "'각인키나' 관련 불편 요소 언급(의미 불분명)",
-      "quote": "각인키나 불편한거 딱 1가지 있음",
+      "name": "'마통' 도입 이후 키나 공급 의문('마통' 의미 불분명)",
+      "quote": "마통 도입후 남준월드에서 키나는 누가 파는거임",
       "quote_post": 6
+     },
+     {
+      "count": 2,
+      "name": "성장 재료 소모 키나 비용 문의",
+      "quote": "결정 120만개 태우는데 키나 얼마나 듬?",
+      "quote_post": 8
+     },
+     {
+      "count": 1,
+      "name": "하우징 키나 벌이 후기",
+      "quote": "하우징 쌀먹완료",
+      "quote_post": 4
      }
     ],
-    "summary": "작업장 키나 구매자 대상 키나 회수·마이너스 처리 언급 증가\n구매 이용자의 처벌 수위가 낮다는 '솜방망이' 비판\n거래소 정산 내역 기준 제재 범위에 대한 혼란\n작업장 방치 이후 7돌 확장으로 키나 소모를 이용자에게 전가했다는 비판"
+    "summary": "불법 키나 구매자 대상 키나 회수 및 마이너스 처리 경험담 게시\n작업장 방치와 새싹 지원이 키나 가치 하락 원인이라는 비판\n'마통' 도입 이후 키나 판매자 존재 여부에 대한 의문 제기\n강화·각인·결정 소모 키나 비용 질문 및 하우징 쌀먹 후기 동반"
    }
   },
   "2026-11-23/dcinside/topic:economy": {
@@ -65782,81 +66012,103 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3165751"
     },
     {
+     "comments": 32,
+     "date": "2026-11-24",
+     "group": "추천 상위",
+     "recommends": 21,
+     "title": "하우징 쌀먹완료",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3156072"
+    },
+    {
      "comments": 2,
      "date": "2026-11-24",
      "group": "무작위",
      "recommends": 0,
-     "title": "아니 근데 쌀을 어케파는거냐",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3156852"
+     "title": "루드라 무한버스 된다는건가",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3156937"
     },
     {
-     "comments": 4,
+     "comments": 6,
      "date": "2026-11-25",
      "group": "무작위",
-     "recommends": 0,
-     "title": "600수호 중층닥사 1시간 대충 2000만 정도 버네",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3159364"
+     "recommends": 1,
+     "title": "마이너스 키나 궁금한게 있는데",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3159377"
     },
     {
-     "comments": 2,
+     "comments": 5,
      "date": "2026-11-27",
      "group": "무작위",
      "recommends": 0,
-     "title": "마이너스 재화 같은거 오랜만에 보네",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3165709"
+     "title": "마이너스키나 100억만되도 접어야되는거아님?",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3165715"
+    },
+    {
+     "comments": 8,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "교환소가 무쓸모라는게 문제임",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3155554"
     }
    ],
-   "read_at": "2026-11-30T03:13:31+09:00",
+   "read_at": "2026-12-01T23:18:45+09:00",
    "result": {
     "causes": [
      {
-      "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 시점 전후 불법 키나 거래자 대상 재화 회수(마통) 조치 시행 추정"
+      "event": "없음",
+      "hypothesis": "작업장 키나 구매자 대상 마이너스 키나 처분 시행에 따른 반응 증가(목록 내 직접 공지 없음)"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "7돌 확장 등 키나 소모처 추가로 키나 시세·소각 논의 증가 추정"
+      "hypothesis": "업데이트 내 강화 단계('7돌') 확대 등 키나 소모처 변경 가능성"
      },
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "유료 상품 출시로 큐나와 키나 구매 비용 비교 언급 가능성"
+      "hypothesis": "유료 상품 출시로 큐나 사용처 및 교환소 교환비 논의 증가 가능성"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 작업장 방치·제재 실효성 비판 중심, 무작위 게시글은 수익 공유·짧은 반응 위주로 비판 강도 낮음",
+    "endorsed_vs_common": "추천 상위 게시글은 운영 비판과 처분 조롱 중심, 무작위 게시글은 마이너스 키나 적용 방식 질문과 교환소 구조 지적 중심",
     "subissues": [
      {
+      "count": 3,
+      "name": "작업장 키나 구매자 처분('마통', 마이너스 키나)의 실효성 논란",
+      "quote": "150억사고 2억키나 증발이면 큐나로 왜사냐??",
+      "quote_post": 3
+     },
+     {
       "count": 2,
-      "name": "작업장 방치 및 키나 가치 하락 비판",
+      "name": "마이너스 키나 적용 방식 및 회복 부담 문의",
+      "quote": "본케 주당 5억번다치고 20주를 무보수노동 해야되네",
+      "quote_post": 7
+     },
+     {
+      "count": 2,
+      "name": "작업장 방치와 새싹 제도 악용에 대한 운영 비판",
       "quote": "작업장 스타터팩 넣어서 키나 씹창내더니",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "7돌 확장을 통한 키나 소각 부담 전가 불만(7돌 의미 불분명, 돌파 단계로 추정)",
+      "name": "공식 교환소 교환비 불리 및 큐나 사용처 부족",
+      "quote": "단순 계산으로만 해봐도 엄거래가 2배는 더 쌈",
+      "quote_post": 8
+     },
+     {
+      "count": 2,
+      "name": "'7돌' 확대로 키나 소모를 이용자에게 전가했다는 주장('7돌' 의미 불분명)",
       "quote": "부랴부랴 7돌까지 쳐늘려서 유저한테",
       "quote_post": 1
      },
      {
       "count": 2,
-      "name": "불법 키나 구매자 재화 회수(마통) 조치의 실효성 논란",
-      "quote": "마통되었다 개솜방망이네 앞으로도 키나는 계속 산다",
-      "quote_post": 3
-     },
-     {
-      "count": 1,
-      "name": "정산 한도 무제한 유지 지적",
-      "quote": "정산한도 무제한인건 그대로~~~",
-      "quote_post": 3
-     },
-     {
-      "count": 2,
-      "name": "사냥 키나 수익 및 쌀먹 관련 일반 화제",
-      "quote": "1시간 대충 2000만 정도 버네",
+      "name": "루드라 버스 및 하우징 쌀먹 등 기타 키나 활용",
+      "quote": "루드라 무한버스 된다는건가",
       "quote_post": 5
      }
     ],
-    "summary": "작업장 방치와 새싹 지원 악용으로 키나 가치 하락 비판\n불법 키나 구매자 대상 재화 회수(마통) 조치 언급 증가\n회수 규모가 작아 솜방망이 처벌이라는 구매자 게시글 게시\n사냥 키나 수익, 쌀먹 방법 등 일반 키나 화제 병존"
+    "summary": "작업장 키나 구매자 대상 마이너스 키나 처분 관련 게시글 다수 게시\n처분이 가볍다는 조롱과 손실 규모 질문 동시 증가\n교환소 교환비 불리로 엄거래 선택 불가피 주장\n작업장 방치 책임을 운영사에 돌리는 비판 확산"
    }
   },
   "2026-11-23/dcinside/topic:monetization": {
@@ -65887,6 +66139,14 @@
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3161426"
     },
     {
+     "comments": 47,
+     "date": "2026-11-26",
+     "group": "추천 상위",
+     "recommends": 42,
+     "title": "패스가지고 뭐라하는놈들 머릿속.jpg",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3163790"
+    },
+    {
      "comments": 3,
      "date": "2026-11-24",
      "group": "무작위",
@@ -65909,59 +66169,73 @@
      "recommends": 0,
      "title": "50만원 패스 나오는 대신에 캐릭 섹스 가능 하면",
      "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3162156"
+    },
+    {
+     "comments": 5,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "명품살돈이없으면 명품을입지마라",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3160048"
     }
    ],
-   "read_at": "2026-11-30T03:12:32+09:00",
+   "read_at": "2026-12-01T23:17:22+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "현금 패스 등 신규 유료 상품 출시에 따른 반발 증가"
+      "hypothesis": "블랙 프라이데이 상품에 현금 결제 패스 포함 가능성에 따른 비판 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "재판매 상품 공개에 따른 과금 언급 증가"
+      "hypothesis": "앙코르 콜렉션 상품 판매로 외형 등 과금 상품 언급 증가"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 내 유료 상품·외형 관련 변경 가능성"
+      "hypothesis": "업데이트와 함께 신규 패스 도입 공지 가능성"
      }
     ],
-    "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 현금 패스 비판과 운영 불신 중심, 무작위 게시글은 외형·비용 등 개별 과금 불만 분산",
+    "confidence": "medium",
+    "endorsed_vs_common": "추천 상위 게시글은 현금 패스 비판과 옹호 반박에 집중, 무작위 게시글은 외형·비용 불만과 농담·옹호 게시글로 분산",
     "subissues": [
      {
       "count": 3,
-      "name": "현금 패스 출시 비판(큐나 판매에서 현금 판매로 전환)",
+      "name": "큐나 대신 현금 직접 결제 패스 도입 비판",
       "quote": "멀쩡하게 큐나로 팔던거 갑자기 현금팔이로 간보기를 한다?",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "라방 발언 미이행 및 운영 신뢰 하락",
-      "quote": "출시 1년만에 라방에서 온갖 변명과 가려운건 긁어 주지도 못하고",
+      "name": "라방 발언 불이행 및 매칭 문제와 겹친 출시 시점 불만",
+      "quote": "역대급 재앙 매칭을 성사시킴과 동시에 현금패스를 출시함",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "한국인 인증 요구 게임의 현금 과금 비꼼",
+      "name": "한국인 인증 요구 게임의 현금 과금에 대한 반감",
       "quote": "과자 이름 대면서 한국인 인증해야하는 겜에 현질이라",
       "quote_post": 3
      },
      {
-      "count": 1,
-      "name": "저장 외형의 배럭 적용 불가 불만",
-      "quote": "배럭 외형좀 그냥 통일시킬랬더만",
-      "quote_post": 4
+      "count": 2,
+      "name": "과금 비판자 반박 및 과금 옹호",
+      "quote": "소비자가 어느정도는 돈을써야 소비자권리를 말할수있는거지",
+      "quote_post": 8
      },
      {
       "count": 1,
-      "name": "주신의 기원 비용 부담",
-      "quote": "주신의 기원 돈 존나 빨아가긴해",
+      "name": "저장 외형의 캐릭터별 적용 제한 불만",
+      "quote": "배럭 외형좀 그냥 통일시킬랬더만",
       "quote_post": 5
+     },
+     {
+      "count": 1,
+      "name": "주신의 기원 비용 부담(용어 의미 불분명)",
+      "quote": "하나 20만드는데도 몇천이야",
+      "quote_post": 6
      }
     ],
-    "summary": "큐나 판매 품목의 현금 패스 전환 비판 집중\n라방 발언 미이행·매칭 문제와 겹친 운영 불신 표출\n블랙 프라이데이·앙코르 콜렉션 상품 출시 주와 일치\n무작위 게시글은 외형 배럭 미적용·주신의 기원 비용 불만"
+    "summary": "큐나 판매 대신 현금 결제 패스 출시에 대한 비판 집중\n라방 발언과 매칭 문제에 이은 출시 시점에 대한 불만\n과금 비판자를 반박하는 옹호 게시글도 일부 게시\n외형 적용 범위, 주신의 기원 비용 등 기타 과금 불만 혼재"
    }
   },
   "2026-11-23/inven/group:강화 · 돌파 · 계승": {
@@ -65992,6 +66266,14 @@
      "url": "https://www.inven.co.kr/board/aion2/6444/2439"
     },
     {
+     "comments": 0,
+     "date": "2026-11-24",
+     "group": "추천 상위",
+     "recommends": 6,
+     "title": "드라코닉 펜던트 강화 가이드 (모든 등급)",
+     "url": "https://www.inven.co.kr/board/aion2/6444/2441"
+    },
+    {
      "comments": 9,
      "date": "2026-11-24",
      "group": "무작위",
@@ -66014,49 +66296,63 @@
      "recommends": 0,
      "title": "어비스장비 계승제작",
      "url": "https://www.inven.co.kr/board/aion2/6388/303909"
+    },
+    {
+     "comments": 2,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "돌파든 강화든 찔끔찔끔 하지마라",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305417"
     }
    ],
-   "read_at": "2026-11-30T03:13:18+09:00",
+   "read_at": "2026-12-01T23:18:27+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 전 강화·계승 규칙 변경 기대에 따른 정보 확인 수요 증가 가능성"
+      "hypothesis": "패치 전 강화 우선순위 정리 가이드 게시 증가"
      },
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "할인 상품 내 강화 재료 포함 시 강화 관심 증가 가능성, 게시글 내 직접 언급 없음"
+      "hypothesis": "강화 재료 포함 상품 판매에 따른 강화 관심 증가 가능성"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 강화 가이드와 강화 재화 출처 비판 중심, 무작위 게시글은 계승 규칙 문의와 직업 밸런스 불만 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 강화 가이드와 쌀 구매 비판 중심, 무작위 게시글은 계승 규칙 질문과 직업강화 불만 중심",
     "subissues": [
      {
-      "count": 2,
-      "name": "장비 강화 가이드 및 비용 정리",
-      "quote": "펜던트는 강화 비용이 비싸고 확률이 낮으니 유일 0~5강 정도에 멈춰두세요.",
+      "count": 3,
+      "name": "장비별 강화 가이드·비용 정리",
+      "quote": "아뮬렛 먼저 강화 후 허리띠 순으로 강화를 합니다",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "키나 구매(쌀) 기반 강화 이용자 비판",
-      "quote": "쌀 단한번도안사고 오로지 사냥해서번 키나로 1.2m이상",
+      "name": "쌀 구매 기반 강화 이용자 비판",
+      "quote": "1.2m이상은 99%이상 쌀사서 강화한애들인데",
       "quote_post": 1
      },
      {
       "count": 2,
-      "name": "장비 계승 시 조율 옵션·강화 단계 유지 문의",
-      "quote": "이거 계승하면 PVE장비처럼 군단장+20이에요??",
+      "name": "계승 시 옵션·강화 수치 유지 문의",
+      "quote": "계승하면 조율 따라 가나요?",
       "quote_post": 6
      },
      {
       "count": 1,
-      "name": "수호성·호법성 직업강화 패치 관련 검성 비교 불만",
-      "quote": "직업강화 생일 상 받아야하는",
-      "quote_post": 4
+      "name": "재료 일괄 구매 후 강화·돌파 권장",
+      "quote": "재료 많이 사서 무호흡 강화/돌파 해라",
+      "quote_post": 8
+     },
+     {
+      "count": 1,
+      "name": "직업강화 패치 관련 검성 형평성 불만",
+      "quote": "수호 호법은 캐릭터 이상해지고 버려졌었죠",
+      "quote_post": 5
      }
     ],
-    "summary": "날개·아뮬렛·허리띠 강화 가이드 게시, 강화 비용 및 우선순위 정리\n고투력 이용자의 키나 구매 기반 강화에 대한 비판 게시글 추천 상위\n성장지원·어비스 장비 계승 시 옵션 유지 여부 문의 게시\n11/25 업데이트 이전 시점 게시글 위주, 업데이트와의 직접 연관 불분명"
+    "summary": "날개·아뮬렛·허리띠·펜던트 강화 가이드 연속 게시\n고투력 이용자의 쌀 구매 강화 비판 게시글 추천 상위 진입\n계승 시 조율옵션·어비스장비 계승 등 질문 게시\n11/25 업데이트 전후 성장 관련 정보 수요 증가 추정"
    }
   },
   "2026-11-23/inven/group:과금 · 큐나": {
@@ -66087,6 +66383,14 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/306498"
     },
     {
+     "comments": 6,
+     "date": "2026-11-26",
+     "group": "추천 상위",
+     "recommends": 4,
+     "title": "큐나 교환소는 판매자 아이디 노출시켜야함",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306818"
+    },
+    {
      "comments": 2,
      "date": "2026-11-25",
      "group": "무작위",
@@ -66095,12 +66399,12 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/305822"
     },
     {
-     "comments": 11,
+     "comments": 0,
      "date": "2026-11-27",
      "group": "무작위",
      "recommends": 1,
-     "title": "패키지 물온도 때문에 잊혀졌을뿐 살성 너프하긴 해야됨",
-     "url": "https://www.inven.co.kr/board/aion2/6388/307216"
+     "title": "큐나 통나무 해줘잉~",
+     "url": "https://www.inven.co.kr/board/aion2/6388/307270"
     },
     {
      "comments": 2,
@@ -66109,65 +66413,73 @@
      "recommends": 1,
      "title": "게임사가 수익이 안나오면 과금구조를 바꿔야 하는건 맞음",
      "url": "https://www.inven.co.kr/board/aion2/6388/306618"
+    },
+    {
+     "comments": 6,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 1,
+     "title": "패스만 과금 1289 , 850 , 800 , 730 ,700 ,660, 590k 보유",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305611"
     }
    ],
-   "read_at": "2026-11-30T03:11:51+09:00",
+   "read_at": "2026-12-01T23:16:41+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "재화 포함 패키지 판매에 따른 큐나 거래 가치 논쟁 증가"
+      "hypothesis": "블프 패키지의 재화 직접 판매에 따른 큐나 거래 비교 논쟁 증가"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "패스 결제 수단의 큐나에서 현금 전환 추정에 따른 언급 증가"
+      "hypothesis": "패스 결제 수단의 현금 전환 추정에 따른 큐나 용도 논쟁 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "추가 판매 상품 출시에 따른 현금 BM 확대 우려"
+      "hypothesis": "큐나 의상 상품 출시에 따른 큐나 사용처 언급 가능성"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 패키지의 경제 영향과 현금 결제 반대 이용자 비난 중심, 무작위 게시글은 큐나 사용처·오드 패스 등 개별 불만 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 블프 패키지의 재화 공급과 경제 영향 비판 중심, 무작위 게시글은 현금 패스 전환과 큐나 용도 감소 언급 중심",
     "subissues": [
      {
-      "count": 2,
-      "name": "블프 패키지의 재화 직접 공급에 따른 경제 붕괴 우려",
+      "count": 3,
+      "name": "블프 패키지의 재화 직접 공급 및 경제 가치 하락 우려",
       "quote": "작업장을 막아달랬더니 운영자가 작업장이 된 꼴임",
       "quote_post": 1
      },
      {
-      "count": 3,
-      "name": "패스 결제 현금 전환에 대한 찬반 논쟁",
-      "quote": "큐나로 하던걸 현금으로 하는건 전혀 문제 없음",
-      "quote_post": 6
+      "count": 4,
+      "name": "패스 결제의 큐나에서 현금 전환 찬반 논쟁",
+      "quote": "오히려 큐나일때보다 20-30퍼 더 저렴해서 이득인데",
+      "quote_post": 2
+     },
+     {
+      "count": 2,
+      "name": "큐나 용도 감소 및 큐나 교환 시장 위축 우려",
+      "quote": "큐나 쓰잘때기도 없네..",
+      "quote_post": 5
      },
      {
       "count": 1,
-      "name": "타 게임(로아) 사례와 비교한 패키지 판매 장기 위험 지적",
+      "name": "타 게임(로아) 사례 기반 장기 경제 붕괴 우려",
       "quote": "로아따라갈까봐",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "큐나 사용처 축소 및 현금 BM 추가 우려",
-      "quote": "큐나 쓰잘때기도 없네",
-      "quote_post": 4
-     },
-     {
-      "count": 1,
-      "name": "오드의 패스 판매 비판",
+      "name": "오드 패스 판매 비판",
       "quote": "오드를 패스로 낸걸 욕해야 하는거지",
-      "quote_post": 6
+      "quote_post": 7
      },
      {
       "count": 1,
-      "name": "살성 너프 요구(패키지 논란에 가려진 밸런스 이슈)",
-      "quote": "살성 너프하긴 해야됨",
-      "quote_post": 5
+      "name": "패스 과금액 공유 게시글, 수치 의미 불분명",
+      "quote": "패스만 과금",
+      "quote_post": 8
      }
     ],
-    "summary": "블랙 프라이데이 패키지의 재화 직접 판매에 대한 경제 영향 우려 제기\n패스 결제 수단의 큐나에서 현금 전환 관련 찬반 논쟁 증가\n큐나 거래와 패키지 재화 공급의 차이 비교 게시글 게시\n큐나 사용처 축소 및 현금 BM 확대 우려 언급"
+    "summary": "블프 패키지의 게임사 재화 직접 공급 비판 집중\n패스 결제 수단의 큐나에서 현금 전환 관련 찬반 논쟁\n큐나 용도 감소 및 큐나 거래 시장 위축 우려\n11/25 블프 상품 출시 직후 큐나 언급 급증"
    }
   },
   "2026-11-23/inven/group:멤버십 · 패스": {
@@ -66182,10 +66494,10 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/306873"
     },
     {
-     "comments": 17,
+     "comments": 15,
      "date": "2026-11-28",
      "group": "추천 상위",
-     "recommends": 27,
+     "recommends": 28,
      "title": "이번 패스로 앞으로 벌어질일 예상",
      "url": "https://www.inven.co.kr/board/aion2/6388/307350"
     },
@@ -66198,91 +66510,109 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/306039"
     },
     {
-     "comments": 2,
-     "date": "2026-11-26",
-     "group": "무작위",
-     "recommends": 0,
-     "title": "엄거래 쳐 막을거면 패스는 적어도 큐나로 냈어야지",
-     "url": "https://www.inven.co.kr/board/aion2/6388/306833"
+     "comments": 17,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 18,
+     "title": "근데 현금패스는 왜 불안탐?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305610"
     },
     {
      "comments": 2,
      "date": "2026-11-26",
      "group": "무작위",
+     "recommends": 1,
+     "title": "큐나 패스일땐 조용했지 ㅋㅋㅋㅋ 지금은 발광???",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306852"
+    },
+    {
+     "comments": 7,
+     "date": "2026-11-26",
+     "group": "무작위",
      "recommends": 0,
-     "title": "근데 다른게임 배틀패스 다 현금아냐?",
-     "url": "https://www.inven.co.kr/board/aion2/6388/306334"
+     "title": "이번 패스 솔직히 진짜 솔직히 개혜자 맞잖아?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306339"
     },
     {
      "comments": 0,
      "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "현금패스 발작하는 이유에 대한 내 생각",
-     "url": "https://www.inven.co.kr/board/aion2/6388/306494"
+     "title": "현금패스 좋은 영상",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306502"
+    },
+    {
+     "comments": 2,
+     "date": "2026-11-27",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "사실 이번 패스는 현금패키지랑 다를바가 없긴했음",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306948"
     }
    ],
-   "read_at": "2026-11-30T03:11:43+09:00",
+   "read_at": "2026-12-01T23:16:26+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "블랙 프라이데이 상품으로 현금 결제 패스 출시에 따른 반발"
-     },
-     {
-      "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트와 함께 패스 관련 변경 및 약관 변경 영향 가능성"
+      "hypothesis": "현금 결제 패스 상품 신규 판매로 인한 언급 급증"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "추가 판매 상품 공개로 BM 확대 인식 강화 가능성"
+      "hypothesis": "동시 공개된 유료 상품 증가로 BM 확대 인식 강화"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 약속 위반과 향후 BM 확대 우려 중심, 무작위 게시글은 큐나·현금 결제 방식과 현금화 구조 문제 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 약속 위반·BM 확대 우려 비판 집중, 무작위 게시글은 가성비 옹호와 상품 성격 지적 등 평가 분산",
     "subissues": [
      {
-      "count": 2,
-      "name": "출시 당시 BM 약속 불이행 비판",
-      "quote": "그거안지킨거에 화내는거 아니야?",
+      "count": 3,
+      "name": "출시 당시 BM 약속 위반 및 공식 설명 부재 비판",
+      "quote": "그냥 구렁이담넘어가듯 슥 지나가니까 화내는거지.",
       "quote_post": 1
      },
      {
       "count": 2,
-      "name": "패스 추가 출시 및 2트랙 운영 우려",
+      "name": "블랙 프라이데이 시즌을 이용한 현금패스 출시 비판",
+      "quote": "슬금슬금 현금패스 가지고온건 좀 아닌거같은데",
+      "quote_post": 4
+     },
+     {
+      "count": 2,
+      "name": "패스 종류·출시 주기 확대 등 향후 BM 강화 예상",
       "quote": "큐나패스+현금패스 2트랙 운영 예상",
       "quote_post": 2
      },
      {
-      "count": 2,
-      "name": "큐나 대신 현금 결제 방식 불만",
-      "quote": "패스는 적어도 큐나로 냈어야지",
-      "quote_post": 4
-     },
-     {
       "count": 1,
-      "name": "약관 변경으로 키나 현금화 어려움, 기존 멤버십과 중복 지출 부담",
-      "quote": "기존 맴버쉽 -25,000원에 추가로 나가니까",
+      "name": "패스 구성 가성비 긍정 평가",
+      "quote": "25000원 오드패스 솔직히 구성품 개혜자 맞긴함",
       "quote_post": 6
      },
      {
       "count": 1,
-      "name": "타 게임 배틀패스와 비교",
-      "quote": "근데 다른게임 배틀패스 다 현금아냐?",
+      "name": "패스가 아닌 현금 패키지 성격 지적",
+      "quote": "그냥 현금 패키지였어",
+      "quote_post": 8
+     },
+     {
+      "count": 2,
+      "name": "큐나 패스 때와 다른 반응에 대한 이용자 간 대립",
+      "quote": "큐나 패스일땐 조용했지",
       "quote_post": 5
      }
     ],
-    "summary": "현금 결제 패스(약 2.5만원) 출시에 대한 반발 게시 집중\n출시 당시 다른 BM 없다는 약속 위반 비판\n패스 종류·주기 확대, 2트랙 운영 우려\n큐나 패스에서 현금 패스로 전환 및 키나 순환 구조 단절 불만"
+    "summary": "블랙 프라이데이 상품으로 현금 결제 패스 출시 확인\n출시 초 다른 BM 없다는 약속 위반 비판 집중\n패스 종류 증가·주기 단축 등 향후 BM 확대 우려\n일부 무작위 게시글은 구성 혜자 평가 및 패키지와 동일 지적"
    }
   },
   "2026-11-23/inven/group:작업장 · 매크로": {
    "model": "claude-opus-5-5",
    "read": [
     {
-     "comments": 15,
+     "comments": 17,
      "date": "2026-11-28",
      "group": "추천 상위",
-     "recommends": 15,
+     "recommends": 16,
      "title": "새싹 = 중국인 = 작업장 인식이 이런데 신규가 어케옴",
      "url": "https://www.inven.co.kr/board/aion2/6388/307417"
     },
@@ -66303,77 +66633,99 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/306392"
     },
     {
+     "comments": 4,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 2,
+     "title": "작업장이 활개친건 로아쌀숭이들떄문임",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305673"
+    },
+    {
+     "comments": 6,
+     "date": "2026-11-26",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "작업장죽이고 물온도 올리는걸 선택했나보네",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306701"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "사실상 작업장 키나 멸망한거네? 이건 잘했네",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305875"
+    },
+    {
      "comments": 0,
      "date": "2026-11-26",
      "group": "무작위",
      "recommends": 0,
-     "title": "작업장 + 쌀먹 한번에 시원하게 정리됏구나",
-     "url": "https://www.inven.co.kr/board/aion2/6388/306646"
+     "title": "쌀 일반유저가 사주는데 작업장편을 들어??",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306768"
     },
     {
-     "comments": 13,
+     "comments": 0,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
-     "title": "작업장 키나 어떻게 구별해?",
-     "url": "https://www.inven.co.kr/board/aion2/6388/305852"
-    },
-    {
-     "comments": 3,
-     "date": "2026-11-26",
-     "group": "무작위",
-     "recommends": 0,
-     "title": "뉴비보니까 작업장이랑 하겠다는 사람도 잇더라",
-     "url": "https://www.inven.co.kr/board/aion2/6388/306762"
+     "title": "이제 성역이랑 밑에 원정들 작업장 좀 줄어듬? 라면이름 안대도 됨?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306065"
     }
    ],
-   "read_at": "2026-11-30T03:13:06+09:00",
+   "read_at": "2026-12-01T23:18:20+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "현금 오드패스(25000원) 도입·판매에 따른 작업장·쌀먹 키나 유통 논쟁 증가 추정"
+      "hypothesis": "25000원 현금 오드패스 판매에 따른 작업장 키나 유입 차단 논쟁"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 내 키나 거래·오드 관련 변경으로 작업장 대응 논의 증가 추정"
+      "hypothesis": "업데이트 이후 작업장 키나 거래 감소 체감 및 단속 문의 증가"
      }
     ],
     "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 신규 인식·드랍률 구조·오드패스 여론 등 구조 비판 중심, 무작위 게시글은 작업장 조롱과 키나 거래·파티 등 개별 경험 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 신규 인식·드랍 구조·커뮤니티 비난 중심, 무작위 게시글은 작업장 키나 감소 체감과 단속 여부 문의 중심",
     "subissues": [
      {
       "count": 2,
-      "name": "현금 오드패스 논란과 작업장·쌀먹 여론 규정",
-      "quote": "일반유저는 작업장한테 키나 안 돌아가는 현금오드패스가 100배 더 좋은게 맞음",
+      "name": "현금 오드패스 판매 찬반과 작업장 키나 유입 차단 주장",
+      "quote": "이번 25000원 난리치는건 명분이 너네는 1도 없음",
       "quote_post": 3
      },
      {
+      "count": 2,
+      "name": "작업장 키나 거래 감소 체감 및 운영 방향 평가",
+      "quote": "바로템 순위에서 사라진거보면 거래량 자체가 없다는거네",
+      "quote_post": 6
+     },
+     {
       "count": 1,
-      "name": "작업장 전제의 재료 공급·드랍률 설계 비판",
-      "quote": "작업장이 있기때문에 재료 등등 시세가 잡힌다",
+      "name": "작업장 단속 여부 및 패키지 판매 의심",
+      "quote": "아직 안쳐잡으면서 패키지 파는거 아니지?",
+      "quote_post": 8
+     },
+     {
+      "count": 1,
+      "name": "작업장 전제 재료 드랍률·공급구조 비판",
+      "quote": "그만큼 유저한테 부담이 더 가게 공급구조를 맞춰두는 거라고",
       "quote_post": 2
      },
      {
       "count": 1,
-      "name": "사이트 키나 거래 시 작업장 키나 구별 불가 및 구매자 정지 위험",
-      "quote": "업장 입장에선 지가 정지당할 위험 부담이 없으니",
-      "quote_post": 5
-     },
-     {
-      "count": 1,
-      "name": "새싹을 작업장·중국인으로 보는 인식에 따른 신규 유입 저해",
+      "name": "새싹을 작업장·중국인으로 보는 인식과 신규 유입 우려",
       "quote": "새싹 = 중국인 = 작업장 인식이 이런데 신규가 어케옴??",
       "quote_post": 1
      },
      {
-      "count": 1,
-      "name": "뉴비의 작업장 캐릭터 파티 동행",
-      "quote": "혼자하면 외롭다고 그냥 작업장이랑 하겠대",
-      "quote_post": 6
+      "count": 2,
+      "name": "타 게임 출신 쌀먹 이용자와 시공 on/off 탓 작업장 확산 주장",
+      "quote": "결국 시공 on/off가 시작이였음",
+      "quote_post": 4
      }
     ],
-    "summary": "현금 오드패스(25000원) 논란에서 반대 의견을 작업장·쌀먹 여론으로 규정하는 게시글 게시\n작업장 존재로 재료 드랍률이 낮게 설계되었다는 비판 제기\n사이트 키나 구매 시 작업장 키나 구별 불가 및 구매자 정지 우려\n새싹을 중국인·작업장으로 보는 인식과 뉴비의 작업장 파티 동행 사례 언급"
+    "summary": "25000원 현금 오드패스 판매 관련 찬반 논쟁 중 작업장 언급 증가\n반대 여론을 작업장·쌀먹 이용자 여론으로 규정하는 게시글 다수\n작업장 키나 거래 감소 및 단속 여부 관련 문의 게시\n새싹을 작업장·중국인으로 보는 인식 비판 게시글 추천 상위"
    }
   },
   "2026-11-23/inven/group:키나 · 거래소": {
@@ -66405,11 +66757,19 @@
     },
     {
      "comments": 7,
+     "date": "2026-11-26",
+     "group": "추천 상위",
+     "recommends": 7,
+     "title": "현금패스지적하니까 쌀먹으로 모는거 ㄹㅇ 지능문제있냐?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306831"
+    },
+    {
+     "comments": 3,
      "date": "2026-11-27",
      "group": "무작위",
-     "recommends": 1,
-     "title": "이거보니까 작업장아니면 개인이번키나는",
-     "url": "https://www.inven.co.kr/board/aion2/6388/306890"
+     "recommends": 0,
+     "title": "쌀먹 ㅅ끼들 지령내려왔네 ㅋㅋㅋ",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306901"
     },
     {
      "comments": 8,
@@ -66420,65 +66780,73 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/305858"
     },
     {
-     "comments": 2,
+     "comments": 3,
      "date": "2026-11-28",
      "group": "무작위",
      "recommends": 0,
-     "title": "키나는 큐나로 사야지",
-     "url": "https://www.inven.co.kr/board/aion2/6388/307467"
+     "title": "부계정으로 거래소로 5000짜리유일 여러개올려서",
+     "url": "https://www.inven.co.kr/board/aion2/6388/307484"
+    },
+    {
+     "comments": 8,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "울서버 벌써 마이너스키나 떳다",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305847"
     }
    ],
-   "read_at": "2026-11-30T03:12:53+09:00",
+   "read_at": "2026-12-01T23:18:05+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "블프 패키지의 재화 판매로 키나 가치 하락 우려 증가"
+      "hypothesis": "키나 포함 블랙 프라이데이 상품 출시에 따른 재화 공급 비판 증가"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "작업장 제재 추정 조치(마이너스 키나·거래 한도) 반영으로 거래 관련 언급 증가"
+      "hypothesis": "업데이트 이후 마이너스 키나 · 거래 제한 적용 추정에 따른 거래 관련 게시글 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "추가 과금 상품 출시로 과금 구조 비판 확산 가능성"
+      "hypothesis": "추가 판매 상품 출시에 따른 과금 구조 불만 확대 가능성"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 블프 패키지·패스 과금 구조 비판 중심, 무작위 게시글은 작업장 제재·마이너스 키나 등 개인 거래 영향 질문 중심",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 블프 패키지 · 현금패스의 경제 영향 비판 중심, 무작위 게시글은 마이너스 키나 · 거래 제한 체감과 쌀먹 비난 중심",
     "subissues": [
      {
-      "count": 1,
-      "name": "블프 패키지의 재화 직접 공급 비판",
+      "count": 3,
+      "name": "블프 패키지의 키나 직접 공급에 따른 재화 가치 하락 우려",
       "quote": "작업장을 막아달랬더니 운영자가 작업장이 된 꼴임.",
       "quote_post": 1
      },
      {
-      "count": 1,
-      "name": "유료 패스·키나 판매 확대 우려 풍자",
-      "quote": "키나패스는 이제 정기적으로 출시하기로 했고요~",
-      "quote_post": 2
+      "count": 2,
+      "name": "현금패스 확대 우려와 라이트 이용자 진입 장벽 지적",
+      "quote": "현금으로 파워파는거 자제하라고 목소리 내는거야",
+      "quote_post": 4
      },
      {
-      "count": 2,
-      "name": "쌀먹·개인 간 키나 현금 거래 인식 논쟁",
-      "quote": "NC는 1번 유형은 잡지도 건들지도 않습니다.",
-      "quote_post": 3
-     },
-     {
-      "count": 2,
-      "name": "작업장 제재 추정 조치 및 거래 한도 영향",
-      "quote": "2천만제한이면 우리일반유저가 피해보는거아닌가?",
+      "count": 4,
+      "name": "현금패스 비판자를 쌀먹으로 보는 시각을 둘러싼 이용자 간 대립",
+      "quote": "현금패스지적하니까 쌀먹으로 모는거",
       "quote_post": 4
      },
      {
       "count": 1,
-      "name": "계정 구매 시 마이너스 키나 문제",
-      "quote": "계구했는데 마이너스키나면 사기임??",
-      "quote_post": 5
+      "name": "개인 소량 키나 현금거래의 제재 범위 논쟁",
+      "quote": "NC는 1번 유형은 잡지도 건들지도 않습니다.",
+      "quote_post": 3
+     },
+     {
+      "count": 3,
+      "name": "마이너스 키나 표시 및 거래소 키나 거래 제한 발생",
+      "quote": "구매한계정 2000키나 제한생기네요",
+      "quote_post": 7
      }
     ],
-    "summary": "블랙 프라이데이 패키지의 키나(재화) 직접 공급 비판 게시\n큐나 거래·쌀먹 인식 논쟁 및 유료 패스 확대 풍자 게시\n작업장 제재 추정 조치(마이너스 키나·일일 거래 한도) 언급\n11/25 블프 상품·업데이트 직후 키나 언급 증가"
+    "summary": "블랙 프라이데이 패키지의 키나 직접 판매 비판 집중\n현금패스 비판자를 쌀먹으로 보는 시각과의 대립 게시\n마이너스 키나 표시 · 거래 제한 등 거래 제재 체감 게시글 증가\n11/25 블프 상품 출시와 거래 제재 체감 시점이 겹친 언급 증가"
    }
   },
   "2026-11-23/inven/topic:balance": {
@@ -66509,77 +66877,93 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/304308"
     },
     {
-     "comments": 1,
-     "date": "2026-11-24",
-     "group": "무작위",
-     "recommends": 0,
-     "title": "전피랑 후피랑 효율 같은것도 문제임",
-     "url": "https://www.inven.co.kr/board/aion2/6388/304605"
+     "comments": 6,
+     "date": "2026-11-23",
+     "group": "추천 상위",
+     "recommends": 23,
+     "title": "수호 검성 유저차이점",
+     "url": "https://www.inven.co.kr/board/aion2/6388/304413"
     },
     {
-     "comments": 1,
+     "comments": 2,
      "date": "2026-11-24",
      "group": "무작위",
      "recommends": 0,
-     "title": "내가 느끼는 생각없는직업.",
-     "url": "https://www.inven.co.kr/board/aion2/6388/304681"
+     "title": "근데 수호가 딜버프가 왜있음?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/304606"
     },
     {
-     "comments": 20,
+     "comments": 2,
      "date": "2026-11-24",
      "group": "무작위",
+     "recommends": 1,
+     "title": "수검문제는 딜러 수호간의 격차가 너무 적어서 발생한다.",
+     "url": "https://www.inven.co.kr/board/aion2/6388/304682"
+    },
+    {
+     "comments": 9,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 4,
+     "title": "검성은 pve 좋은거 검성들도 알고잇음",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305091"
+    },
+    {
+     "comments": 0,
+     "date": "2026-11-25",
+     "group": "무작위",
      "recommends": 0,
-     "title": "그러니까 검성이 시련을 못깨서 수호성이 사기라고요?",
-     "url": "https://www.inven.co.kr/board/aion2/6388/305084"
+     "title": "검성 핫픽스 왜 안해줌?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/306278"
     }
    ],
-   "read_at": "2026-11-30T03:13:59+09:00",
+   "read_at": "2026-12-01T23:19:21+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 이후 직업별 PVE 체감 성능 변화에 따른 밸런스 논쟁 증가 가능성"
+      "hypothesis": "업데이트 후 검성 조정 미반영에 따른 핫픽스 요구 증가 가능성"
      },
      {
       "event": "없음",
-      "hypothesis": "검성 커피차 시위 이후 검성 역할 변경 관련 논쟁 확대 가능성"
+      "hypothesis": "검성 유저 커피차 발송 항의에 따른 직업 논쟁 확대 가능성"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 마도성·검성 PVE 입지의 장문 분석 중심, 무작위 게시글은 짧은 직업 간 언쟁·수치 효율 지적 중심",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 검성 유저 항의 조롱·마도 비판 등 감정적 직업 갈등 중심, 무작위 게시글은 수호·검성 역할 분리 등 구체적 조정안 중심",
     "subissues": [
      {
-      "count": 1,
-      "name": "마도성 PVE 딜·난이도 과대평가 비판",
-      "quote": "왜 딜도 잘뽑히고 고점도 높지?",
-      "quote_post": 1
-     },
-     {
       "count": 2,
-      "name": "검성 탱커 강제 전환 불만 및 커피차 시위",
-      "quote": "근접딜러로써 지위를 박탈당하고 탱커로 강제 전환됐다는것",
-      "quote_post": 2
-     },
-     {
-      "count": 2,
-      "name": "검성 PVE 파티 입지 하락·수호성 우위",
+      "name": "검성 PVE 파티 입지 하락(초월·시련에서 수호 선호)",
       "quote": "PVE 파티플레이 기준 검붕이 최고암흑기 맞긴함.",
       "quote_post": 3
      },
      {
-      "count": 1,
-      "name": "권성 강세 여부 및 검성·궁성 불만 비판",
-      "quote": "권성이 울어야할판에 둘이서 존나 찡얼거림",
-      "quote_post": 5
+      "count": 2,
+      "name": "검성 탱커 강제 전환 불만 및 커피차 항의",
+      "quote": "탱커로 강제 전환됐다는것에 대해 불만을 표하는걸",
+      "quote_post": 2
+     },
+     {
+      "count": 3,
+      "name": "수호·검성·딜러 간 역할 및 딜 격차 조정 요구",
+      "quote": "딜러 수호간의 딜 격차가 작은데",
+      "quote_post": 6
      },
      {
       "count": 1,
-      "name": "전방·후방 피해 증가 효율 동일 문제",
-      "quote": "전피효율의 반정도 나오는게 맞을듯",
-      "quote_post": 4
+      "name": "마도성 PVE 고점·난이도 과장 비판",
+      "quote": "근데 왜 이새끼들이 궁성보다 더쌘지 의문임",
+      "quote_post": 1
+     },
+     {
+      "count": 1,
+      "name": "검성 핫픽스 부재 불만",
+      "quote": "검성 핫픽스 왜 안해줌?",
+      "quote_post": 8
      }
     ],
-    "summary": "마도성 PVE 고점·난이도 대비 과도한 딜 비판 게시\n검성 탱커 강제 전환 불만 및 커피차 시위 언급\n검성 PVE 파티 입지 하락(수호성 선호) 논쟁 증가\n권성·궁성 등 직업 간 상대 비교 및 감정적 언쟁 다수"
+    "summary": "검성 PVE 파티 입지 하락과 탱커 역할 강제 논란 집중\n수호 대비 시너지·딜 격차 부족으로 검성 기용 감소 지적\n마도성 PVE 고점·난이도에 대한 타 직업 불만 게시\n커피차 발송 등 검성 유저 집단 항의 관련 조롱 게시글 증가"
    }
   },
   "2026-11-23/inven/topic:monetization": {
@@ -66594,10 +66978,10 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/306873"
     },
     {
-     "comments": 17,
+     "comments": 15,
      "date": "2026-11-28",
      "group": "추천 상위",
-     "recommends": 27,
+     "recommends": 28,
      "title": "이번 패스로 앞으로 벌어질일 예상",
      "url": "https://www.inven.co.kr/board/aion2/6388/307350"
     },
@@ -66610,12 +66994,20 @@
      "url": "https://www.inven.co.kr/board/aion2/6388/306039"
     },
     {
-     "comments": 11,
+     "comments": 35,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 20,
+     "title": "물온도 올린다고 하니까 거지냐? 2.5도 없냐 하는 머리나쁜것들아",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305730"
+    },
+    {
+     "comments": 4,
      "date": "2026-11-25",
      "group": "무작위",
      "recommends": 0,
-     "title": "난 로아할때 달마다 100만원씩은 썼는데",
-     "url": "https://www.inven.co.kr/board/aion2/6388/305874"
+     "title": "솔까 인겜 큐나 결제 많이 한사람 타이틀 줘야함 ㅇㅈ?",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305876"
     },
     {
      "comments": 0,
@@ -66632,65 +67024,73 @@
      "recommends": 1,
      "title": "패스 현금으로 파는게 물온도 올리는거야?",
      "url": "https://www.inven.co.kr/board/aion2/6388/305597"
+    },
+    {
+     "comments": 3,
+     "date": "2026-11-24",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "현금패스나오고 타이밍 절묘하네 쌀숭이 퇴장합니다",
+     "url": "https://www.inven.co.kr/board/aion2/6388/305441"
     }
    ],
-   "read_at": "2026-11-30T03:12:12+09:00",
+   "read_at": "2026-12-01T23:17:03+09:00",
    "result": {
     "causes": [
      {
       "event": "[안내] 11/25(수) 블랙 프라이데이 상품 안내",
-      "hypothesis": "블랙 프라이데이 상품으로 현금 결제 패스 출시 추정 및 반발 증가"
+      "hypothesis": "블랙 프라이데이 상품으로 현금 전용 패스 출시에 따른 반발 증가"
      },
      {
       "event": "[안내] 11/25(수) 앙코르 콜렉션 상품 안내",
-      "hypothesis": "앙코르 콜렉션 상품 추가에 따른 상품 관련 게시글 증가"
+      "hypothesis": "앙코르 콜렉션 상품 동시 출시로 상품 관련 언급 증가 가능성"
      },
      {
       "event": "[안내] 11/25(수) 업데이트 노트",
-      "hypothesis": "업데이트 노트 내 작업장 현금거래 차단 등 변경 사항의 과금 논의 연결 가능성"
+      "hypothesis": "업데이트 노트 내 패스 관련 내용 포함 가능성(게시글에서 직접 확인 불가)"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 약속 불이행 · 향후 BM 확대 비판 중심, 무작위 게시글은 개인 지출 경험 · 패키지 구매 부담 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 약속 위반·NC식 BM 확대 비판 장문 중심, 무작위 게시글은 과금 부담·이탈 언급 등 짧은 반응 중심",
     "subissues": [
      {
-      "count": 1,
-      "name": "출시 초기 BM 약속 불이행 비판",
-      "quote": "약속은 아무것도 아니고 언제든지 뒤엎을수있다는",
+      "count": 2,
+      "name": "과거 BM 약속 위반 비판",
+      "quote": "절대로 파워는 현금으로 팔지 않겠다 라고 했었다",
+      "quote_post": 4
+     },
+     {
+      "count": 3,
+      "name": "'물온도 올리기' 의미 논쟁(가격 아닌 판매 방식 문제)",
+      "quote": "물온도 올린다는게 비싸다는 말이겠냐?",
       "quote_post": 1
      },
      {
       "count": 2,
-      "name": "현금패스 추가 · 패스 종류 증가 우려",
+      "name": "향후 패스 다변화·주기 단축 예상",
       "quote": "큐나패스+현금패스 2트랙 운영 예상",
       "quote_post": 2
      },
      {
-      "count": 1,
-      "name": "패스 가격 · 출시 주기 변경 방식 비판",
-      "quote": "조삼모사 식으로 패스 개수늘리고 출시 주기를 줄인거다",
-      "quote_post": 3
-     },
-     {
-      "count": 3,
-      "name": "'물온도' 상승(과금 강도 증가) 논쟁",
-      "quote": "패스 현금으로 파는게 물온도 올리는거야?",
+      "count": 2,
+      "name": "월 과금 부담 증가 우려",
+      "quote": "한달에 10만원을 쓸꺼 같다",
       "quote_post": 6
      },
      {
-      "count": 2,
-      "name": "패키지 구매 압박 · 월 지출 증가 우려",
-      "quote": "패키지 안사면 손해보는거 보이는데",
-      "quote_post": 5
+      "count": 1,
+      "name": "현금패스로 쌀먹 이용자 이탈",
+      "quote": "쌀숭이 퇴장합니다",
+      "quote_post": 8
      },
      {
       "count": 1,
-      "name": "작업장 현금거래 차단과 과금 의향",
-      "quote": "작업장 엄거래 틀어막고 소소하게 패스 같은거나 내라",
-      "quote_post": 4
+      "name": "큐나 결제자 타이틀 요구(농담성 게시글)",
+      "quote": "인겜 큐나 결제 많이 한사람 타이틀 줘야함",
+      "quote_post": 5
      }
     ],
-    "summary": "현금 결제 패스(약 2.5만원) 출시 관련 게시글 집중\n출시 초기 BM 약속 불이행에 대한 비판 다수\n블랙 프라이데이 · 앙코르 콜렉션 상품 공지 시점과 일치\n패스 종류 증가 · 출시 주기 단축 예상 게시글 게시"
+    "summary": "현금 전용 패스(2.5만 원) 출시에 대한 반발 게시글 집중 게시\n가격보다 '현금으로 파워 판매 안 함' 약속 위반 비판 중심\n패스 종류 증가·출시 주기 단축 등 향후 BM 확대 우려\n블랙 프라이데이 상품 출시 시점과 맞물린 비중 증가"
    }
   },
   "2026-11-23/reddit/group:키나 · 거래소": {
@@ -66705,20 +67105,28 @@
      "url": "https://www.reddit.com/r/aion2/comments/1y4e6yv/"
     },
     {
-     "comments": 14,
+     "comments": 15,
      "date": "2026-11-28",
      "group": "추천 상위",
-     "recommends": 108,
+     "recommends": 120,
      "title": "Remove people with a Kina penalty from the leaderboards and take away their transforms.",
      "url": "https://www.reddit.com/r/aion2/comments/1y7jwmc/"
     },
     {
-     "comments": 121,
+     "comments": 147,
      "date": "2026-11-29",
      "group": "추천 상위",
-     "recommends": 95,
+     "recommends": 119,
      "title": "You know… wasnt the global market’s main goal to cheapen these 3? if anything it made it worse….",
      "url": "https://www.reddit.com/r/aion2/comments/1y7su4c/"
+    },
+    {
+     "comments": 40,
+     "date": "2026-11-27",
+     "group": "추천 상위",
+     "recommends": 72,
+     "title": "Free Wealth Exile–style tracker for AION 2: see what your inventory and storage are worth on the market",
+     "url": "https://www.reddit.com/r/aion2/comments/1y6haqa/"
     },
     {
      "comments": 33,
@@ -66737,7 +67145,15 @@
      "url": "https://www.reddit.com/r/aion2/comments/1y4p8lt/"
     },
     {
-     "comments": 35,
+     "comments": 31,
+     "date": "2026-11-29",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "Ok this seals it. ISR is NOTHING without their negative kina players. ZIK 3-0 ISR",
+     "url": "https://www.reddit.com/r/aion2/comments/1y839jz/"
+    },
+    {
+     "comments": 41,
      "date": "2026-11-29",
      "group": "무작위",
      "recommends": 0,
@@ -66745,59 +67161,67 @@
      "url": "https://www.reddit.com/r/aion2/comments/1y82vus/"
     }
    ],
-   "read_at": "2026-11-30T03:14:40+09:00",
+   "read_at": "2026-12-01T23:19:52+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "RMT 이용자 대상 마이너스 키나 잔고 제재 시행에 따른 언급 증가"
-     },
-     {
-      "event": "없음",
-      "hypothesis": "글로벌 거래소 시세 불만 지속에 따른 거래소 언급 증가"
+      "hypothesis": "RMT 이용자 대상 마이너스 키나 제재 시행 이후 반발·추가 처벌 요구 증가 추정, 이 주 목록상 해당 사건 미기재"
      }
     ],
-    "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 RMT 제재 강화·랭킹 정리 요구 중심, 무작위 게시글은 제재 회피·잔고 초기화 등 제재 실효성 의문 중심",
+    "confidence": "medium",
+    "endorsed_vs_common": "추천 상위 게시글은 RMT 이용자 추가 처벌 요구 중심, 무작위 게시글은 제재 회피·해제 사례·서버 대결 등 개별 경험 중심",
     "subissues": [
      {
       "count": 1,
-      "name": "RMT 이용자 어비스 제재 강화 요구",
+      "name": "RMT 이용자 어비스 입장 제한·추가 처벌 요구",
       "quote": "they need more punish that they got",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "키나 페널티 이용자 랭킹 제외 및 변신 회수 요구",
-      "quote": "leave their entire server without Abyss transformations",
+      "name": "마이너스 키나 이용자 랭킹 제외·변신 회수 요구",
+      "quote": "Remove people with a Kina penalty from the leaderboards",
       "quote_post": 2
      },
      {
+      "count": 2,
+      "name": "서버 간 어비스 대결에서 RMT 이용자 영향 언급",
+      "quote": "ISR is NOTHING without their negative kina players",
+      "quote_post": 7
+     },
+     {
       "count": 1,
-      "name": "키나 상자 선구매를 통한 제재 회피 가능성 의문",
+      "name": "키나 상자 보관을 통한 제재 회피 가능성 의문",
       "quote": "what's stopping them from going to \"be naughty again",
-      "quote_post": 4
+      "quote_post": 5
      },
      {
       "count": 1,
-      "name": "EU 소비자 보호법 근거 마이너스 키나 초기화 사례",
-      "quote": "finally they have removed my negative kina",
-      "quote_post": 6
+      "name": "EU 소비자 보호 규정 근거 마이너스 키나 해제 사례",
+      "quote": "",
+      "quote_post": null
      },
      {
       "count": 1,
-      "name": "글로벌 거래소의 가격 인하 효과 부재 지적",
-      "quote": "if anything it made it worse",
+      "name": "글로벌 거래소 시세 하락 효과 의문",
+      "quote": "wasnt the global market’s main goal to cheapen these 3?",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "오드 에너지 소진 후 귀속 보상 및 귀속 키나 획득 제안",
+      "name": "거래소 시세 기반 자산 평가 도구 공유",
+      "quote": "Values every item at current market prices",
+      "quote_post": 4
+     },
+     {
+      "count": 1,
+      "name": "오드 에너지 소진 후 귀속 키나 보상 제안",
       "quote": "Daily Bound Kina",
-      "quote_post": 5
+      "quote_post": 6
      }
     ],
-    "summary": "RMT 이용자 대상 키나 마이너스 잔고 제재 관련 게시글 집중\n제재 강화 요구와 랭킹·변신 공백 문제 제기\n제재 회피 가능성 의문 및 EU 소비자법 근거 잔고 초기화 사례 게시\n목록상 업데이트 없음, 키나 제재 시행 자체가 언급 증가 원인으로 추정"
+    "summary": "RMT 이용자 마이너스 키나 제재 관련 게시글 다수 게시\n어비스 입장 금지·랭킹 제외 등 추가 처벌 요구 증가\n마이너스 키나 해제 사례·회피 가능성 의문 제기\n이 주 업데이트·사건 목록에 관련 항목 없음"
    }
   },
   "2026-11-23/reddit/topic:churn": {
@@ -66820,20 +67244,28 @@
      "url": "https://www.reddit.com/r/aion2/comments/1y53hgt/"
     },
     {
-     "comments": 47,
+     "comments": 68,
      "date": "2026-11-29",
      "group": "추천 상위",
-     "recommends": 34,
+     "recommends": 40,
      "title": "Questioning keeping playing as a casual player",
      "url": "https://www.reddit.com/r/aion2/comments/1y7po1y/"
     },
     {
      "comments": 95,
      "date": "2026-11-29",
-     "group": "무작위",
+     "group": "추천 상위",
      "recommends": 24,
      "title": "Am I the only one starting to burn out because of the alt farming gulag?",
      "url": "https://www.reddit.com/r/aion2/comments/1y7zdbc/"
+    },
+    {
+     "comments": 28,
+     "date": "2026-11-29",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "Hey guys, I just want some opinions, should I continue to play or just leave ( I still love the game)",
+     "url": "https://www.reddit.com/r/aion2/comments/1y7ztbp/"
     },
     {
      "comments": 44,
@@ -66850,59 +67282,73 @@
      "recommends": 1,
      "title": "In another two weeks, the player count will drop below 70,000.",
      "url": "https://www.reddit.com/r/aion2/comments/1y7b1kb/"
+    },
+    {
+     "comments": 33,
+     "date": "2026-11-25",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "More than half the server right now 😭",
+     "url": "https://www.reddit.com/r/aion2/comments/1y572lo/"
     }
    ],
-   "read_at": "2026-11-30T03:14:55+09:00",
+   "read_at": "2026-12-01T23:20:08+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "고난도 던전 진입 문턱 상승에 따른 누적 불만 표출"
+      "hypothesis": "성역(루드라)·불의 신전 진입 시 파티 요구 투력 상승에 따른 이탈 고민 증가"
      },
      {
       "event": "없음",
-      "hypothesis": "한섭 패치 소식에 따른 부캐 파밍 심화 우려"
+      "hypothesis": "KR 패치 소식(귀속 키나 지급)에 따른 부캐 육성 부담 우려 확산"
      },
      {
       "event": "없음",
-      "hypothesis": "경쟁작 출시 시기와 이용자 수 감소 체감"
+      "hypothesis": "동시 접속자 수 감소 지표 공유로 이탈 담론 확대"
      }
     ],
     "confidence": "high",
-    "endorsed_vs_common": "추천 상위 게시글은 게이트키핑·파티 문제 중심, 무작위 게시글은 부캐 피로와 이용자 수 감소 중심",
+    "endorsed_vs_common": "추천 상위 게시글은 파티 제한·부캐 부담 등 구체적 이탈 사유 중심, 무작위 게시글은 멤버십 격차와 이용자 수 감소 언급 중심",
     "subissues": [
      {
       "count": 2,
-      "name": "고난도 콘텐츠 파티 입장 문턱(게이트키핑)",
+      "name": "고투력 요구 등 파티 입장 제한(게이트키핑)",
       "quote": "The gatekeeping is honestly getting to me",
       "quote_post": 1
      },
      {
       "count": 1,
-      "name": "캐주얼 이용자 파티 구하기 어려움",
+      "name": "캐주얼 이용자의 파티 구성 어려움",
       "quote": "Is it not possible to play this game casually?",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "휴식·이탈 선언 및 키나 손실 암시",
-      "quote": "I am taking a very long break from the game",
-      "quote_post": 2
-     },
-     {
-      "count": 1,
-      "name": "부캐 파밍 강요 피로 및 한섭 패치 우려",
-      "quote": "playing alts should be a choice, not something we're forced into",
+      "name": "부캐 육성 강제 구조 및 KR 패치 우려",
+      "quote": "Alts are supposed to be an option, not a burden or a requirement.",
       "quote_post": 4
      },
      {
-      "count": 2,
-      "name": "이용자 수 감소 및 경쟁작 영향",
-      "quote": "WoW Forever and GTA 6 stole a lot of players from us",
+      "count": 1,
+      "name": "멤버십 미가입 시 성장 격차 및 지역 결제 부담",
+      "quote": "15 dollars a month is a lot for me",
       "quote_post": 5
+     },
+     {
+      "count": 3,
+      "name": "이용자 수 감소 및 타 게임 경쟁",
+      "quote": "WoW Forever and GTA 6 stole a lot of players from us",
+      "quote_post": 6
+     },
+     {
+      "count": 2,
+      "name": "번아웃 및 장기 휴식 선언",
+      "quote": "I am taking a very long break from the game",
+      "quote_post": 2
      }
     ],
-    "summary": "루드라·불의 신전 파티 입장 문턱(게이트키핑)으로 이탈 고민 게시글 게시\n캐주얼 이용자의 파티 구하기 어려움 및 플레이 지속 회의\n부캐 육성 강요 피로 및 한섭 패치로 부캐 파밍 심화 우려\n이용자 수 감소 및 경쟁작 출시 영향 언급 증가"
+    "summary": "루드라·불의 신전 파티 입장 조건 상승으로 이탈 고민 게시\n캐주얼 이용자의 파티 구하기 어려움 및 이탈 의사 표명\n부캐 육성 강요와 KR 패치 예고에 대한 피로감\n동접자 수 감소 및 타 게임 경쟁 관련 게시글 게시"
    }
   },
   "2026-11-23/reddit/topic:economy": {
@@ -66933,6 +67379,14 @@
      "url": "https://www.reddit.com/r/aion2/comments/1y4e6yv/"
     },
     {
+     "comments": 60,
+     "date": "2026-11-25",
+     "group": "추천 상위",
+     "recommends": 188,
+     "title": "NC, you need to remove RMTers from aLL Leaderboards",
+     "url": "https://www.reddit.com/r/aion2/comments/1y4ty2z/"
+    },
+    {
      "comments": 12,
      "date": "2026-11-23",
      "group": "무작위",
@@ -66955,57 +67409,65 @@
      "recommends": 43,
      "title": "Streamers blatantly RMTing on stream",
      "url": "https://www.reddit.com/r/aion2/comments/1y3cqnb/"
+    },
+    {
+     "comments": 10,
+     "date": "2026-11-28",
+     "group": "무작위",
+     "recommends": 0,
+     "title": "Something that the negative kinah patch will impact.",
+     "url": "https://www.reddit.com/r/aion2/comments/1y6xzq8/"
     }
    ],
-   "read_at": "2026-11-30T03:14:48+09:00",
+   "read_at": "2026-12-01T23:19:59+09:00",
    "result": {
     "causes": [
      {
       "event": "없음",
-      "hypothesis": "RMT 이용자 대상 제재 또는 제재 예고에 따른 장비 은닉 및 고발 증가 가능성(목록 내 해당 사건 없음)"
+      "hypothesis": "RMT 이용자 키나 잔고 마이너스 처리 및 루드라 명예의 전당 제거 조치 이후 관련 논의 증가 추정(업데이트 목록에 없음)"
      }
     ],
-    "confidence": "medium",
-    "endorsed_vs_common": "추천 상위 게시글은 RMT 고발·제재 요구 중심, 무작위 게시글은 RMT 비판에 더해 시세 도구 홍보 등 일반 거래 게시글 혼재",
+    "confidence": "high",
+    "endorsed_vs_common": "추천 상위 게시글은 RMT 제재 강화·회피 고발 중심, 무작위 게시글은 동일 주제에 시세 영향·외부 도구 등 분산",
     "subissues": [
      {
       "count": 1,
-      "name": "RMT 이용자 장비 은닉 정황 고발",
-      "quote": "They've removed their gear and stored it elsewhere",
+      "name": "RMT 이용자의 장비 해제·부캐 보관을 통한 제재 회피 정황",
+      "quote": "They've all removed their +20 crafted gear today and are from the same legion.",
       "quote_post": 1
      },
      {
       "count": 2,
-      "name": "RMT 제재 수위 부족 및 강화 요구",
+      "name": "RMT 이용자 어비스 입장 금지 등 추가 처벌 요구",
       "quote": "they need more punish that they got",
       "quote_post": 3
      },
      {
       "count": 1,
-      "name": "스트리머 공개 RMT 및 운영 방치 비판",
-      "quote": "Streamers blatantly RMTing on stream",
-      "quote_post": 6
+      "name": "RMT 이용자의 전체 순위표 제거 요구",
+      "quote": "remove them from Nightmare, Transcendence, Arena and Abyss leaderboards",
+      "quote_post": 4
      },
      {
       "count": 1,
-      "name": "정상 과금 이용자 박탈감",
-      "quote": "It's a pure betrayal for true whales and nc's loyal customers",
-      "quote_post": 6
+      "name": "스트리머의 공개 RMT 및 솜방망이 제재 비판",
+      "quote": "at worst just a 30 days ban",
+      "quote_post": 7
      },
      {
       "count": 2,
-      "name": "RMT 규모 관련 이미지 게시(본문 없음)",
-      "quote": "",
-      "quote_post": null
+      "name": "키나 마이너스 패치 이후 키나 시세 하락 예상",
+      "quote": "the kinah market will keep dropping in price",
+      "quote_post": 8
      },
      {
       "count": 1,
-      "name": "시세·제작 수익 확인 도구 홍보",
+      "name": "시세·제작 수익 확인 외부 도구 홍보",
       "quote": "Live market prices for every server",
-      "quote_post": 4
+      "quote_post": 5
      }
     ],
-    "summary": "RMT 이용자 장비 해제 및 부캐 은닉 정황 고발 게시글 다수 게시\nRMT 이용자 제재 강화 요구(어비스 입장 금지 등) 증가\n스트리머의 방송 중 RMT 골드 구매 사례 지적\n관련 업데이트·공지 없음, RMT 단속 관련 여론으로 경제 주제 비중 증가 추정"
+    "summary": "RMT 이용자 제재 관련 게시글 집중 게시\n키나 잔고 마이너스 처리 패치 언급(게시글 2·8)\n장비 해제 후 부캐 보관 등 제재 회피 정황 제보\n추가 처벌 요구(어비스 입장 금지·순위표 제거)"
    }
   }
  },
@@ -67320,7 +67782,7 @@
   "steam": [],
   "steam_check": null
  },
- "generated_at": "2026-12-01T21:14:27+09:00",
+ "generated_at": "2026-12-01T23:21:17+09:00",
  "holiday_excluded_weeks": [],
  "holidays": {
   "2026-06-01": [
@@ -67800,12 +68262,12 @@
    }
   },
   "spend": {
-   "본문 정독": 8.8,
+   "본문 정독": 9.84,
    "분류": 15.01,
    "새 이슈 찾기": 0.23,
    "시범 · 모델 비교": 0.65,
    "주제 설명": 0.48,
-   "통합 이슈 요약": 0.31,
+   "통합 이슈 요약": 0.36,
    "판단 초안": 4.06
   }
  },
@@ -245958,11 +246420,11 @@
      "2026-11-23/inven/group:멤버십 · 패스"
     ],
     "issue_summaries": {
-     "group:강화 · 돌파 · 계승": "장비 계승 시 조율 옵션 · 강화 단계 유지, 뉴비 계승재료 · 부위 선택 문의\n혈투 5돌파 · 7돌파 투자 부담과 PvP 효용 부족에 따른 포기 의견\n혈투 유일계승 막힘 우려로 패치 전 부캐 계승 권유\n날개 · 아뮬렛 · 허리띠 강화 가이드 및 키나 구매 기반 강화 이용자 비판",
-     "group:과금 · 큐나": "패스 결제 수단의 큐나에서 현금 전환 비판 및 찬반 논쟁 증가\n'큐나는 현금이 아님' 기존 공식 답변 번복 지적과 큐나 성격 논쟁\n블랙 프라이데이 패키지의 재화 직접 공급에 따른 경제 붕괴 우려\n패스 현금화 이후 큐나 사용처 축소 및 현금 BM 확대 우려\n캐릭터당 3만원 패키지 등 과금 상품 가격 반발",
-     "group:멤버십 · 패스": "기존 큐나 구매 패스의 현금 결제 패스(약 2.5만원) 전환 비판 집중\n출시 당시 다른 BM 없다는 약속 불이행 · 라방 발언 불이행에 따른 운영 불신\n엄거래 처벌 · 약관 변경으로 키나→큐나 구매 경로 차단 및 키나 순환 구조 단절 불만\n패스 종류 · 주기 확대, 2트랙 운영 및 기존 멤버십과 중복 지출 우려\n전환 비판에 대한 반박 및 캐릭터당 1회 구매 제한 사실 확인 게시글",
-     "group:키나 · 거래소": "작업장 키나 구매자 대상 키나 회수 · 마이너스 처리 및 일일 거래 한도 언급 증가\n제재 수위가 낮다는 '솜방망이' 비판과 제재 기준 혼란\n블프 패키지의 키나(재화) 직접 공급 및 유료 패스 확대 비판\n작업장 방치 후 7돌 확장으로 키나 소모를 이용자에게 전가했다는 비판\n쌀먹 · 개인 간 키나 현금 거래 인식 논쟁 및 계정 구매 시 마이너스 키나 문제",
-     "topic:monetization": "큐나 판매에서 현금 판매로 전환된 현금 패스(약 2.5만원) 출시 비판 집중\n출시 초기 BM 약속 · 라방 발언 미이행에 따른 운영 신뢰 하락\n현금패스 추가 · 패스 종류 증가 및 '물온도' 상승 논쟁\n패키지 구매 압박 · 월 지출 증가 우려, 주신의 기원 비용 부담\n저장 외형의 배럭 적용 불가 등 개별 과금 불만"
+     "group:강화 · 돌파 · 계승": "날개 · 아뮬렛 · 허리띠 · 펜던트 등 장비별 강화 가이드 · 비용 정리 게시\n혈투 장비 5돌파 계승 방법 · 팁 및 계승 시 옵션 유지 문의 증가\n계승 재료 필요성에 대한 뉴비 의문 및 계승 진입 장벽 지적\n쌀 구매 강화 비판 및 상급돌파석 판매와 작업장 연관 의혹 제기\n돌파 단계 확장에 따른 키나 소모 증가 우려",
+     "group:과금 · 큐나": "패스 결제 수단의 큐나에서 현금 전환 추정 관련 찬반 논쟁 증가\n패스 현금화 이후 큐나 소모처 부재 및 큐나 거래 시장 위축 우려\n블프 패키지의 게임사 재화 직접 공급에 따른 경제 가치 하락 비판\n'큐나는 현금이 아님' 기존 공식 답변 번복 및 월정액 내 이중과금 비판\n외형 상품 큐나 구매 방식 및 충전 비율 불만 혼재",
+     "group:멤버십 · 패스": "기존 큐나 판매 패스의 현금 결제 패스 전환에 대한 반발 집중\n출시 초 다른 BM 없다는 약속 위반 및 공식 설명 부재 비판\n패스 종류 증가 · 주기 단축 · 가격 인상 등 향후 BM 확대 우려\n패스 혜자 여부와 비판 · 구매 이용자 간 상호 비난으로 의견 분분\n계정 패스에서 캐릭터당 1회 구매로의 구매 단위 변경 문의 및 반론",
+     "group:키나 · 거래소": "불법 구매 키나 회수 · 마이너스 키나 표시 및 거래 제한 체감 게시글 증가\n블프 패키지의 키나 직접 판매에 따른 재화 가치 하락 우려\n작업장 방치 · 새싹 지원이 키나 가치 하락 원인이라는 비판\n현금패스 비판자를 쌀먹으로 보는 시각을 둘러싼 이용자 간 대립\n개인 소량 현금거래 제재 범위 논쟁 및 성장 재료 키나 비용 문의",
+     "topic:monetization": "블랙 프라이데이 상품의 현금 전용 패스(2.5만 원) 출시 비판 집중\n가격보다 '현금으로 파워 판매 안 함' 약속 위반이 비판의 중심\n라방 발언 불이행 · 매칭 문제와 겹친 출시 시점에 대한 불만\n패스 다변화 · 주기 단축 예상 및 월 과금 부담 증가 우려\n과금 비판자 반박 등 옹호 게시글과 외형 적용 범위 불만 혼재"
     },
     "items": [
      {
@@ -245982,7 +246444,7 @@
        "response": "none",
        "title": "서버 이전 정원 · 운영 방식 불만"
       },
-      "facts": "2.2%(평시 1.1%) · 362건 · 본문 정독 6건",
+      "facts": "2.2%(평시 1.1%) · 362건 · 본문 정독 8건",
       "headline": {
        "em": "4주 연속",
        "lead": "디시인사이드 서버 이전 언급",
@@ -246031,7 +246493,7 @@
        "response": "none",
        "title": "현금 패스 출시 · 약속 위반 비판"
       },
-      "facts": "6.3%(평시 0.4%) · 222건 · 본문 정독 6건",
+      "facts": "6.3%(평시 0.4%) · 222건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 15.4배",
        "lead": "인벤 멤버십 · 패스 언급",
@@ -246080,7 +246542,7 @@
        "response": "none",
        "title": "패스 현금 판매 전환 논쟁"
       },
-      "facts": "4.3%(평시 0.4%) · 705건 · 본문 정독 6건",
+      "facts": "4.3%(평시 0.4%) · 705건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 9.6배",
        "lead": "디시인사이드 멤버십 · 패스 언급",
@@ -246129,7 +246591,7 @@
        "response": "none",
        "title": "어비스 서버 매칭 불균형 비판"
       },
-      "facts": "0.7%(평시 0.2%) · 116건 · 본문 정독 6건",
+      "facts": "0.7%(평시 0.2%) · 116건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 4.5배",
        "lead": "디시인사이드 어비스 서버 매칭 언급",
@@ -246178,7 +246640,7 @@
        "response": "none",
        "title": "마도성 딜 · 검성 입지 논쟁"
       },
-      "facts": "22.9%(평시 13.2%) · 806건 · 본문 정독 6건",
+      "facts": "22.9%(평시 13.2%) · 806건 · 본문 정독 8건",
       "headline": {
        "em": "3주 연속",
        "lead": "인벤 밸런스 · 직업 게시글",
@@ -246227,7 +246689,7 @@
        "response": "none",
        "title": "돌파 재료 가격 · 강화 비용 부담"
       },
-      "facts": "1.2%(평시 0.8%) · 189건 · 본문 정독 6건",
+      "facts": "1.2%(평시 0.8%) · 189건 · 본문 정독 8건",
       "headline": {
        "em": "3주 연속",
        "lead": "디시인사이드 강화 · 돌파 · 계승 언급",
@@ -246276,7 +246738,7 @@
        "response": "none",
        "title": "노이란 · 성역 1인 모드 출시 요구"
       },
-      "facts": "1.0%(평시 0.4%) · 165건 · 본문 정독 6건",
+      "facts": "1.0%(평시 0.4%) · 165건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "디시인사이드 1인 던전 언급",
@@ -246325,7 +246787,7 @@
        "response": "none",
        "title": "큐나 성격 · 공식 발언 번복 비판"
       },
-      "facts": "2.0%(평시 0.5%) · 322건 · 본문 정독 6건",
+      "facts": "2.0%(평시 0.5%) · 322건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 4.4배",
        "lead": "디시인사이드 과금 · 큐나 언급",
@@ -246374,7 +246836,7 @@
        "response": "none",
        "title": "출시 초기 과금 약속 불이행 비판"
       },
-      "facts": "13.1%(평시 3.2%) · 461건 · 본문 정독 6건",
+      "facts": "13.1%(평시 3.2%) · 461건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 4.1배",
        "lead": "인벤 과금 · 상품 게시글",
@@ -246423,7 +246885,7 @@
        "response": "none",
        "title": "현금 패스 · 운영 불신 비판"
       },
-      "facts": "9.3%(평시 3.6%) · 1,505건 · 본문 정독 6건",
+      "facts": "9.3%(평시 3.6%) · 1,505건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 2.6배",
        "lead": "디시인사이드 과금 · 상품 게시글",
@@ -246472,7 +246934,7 @@
        "response": "none",
        "title": "키나 회수 · 정산 한도 혼란"
       },
-      "facts": "2.8%(평시 1.4%) · 463건 · 본문 정독 6건",
+      "facts": "2.8%(평시 1.4%) · 463건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 2.1배",
        "lead": "디시인사이드 키나 · 거래소 언급",
@@ -246521,7 +246983,7 @@
        "response": "none",
        "title": "키나 회수 · 정산 한도 혼란"
       },
-      "facts": "3.8%(평시 2.0%) · 134건 · 본문 정독 6건",
+      "facts": "3.8%(평시 2.0%) · 134건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 1.9배",
        "lead": "인벤 키나 · 거래소 언급",
@@ -246570,7 +247032,7 @@
        "response": "none",
        "title": "토끼 날개 호평 · 시즌 날개 가격 부담"
       },
-      "facts": "0.4%(평시 0.2%) · 62건 · 본문 정독 6건",
+      "facts": "0.4%(평시 0.2%) · 62건 · 본문 정독 8건",
       "headline": {
        "em": "3주 연속",
        "lead": "디시인사이드 날개 언급",
@@ -246619,7 +247081,7 @@
        "response": "none",
        "title": "무스펠 쉬움 난이도 과다 불만"
       },
-      "facts": "0.2%(평시 0.1%) · 36건 · 본문 정독 6건",
+      "facts": "0.2%(평시 0.1%) · 36건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "디시인사이드 무스펠 쉬움 난이도 언급",
@@ -246668,7 +247130,7 @@
        "response": "none",
        "title": "신뢰도 시스템 도입 찬반"
       },
-      "facts": "0.4%(평시 0.2%) · 71건 · 본문 정독 6건",
+      "facts": "0.4%(평시 0.2%) · 71건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "디시인사이드 신뢰도 시스템 언급",
@@ -246717,7 +247179,7 @@
        "response": "none",
        "title": "블랙 프라이데이 패키지 재화 판매 우려"
       },
-      "facts": "2.7%(평시 0.4%) · 95건 · 본문 정독 6건",
+      "facts": "2.7%(평시 0.4%) · 95건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 6.5배",
        "lead": "인벤 과금 · 큐나 언급",
@@ -246766,7 +247228,7 @@
        "response": "none",
        "title": "신규 스티그마 성능 추측"
       },
-      "facts": "0.5%(평시 0.2%) · 80건 · 본문 정독 6건",
+      "facts": "0.5%(평시 0.2%) · 80건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 2.4배",
        "lead": "디시인사이드 스티그마 언급",
@@ -246815,7 +247277,7 @@
        "response": "none",
        "title": "패스 논란 속 작업장 여론 공방"
       },
-      "facts": "1.1%(평시 0.5%) · 39건 · 본문 정독 6건",
+      "facts": "1.1%(평시 0.5%) · 39건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 2.0배",
        "lead": "인벤 작업장 · 매크로 언급",
@@ -246864,7 +247326,7 @@
        "response": "none",
        "title": "강화 가이드 · 계승 규칙 문의"
       },
-      "facts": "0.9%(평시 0.5%) · 31건 · 본문 정독 6건",
+      "facts": "0.9%(평시 0.5%) · 31건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 1.7배",
        "lead": "인벤 강화 · 돌파 · 계승 언급",
@@ -246913,7 +247375,7 @@
        "response": "none",
        "title": "작업장 방치 · 회수 실효성 비판"
       },
-      "facts": "7.7%(평시 5.1%) · 1,249건 · 본문 정독 6건",
+      "facts": "7.7%(평시 5.1%) · 1,249건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 1.5배",
        "lead": "디시인사이드 거래 · 경제 게시글",
@@ -251446,7 +251908,7 @@
        "response": "none",
        "title": "현금 거래 이용자 제재 부족 비판"
       },
-      "facts": "15.3%(평시 7.4%) · 164건 · 본문 정독 6건",
+      "facts": "15.3%(평시 7.4%) · 164건 · 본문 정독 8건",
       "headline": {
        "em": "5주 연속",
        "lead": "레딧 거래 · 경제 게시글",
@@ -251495,7 +251957,7 @@
        "response": "none",
        "title": "키나 회수 제재 강화 요구"
       },
-      "facts": "5.2%(평시 1.9%) · 56건 · 본문 정독 6건",
+      "facts": "5.2%(평시 1.9%) · 56건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "레딧 키나 · 거래소 언급",
@@ -251544,7 +252006,7 @@
        "response": "none",
        "title": "파티 진입 장벽 · 육성 피로 이탈"
       },
-      "facts": "3.4%(평시 1.9%) · 36건 · 본문 정독 6건",
+      "facts": "3.4%(평시 1.9%) · 36건 · 본문 정독 8건",
       "headline": {
        "em": "2주 연속",
        "lead": "레딧 복귀 · 이탈 게시글",
