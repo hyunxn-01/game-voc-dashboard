@@ -1,6 +1,6 @@
 {
  "game": "lostark",
- "generated_at": "2026-12-01T02:51:18+09:00",
+ "generated_at": "2026-12-01T21:13:38+09:00",
  "months": [
   "2025-12",
   "2026-01",
@@ -5311,7 +5311,7 @@
   "rise_base_months": 3,
   "rise_min": 30,
   "rise_ratio": 3.0,
-  "sentiment": "제목 분류. 게임과 상관없는 글(주제 기타)은 긍정/부정에서 뺀다",
+  "sentiment": "제목 분류. 게임과 상관없는 게시글(주제 기타)은 긍정/부정에서 뺀다",
   "strong_min": 30,
   "topic_top": 10
  }

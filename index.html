@@ -140,7 +140,7 @@ h3 .h3sub { font: 400 12.5px var(--font); color: var(--muted); margin-left: 6px;
 .ins-h { display: flex; justify-content: space-between; align-items: center; gap: 4px 16px; flex-wrap: wrap; background: var(--navy); color: #fff; padding: 9px 20px; }
 .ins-h h2 { color: #fff; font: 800 16px/1.35 var(--title); }
 .ins-h span { font-size: 12.5px; color: #d5e1ee; }
-/* 띠 제목 자리에 이번 주 결론 한 문장, 오른쪽에 판단 상태(2026-10-29 Glance Test 수정 1 · 5: 가장 진한 덩어리가 이름표만 싣고 있었다) */
+/* 띠 제목 자리에 이번 주 요약 한 문장, 오른쪽에 판단 상태(2026-10-29 Glance Test 수정 1 · 5: 가장 진한 덩어리가 이름표만 싣고 있었다) */
 .ins-h h2.concl { font-size: 18px; }
 .ins-h .ins-k { font-weight: 400; margin-right: 10px; white-space: nowrap; }
 .ins-h .ins-st b { color: #fff; font-weight: 700; }
@@ -551,7 +551,7 @@ tr.chosen td { background: var(--tint); }
   .kt-iss, .kt-links { display: none; }
   .kt-key { margin-left: 0; }
   .kd-grid { grid-template-columns: minmax(0, 1fr); }
-  .kt-tab { min-width: 900px; }   /* 대표 글 칸이 좁아 행마다 여러 줄로 꺾이지 않게 */
+  .kt-tab { min-width: 900px; }   /* 반응 상위 게시글 칸이 좁아 행마다 여러 줄로 꺾이지 않게 */
 }
 </style>
 <style>/* 2026-11-22 참고 화면 스타일(작업업무 대시보드): 색 · 카드 · 표 · 입력란 · 단추 */
@@ -564,7 +564,7 @@ tr.chosen td { background: var(--tint); }
 .card, .ins{ border-color:#d3d9d5 !important; border-radius:8px; }
 .card.judge{ border-top:3px solid #1f6f54 !important; }   /* 위쪽 초록 선은 '이번 주 주요 이슈' 판에만(사용자 2026-11-23) */
 .card-h h2{ color:#16201b; }
-/* 이번 주 결론 띠는 진한 초록 */
+/* 이번 주 요약 띠는 진한 초록 */
 .ins-h{ background:#1f5a46 !important; }
 .ins-h span{ color:#cfe3d8 !important; }
 /* 왼쪽 메뉴: 고른 메뉴는 옅은 초록 바탕 */
@@ -602,7 +602,7 @@ th{ background:#f1f3f1; color:#3d4842 !important; font-weight:700 !important; bo
 .ai-box ul.sum li + li{ margin-top:2px; }
 .ai-box ul.sum li::marker{ color:#1f6f54; }
 </style>
-<style>/* 이번 주 결론 띠 아래: 지역 전체 동향 두 칸(2026-11-23 사용자 요청) */
+<style>/* 이번 주 요약 띠 아래: 지역 전체 동향 두 칸(2026-11-23 사용자 요청) */
 .ov{ display:grid; grid-template-columns:minmax(0,.56fr) minmax(0,1fr); }
 .ov > div{ padding:14px 20px 16px; min-width:0; }
 .ov > div + div{ border-left:1px solid var(--border); }
@@ -677,9 +677,9 @@ th{ background:#f1f3f1; color:#3d4842 !important; font-weight:700 !important; bo
 }
 @media screen and (max-width:359px){ .tophead .maker-label{ display:none; } }
 @media print{ .tophead, .mtop{ display:none !important; } }
-/* 결론 판: 왼쪽은 주제 비중 변화 막대만, 오른쪽은 이번 주 요약과 그 아래 강조한 현재 유저 동향 요약(2026-11-24 사용자 요청) */
+/* 결론 판: 왼쪽은 주제 비중 변화 막대만, 오른쪽은 이번 주 지표와 그 아래 강조한 현재 유저 동향 요약(2026-11-24 사용자 요청) */
 .ovb{ gap:0 10px; grid-auto-rows:27px; } .ovb.none{ grid-auto-rows:auto; } .ovb.none p{ margin:0; line-height:1.6; } .to-latest{ height:32px; margin-top:9px; padding:0 13px; font-size:13px; } .ovb-t{ height:12px; }   /* 주제 줄 사이를 띄우지 않고 막대를 붙인다(막대 사이 2px 선만, 2026-11-24 사용자 "주제변화 주제들 사이에 공간없게 붙여줘.") */
-/* 이번 주 요약: 커뮤니티 값은 큰 숫자 칸, 급증 키워드는 알약, 게임 지표는 값마다 굵은 숫자(2026-11-24 사용자 "성겨깅다른것들은 좀 다르게 표시해줘야 가독성이있지", "급증키워드랑 PC방도 좀 손봐줘") */
+/* 이번 주 지표(옛 제목 '이번 주 요약'. 2026-12-01에 띠의 이름표가 '이번 주 요약'이 되어 제목을 바꿨다): 커뮤니티 값은 큰 숫자 칸, 급증 키워드는 알약, 게임 지표는 값마다 굵은 숫자(2026-11-24 사용자 "성겨깅다른것들은 좀 다르게 표시해줘야 가독성이있지", "급증키워드랑 PC방도 좀 손봐줘") */
 .ovn{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
 .ovn > div{ flex:1 1 auto; padding:11px 12px 11px; background:#f1f3f1; border-radius:4px; }
 .ovn .kt{ display:flex; align-items:center; justify-content:space-between; gap:6px; }
@@ -797,11 +797,22 @@ html.mod-open{ overflow:hidden; }   /* 팝업이 열린 동안 뒤 화면은 스
 .mod-note{ padding:11px 14px; background:#e4efe9; border-radius:4px; font-size:14.5px; line-height:1.5; color:var(--text); word-break:keep-all; }
 .mod-note .ai-l{ margin-right:8px; font-style:normal; background:#fff; }
 .mod-tp .card{ overflow:hidden; }
-/* 근거 게시글: 첫 줄에 의견, 둘째 줄에 그 의견이 담긴 글의 인용과 링크(사용자 "첫번째줄에 불릿요약 두번째줄에 … 글") */
+/* 주요 의견(옛 이름 '근거 게시글'): 첫 줄에 의견, 둘째 줄에 그 의견이 담긴 게시글의 인용과 링크(사용자 "첫번째줄에 불릿요약 두번째줄에 … 글") */
 .jdet .dsec .evs li{ margin:8px 0; }
 .jdet .dsec .evs li:first-child{ margin-top:2px; }
 .evs .ev-b{ color:var(--text); }
 .evs .ev-q{ margin-top:1px; font-size:13px; }
+/* 주요 의견은 여섯 건까지 보이고 나머지는 칸 안에서 스크롤해 모두 본다(2026-11-30 사용자 "최대 6건까지 한화면에 보여주고 스크롤 달아서 다 볼 수 있게" · "스크롤 이쁜걸로 달아줘").
+   높이는 글 길이에 따라 달라 여섯째 건의 끝에 맞춰 화면 코드가 정한다(fitEvs). 스크롤 막대는 가는 둥근 막대(6px)다 */
+.jdet .dsec ul.evs{ overflow-y:auto; margin-right:-6px; padding-right:12px; }
+/* 팝업 안의 스크롤 막대(주요 의견 목록과 팝업 본문)는 같은 모양으로 둔다. 화면 전체의 스크롤 막대 색 지정(html)을 여기서는 풀어야 둥근 막대 모양이 적용된다 */
+.jdet .dsec ul.evs, .mod-b{ scrollbar-color:auto; }
+.evs::-webkit-scrollbar, .mod-b::-webkit-scrollbar{ width:6px; }
+.evs::-webkit-scrollbar-track{ background:var(--rule); border-radius:999px; }
+.mod-b::-webkit-scrollbar-track{ background:transparent; }
+.evs::-webkit-scrollbar-thumb, .mod-b::-webkit-scrollbar-thumb{ background:#a9bdb2; border-radius:999px; }
+.evs::-webkit-scrollbar-thumb:hover, .mod-b::-webkit-scrollbar-thumb:hover{ background:var(--navy); }
+@supports (-moz-appearance:none){ .jdet .dsec ul.evs, .mod-b{ scrollbar-width:thin; scrollbar-color:#a9bdb2 var(--rule); } }   /* 파이어폭스는 막대 모양을 바꿀 수 없어 가는 막대와 색만 */
 /* 통합 이슈의 정독 요약은 커뮤니티마다 나눠 보인다 */
 .sum-g{ margin-top:10px; }
 .sum-g .ctag{ display:inline-block; background:#fff; }
@@ -816,6 +827,43 @@ html.mod-open{ overflow:hidden; }   /* 팝업이 열린 동안 뒤 화면은 스
   .tchip{ height:30px; padding:0 11px; font-size:13px; }   /* 휴대폰은 손가락으로 누르므로 줄이지 않는다 */
 }
 @media print{ .mod{ display:none !important; } }
+</style>
+<style>/* 2026-11-30 견본: 키워드 지형. 선은 고른 키워드의 것만 긋고 그림 높이 안에서 끝난다. 오른쪽 칸은 고른 키워드의 이어진 이슈와 반응 상위 게시글
+   (사용자 "표도 좀 손봐줘 이게뭐야" · "키워드 눌렀을때 연결된글 좀더 잘보이게" · "엉키는것도 엉키는건데 표밖으로 나가잖아") */
+/* 그림과 오른쪽 칸 사이(84px)에 세로 줄 하나가 선다(사용자 "표와 메뉴사이에 간격있으니까 좀더 띄워줘"). 그림 오른쪽 끝 점의 이름이 이 사이로 24px까지 나오므로 세로 줄은 칸에서 44px 떨어진 자리에 두고, 줄마다의 가지는 40px다 */
+.kt-wrap{ grid-template-columns:minmax(0,1fr) 340px; gap:0 84px; padding-bottom:16px; }
+/* 오른쪽 칸의 높이는 그림과 같다(줄 높이를 정하는 것은 그림이고, 칸은 그 높이를 채운 뒤 넘치면 안에서 스크롤한다) */
+.kt-pan{ position:relative; z-index:1; min-width:0; height:0; min-height:100%; overflow-y:auto; padding:2px 12px 2px 0; scrollbar-color:auto; }
+.kt-pan::-webkit-scrollbar{ width:6px; }
+.kt-pan::-webkit-scrollbar-track{ background:transparent; }
+.kt-pan::-webkit-scrollbar-thumb{ background:#a9bdb2; border-radius:999px; }
+.kt-pan::-webkit-scrollbar-thumb:hover{ background:var(--navy); }
+@supports (-moz-appearance:none){ .kt-pan{ scrollbar-width:thin; scrollbar-color:#a9bdb2 transparent; } }
+.kp-h{ display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; }
+.kp-w{ font:800 18px/1.35 var(--title); color:var(--text); }
+.kp-m{ font-size:13px; color:var(--body); }
+.kp-s{ margin:12px 0 5px; font:800 13.5px/1.35 var(--title); color:var(--text); }
+.kp-il{ list-style:none; margin:0; padding:0; display:grid; gap:3px; }
+.kp-i{ display:flex; align-items:center; gap:8px; width:100%; min-height:32px; padding:4px 8px; border:0; border-radius:4px; background:var(--subtle); font:inherit; color:var(--text); text-align:left; cursor:pointer; }
+.kp-i:hover{ background:var(--hover); }
+.kp-i .kp-n{ flex:1; min-width:0; font:700 13.5px/1.35 var(--title); word-break:keep-all; }
+.kp-t{ flex:none; padding:0 6px; border-radius:4px; font-size:11.5px; line-height:18px; white-space:nowrap; }
+.kp-t.kp-same{ border:1px solid var(--navy); color:var(--navy); font-weight:700; }   /* 실선과 같은 뜻: 키워드의 반응 상위 게시글을 그 이슈에서 정독했다 */
+.kp-t.kp-text{ border:1px dashed #64748b; color:var(--body); }                        /* 점선과 같은 뜻: 글자만 겹친다 */
+/* 게시글 제목은 두 줄까지 보이고 넘치면 말줄임한다(전체 제목은 마우스를 올리면 나온다). 이어진 이슈가 많아도 게시글이 칸 밖으로 밀리지 않게 게시글을 먼저 둔다 */
+.kt-pan .reps{ list-style:none; padding:0; margin:0; display:grid; gap:7px; }
+.kt-pan .reps li{ margin:0; font-size:13.5px; line-height:1.45; }
+.kt-pan .reps a{ display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; font-weight:600; }
+.kt-pan .reps .meta{ display:flex; flex-wrap:wrap; align-items:center; gap:2px 6px; margin-top:1px; font-size:12px; color:var(--muted); }
+.kp-none{ font-size:13.5px; color:var(--muted); }
+.kp-hist{ display:flex; align-items:center; gap:8px; margin-top:12px; font-size:12.5px; color:var(--muted); }
+.kp-hist .strip{ margin:0; }
+.kt-chk .kp-ring{ display:inline-flex; align-items:center; gap:6px; }
+@media screen and (max-width:1100px){ .kt-wrap{ grid-template-columns:minmax(0,1fr) 300px; gap:0 72px; } }
+@media screen and (max-width:760px){
+  .kt-wrap{ grid-template-columns:minmax(0,1fr); }
+  .kt-pan{ height:auto; min-height:0; overflow:visible; margin-top:14px; padding-right:0; }
+}
 </style>
 </head>
 <body>
@@ -867,11 +915,11 @@ html.mod-open{ overflow:hidden; }   /* 팝업이 열린 동안 뒤 화면은 스
             <li><b>수집</b> 커뮤니티 5곳의 게시판 목록과 본문을 매일 수집</li>
             <li><b>분류</b> 제목을 Claude가 주제 · 긍정/부정 · 의견 유형으로 분류(AI)</li>
             <li><b>집계</b> 커뮤니티별 평시 대비 급증 항목을 이슈 후보로 선정</li>
-            <li><b>본문 정독</b> 후보마다 본문 6건을 Claude가 정독해 요약(AI)</li>
-            <li><b>공개</b> 집계 값, 대표 글의 제목 · 링크, 짧은 인용만 공개</li>
+            <li><b>본문 정독</b> 후보마다 본문 <span class="dr-n">6</span>건을 Claude가 정독해 요약(AI)</li>
+            <li><b>공개</b> 집계 값, 게시글의 제목 · 링크, 짧은 인용만 공개</li>
           </ol>
-          <p><b>만든 이유</b>게임 운영 · 사업 담당자는 업데이트 뒤 유저 반응을 매주 점검해야 한다. 커뮤니티 글은 한 주에 2만 건이 넘어 사람이 모두 읽을 수 없고, 무엇이 평소보다 증가했는지 숫자로 비교하기 어렵다. 그래서 게시글을 매주 자동으로 수집 · 분류해 평시와 달라진 이슈를 찾는 대시보드를 직접 만들었다.</p>
-          <p><b>작동 방식</b>매일 새벽 커뮤니티 5곳의 게시판 목록과 본문을 수집하고, 매주 월요일에 지난 한 주(월요일 ~ 일요일)를 분석한다. 제목은 Claude Haiku 5.5가 분류하고 확신도가 낮은 글만 Opus 5.5가 재분류한다. 커뮤니티별로 직전 8주 평시와 비교해 급증한 항목을 이슈 후보로 선정하고, 후보마다 본문 6건을 Opus 5.5가 정독해 요약한다.</p>
+          <p><b>만든 이유</b>게임 운영 · 사업 담당자는 업데이트 뒤 유저 반응을 매주 점검해야 한다. 커뮤니티 게시글은 한 주에 2만 건이 넘어 사람이 모두 읽을 수 없고, 무엇이 평소보다 증가했는지 숫자로 비교하기 어렵다. 그래서 게시글을 매주 자동으로 수집 · 분류해 평시와 달라진 이슈를 찾는 대시보드를 직접 만들었다.</p>
+          <p><b>작동 방식</b>매일 새벽 커뮤니티 5곳의 게시판 목록과 본문을 수집하고, 매주 월요일에 지난 한 주(월요일 ~ 일요일)를 분석한다. 제목은 Claude Haiku 5.5가 분류하고 확신도가 낮은 게시글만 Opus 5.5가 재분류한다. 커뮤니티별로 직전 8주 평시와 비교해 급증한 항목을 이슈 후보로 선정하고, 후보마다 본문 <span class="dr-n">6</span>건을 Opus 5.5가 정독해 요약한다.</p>
           <p><b>읽을 수 있는 정보</b>이번 주 어떤 주제와 표현이 평시보다 증가했는지, 같은 주에 어떤 업데이트 · 운영 대응이 있었는지, 커뮤니티별 여론 변화와 불만 · 개선 요청이 많은 주제를 읽을 수 있다.</p>
           <p><b>활용</b>업데이트 뒤 반응 점검, 이슈 대응 우선순위 판단, 주간 VOC 보고 작성에 쓴다.</p>
         </div>
@@ -940,7 +988,7 @@ const mname = id => MODEL_NAME[id] || id || "–";
 const CONF = {high: "높음", medium: "중간", low: "낮음"};
 const usd = x => x == null ? "–" : "$" + Number(x).toFixed(x < 10 ? 2 : 1);
 const accTxt = a => a ? `${pct(a.accuracy, 0)} <span class="muted">±${pct(a.ci95, 0)}</span>` : "–";
-const comboDesc = ms => ms.length > 1 ? `${mname(ms[0])}로 전체 분류, 확신도가 낮은 글만 ${mname(ms[1])}로 재분류` : `${mname(ms[0])}로 전체 분류`;
+const comboDesc = ms => ms.length > 1 ? `${mname(ms[0])}로 전체 분류, 확신도가 낮은 게시글만 ${mname(ms[1])}로 재분류` : `${mname(ms[0])}로 전체 분류`;
 const LEVEL_CLS = {"높음": "p-high", "보통": "p-mid", "관찰": "p-watch", "무시": "p-ign"};
 // 한 게임 화면 안에서는 '로스트아크 공식 자유게시판'의 게임 이름이 모든 행에 같아 덜어 낸다(app-screens 7.4: 행마다 같은 말을 먼저 줄인다)
 const shortCom = n => (D && n && D.name && n.startsWith(D.name + " ")) ? n.slice(D.name.length + 1) : (n || "");
@@ -1237,7 +1285,7 @@ function eventShort(title, date) {
 
 // ---------- 이슈 후보 공통 ----------
 function candValue(c) {
-  if (c.diff != null) return `${pct(c.value)} (평시 ${pct(c.base)}, ${pp(c.diff)}) · 분류 글 ${fmt(c.den)}건`;
+  if (c.diff != null) return `${pct(c.value)} (평시 ${pct(c.base)}, ${pp(c.diff)}) · 분류 게시글 ${fmt(c.den)}건`;
   return `${fmt(c.count)}건 · 비중 ${pct(c.value, 2)}(${c.new ? "평시 미등장" : "평시 대비 " + times1(c.ratio)})`;
 }
 function ruleText(c) {
@@ -1250,8 +1298,8 @@ function repPosts(metric, community, limit, W = state.week) {
   return ofCom(g, community).flatMap(x => x.posts).slice(0, limit);
 }
 function repList(groups, limit = 3) {
-  const posts = (groups || []).flatMap(g => g.posts.slice(0, 3).map(p => Object.assign({community: g.community}, p))).slice(0, limit);   // 커뮤니티마다 3건까지(이슈 후보의 커뮤니티는 대표 글이 5건이다)
-  if (!posts.length) return '<p class="empty">대표 글 없음</p>';
+  const posts = (groups || []).flatMap(g => g.posts.slice(0, 3).map(p => Object.assign({community: g.community}, p))).slice(0, limit);   // 커뮤니티마다 3건까지(이슈 후보의 커뮤니티는 반응 상위 게시글이 5건이다)
+  if (!posts.length) return '<p class="empty">반응 상위 게시글 없음</p>';
   return `<ul class="reps">${posts.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
     <span class="meta">${esc(p.date)}, 댓글 ${fmt(p.comments)}${p.views != null ? ", 조회 " + fmt(p.views) : ""} (${esc(p.pick)} 수 상위)</span></li>`).join("")}</ul>`;
 }
@@ -1296,28 +1344,32 @@ function judgedText(W = state.week) {
 }
 // 정독 요약은 불릿으로 보인다(2026-11-23 사용자 "불릿으로 ~다 말고 짧게"): 줄바꿈으로 나뉜 요약은 줄마다, 줄바꿈이 없는 옛 문단은 문장마다 한 줄
 const sumLines = t => { const x = String(t || "").trim(); return x ? (x.includes("\n") ? x.split(/\n+/) : x.split(/(?<=[.!?])\s+/)).map(y => y.replace(/^[-•·]\s*/, "").trim()).filter(Boolean) : []; };
-const EV_MAX = 7, REP_MAX = 5;   // 근거 게시글 · 대표 글을 보이는 최대 수(2026-11-30 사용자 "대표글 최대 5개 근거글 최대7개 정도로 늘리자")
+const EV_SHOWN = 6, REP_MAX = 5;   // 주요 의견은 모두 싣고 여섯 건까지 보이며 나머지는 스크롤(2026-11-30 사용자 "최대 6건까지 한화면에 보여주고 스크롤 달아서 다 볼 수 있게". 그 전 말은 "근거글 최대7개"), 반응 상위 게시글은 5건까지("대표글 최대 5개")
 const comTag = (m, cls = "") => `<span class="ctag${cls}" style="--c:${comColor(m.community_id)}">${esc(shortCom(m.community))}</span>`;
 // 목록 여럿에서 한 줄씩 번갈아 n개까지 고른다(통합 이슈에서 커뮤니티가 고르게 섞이게)
 const takeTurns = (lists, n) => { const out = []; for (let k = 0; out.length < n && lists.some(l => k < l.length); k++) lists.forEach(l => { if (k < l.length && out.length < n) out.push(l[k]); }); return out; };
-// 정독 요약 기둥: 통합 이슈는 커뮤니티마다의 정독 결과를 모은다. 요약은 커뮤니티마다 나눠 보이고, 근거 게시글은 번갈아 EV_MAX개까지,
-// 정독한 글은 커뮤니티 순서대로 이어 번호를 붙인다(근거 게시글의 '글 n'이 가리키는 번호). '(정독 n건 중 m건)'은 2026-11-30 사용자 요청으로 뺐다
+// 정독 요약 기둥: 통합 이슈는 커뮤니티마다의 정독 결과를 모은다. 요약은 커뮤니티마다 나눠 보이고, 주요 의견은 커뮤니티를 번갈아 모두 싣고,
+// 정독한 게시글은 커뮤니티 순서대로 이어 번호를 붙인다(주요 의견의 '게시글 n'이 가리키는 번호). '(정독 n건 중 m건)'은 2026-11-30 사용자 요청으로 뺐다
 function deepBox(it) {
   const ds = (it.members || [it]).map(m => ({m, d: (D.deepread || {})[m.id]})).filter(x => x.d && x.d.result), multi = ds.length > 1;
-  if (!ds.length) return `<div class="ai-box"><div class="dsec"><div class="head"><span class="ai-l">AI 정독 요약</span></div><p class="empty" style="margin-top:6px">정독 요약이 없다. 해당 글이 3건보다 적거나 아직 정독하지 않은 후보다.</p></div></div>`;
+  if (!ds.length) return `<div class="ai-box"><div class="dsec"><div class="head"><span class="ai-l">AI 정독 요약</span></div><p class="empty" style="margin-top:6px">정독 요약이 없다. 해당 게시글이 3건보다 적거나 아직 정독하지 않은 후보다.</p></div></div>`;
   const read = [];
   ds.forEach(x => { x.off = read.length; (x.d.read || []).forEach(p => read.push(Object.assign({com: x.m.community}, p))); });
-  const link = (x, n) => { const p = (x.d.read || [])[n - 1]; return p ? ` <a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">글 ${x.off + n}</a>` : ""; };
-  const sums = ds.map(x => `${multi ? `<div class="sum-g">${comTag(x.m, " ctag-s")}` : ""}<ul class="sum">${sumLines(x.d.result.summary).map(l => `<li>${esc(l)}</li>`).join("")}</ul>${multi ? "</div>" : ""}`).join("");
+  const link = (x, n) => { const p = (x.d.read || [])[n - 1]; return p ? ` <a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">게시글 ${x.off + n}</a>` : ""; };
+  // 통합 이슈는 커뮤니티별 정독 결과를 종합한 요약 하나를 보인다(2026-12-01 사용자 "ai정독요약은 커뮤니티별로 따로하지말고 한번에 하는게 가독성 좋을거같아").
+  // 화면 자료에 그 요약이 아직 없는 이슈는 커뮤니티마다 나눠 보인다(issue_summary.py가 쓰기 전의 주)
+  const one = multi ? ((WK(String(it.id).split("/")[0]).issue_summaries || {})[metricOf(it.id)]) : null;
+  const sums = one ? `<ul class="sum">${sumLines(one).map(l => `<li>${esc(l)}</li>`).join("")}</ul>`
+    : ds.map(x => `${multi ? `<div class="sum-g">${comTag(x.m, " ctag-s")}` : ""}<ul class="sum">${sumLines(x.d.result.summary).map(l => `<li>${esc(l)}</li>`).join("")}</ul>${multi ? "</div>" : ""}`).join("");
   // 원인 가설: 같은 공지를 가리키는 가설은 먼저 나온 하나만
   const seen = new Set(), all = takeTurns(ds.map(x => x.d.result.causes || []), 99).filter(c => { const k = c.event && c.event !== "없음" ? "e:" + c.event : "h:" + c.hypothesis; return !seen.has(k) && seen.add(k); });
   const causes = multi ? all.slice(0, 4) : all;
-  const subs = takeTurns(ds.map(x => (x.d.result.subissues || []).map(s => ({x, s}))), EV_MAX);
+  const subs = takeTurns(ds.map(x => (x.d.result.subissues || []).map(s => ({x, s}))), 999);
   // 구간(제목 + 내용)마다 묶음(div.dsec)으로 감싼다. 묶음마다 흰 바탕 칸이 된다(2026-11-21 구간 나누기)
   return `<div class="ai-box"><div class="dsec dsec-sum"><div class="head"><span class="ai-l">AI 정독 요약</span></div>${sums}</div>
     ${causes.length ? `<div class="dsec"><h3 class="dh">원인 가설</h3><ul>${causes.map(c => `<li>${esc(c.hypothesis)}${c.event && c.event !== "없음" ? ` <span class="muted">(${esc(updNames([c.event]))})</span>` : ""}</li>`).join("")}</ul></div>` : ""}
-    ${subs.length ? `<div class="dsec"><h3 class="dh">근거 게시글</h3><ul class="evs">${subs.map(({x, s}) => `<li><div class="ev-b">${esc(s.name)}</div>${s.quote ? `<div class="ev-q"><span class="q">“${esc(s.quote)}”</span>${link(x, s.quote_post)}</div>` : ""}</li>`).join("")}</ul></div>` : ""}
-    <div class="dsec dsec-fold"><details><summary>정독한 글 ${read.length}건</summary><ol>${read.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
+    ${subs.length ? `<div class="dsec"><h3 class="dh">주요 의견</h3><ul class="evs">${subs.map(({x, s}) => `<li><div class="ev-b">${esc(s.name)}</div>${s.quote ? `<div class="ev-q"><span class="q">“${esc(s.quote)}”</span>${link(x, s.quote_post)}</div>` : ""}</li>`).join("")}</ul></div>` : ""}
+    <div class="dsec dsec-fold"><details><summary>정독한 게시글 ${read.length}건</summary><ol>${read.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
       <span class="muted">${multi ? esc(shortCom(p.com)) + ", " : ""}${esc(p.group)}, 추천 ${fmt(p.recommends || 0)}, 댓글 ${fmt(p.comments || 0)}</span></li>`).join("")}</ol></details></div></div>`;
 }
 
@@ -1408,10 +1460,10 @@ function numbers() {
     const noBase = [...new Set(hm.by_board.filter(b => b.ratio == null).map(b => { const sc = comScopes().find(c => c.boards.includes(b.key)); return sc ? shortCom(sc.name) : b.name; }))];
     // weak: 평시와 비교할 수 없는 값(작고 흐리게), d: 변화 줄(굵게, 빨강 아님). Glance Test 수정 3
     const has = hm.base != null && hm.ratio != null;
-    out.push({l: `글 수(${state.region} ${ncom}곳)`, v: fmt(hm.posts), u: "건", weak: !has,
+    out.push({l: `게시글 수(${state.region} ${ncom}곳)`, v: fmt(hm.posts), u: "건", weak: !has,
       d: has ? `${hm.ratio >= 1 ? "▲" : "▼"} 평시 대비 ${times(hm.ratio)}` : null,
       c: has ? "" : `평시 비교 불가${noBase.length ? `: ${noBase.join(" · ")} 기록 ${D.rules.min_base_weeks || 4}주 미만` : ""}`});
-  } else out.push({l: `글 수(${state.region} ${ncom}곳)`, v: null, na: "합계 미산출", c: hm ? hm.by_board.map(b => `${b.name} ${fmt(b.count)}건`).join(" · ") : "이 주 요약 없음"});
+  } else out.push({l: `게시글 수(${state.region} ${ncom}곳)`, v: null, na: "합계 미산출", c: hm ? hm.by_board.map(b => `${b.name} ${fmt(b.count)}건`).join(" · ") : "이 주 요약 없음"});
   const neg = S(regionScope(), "neg");
   const nv = neg ? neg.value[i] : null, nd = neg && neg.diff ? neg.diff[i] : null;
   out.push({l: "부정 비율", v: nv == null ? null : (nv * 100).toFixed(1), u: "%", na: "분류 전", weak: nd == null,
@@ -1442,7 +1494,7 @@ const kvInfo = (x, key) => !x.info ? "" : `<div class="kv-foot no-print"><button
 const kvCell = (x, cls = "", key = "") => `<div><div class="l">${esc(x.l)}</div>${x.v != null ? `<div class="v${x.weak ? " weak" : ""}${cls}">${esc(x.v)}<small>${esc(x.u || "")}</small></div>` : `<div class="v na${cls}">${esc(x.na || "–")}</div>`}${x.d ? `<div class="d">${esc(x.d)}</div>` : ""}<div class="c">${esc(x.c || "")}</div>${kvInfo(x, key)}</div>`;
 
 // ---------- ① 주요 이슈(첫 화면) ----------
-// 이번 주 결론 띠 아래: 지역 전체(국내면 국내 커뮤니티 합계)의 동향 두 칸. 값은 화면 데이터의 지역 계열에서 계산한다(2026-11-23 사용자 요청).
+// 이번 주 요약 띠 아래: 지역 전체(국내면 국내 커뮤니티 합계)의 동향 두 칸. 값은 화면 데이터의 지역 계열에서 계산한다(2026-11-23 사용자 요청).
 // 늘어난 주제 줄 아래 한 줄은 주요 주제 설명(topic_notes.py가 쓴 weekly.topic_notes). 지역 전체 평시가 없는 주는 비교하지 않고 그렇다고 쓴다
 function overallHtml() {
   const R = state.region, ser = (D.series || {})["region:" + R] || {}, i = wi(), s = sumOf(), tn = WK().topic_notes || {};
@@ -1455,17 +1507,17 @@ function overallHtml() {
   const noBase = () => { const k = D.weeks.findIndex((w, j) => D.topics.some(t => ((ser["topic:" + t.id] || {}).base || [])[j] != null)); return `이 주는 비교할 기록이 모자라 평시가 없다.${k > i ? ` ${R} 전체는 <span style="white-space:nowrap">${weekRange(D.weeks[k])} 주</span>부터 평시와 비교한다.` : ""}${state.week !== landingWeek() ? `<br><button type="button" class="ghost to-latest no-print" data-week="${esc(landingWeek())}">가장 최근 주 보기</button>` : ""}`; };
   const bars = rows.length ? rows.map(x => `<button type="button" class="ovb-r" data-topic="${esc(x.id)}" aria-haspopup="dialog"><span class="ovb-n" title="${esc(x.name)}: ${esc(x.def)}">${esc(x.name)}</span><span class="ovb-t" title="${esc(x.name)}: 이번 주 ${pct(x.v)} · 평시 ${pct(x.b)}"><span class="${x.d > 0 ? "up" : "dn"}" style="width:${(Math.abs(x.d) / mx * 50).toFixed(1)}%"></span></span><span class="ovb-v num ${x.d > 0 ? "up" : "dn"}">${pp(x.d)}</span></button>`).join("")
     : `<p class="muted" style="grid-column:1/-1">${tops.length ? "평시와 1%p 넘게 달라진 주제 없음" : all.length ? noBase() : "지역 전체 주제 비중 없음"}</p>`;
-  // 이번 주 요약: 성격이 다른 값을 다르게 보인다(2026-11-24 사용자 "성겨깅다른것들은 좀 다르게 표시해줘야 가독성이있지"). 커뮤니티 값은 큰 숫자 + 평시 비교 칸, 급증 키워드는 알약, 게임 지표는 따로 한 줄
+  // 이번 주 지표: 성격이 다른 값을 다르게 보인다(2026-11-24 사용자 "성겨깅다른것들은 좀 다르게 표시해줘야 가독성이있지"). 커뮤니티 값은 큰 숫자 + 평시 비교 칸, 급증 키워드는 알약, 게임 지표는 따로 한 줄
   const cells = [];
   // 카드: 이름 · 알약 · 큰 숫자 · 비교 값 자리에 눈금이 있는 막대 · 비교 값(2026-11-24 사용자 요청)
   const bar = (val, b) => { const mx = b ? Math.max(val, b) * 1.12 : 0; return mx ? `<div class="kb" aria-hidden="true"><span style="width:${(val / mx * 100).toFixed(1)}%"></span><i style="left:${(b / mx * 100).toFixed(1)}%"></i></div>` : ""; };
   const kpi = (k, big, val, b, badge, tone, c) => cells.push(`<div><div class="kt"><span class="l">${esc(k)}</span>${badge ? `<span class="kd num ${tone}">${esc(badge)}</span>` : ""}</div><div class="v num">${big}</div>${bar(val, b)}<div class="c num">${esc(c)}</div></div>`);
   const bn = (v, u) => `${esc(v)}<small>${esc(u)}</small>`, dt = d => Math.abs(d) < 0.01 ? "평시 수준" : `${d > 0 ? "▲" : "▼"} ${(Math.abs(d) * 100).toFixed(1)}%p`;
   const up1 = w => w == null ? "" : Math.abs(w) < 1 ? "전주 수준" : `${w > 0 ? "▲" : "▼"} ${Math.abs(w).toFixed(1)}%`, tn1 = w => w >= 1 ? "good" : w <= -1 ? "bad" : "";
-  // 글 수: 숫자 칸에서 옮김(2026-11-23 사용자 "저네모안에있는걸 요약에 합치자 필요한거 넣고 겹치는거빼고"). 부정 비율 · 이슈 후보 수는 겹쳐 뺐다
+  // 게시글 수: 숫자 칸에서 옮김(2026-11-23 사용자 "저네모안에있는걸 요약에 합치자 필요한거 넣고 겹치는거빼고"). 부정 비율 · 이슈 후보 수는 겹쳐 뺐다
   const hm = s ? s.how_much : null;
   if (hm && hm.posts != null) { const ok = hm.base != null && hm.ratio != null, r = ok ? hm.ratio - 1 : 0;
-    kpi("글 수", bn(fmt(hm.posts), "건"), hm.posts, ok ? hm.base : null, ok ? (Math.abs(r) < 0.05 ? "평시 수준" : `${r > 0 ? "▲" : "▼"} ${(Math.abs(r) * 100).toFixed(0)}%`) : "", "", ok ? `평시 ${fmt(Math.round(hm.base))}건` : "평시 비교 불가"); }
+    kpi("게시글 수", bn(fmt(hm.posts), "건"), hm.posts, ok ? hm.base : null, ok ? (Math.abs(r) < 0.05 ? "평시 수준" : `${r > 0 ? "▲" : "▼"} ${(Math.abs(r) * 100).toFixed(0)}%`) : "", "", ok ? `평시 ${fmt(Math.round(hm.base))}건` : "평시 비교 불가"); }
   const n = at("neg");
   if (n) { const d = n.b != null ? n.v - n.b : 0;
     kpi("부정 비율", bn(pct(n.v).slice(0, -1), "%"), n.v, n.b, n.b != null ? dt(d) : "", d > 0.01 ? "bad" : d < -0.01 ? "good" : "", n.b != null ? `평시 ${pct(n.b)}` : "평시 비교 불가"); }
@@ -1492,17 +1544,17 @@ function overallHtml() {
   const pri = hi.length ? `<div class="ovp"><h3>우선 대응${pts.length ? "" : aiTag}</h3><ul>${hi.map(x => `<li><button type="button" class="ovl" data-issue="${esc(x.id)}" aria-haspopup="dialog">${x.draft.title ? `${dotKeep(nameOf(x))}${noteOf(x) ? `<i>${esc(noteOf(x))}</i>` : ""}` : `<b>${dotKeep(nameOf(x))}</b>${esc(noteOf(x))}`}</button></li>`).join("")}</ul></div>` : "";
   const brief = pts.length || pri ? `<div class="ovs">${pts.length ? `<h3>${state.week === D.weeks[D.weeks.length - 1] ? "현재 " : ""}유저 동향 요약${aiTag}</h3><ul>${pts.map(([k, v, id]) => `<li><button type="button" class="ovl" data-topic="${esc(id)}" aria-haspopup="dialog"><b>${esc(k)}</b>${v}</button></li>`).join("")}</ul>` : ""}${pri}</div>` : "";
   return `<div class="ov"><div><h3>주제 비중 변화 <span>평시 대비</span></h3><div class="ovb${rows.length ? "" : " none"}">${bars}</div>${kw ? `<div class="ovk"><h3>급증 키워드 <span>평시 대비</span></h3><div>${kw}</div></div>` : ""}</div>
-    <div><h3>이번 주 요약${gp ? ` <span>${esc(gp)}</span>` : ""}</h3>${sum}${brief}</div></div>`;
+    <div><h3>이번 주 지표${gp ? ` <span>${esc(gp)}</span>` : ""}</h3>${sum}${brief}</div></div>`;
 }
 function renderJudge() {
   const el = $("#v-judge"), W = state.week, R = state.region, s = sumOf(), wk = WK(), items = wk.items || [];
   const merged = mergedItems();
   if (state.topic && !merged.some(x => x.topic === state.topic)) state.topic = null;
   const compared = s ? (s.what.compared || []) : [];
-  // 인사이트: 띠 제목 자리에 이번 주 결론 한 문장(판단 초안이 쓴다), 없으면 '이번 주 인사이트'. 띠 오른쪽은 기간 · 지역(Glance Test 수정 1. 판단 상태는 2026-11-23에 뺐다)
+  // 인사이트: 띠 제목 자리에 이번 주 요약 한 문장(판단 초안이 쓴다. 옛 이름 '이번 주 결론', 2026-12-01 사용자 "이번주 결론 말고 이번주 요약 으로 바꿔줘"), 없으면 '이번 주 인사이트'. 띠 오른쪽은 기간 · 지역(Glance Test 수정 1. 판단 상태는 2026-11-23에 뺐다)
   let ins;
   const concl = items.length && wk.conclusion ? endDot(wk.conclusion) : null;
-  const insHead = `<div class="ins-h"><h2 id="h-ins"${concl ? ' class="concl"' : ""}>${concl ? `<span class="ins-k">이번 주 결론</span>${esc(concl)}` : "이번 주 인사이트"}</h2><span class="ins-st num">${esc(weekRange(W))} · ${esc(R)}</span></div>`;
+  const insHead = `<div class="ins-h"><h2 id="h-ins"${concl ? ' class="concl"' : ""}>${concl ? `<span class="ins-k">이번 주 요약</span>${esc(concl)}` : "이번 주 인사이트"}</h2><span class="ins-st num">${esc(weekRange(W))} · ${esc(R)}</span></div>`;
   const one = (hl, ex) => `<div class="ins-items one"><div class="ins-it"><div class="hl">${hl}</div>${ex ? `<p class="ex">${ex}</p>` : ""}</div></div>`;
   if (!s) ins = one("이 주는 요약이 없다", "한 주 전체가 수집되지 않은 주는 0이 아니라 빈칸으로 표시한다.");
   else if (s.holiday_week) ins = one("연휴 주라 평시와 비교하지 않았다", "연휴 주는 평시 비교에서 제외해 이슈 후보와 급상승 키워드를 선정하지 않는다.");
@@ -1623,11 +1675,11 @@ function topicChips(merged) {
   const chip = (id, name, k) => `<button type="button" class="tchip" data-tf="${esc(id)}" aria-pressed="${(state.topic || "") === id}">${esc(name)}<span class="num">${k}</span></button>`;
   return `<div class="tchips" role="group" aria-label="주제 분류">${chip("", "전체", merged.length)}${ts.map(t => chip(t.id, t.name, cnt[t.id])).join("")}</div>`;
 }
-// 대표 글: 이슈의 커뮤니티마다 댓글 · 조회 상위 글을 번갈아 REP_MAX건까지
+// 반응 상위 게시글(옛 이름 '대표 글'): 이슈의 커뮤니티마다 댓글 · 조회 상위 게시글을 번갈아 REP_MAX건까지
 function repRows(it) {
   const ms = it.members || [it], groups = ((((D.representatives || {})[state.region] || {})[state.week] || {})[it.metric]) || [];
   const posts = takeTurns(ms.map(m => ((groups.find(g => g.community === m.community) || {}).posts || []).map(p => Object.assign({com: m.community}, p))), REP_MAX);
-  if (!posts.length) return '<p class="empty">대표 글 없음</p>';
+  if (!posts.length) return '<p class="empty">반응 상위 게시글 없음</p>';
   return `<ul class="reps">${posts.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
     <span class="meta">${ms.length > 1 ? esc(shortCom(p.com)) + " · " : ""}${esc(p.date)}, 댓글 ${fmt(p.comments)}${p.views != null ? ", 조회 " + fmt(p.views) : ""} (${esc(p.pick)} 수 상위)</span></li>`).join("")}</ul>`;
 }
@@ -1639,13 +1691,13 @@ function issueModalHtml(it, from) {
   const rs = WK().responses || [], c = candOf(it.id) || {}, d = it.draft, ms = it.members || [it], title = (d && d.title) || it.issue;
   const jd = d ? `<p><span class="ai-l">AI 초안</span> <b>${esc(d.level || "–")}</b></p>${d.reason ? `<p style="margin-top:4px">${esc(d.reason)}</p>` : ""}${d.action ? `<p style="margin-top:4px"><span class="muted">권장 대응:</span> ${esc(d.action)}</p>` : ""}`
     : `<p class="muted">판단 초안이 없다.</p>`;
-  const respHtml = state.region !== "국내" ? muted("운영 대응 공지는 국내 서버 공지만 모은다.") : rs.length ? `<ul class="reps">${newestFirst(rs).map(r => `<li><span class="tag">${esc(r.kind)}</span>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(noticeTitle(r.title))}</a>` : esc(noticeTitle(r.title))} <span class="muted num">${esc(shortDay(r.date))}</span>${r.reward ? ` <span class="tag rw" title="${esc(r.reward_evidence || "")}">보상</span>` : ""}</li>`).join("")}</ul>` : muted(respReady() ? "같은 주 대응 공지가 없다." : "대응 공지 분류 전이다.");
+  const respHtml = state.region !== "국내" ? muted("운영 대응 공지는 국내 서버 공지만 모은다.") : rs.length ? `<ul class="reps">${newestFirst(rs).map(r => `<li><span class="tag">${esc(r.kind)}</span>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(noticeTitle(r.title))}</a>` : esc(noticeTitle(r.title))} <span class="muted num">${esc(shortDay(r.date))}</span>${r.reward ? ` <span class="tag rw" title="${esc(r.reward_evidence || "")}">보상</span>` : ""}</li>`).join("")}</ul>` : muted(respReady() ? "해당 주 대응 공지가 없다." : "대응 공지 분류 전이다.");
   const coms = [...ms].sort((a, b) => chgNum(b) - chgNum(a)).map(m => comTag(m, " ctag-s")).join("");
   return `<div class="mod-h">${from ? `<button type="button" class="mod-back" data-back="${esc(from)}">${BACK_ICON}${esc(topicName(from))}</button>` : ""}
       <div class="mod-ht"><div class="mod-tl">${pill(it.judgment)}<h2 id="mod-t">${dotKeep(title)}</h2></div><div class="mod-sub">${coms}${d && d.title ? `<span>${dotKeep(it.issue)}</span>` : ""}</div></div>${modClose}</div>
     <div class="mod-b jdet"><div class="dgrid">${deepBox(it)}
       <div class="dside"><div class="dsec"><h3 class="dh">이슈 중요도 판단</h3>${jd}</div>
-        <div class="dsec"><h3 class="dh">대표 글</h3>${repRows(it)}</div>
+        <div class="dsec"><h3 class="dh">반응 상위 게시글</h3>${repRows(it)}</div>
         <div class="dsec"><h3 class="dh dh-o">커뮤니티별 지표<span>${c.diff != null ? "비율" : "비중"}</span><span>평시 대비</span></h3><div>${c.id ? comRows(it) : muted("–")}</div></div>
         <div class="dsec"><h3 class="dh">해당 주 운영 대응</h3>${respHtml}</div>
         ${c.rules ? `<div class="dsec dsec-note"><p class="note">충족 기준: ${esc(ruleText(c))}</p>${c.found ? `<p class="note">키워드 사전에 없던 낱말을 AI가 찾아 묶은 이슈다. 낱말: ${esc((((D.lexicon || {}).groups || {})[c.name] || {words: []}).words.join(", "))}</p>` : ""}</div>` : ""}</div></div></div>`;
@@ -1654,7 +1706,7 @@ function issueModalHtml(it, from) {
 function topicModalHtml(tid) {
   const list = mergedItems().filter(x => x.topic === tid), rs = WK().responses || [], note = (WK().topic_notes || {})[tid];
   const table = list.length ? `<section class="card"><div class="tablewrap"><table class="jt${state.region === "국내" ? "" : " no-rs"}">${judgeHead()}<tbody>${list.map((it, n) => judgeRow(it, n, rs)).join("")}</tbody></table></div></section>`
-    : `<p class="frame-empty">이 주제의 이슈 후보가 없다.</p>`;
+    : `<p class="frame-empty">해당 주제의 이슈 후보가 없다.</p>`;
   return `<div class="mod-h"><div class="mod-ht"><div class="mod-tl"><h2 id="mod-t">${esc(topicName(tid))} 이슈 · ${list.length}건</h2></div></div>${modClose}</div>
     <div class="mod-b">${note ? `<p class="mod-note"><i class="ai-l">AI 요약</i>${esc(note)}</p>` : ""}${table}</div>`;
 }
@@ -1680,7 +1732,7 @@ function risingCard() {
   const body = top.length ? `<ul class="list">${top.map(r => `<li><span class="tt">${esc(r.word)} <span class="muted" style="font-size:12.5px">${esc(shortCom(r.community))}</span></span><span class="k">${fmt(r.count)}건 · ${r.new ? "신규" : times1(r.ratio)}</span></li>`).join("")}</ul>`
     : `<div class="card-b"><p class="frame-empty">${s && (s.what.compared || []).length && !s.holiday_week ? "기준(평시의 3배 이상)을 넘은 키워드가 없다." : "평시 기준이 없어 판정하지 않았다."}</p></div>`;
   return `<section class="card" aria-labelledby="h-rise"><div class="card-h"><h2 id="h-rise">급상승 키워드</h2></div>${body}
-    <a class="more" href="?view=terrain" data-go="terrain">키워드 지형에서 대표 글 · 이어진 이슈 보기</a></section>`;
+    <a class="more" href="?view=terrain" data-go="terrain">키워드 지형에서 게시글 · 연관 이슈 보기</a></section>`;
 }
 function drawEvidence(it, el, tableEl, height = 160) {
   const c = candOf(it.id) || {}, metric = c.metric || it.id.split("/").slice(2).join("/");
@@ -1739,11 +1791,30 @@ function showModal(html, cls) {
     MOD_BEHIND.forEach(q => { const e = $(q); if (e) e.inert = true; });
   }
   const b = $(".mod-b", d); if (b) b.scrollTop = 0;
+  fitEvs(d); watchEvs(d);
   d.focus({preventScroll: true});
+}
+// 주요 의견 목록의 높이를 여섯째 건의 끝에 맞춘다(일곱째 건부터는 칸 안에서 스크롤). 글 길이와 화면 폭에 따라 줄 수가 달라 정해 둔 값으로는 맞지 않는다
+function fitEvs(root) {
+  $$(".evs", root).forEach(ul => {
+    ul.style.maxHeight = ""; ul.scrollTop = 0;
+    const li = ul.children;
+    if (li.length > EV_SHOWN) ul.style.maxHeight = Math.round(li[EV_SHOWN - 1].getBoundingClientRect().bottom - ul.getBoundingClientRect().top + 4) + "px";
+  });
+}
+// 팝업의 폭이 바뀌거나 글꼴이 늦게 와서 앞 여섯 건의 줄 수가 달라지면 높이를 다시 맞춘다
+let evsRO = null;
+function watchEvs(d) {
+  if (evsRO) { evsRO.disconnect(); evsRO = null; }
+  const ul = d && $(".evs", d);
+  if (!ul || ul.children.length <= EV_SHOWN || !window.ResizeObserver) return;
+  evsRO = new ResizeObserver(() => { const y = ul.scrollTop; fitEvs(d); ul.scrollTop = y; });   // 보던 자리는 그대로 둔다
+  evsRO.observe(d); [...ul.children].slice(0, EV_SHOWN).forEach(li => evsRO.observe(li));
 }
 function closeModal(keep) {
   const m = $("#mod");
   if (m && !m.hidden) {
+    watchEvs(null);
     m.hidden = true; $(".mod-d", m).innerHTML = ""; document.documentElement.classList.remove("mod-open"); document.documentElement.style.paddingRight = "";
     MOD_BEHIND.forEach(q => { const e = $(q); if (e) e.inert = false; });
     const o = modal.opener; if (o && document.contains(o)) o.focus({preventScroll: true});
@@ -1794,20 +1865,20 @@ function trendSpan() {
 }
 function renderTrendView() {
   const el = $("#v-trend"), {weeks} = trendSpan(), gm = D.game_metrics;
-  el.innerHTML = `<section class="card" aria-labelledby="h-idx"><div class="card-h"><h2 id="h-idx">글 수 지수(평시 = 100)</h2></div>
+  el.innerHTML = `<section class="card" aria-labelledby="h-idx"><div class="card-h"><h2 id="h-idx">게시글 수 지수(평시 = 100)</h2></div>
       <div class="ctrl"><span class="g"><span class="clab">기간</span>${seg("trange", [["13", "13주"], ["26", "26주"], ["all", "전체"]], state.trange, "기간")}</span></div>
       <div class="card-b"><div id="idxChart"></div>
       <p class="src">긴 점선은 큰 업데이트, 짧은 점선은 운영 대응 공지, 노란 음영은 공휴일이 든 주, 옅은 남색 음영은 기준 주다.</p></div>
-      <details class="tablefold"><summary>표로 보기: 주별 글 수와 지수</summary><div class="tablewrap" id="idxTable"></div></details></section>
+      <details class="tablefold"><summary>표로 보기: 주별 게시글 수와 지수</summary><div class="tablewrap" id="idxTable"></div></details></section>
     <section class="card" aria-labelledby="h-gm"><div class="card-h"><h2 id="h-gm">게임 지표</h2><span class="sub">${hasSteam() ? "PC방은 국내 서버, 스팀은 글로벌 서버" : "PC방은 국내 서버"}</span></div>
       <div class="card-b">${gm ? `${hasSteam() ? `<div class="two"><div>${chartBox("pc", "PC방 점유율(%)", [], "short", false)}</div><div>${chartBox("steam", "스팀 동시 접속(명)", [{label: "주 평균", color: COM_COLOR.steam}, {label: "주 최고", color: COM_COLOR.steam, dash: true}], "short", false)}</div></div>` : chartBox("pc", "PC방 점유율(%)", [], "short", false)}
         <p class="src">출처: 더로그 PC방 주간 리포트${hasSteam() ? ", SteamCharts 시간별 자료로 계산한 주 평균 · 최고" : ""}.</p>
         <details class="tablefold" style="padding:0;margin-top:8px"><summary>표로 보기: 주별 게임 지표</summary><div class="tablewrap" id="gmTable"></div></details>`
         : `<p class="frame-empty">게임 지표 수집 전이다. 수집이 시작되면 더로그 PC방 점유율 · 순위(국내)와 SteamCharts 동시 접속 평균 · 최고(글로벌)를 위 그래프와 같은 주 축으로 그린다.</p>`}</div></section>
-    <section class="card" aria-labelledby="h-tl"><div class="card-h"><h2 id="h-tl">글 수 · 신호 추이(실제 건수)</h2><button type="button" class="info" aria-expanded="false" aria-controls="i-trend" aria-label="그래프 설명">${INFO_ICON}</button></div>
-      <div class="info-pop" id="i-trend" hidden><p>같은 커뮤니티라도 게시판마다 성격이 달라 게시판을 구분해 표시한다(질문 게시판은 유저가 막히는 구간, 팁 게시판은 업데이트 직후 계산 글이 증가한다).</p>
+    <section class="card" aria-labelledby="h-tl"><div class="card-h"><h2 id="h-tl">게시글 수 · 신호 추이(실제 건수)</h2><button type="button" class="info" aria-expanded="false" aria-controls="i-trend" aria-label="그래프 설명">${INFO_ICON}</button></div>
+      <div class="info-pop" id="i-trend" hidden><p>같은 커뮤니티라도 게시판마다 성격이 달라 게시판을 구분해 표시한다(질문 게시판은 유저가 막히는 구간, 팁 게시판은 업데이트 직후 계산 게시글이 증가한다).</p>
         <p>신호는 제목에 포함된 키워드로 집계한다(자료와 방법의 키워드 사전). 이탈 표현과 복귀 · 신규 표현은 함께 비교한다.</p>
-        <p>일별 그래프의 점선은 직전 4주 같은 요일의 평균이다(그중 2주 이상 수집된 경우만 표시, 평일 공휴일은 직전 4주 주말 평균). 추세는 주 단위로 판단하고, 일별 그래프는 글이 급증한 날을 찾는 참고 자료다.</p></div>
+        <p>일별 그래프의 점선은 직전 4주 같은 요일의 평균이다(그중 2주 이상 수집된 경우만 표시, 평일 공휴일은 직전 4주 주말 평균). 추세는 주 단위로 판단하고, 일별 그래프는 게시글이 급증한 날을 찾는 참고 자료다.</p></div>
       <div id="trend-body"></div></section>`;
   drawIndex(); drawGameMetrics(); renderTrend();
 }
@@ -1821,7 +1892,7 @@ function drawIndex() {
   const shown = rows.filter(r => r.idx.some(v => v != null));
   const ds = shown.map(r => ({label: r.label, data: r.idx, cnt: r.count, borderColor: comColor(r.cid), backgroundColor: comColor(r.cid), spanGaps: false}));
   const mk = Object.assign(weekMarkers(start, end), {ref: {value: 100, label: "평시 = 100"}});
-  $("#idxChart").innerHTML = chartBox("idx", "글 수 지수(평시 = 100)", shown.map(r => ({label: r.label, color: comColor(r.cid)})), "tall", false);
+  $("#idxChart").innerHTML = chartBox("idx", "게시글 수 지수(평시 = 100)", shown.map(r => ({label: r.label, color: comColor(r.cid)})), "tall", false);
   const o = opts({mk, xTicks: 9, tip: {label: c => `${c.dataset.label} ${c.parsed.y == null ? "–" : c.parsed.y.toFixed(0)} (${fmt(c.dataset.cnt[c.dataIndex])}건)`}});
   chart("idx", $("#c-idx"), {type: "line", data: {labels, datasets: ds}, options: o});
   const missing = rows.filter(r => !r.idx.some(v => v != null)).map(r => r.label);
@@ -1845,10 +1916,10 @@ function drawGameMetrics() {
     return `<tr><td class="num nw">${esc(weekRange(w))}</td><td class="r">${r ? sharePct(r.share) : "–"}</td><td class="r">${r && r.rank != null ? r.rank + "위" : "–"}</td><td class="nw">${r ? (r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(periodText(r))}</a>` : esc(periodText(r))) : "–"}</td><td class="r">${r && r.hours != null ? fmt(r.hours) + "시간" : "–"}</td>${hasSteam() ? `<td class="r">${st && st.avg != null ? fmt(Math.round(st.avg)) : "–"}</td><td class="r">${st && st.max != null ? fmt(st.max) : "–"}</td>` : ""}<td class="muted">${r && r.source ? esc(r.source) : "–"}</td></tr>`; }).join("")}</tbody></table>
     ${D.game_metrics.steam_check ? `<p class="note" style="margin-top:6px">스팀 대조(최근): SteamCharts ${fmt(D.game_metrics.steam_check.chart_value)}명 · Valve 공식 API ${fmt(D.game_metrics.steam_check.api_value)}명(${D.game_metrics.steam_check.minutes_apart}분 간격, 차이 ${signPctNum((D.game_metrics.steam_check.diff_ratio || 0) * 100)}).</p>` : ""}`;
 }
-// 글 수 · 신호 추이(지난 화면의 '동향 타임라인' 그리기를 그대로 둔다)
+// 게시글 수 · 신호 추이(지난 화면의 '동향 타임라인' 그리기를 그대로 둔다)
 function renderTrend() {
   const sigs = Object.keys((D.lexicon || {}).signals || {});
-  const metrics = [["posts", "글 수"], ...sigs.map(n => ["signal:" + n, n])];
+  const metrics = [["posts", "게시글 수"], ...sigs.map(n => ["signal:" + n, n])];
   $("#trend-body").innerHTML = `<div class="ctrl"><span class="g"><span class="clab">지표</span>${seg("tmetric", metrics, state.tmetric, "그래프 지표")}</span>`
     + `<span class="g"><span class="clab">단위</span>${seg("tunit", [["weekly", "주별"], ["daily", "일별"], ["monthly", "월별"]], state.tunit, "단위")}</span>`
     + `<span class="g"><span class="clab">보기</span>${seg("tview", [["community", "커뮤니티별"], ["board", "게시판별"]], state.tview, "보기")}</span></div>
@@ -1876,7 +1947,7 @@ function drawTrend() {
       return {label: shortCom(sc.name), data, borderColor: comColor(cid), backgroundColor: comColor(cid), borderDash: dash};
     });
     const log = boards && !isSig;
-    ylab = isSig ? `${sig}: 글 1,000건당 건수` : log ? "글 수(건, 로그 척도)" : "글 수(건)";
+    ylab = isSig ? `${sig}: 게시글 1,000건당 건수` : log ? "게시글 수(건, 로그 척도)" : "게시글 수(건)";
     cfg = {type: "line", data: {labels, datasets: ds}, options: opts({log, mk: weekMarkers(f0), xTicks: 10})};
   } else {
     const dd = (view !== "board" && DDAY && DDAY.series) ? DDAY.series : (D.daily || {}), dates = dd.dates || [], labels = dates.map(shortDay), rs = regionScope();
@@ -1896,13 +1967,13 @@ function drawTrend() {
         items.push({label: shortCom(sc.name), color: comColor(cid), dash: dash.length > 0});
         return {label: shortCom(sc.name), data: v ? v.value : [], borderColor: comColor(cid), backgroundColor: comColor(cid), borderDash: dash};
       });
-      ylab = "글 수(건, 로그 척도)";
+      ylab = "게시글 수(건, 로그 척도)";
     } else {
       const v = (dd.posts || {})[rs];
       ds = v ? [{label: `${state.region} 전체`, data: v.value, borderColor: NAVY, backgroundColor: NAVY},
                 {label: "같은 요일 평균", data: v.base, borderColor: NOTE_LINE, backgroundColor: NOTE_LINE, borderDash: [5, 4], borderWidth: 1.6}] : [];
       items = [{label: `${state.region} 전체`, color: NAVY}, {label: "같은 요일 평균", color: NOTE_LINE, dash: true}];
-      ylab = "글 수(건)";
+      ylab = "게시글 수(건)";
     }
     cfg = {type: "line", data: {labels, datasets: ds}, options: opts({log: view === "board" && !isSig, mk: {shade: hol, lines, top: true}, xTicks: 10})};
   }
@@ -1913,7 +1984,7 @@ function drawTrend() {
 function boardTable() {
   const s = sumOf();
   if (!s || !s.how_much.by_board.length) return "";
-  return `<h3>게시판별 글 수 <span class="h3sub">${esc(weekRange(state.week))}</span></h3><div class="tablewrap"><table><thead><tr><th>게시판</th><th class="r">글 수</th><th class="r">평시 대비</th></tr></thead><tbody>
+  return `<h3>게시판별 게시글 수 <span class="h3sub">${esc(weekRange(state.week))}</span></h3><div class="tablewrap"><table><thead><tr><th>게시판</th><th class="r">게시글 수</th><th class="r">평시 대비</th></tr></thead><tbody>
     ${s.how_much.by_board.map(b => `<tr${b.ratio != null && b.ratio >= D.rules.surge_ratio && b.count >= D.rules.surge_min_posts ? ' class="over"' : ""}><td>${esc(shortCom(b.name))}</td><td class="r">${fmt(b.count)}</td><td class="r">${b.ratio != null && b.ratio >= D.rules.surge_ratio && b.count >= D.rules.surge_min_posts ? '<span class="up">▲</span> ' : ""}${times(b.ratio)}</td></tr>`).join("")}</tbody></table></div>
     <p class="note" style="margin-top:6px">▲ 굵은 행: 이슈 후보 기준(평시의 ${D.rules.surge_ratio}배 이상 · ${D.rules.surge_min_posts}건 이상)을 넘은 게시판</p>`;
 }
@@ -1974,7 +2045,7 @@ function reportModel() {
   else if (s.holiday_week) concl = {lines: ["연휴 주라 평시와 비교하지 않았다."], ex: []};
   else if (!(wk.items || []).length) concl = {lines: ["평시와 다르게 움직인 이슈 없음."], ex: []};
   else concl = {lines: picks.map(it => headlineText(it.headline) + "."), ex: picks.map(it => insightText(it)).filter(Boolean)};
-  // 결론 첫 줄: 판단 초안의 이번 주 결론, 없으면 첫 줄을 끌어올린다(Glance Test 수정 7)
+  // 결론 첫 줄: 판단 초안의 이번 주 요약, 없으면 첫 줄을 끌어올린다(Glance Test 수정 7)
   concl.lead = (wk.items || []).length && wk.conclusion ? endDot(wk.conclusion) : concl.lines.shift();
   const nm = namer(wk.items || []);
   const rows = items.map(it => {
@@ -1991,16 +2062,16 @@ function renderReport() {
   el.innerHTML = `${latestNote()}<article class="paper" id="paper" aria-labelledby="h-paper">
     <h2 id="h-paper">${esc(D.name)} 유저 동향 주간 보고서</h2>
     <p class="p-meta num">${esc(yearWeek(m.W))} · ${esc(m.R)} 커뮤니티</p>
-    <section class="p-sec"><h3>이번 주 결론</h3>${m.concl.lead ? `<p class="p-lead">${esc(m.concl.lead)}</p>` : ""}${body}</section>
+    <section class="p-sec"><h3>이번 주 요약</h3>${m.concl.lead ? `<p class="p-lead">${esc(m.concl.lead)}</p>` : ""}${body}</section>
     <section class="p-sec"><h3>숫자</h3><div class="p-nums" style="--kvn:${m.nums.length}">${m.nums.map((x, n) => kvCell(x, "", "r" + n)).join("")}</div></section>
     <section class="p-sec"><h3>이슈 ${m.items.length}건${(m.wk.items || []).length > m.items.length ? ` <span class="h3sub">전체 ${(m.wk.items || []).length}건 가운데 판단 순서로 5건</span>` : ""}</h3>
-      ${m.items.length ? `<table class="p-issues"><thead><tr><th>판단</th><th>이슈</th><th>변화</th><th>지속</th><th>근거 · 대표 글</th></tr></thead><tbody>${m.rows.map(({it, nn, why, reps}) => `<tr${it.judgment && it.judgment.level === "관찰" ? ' class="watch"' : ""}>
+      ${m.items.length ? `<table class="p-issues"><thead><tr><th>판단</th><th>이슈</th><th>변화</th><th>지속</th><th>근거 · 반응 상위 게시글</th></tr></thead><tbody>${m.rows.map(({it, nn, why, reps}) => `<tr${it.judgment && it.judgment.level === "관찰" ? ' class="watch"' : ""}>
         <td class="nw">${lvl(it.judgment)}</td><td><div class="t1">${esc(nn.name)}</div><div class="t2">${nn.dup ? "" : esc(shortCom(it.community)) + " · "}${sizeText(it)}</div></td>
         <td class="nw"><div class="chg">▲ ${esc(it.change)}</div><div class="t2 num">${esc(it.value)}</div></td><td class="nw">${esc(durText(it))}</td>
         <td><div class="why">${why ? esc(why.text) : esc(shortLead(it.facts))}</div>${reps.map(p => `<a class="lk" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>`).join("")}</td></tr>`).join("")}</tbody></table>`
         : `<p class="empty">판단할 이슈 후보가 없다.</p>`}</section>
     ${m.top ? `<section class="p-sec"><h3>13주 추이: ${esc(shortCom(m.top.community))} ${esc(m.top.issue)} <span class="h3sub">실선 이번 주까지 · 점선 평시(직전 8주)</span></h3><div class="p-chart" id="pChart"></div><details class="tablefold no-print" style="padding:6px 0 0"><summary>표로 보기</summary><div class="tablewrap" id="pTable"></div></details></section>` : ""}
-    <section class="p-sec"><h3>해당 주 운영 대응</h3>${m.R !== "국내" ? '<p class="empty">운영 대응 공지는 국내 서버 공지만 모은다.</p>' : (m.wk.responses || []).length ? `<ul class="p-list">${m.wk.responses.map(r => `<li><span class="tag">${esc(r.kind)}</span>${esc(shortDay(r.date))} ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(noticeTitle(r.title))}</a>` : esc(noticeTitle(r.title))}${r.reward ? ` <span class="tag rw" title="${esc(r.reward_evidence || "")}">보상</span>` : ""}</li>`).join("")}</ul>` : `<p class="empty">${respReady() ? "같은 주 대응 공지가 없다." : "대응 공지 분류 전이다."}</p>`}</section>
+    <section class="p-sec"><h3>해당 주 운영 대응</h3>${m.R !== "국내" ? '<p class="empty">운영 대응 공지는 국내 서버 공지만 모은다.</p>' : (m.wk.responses || []).length ? `<ul class="p-list">${m.wk.responses.map(r => `<li><span class="tag">${esc(r.kind)}</span>${esc(shortDay(r.date))} ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(noticeTitle(r.title))}</a>` : esc(noticeTitle(r.title))}${r.reward ? ` <span class="tag rw" title="${esc(r.reward_evidence || "")}">보상</span>` : ""}</li>`).join("")}</ul>` : `<p class="empty">${respReady() ? "해당 주 대응 공지가 없다." : "대응 공지 분류 전이다."}</p>`}</section>
     <section class="p-sec"><h3>비교 기준과 자료</h3><p class="p-basis">비교 기준: 커뮤니티마다 직전 8주 평시와 비교하며 커뮤니티를 합치지 않는다. 이슈 후보 기준은 비중 평시의 ${D.rules.surge_ratio}배 이상 · ${D.rules.surge_min_posts}건 이상, 부정 비율 평시 대비 ${pp(D.rules.neg_alert_pp)} 이상(정한 값).${m.judged ? ` 판정 대상: ${m.judged}.` : ""}
       자료: 커뮤니티 게시판 목록(공개는 제목 · 링크만), 제목 분류 Claude ${esc(mname(D.classify.model))}${D.classify.escalate ? " · " + esc(mname(D.classify.escalate)) : ""}, 본문 정독 Claude ${esc(mname(((D.method || {}).deepread || {}).model))}.</p></section>
   </article>`;
@@ -2011,7 +2082,7 @@ function reportText() {
   const L = [];
   L.push(`[${D.name} 유저 동향 주간 보고서] ${yearWeek(m.W)} · ${m.R}`);
   L.push("");
-  L.push("■ 이번 주 결론");
+  L.push("■ 이번 주 요약");
   if (m.concl.lead) L.push(m.concl.lead);
   m.concl.lines.forEach(t => L.push(t));
   m.concl.ex.forEach(t => L.push(t.text));
@@ -2025,7 +2096,7 @@ function reportText() {
     const j = it.judgment && it.judgment.level ? `${it.judgment.level}` : "판단 전";
     L.push(`${n + 1}. [${j}] ${shortCom(it.community)} ${it.issue}: ${it.change}(${it.value}), ${durText(it)}`);
     L.push(`   근거: ${why ? why.text : shortLead(it.facts)}`);
-    reps.forEach(p => L.push(`   대표 글: ${p.title} ${p.url}`));
+    reps.forEach(p => L.push(`   반응 상위 게시글: ${p.title} ${p.url}`));
   });
   L.push("");
   L.push("■ 해당 주 운영 대응");
@@ -2063,15 +2134,15 @@ function renderMoodView() {
   el.innerHTML = `<div class="scope">${sel}</div>
     <section class="card" aria-labelledby="h-mood" style="margin-top:14px"><div class="card-h"><h2 id="h-mood">여론 추이</h2><span class="sub">커뮤니티마다 말투와 성향이 달라 수준보다 추이를 비교한다</span><button type="button" class="info" aria-expanded="false" aria-controls="i-mood" aria-label="지표 설명">${INFO_ICON}</button></div>
       <div class="info-pop" id="i-mood" hidden>
-        <p>순긍정 지수는 긍정 글과 부정 글의 차이를 둘의 합으로 나눈 값으로, 1에 가까울수록 긍정 글이 많다. 게임과 무관한 글(주제 '기타')은 제외한다.</p>
-        <p>주간 글이 적은 게시판은 몇 건 차이로도 크게 변한다. 점선은 지역 전체(평소 글의 95%를 차지하는 게시판이 모두 수집된 주만)다.</p>
-        <p>긍정/부정 비율의 분모는 게임과 무관한 글을 제외한 분류 글이다. '판단 불가'는 제목만으로 긍정/부정을 판정할 수 없는 글이다.</p>
-        <p>주제별 부정 비율은 해당 주제 글 가운데 부정 글의 비율이다. 평시는 직전 8주(미수집 주 제외)의 평균이며, 4주 이상일 때만 산출한다.</p></div>
+        <p>순긍정 지수는 긍정 게시글과 부정 게시글의 차이를 둘의 합으로 나눈 값으로, 1에 가까울수록 긍정 게시글이 많다. 게임과 무관한 게시글(주제 '기타')은 제외한다.</p>
+        <p>주간 게시글이 적은 게시판은 몇 건 차이로도 크게 변한다. 점선은 지역 전체(평소 게시글의 95%를 차지하는 게시판이 모두 수집된 주만)다.</p>
+        <p>긍정/부정 비율의 분모는 게임과 무관한 게시글을 제외한 분류 게시글이다. '판단 불가'는 제목만으로 긍정/부정을 판정할 수 없는 게시글이다.</p>
+        <p>주제별 부정 비율은 해당 주제 게시글 가운데 부정 게시글의 비율이다. 평시는 직전 8주(미수집 주 제외)의 평균이며, 4주 이상일 때만 산출한다.</p></div>
       <div class="card-b" id="mood-body"></div></section>
     <section class="card" aria-labelledby="h-topics" id="topics"><div class="card-h"><h2 id="h-topics">VOC 주제 지도</h2><button type="button" class="info" aria-expanded="false" aria-controls="i-topics" aria-label="지표 설명">${INFO_ICON}</button></div>
       <div class="info-pop" id="i-topics" hidden>
-        <p>글마다 주요 주제와 의견 유형을 하나씩 집계한다. '불만 · 개선 요청 비중'은 해당 주제 글 가운데 불만 · 불편 또는 개선 요청 글의 비율이다. 주제별 불만 · 개선 요청 표는 게임과 무관한 글(기타)을 제외한다. 평시 비중은 직전 8주 가운데 연휴를 제외한 분류 주가 4주 이상일 때만 산출한다.</p>
-        <p>키워드 그룹 비중은 전체 글 가운데 해당 그룹의 키워드가 포함된 글의 비율이다. 대부분의 글은 어느 그룹에도 해당하지 않고 한 글이 여러 그룹에 해당할 수 있어, 비중의 합은 100%가 아니다.</p>
+        <p>게시글마다 주요 주제와 의견 유형을 하나씩 집계한다. '불만 · 개선 요청 비중'은 해당 주제 게시글 가운데 불만 · 불편 또는 개선 요청 게시글의 비율이다. 주제별 불만 · 개선 요청 표는 게임과 무관한 게시글(기타)을 제외한다. 평시 비중은 직전 8주 가운데 연휴를 제외한 분류 주가 4주 이상일 때만 산출한다.</p>
+        <p>키워드 그룹 비중은 전체 게시글 가운데 해당 그룹의 키워드가 포함된 게시글의 비율이다. 대부분의 게시글은 어느 그룹에도 해당하지 않고 한 게시글이 여러 그룹에 해당할 수 있어, 비중의 합은 100%가 아니다.</p>
         </div>
       <div class="card-b" id="topics-body"></div></section>`;
   renderMood(); renderTopics();
@@ -2082,7 +2153,7 @@ const upMark = on => on ? '<span class="up">▲</span> ' : "";
 function renderMood() {
   const el = $("#mood-body"), {list, pick, pickName} = scopeOptions(), i = wi(), W = state.week;
   if (!list.some(o => blocksOf(o.id).some(Boolean))) {
-    el.innerHTML = `<p class="frame-empty">분류 전이다. 긍정/부정 · 주제 · 의견 유형은 글 제목을 Claude API로 분류한 뒤 표시된다.</p>`;
+    el.innerHTML = `<p class="frame-empty">분류 전이다. 긍정/부정 · 주제 · 의견 유형은 게시글 제목을 Claude API로 분류한 뒤 표시된다.</p>`;
     return;
   }
   const firsts = list.map(o => blocksOf(o.id).findIndex(Boolean)).filter(k => k >= 0);
@@ -2096,14 +2167,14 @@ function renderMood() {
     <div class="two"><div><h3>긍정/부정 비율 <span class="h3sub">${esc(pickName)}</span></h3>${chartBox("senti", "비율", SENTI_STACK.slice().reverse().map(k => ({label: sentiName[k] || k, color: SENTI_COLOR[k], box: true})))}</div>
     <div><h3>주제별 부정 비율 <span class="h3sub">${esc(pickName)}, ${esc(weekRange(W))}</span></h3><div class="tablewrap" id="tNeg"></div></div></div>`;
   chart("net", $("#c-net"), {type: "line", data: {labels, datasets: netDs},
-    options: Object.assign(opts({min: -1, max: 1, mk: weekMarkers(f0), xTicks: 10, yTick: v => num2(v, 1), tip: {label: c => `${c.dataset.label} ${num2(c.parsed.y)}`, afterLabel: c => "산출 기준 글 " + fmt(c.dataset.netN[c.dataIndex]) + "건"}}), {_fmt: v => num2(v)})});
+    options: Object.assign(opts({min: -1, max: 1, mk: weekMarkers(f0), xTicks: 10, yTick: v => num2(v, 1), tip: {label: c => `${c.dataset.label} ${num2(c.parsed.y)}`, afterLabel: c => "산출 기준 게시글 " + fmt(c.dataset.netN[c.dataIndex]) + "건"}}), {_fmt: v => num2(v)})});
   const bl = blocksOf(pick).slice(f0);
   const sentiDs = SENTI_STACK.map(k => ({label: sentiName[k] || k, data: bl.map(b => b ? b.overall[k] / (b.n_senti ?? b.n) : null), backgroundColor: SENTI_COLOR[k], borderWidth: 0, borderColor: "#fff", barPercentage: .86, categoryPercentage: .92}));
   const so = opts({stacked: true, percent: true, min: 0, max: 1, mk: weekMarkers(f0), xTicks: 8, tip: {label: c => `${c.dataset.label} ${pct(c.parsed.y)}`}});
   so.plugins.tooltip.itemSort = (a, b) => b.datasetIndex - a.datasetIndex;
   chart("senti", $("#c-senti"), {type: "bar", data: {labels, datasets: sentiDs}, options: so});
   const rows = D.topics.map(t => ({t, s: S(pick, "topic_neg:" + t.id)})).filter(x => x.s && x.s.value[i] != null);
-  $("#tNeg").innerHTML = rows.length ? `<table><thead><tr><th>주제</th><th class="r">부정 비율</th><th class="r">평시</th><th class="r">평시 대비</th><th class="r">해당 주제 글<span class="sub" style="display:block">(둘째 주제 포함)</span></th></tr></thead><tbody>
+  $("#tNeg").innerHTML = rows.length ? `<table><thead><tr><th>주제</th><th class="r">부정 비율</th><th class="r">평시</th><th class="r">평시 대비</th><th class="r">해당 주제 게시글<span class="sub" style="display:block">(둘째 주제 포함)</span></th></tr></thead><tbody>
     ${rows.map(({t, s}) => { const o = overRate(s.diff[i], s.den[i]); return `<tr${o ? ' class="over"' : ""}><td>${esc(t.name)}</td><td class="r">${pct(s.value[i])}</td><td class="r">${pct(s.base[i])}</td><td class="r">${upMark(o)}${pp(s.diff[i])}</td><td class="r">${fmt(s.den[i])}</td></tr>`; }).join("")}</tbody></table>
     <p class="note" style="margin-top:6px">▲ 굵은 행: 평시 대비 ${pp(D.rules.neg_alert_pp)} 이상 · ${D.rules.surge_min_posts}건 이상(이슈 후보의 부정 비율 기준)</p>`
     : '<p class="empty">선택한 범위와 주의 분류 결과가 없다. 다른 범위를 선택한다.</p>';
@@ -2123,11 +2194,11 @@ function vocTable(blocks, i) {
     return {t, n, c: o.complaint || 0, r: o.request || 0, cr: crOf(b, t.id), base};
   }).filter(x => x.n).sort((a, z) => z.cr - a.cr);
   if (!rows.length) return "";
-  return `<div class="tablewrap"><table><thead><tr><th>주제</th><th class="r">불만 · 불편</th><th class="r">개선 요청</th><th class="r">주요 주제 글</th>
+  return `<div class="tablewrap"><table><thead><tr><th>주제</th><th class="r">불만 · 불편</th><th class="r">개선 요청</th><th class="r">주요 주제 게시글</th>
     <th class="r">불만 · 개선 요청 비중</th><th class="r">평시 비중</th><th class="r">평시 대비</th></tr></thead><tbody>
     ${rows.map(x => { const v = x.cr / x.n, d = x.base == null ? null : v - x.base, o = overRate(d, x.n); return `<tr${o ? ' class="over"' : ""}><td>${esc(x.t.name)}</td><td class="r">${fmt(x.c)}</td><td class="r">${fmt(x.r)}</td><td class="r">${fmt(x.n)}</td>
       <td class="r">${pct(v)}</td><td class="r">${pct(x.base)}</td><td class="r">${upMark(o)}${d == null ? "–" : pp(d)}</td></tr>`; }).join("")}</tbody></table></div>
-    <p class="note" style="margin-top:6px">▲ 굵은 행: 평시 대비 ${pp(D.rules.neg_alert_pp)} 이상 · 주요 주제 글 ${D.rules.surge_min_posts}건 이상(이슈 후보의 비율 기준을 같이 씀)</p>`;
+    <p class="note" style="margin-top:6px">▲ 굵은 행: 평시 대비 ${pp(D.rules.neg_alert_pp)} 이상 · 주요 주제 게시글 ${D.rules.surge_min_posts}건 이상(이슈 후보의 비율 기준을 같이 씀)</p>`;
 }
 function renderTopics() {
   const el = $("#topics-body"), i = wi(), W = state.week, {pick, pickName} = scopeOptions();
@@ -2152,7 +2223,7 @@ function renderTopics() {
     {label: "해당 주", data: vals.map(x => x.v), backgroundColor: BAR, borderRadius: 2, barPercentage: .9, categoryPercentage: .78},
     {label: "평시(직전 8주 평균)", data: vals.map(x => x.b), backgroundColor: "#b9bcc4", borderRadius: 2, barPercentage: .9, categoryPercentage: .78}]},
     options: hbar(null, v => pctS(v), pctTick)});
-  $("#tGroups").innerHTML = `<table><thead><tr><th>키워드 그룹</th><th class="r">글 수</th><th class="r">비중</th><th class="r">평시</th><th class="r">평시 대비</th></tr></thead><tbody>
+  $("#tGroups").innerHTML = `<table><thead><tr><th>키워드 그룹</th><th class="r">게시글 수</th><th class="r">비중</th><th class="r">평시</th><th class="r">평시 대비</th></tr></thead><tbody>
     ${vals.map(x => { const o = overShare(x.r, x.c); return `<tr${o ? ' class="over"' : ""}><td>${esc(x.g)}</td><td class="r">${fmt(x.c)}</td><td class="r">${pctS(x.v)}</td><td class="r">${pctS(x.b)}</td><td class="r">${upMark(o)}${times(x.r)}</td></tr>`; }).join("")}</tbody></table>
     <p class="note" style="margin-top:6px">▲ 굵은 행: 평시의 ${D.rules.surge_ratio}배 이상 · ${D.rules.surge_min_posts}건 이상(이슈 후보 기준)</p>`;
   if (b) {
@@ -2172,13 +2243,13 @@ function drawGroup() {
   chart("gtrend", $("#c-gtrend"), {type: "line", data: {labels, datasets: ds}, options: opts({percent: true, mk: weekMarkers(f0), xTicks: 10, tip: {label: c => `${c.dataset.label} ${pctS(c.parsed.y)}`}})});
   const reps = ((D.representatives || {})[state.region] || {})[state.week] || {};
   const g4 = pick.startsWith("community:") ? (reps[m] || []).filter(g => shortCom(g.community) === pickName) : reps[m];
-  $("#groupReps").innerHTML = `<h3>${esc(state.group)} 대표 글 <span class="h3sub">${esc(pickName)}, ${esc(weekRange(state.week))}</span></h3>${repList(g4, 6)}`;
+  $("#groupReps").innerHTML = `<h3>${esc(state.group)} 반응 상위 게시글 <span class="h3sub">${esc(pickName)}, ${esc(weekRange(state.week))}</span></h3>${repList(g4, 6)}`;
 }
 
 // ---------- ⑥ 업데이트 효과 ----------
 function renderUpdates() {
   const R = state.region, rows = (D.update_effects || []).filter(r => r.region === R).slice().reverse(), ru = D.rules;
-  const head = `<thead><tr><th>점검 뒤 7일</th><th>업데이트</th><th>커뮤니티</th><th class="r">글 수<span class="sub" style="display:block">직전 7일 → 점검 뒤 7일</span></th><th class="r">평시 대비</th><th>상위 5개 비중<span class="sub" style="display:block">직전 7일 → 점검 뒤 7일(평시 대비, 평시가 없으면 직전 7일 대비)</span></th><th>부정 비율<span class="sub" style="display:block">직전 7일 → 점검 뒤 7일(평시 대비)</span></th></tr></thead>`;
+  const head = `<thead><tr><th>점검 뒤 7일</th><th>업데이트</th><th>커뮤니티</th><th class="r">게시글 수<span class="sub" style="display:block">직전 7일 → 점검 뒤 7일</span></th><th class="r">평시 대비</th><th>상위 5개 비중<span class="sub" style="display:block">직전 7일 → 점검 뒤 7일(평시 대비, 평시가 없으면 직전 7일 대비)</span></th><th>부정 비율<span class="sub" style="display:block">직전 7일 → 점검 뒤 7일(평시 대비)</span></th></tr></thead>`;
   const tr = r => { const po = overShare(r.posts.ratio_base, r.posts.zero), no = r.neg && overRate(r.neg.diff);
     return `<tr${r.major ? ' class="major"' : ""}><td class="nw num">${esc(r.window ? dayRange(r.window) : weekRange(r.week))}</td><td>${r.major ? `<b>${esc(updNames(r.names))}</b>` : esc(updNames(r.names))}<span class="sub" style="display:block">${r.major ? "<b>큰 업데이트</b>" : "정기 업데이트"}</span></td>
       <td class="nw">${esc(shortCom(r.community))}</td><td class="r">${fmt(r.posts.prev)} → ${fmt(r.posts.zero)}</td><td class="r${po ? " over" : ""}">${upMark(po)}${times(r.posts.ratio_base)}</td>
@@ -2188,30 +2259,32 @@ function renderUpdates() {
   $("#v-updates").innerHTML = `<section class="card" aria-labelledby="h-upd"><div class="card-h"><h2 id="h-upd">업데이트 뒤 7일의 변화</h2></div>
     ${rows.length ? table(rows.slice(0, 6)) + (rows.length > 6 ? `<details class="tablefold" style="padding-top:8px"><summary>이전 업데이트 ${rows.length - 6}건</summary>${table(rows.slice(6))}</details>` : "")
       : `<div class="card-b"><p class="frame-empty">${R === "해외" ? "해외(글로벌 서버) 업데이트 일정은 아직 수집하지 않는다." : "점검 뒤 7일과 그 직전 7일이 모두 수집된 커뮤니티가 아직 없다."}</p></div>`}
-    <div class="card-note" style="padding-top:10px"><p class="note">점검 날부터 7일을 직전 7일, 그리고 그 앞 7일 8개의 평균(평시)과 비교한다. 점검 뒤 7일 글이 ${ru.update_min_posts}건 이상인 커뮤니티만 표시한다. 정기 업데이트는 거의 매주 있어 원인으로 해석하지 않고, 원인 비교는 큰 업데이트 행(옅은 남색)만 한다.</p>
+    <div class="card-note" style="padding-top:10px"><p class="note">점검 날부터 7일을 직전 7일, 그리고 그 앞 7일 8개의 평균(평시)과 비교한다. 점검 뒤 7일 게시글이 ${ru.update_min_posts}건 이상인 커뮤니티만 표시한다. 정기 업데이트는 거의 매주 있어 원인으로 해석하지 않고, 원인 비교는 큰 업데이트 행(옅은 남색)만 한다.</p>
     <p class="note">▲ 굵은 값: 이슈 후보 기준(비중 평시의 ${ru.surge_ratio}배 이상, 부정 비율 평시 대비 ${pp(ru.neg_alert_pp)} 이상)을 넘은 값</p></div></section>`;
 }
 
 // ---------- ⑦ 자료와 방법 ----------
 function methodFlow() {
   const enabled = D.communities.filter(c => c.enabled), cl = D.classify, dr = (D.method || {}).deepread || {};
+  // 통합 이슈 요약(issue_summary.py)이 화면 자료에 실린 뒤에만 그 단계를 적는다(서버가 이 단계를 돌리기 전에 화면만 먼저 공개돼도 사실과 어긋나지 않게)
+  const hasOne = ["국내", "해외"].some(R => Object.values((D.weekly || {})[R] || {}).some(w => w && w.issue_summaries));
   const nb = D.boards.length, dom = enabled.filter(c => c.region === "국내").length, abroad = enabled.length - dom;
   return `<ol class="steps">
     <li><b>수집</b>커뮤니티 ${enabled.length}곳(국내 ${dom} · 해외 ${abroad})의 게시판 ${nb}개에서 게시글 목록과 본문을 매일 수집한다. 키워드 필터 없이 전체를 수집하고, 사이트별로 요청을 하나씩 순차 전송하며 요청 주체(User-Agent)를 사실대로 밝힌다. 작성자 정보는 수집하지 않는다.</li>
-    <li><b>분류 <span class="ai-l">AI</span></b>게시글 제목을 ${esc(mname(cl.model))}가 주제(${D.topics.length}종) · 긍정/부정 · 의견 유형으로 분류한다. ${cl.escalate ? `확신도가 낮은 글만 ${esc(mname(cl.escalate))}가 재분류한다(배치 처리로 비용 50% 절감).` : "배치 처리로 비용을 50% 줄인다."}</li>
+    <li><b>분류 <span class="ai-l">AI</span></b>게시글 제목을 ${esc(mname(cl.model))}가 주제(${D.topics.length}종) · 긍정/부정 · 의견 유형으로 분류한다. ${cl.escalate ? `확신도가 낮은 게시글만 ${esc(mname(cl.escalate))}가 재분류한다(배치 처리로 비용 50% 절감).` : "배치 처리로 비용을 50% 줄인다."}</li>
     <li><b>집계</b>커뮤니티별로 직전 ${D.rules.base_weeks}주 평시와 비교해, 비중이 급증한 키워드 그룹 · 신호 · 주제와 부정 비율을 이슈 후보로 선정한다. 커뮤니티는 합산하지 않는다.</li>
-    <li><b>본문 정독 <span class="ai-l">AI</span></b>이슈 후보마다 추천 상위 ${dr.n_top ?? 3}건과 무작위 ${dr.n_random ?? 3}건의 본문을 ${esc(mname(dr.model))}가 정독해 요약 · 근거 게시글(나온 의견과 그 글의 인용) · 원인 가설을 작성한다. 수집한 본문은 비공개로 보관하고 전문을 공개하지 않는다.</li>
+    <li><b>본문 정독 <span class="ai-l">AI</span></b>이슈 후보마다 그 커뮤니티의 게시글 가운데 추천 상위 ${dr.n_top ?? 3}건과 무작위 ${dr.n_random ?? 3}건의 본문을 ${esc(mname(dr.model))}가 정독해 요약 · 주요 의견(정독 게시글에서 확인된 의견과 해당 게시글의 인용) · 원인 가설을 작성한다.${dr.n_since ? ` ${esc(shortDay(dr.n_since))} 전에 정독한 이슈는 추천 상위 ${dr.n_before[0]}건과 무작위 ${dr.n_before[1]}건이다.` : ""}${hasOne ? " 여러 커뮤니티의 이슈 후보를 통합한 이슈는 커뮤니티별 정독 결과를 종합해 요약 하나로 작성한다." : ""} 수집한 본문은 비공개로 보관하고 전문을 공개하지 않는다.</li>
     <li><b>판단 초안 <span class="ai-l">AI</span></b>후보마다 평시 대비 크기 · 몇 주째 · 표본 크기 · 정독 요약 · 같은 주 대응을 근거로 Claude가 중요도(높음 · 보통 · 관찰)와 이유 · 권장 대응 초안을 쓴다.</li>
-    ${(D.method || {}).new_issues ? `<li><b>새 이슈 찾기 <span class="ai-l">AI</span></b>키워드 사전에 없는데 갑자기 늘어난 낱말의 글 제목을 Claude가 읽고 게임 운영에 대한 불만 · 요구 · 문의를 찾는다(${esc(D.method.new_issues.regions.join(" · "))}). 매일 찾은 것은 맨 위 어제 칸의 '새로 나온 이야기'에 보이고, 매주 찾은 것 가운데 이슈 후보 기준을 넘는 것은 임시 키워드 그룹으로 묶어 이슈 후보에 더한다. 8주 동안 이슈가 되지 않은 임시 그룹은 뺀다.</li>` : ""}
-    <li><b>공개</b>집계 값, 대표 글의 제목 · 링크, 본문에 실재하는 ${(dr.max_quote_words ?? 14) + 1}어절 미만 인용만 공개한다.</li></ol>`;
+    ${(D.method || {}).new_issues ? `<li><b>새 이슈 찾기 <span class="ai-l">AI</span></b>키워드 사전에 없는데 갑자기 늘어난 낱말의 게시글 제목을 Claude가 읽고 게임 운영에 대한 불만 · 요구 · 문의를 찾는다(${esc(D.method.new_issues.regions.join(" · "))}). 매일 찾은 것은 맨 위 어제 칸의 '새로 나온 이야기'에 보이고, 매주 찾은 것 가운데 이슈 후보 기준을 넘는 것은 임시 키워드 그룹으로 묶어 이슈 후보에 더한다. 8주 동안 이슈가 되지 않은 임시 그룹은 뺀다.</li>` : ""}
+    <li><b>공개</b>집계 값, 반응 상위 게시글의 제목 · 링크, 본문에 실재하는 ${(dr.max_quote_words ?? 14) + 1}어절 미만 인용만 공개한다.</li></ol>`;
 }
-// 모델 하나만 쓰는 게임(2026-11-23 아이온2): 참고 게임 정답 표의 같은 모델 정확도와 이 게임 글로 확인한 두 모델의 일치율
+// 모델 하나만 쓰는 게임(2026-11-23 아이온2): 참고 게임 정답 표의 같은 모델 정확도와 이 게임 게시글로 확인한 두 모델의 일치율
 function methodSingle() {
   const sg = (D.method || {}).single, ref = sg && sg.reference, ag = sg && sg.agreement;
   if (!ref && !ag) return '<p class="empty">모델 비교 결과가 아직 없다.</p>';
   const rate = x => x == null ? "–" : pct(x, 0), rows = [];
   if (ref) rows.push(`<tr><td>${esc(mname(sg.model))} 정확도<span class="sub" style="display:block">${esc(ref.game_name)} 정답 표 ${fmt(ref.gold_n)}건</span></td><td class="r">${accTxt(ref.topic)}</td><td class="r">${accTxt(ref.sentiment)}</td><td class="r">${accTxt(ref.opinion)}</td></tr>`);
-  if (ag) rows.push(`<tr><td>${esc((ag.models || []).map(mname).join(" · "))} 일치율<span class="sub" style="display:block">${esc(D.name)} 글 ${fmt(ag.n)}건</span></td><td class="r">${rate(ag.topic)}</td><td class="r">${rate(ag.sentiment)}</td><td class="r">${rate(ag.opinion)}</td></tr>`);
+  if (ag) rows.push(`<tr><td>${esc((ag.models || []).map(mname).join(" · "))} 일치율<span class="sub" style="display:block">${esc(D.name)} 게시글 ${fmt(ag.n)}건</span></td><td class="r">${rate(ag.topic)}</td><td class="r">${rate(ag.sentiment)}</td><td class="r">${rate(ag.opinion)}</td></tr>`);
   return `<div class="tablewrap"><table><thead><tr><th>기준</th><th class="r">주제</th><th class="r">긍정/부정</th><th class="r">의견 유형</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
 }
 function methodCompare() {
@@ -2227,8 +2300,8 @@ function methodCompare() {
       <td class="r">${accTxt(x.topic)}</td><td class="r">${accTxt(x.sentiment)}</td><td class="r">${accTxt(x.opinion)}</td><td class="r">${pct(x.low_confidence_share, 0)}</td>
       <td class="r">${usd((x.monthly_total_usd || [])[0])} ~ ${usd((x.monthly_total_usd || [])[1])}</td></tr>`).join("")}</tbody></table></div>
     ${reason ? `<p class="note" style="margin-top:8px">${reason}</p>` : ""}
-    <p class="note" style="margin-top:6px">정확도는 정답 표 ${fmt(c.gold_n)}건 기준 일치율이고, ± 뒤는 95% 신뢰 구간의 반폭이다(표본이 작아 몇 %p 차이는 우연일 수 있다). 같은 글 ${fmt(c.sample)}건을 모델별로 2회씩 분류했다. 'Haiku 5.5 + Opus 5.5'는 Haiku 결과 가운데 확신도가 낮은 글만 Opus 결과로 대체해 산출했다. '낮은 확신도 비율'은 모델이 스스로 확신이 낮다고 답한 글의 비율이다. 월 운영비는 이 비교에서 측정한 글 1,000건당 토큰 수에 주간 글 수를 곱한 분류 비용(배치 처리)에, 이슈 후보 정독 · 정확도 확인 같은 부대 비용(월 ${usd((c.extras_monthly_usd || [])[0])} ~ ${usd((c.extras_monthly_usd || [])[1])}, 추정)을 합산한 값이다.</p>
-    ${g ? `<h3>정답 표 작성 방법</h3><p>무작위 표본 ${fmt(c.sample)}건 가운데 ${fmt(g.posts)}건의 정답을 정했다. 글마다 주제 · 긍정/부정 · 의견 유형 세 칸, 모두 ${fmt(cells)}칸이다.</p>
+    <p class="note" style="margin-top:6px">정확도는 정답 표 ${fmt(c.gold_n)}건 기준 일치율이고, ± 뒤는 95% 신뢰 구간의 반폭이다(표본이 작아 몇 %p 차이는 우연일 수 있다). 같은 게시글 ${fmt(c.sample)}건을 모델별로 2회씩 분류했다. 'Haiku 5.5 + Opus 5.5'는 Haiku 결과 가운데 확신도가 낮은 게시글만 Opus 결과로 대체해 산출했다. '낮은 확신도 비율'은 모델이 스스로 확신이 낮다고 답한 게시글의 비율이다. 월 운영비는 이 비교에서 측정한 게시글 1,000건당 토큰 수에 주간 게시글 수를 곱한 분류 비용(배치 처리)에, 이슈 후보 정독 · 정확도 확인 같은 부대 비용(월 ${usd((c.extras_monthly_usd || [])[0])} ~ ${usd((c.extras_monthly_usd || [])[1])}, 추정)을 합산한 값이다.</p>
+    ${g ? `<h3>정답 표 작성 방법</h3><p>무작위 표본 ${fmt(c.sample)}건 가운데 ${fmt(g.posts)}건의 정답을 정했다. 게시글마다 주제 · 긍정/부정 · 의견 유형 세 칸, 모두 ${fmt(cells)}칸이다.</p>
     <ul style="padding-left:18px;margin:6px 0"><li>두 모델(Haiku 5.5 · Opus 5.5)의 답이 일치한 칸은 그 답을 정답으로 채택: ${fmt(g.cells["두 모델이 같은 답"] || 0)}칸</li>
     <li>사람이 사전에 직접 판정한 칸은 그 판정을 채택: ${fmt(g.cells["사람이 직접 판정"] || 0)}칸</li>
     <li>두 모델의 답이 다른 칸은 모델명을 가리고 순서를 섞은 두 선택지 가운데 사람이 선택: ${fmt(g.cells["사람이 고른 답"] || 0)}칸(${pick})</li></ul>
@@ -2246,11 +2319,11 @@ function renderMethod() {
   const lex = D.lexicon || {groups: {}, signals: {}}, gm = D.game_metrics;
   let h = `<h2 class="mh">분석 절차</h2>${methodFlow()}<h2 class="mh">분류 모델 선정: 정확도와 비용</h2>${methodCompare()}
     ${acc ? `<p class="note">최근 주간 검수: ${fmt(acc.judged)}건 중 정답률 ${pct(acc.accuracy)}(오차 ±${pct(acc.ci95)}).</p>` : ""}
-    <p class="note">분류 완료 글 ${fmt(D.classified_total)}건(적용 방식: ${esc(mname(D.classify.model))}${D.classify.escalate ? " + " + esc(mname(D.classify.escalate)) : ""}).</p><div style="height:14px"></div>`;
-  h += fold("비용", `<dl class="kvl">${chosen ? `<dt>월 운영비(추정)</dt><dd>${usd(chosen.monthly_total_usd[0])} ~ ${usd(chosen.monthly_total_usd[1])}(주간 분류 · 낮은 확신도 글 재분류 · 본문 정독 · 검수 포함)</dd>` : ""}
+    <p class="note">분류 완료 게시글 ${fmt(D.classified_total)}건(적용 방식: ${esc(mname(D.classify.model))}${D.classify.escalate ? " + " + esc(mname(D.classify.escalate)) : ""}).</p><div style="height:14px"></div>`;
+  h += fold("비용", `<dl class="kvl">${chosen ? `<dt>월 운영비(추정)</dt><dd>${usd(chosen.monthly_total_usd[0])} ~ ${usd(chosen.monthly_total_usd[1])}(주간 분류 · 낮은 확신도 게시글 재분류 · 본문 정독 · 검수 포함)</dd>` : ""}
     <dt>누적 API 비용</dt><dd>${items.length ? items.map(([k, v]) => `${esc(k)} ${usd(v)}`).join(" · ") + ` · 합계 ${usd(total)}` : "–"}</dd></dl>
     <p class="note" style="margin-top:6px">화면 수치를 만드는 분류에는 게시글 제목만 사용하고, ${D.classify.body !== false ? "본문 앞 1,000자를 넣은 분류는 비교용으로 따로 실행하며, " : ""}즉시 결과가 필요 없는 작업은 배치 처리(비용 50%)로 처리한다. 본문 정독은 이슈 후보에만 수행한다.</p>`);
-  h += fold("수집 현황(분모)", `<div class="tablewrap"><table><thead><tr><th>지역</th><th>게시판</th><th class="r">완료 주 수</th><th class="r">글 수</th><th class="r">중복 제목 제외 글</th></tr></thead><tbody>
+  h += fold("수집 현황(분모)", `<div class="tablewrap"><table><thead><tr><th>지역</th><th>게시판</th><th class="r">완료 주 수</th><th class="r">게시글 수</th><th class="r">중복 제목 제외 게시글</th></tr></thead><tbody>
     ${totals.map(x => `<tr><td>${esc(x.b.region)}</td><td>${esc(x.b.board_name && x.b.community_name.includes(x.b.board_name) ? x.b.community_name : x.b.community_name + " " + x.b.board_name)}</td><td class="r">${x.weeks}</td><td class="r">${fmt(x.total)}</td><td class="r">${fmt(x.spam)}</td></tr>`).join("")}</tbody></table></div>
     <p class="note" style="margin-top:6px">수집 기간: ${esc(yearWeek(D.weeks[0]))} 주부터 ${esc(yearWeek(D.weeks[D.weeks.length - 1]))} 주까지(완료된 주만, 게시판별 수집 기간 상이). 키워드 필터 없이 게시판 목록 전체를 수집한다.</p>`);
   h += fold("수집 대상과 이용 규칙", `<div class="tablewrap"><table><thead><tr><th>커뮤니티</th><th>지역</th><th>수집 여부</th><th>근거</th></tr></thead><tbody>
@@ -2259,15 +2332,15 @@ function renderMethod() {
     ${hasSteam() ? `<dt>스팀 동시 접속</dt><dd>SteamCharts 시간별 자료로 대시보드 주(월 ~ 일, 한국 시각)의 평균 · 최고를 계산하고, Valve 공식 API 현재 값으로 크기를 대조한다(글로벌 서버).</dd>` : ""}
     <dt>지금 상태</dt><dd>${gm ? `수집 중(최근 생성 ${esc(String(gm.generated_at || "").slice(0, 16).replace("T", " "))})` : "수집 전"}</dd></dl>`);
   h += fold("판정 기준(자체 설정 값)", `<dl class="kvl">
-    <dt>평시</dt><dd>직전 ${ru.base_weeks}주 평균(미수집 주 제외, ${ru.min_base_weeks}주 이상일 때만 산출). 연휴가 든 주도 넣는다. 글 수는 앞 ${ru.base_weeks}주의 평일 하루 평균 × 평일 수 + 주말 하루 평균 × (주말 + 공휴일 수)로 낸 기대값과 비교한다</dd>
-    <dt>이슈 후보</dt><dd>키워드 그룹 · 신호 · 주제는 비중이 평시의 ${ru.surge_ratio}배 이상이고 ${ru.surge_min_posts}건 이상일 때, 부정 비율은 평시 대비 ${pp(ru.neg_alert_pp)} 이상이고 분류 글이 ${ru.surge_min_posts}건 이상일 때 선정한다. 커뮤니티별로 비교한다</dd>
-    <dt>이슈 묶기</dt><dd>같은 항목이 한 주에 여러 커뮤니티에서 이슈 후보이면 주요 이슈 표에서 한 이슈로 묶는다. 제목 · 판단 · 반응은 판단이 가장 높은 커뮤니티의 것, 변화는 가장 크게 늘어난 커뮤니티의 값, 건수는 합계다. 주간 보고서 · 지난 이슈 후보 · 키워드 지형은 커뮤니티별 후보 그대로다</dd>
+    <dt>평시</dt><dd>직전 ${ru.base_weeks}주 평균(미수집 주 제외, ${ru.min_base_weeks}주 이상일 때만 산출). 연휴가 든 주도 넣는다. 게시글 수는 앞 ${ru.base_weeks}주의 평일 하루 평균 × 평일 수 + 주말 하루 평균 × (주말 + 공휴일 수)로 낸 기대값과 비교한다</dd>
+    <dt>이슈 후보</dt><dd>키워드 그룹 · 신호 · 주제는 비중이 평시의 ${ru.surge_ratio}배 이상이고 ${ru.surge_min_posts}건 이상일 때, 부정 비율은 평시 대비 ${pp(ru.neg_alert_pp)} 이상이고 분류 게시글이 ${ru.surge_min_posts}건 이상일 때 선정한다. 커뮤니티별로 비교한다</dd>
+    <dt>이슈 통합</dt><dd>동일 지표가 같은 주에 여러 커뮤니티에서 이슈 후보로 선정되면 주요 이슈 표에서 하나의 이슈로 통합한다. 제목 · 판단 · 반응은 판단 단계가 가장 높은 커뮤니티 기준이고, 변화는 증가 폭이 가장 큰 커뮤니티의 값, 건수는 합계다. 주간 보고서 · 지난 이슈 후보는 커뮤니티별 후보 기준이다</dd>
     <dt>판단 초안</dt><dd>높음 · 보통 · 관찰 세 단계(AI 초안)</dd>
-    <dt>업데이트 효과</dt><dd>점검 날부터 7일과 직전 7일 · 평시(그 앞 7일 8개 평균) 비교. 점검 뒤 7일 글 ${ru.update_min_posts}건 이상인 커뮤니티만 산출</dd>
+    <dt>업데이트 효과</dt><dd>점검 날부터 7일과 직전 7일 · 평시(그 앞 7일 8개 평균) 비교. 점검 뒤 7일 게시글 ${ru.update_min_posts}건 이상인 커뮤니티만 산출</dd>
     <dt>큰 업데이트</dt><dd>${(D.updates || []).filter(u => u.major).map(u => `${esc(u.date)} ${esc(u.name)}`).join(" · ") || "해당 없음"}(공식 공지와 조사로 별도 선정한 목록)</dd>
     <dt>변동 폭 기준(참고 기록)</dt><dd>평시 평균 + 표준편차 × ${ru.z_threshold}</dd>
     <dt>급상승 키워드</dt><dd>평시의 ${ru.rising_ratio}배 이상, 최소 ${Object.entries(ru.rising_min_count || {}).map(([k, v]) => `${esc(k)} ${v}건`).join(" · ")}</dd>
-    <dt>키워드와 이슈 잇기</dt><dd>키워드의 대표 글을 같은 주 이슈 후보에서 정독했으면 '같은 글', 키워드가 그 이슈의 이름 · 판단 초안 · 정독 요약 · 정독한 글 제목에 글자로 들어 있으면 '글자만 겹침'으로 잇는다(키워드 지형). 같은 이야기라는 판정이 아니다</dd>
+    <dt>키워드 · 이슈 연관 기준</dt><dd>키워드의 반응 상위 게시글이 같은 주 이슈의 정독 대상이면 '게시글 일치', 키워드가 이슈명 · 판단 초안 · 정독 요약 · 주요 의견 · 원인 가설 · 정독 게시글 제목에 포함되면 '키워드 일치'로 표시한다(키워드 지형). 동일 사안이라는 판정은 아니다</dd>
     <dt>기준 충족 횟수</dt><dd>${f.tested ? `비교 ${fmt(f.tested)}회 중 고정 기준 충족 ${fmt(f.fixed)}회(${pct(f.fixed / f.tested)}) · 변동 폭 기준 충족 ${fmt(f.z)}회(${pct(f.z / f.tested)})` : "비교한 주가 없다"}</dd>
     ${(D.classify.changes || []).map(v => v.from.model === v.to.model ? `<dt>분류 지시문 변경</dt><dd>${esc(v.week)} 주부터(판 ${esc(v.from.pv)} → ${esc(v.to.pv)})</dd>`
       : `<dt>분류 모델 변경</dt><dd>${esc(v.week)} 주부터(${esc(mname(v.from.model))} → ${esc(mname(v.to.model))}, 지시문 판 ${esc(v.from.pv)} → ${esc(v.to.pv)})</dd>`).join("")}</dl>
@@ -2293,8 +2366,8 @@ function renderHead() {
   // 머리 영역의 '데이터 … 생성 · 다음 집계 …' 줄은 2026-11-23 사용자 요청으로 뺐다
   const cl = D.classify, dr = (D.method || {}).deepread || {}, coms = D.communities.filter(c => c.enabled).map(c => c.name);
   $("#foot").innerHTML = `<p>데이터: ${esc(coms.join(", "))}의 게시판 목록과 ${esc(D.name)} 공식 공지. 매일 새벽 수집하고, 매주 월요일에 지난 한 주(월요일 ~ 일요일)를 집계한다.</p>
-    <p>AI: 제목 분류는 Claude ${esc(mname(cl.model))}${cl.escalate ? `(확신도가 낮은 글은 ${esc(mname(cl.escalate))})` : ""}, 이슈 후보 본문 정독과 판단 초안은 Claude ${esc(mname(dr.model))}. AI가 쓴 글은 'AI 초안' · 'AI 정독 요약'으로 표시한다.</p>
-    <p>커뮤니티 게시글을 집계한 화면으로, 게시글을 작성하지 않는 유저의 의견은 포함되지 않는다. 대표 글은 제목과 원문 링크만 표시하고 본문은 게재하지 않는다. 게시글의 저작권은 각 작성자와 커뮤니티에 있다.</p>`;
+    <p>AI: 제목 분류는 Claude ${esc(mname(cl.model))}${cl.escalate ? `(확신도가 낮은 게시글은 ${esc(mname(cl.escalate))})` : ""}, 이슈 후보 본문 정독과 판단 초안은 Claude ${esc(mname(dr.model))}. AI가 쓴 글은 'AI 초안' · 'AI 정독 요약'으로 표시한다.</p>
+    <p>커뮤니티 게시글을 집계한 화면으로, 게시글을 작성하지 않는 유저의 의견은 포함되지 않는다. 반응 상위 게시글은 제목과 원문 링크만 표시하고 본문은 게재하지 않는다. 게시글의 저작권은 각 작성자와 커뮤니티에 있다.</p>`;
 }
 function buildControls() {
   $("#gameSel").innerHTML = GAMES.map(x => `<option value="${esc(x.id)}" ${x.file ? "" : "disabled"}>${esc(x.name)}${x.file ? "" : "(" + esc(x.status || "준비 중") + ")"}</option>`).join("");
@@ -2323,7 +2396,7 @@ function ydayBar() {
   const yest = new Date(Date.now() + 9 * 3600e3 - 864e5).toISOString().slice(0, 10);
   const when = dd.date === yest ? `어제 ${day}` : `${day} 일간 요약`;
   const ratio = c => c.posts.ratio == null ? "–" : (c.surge && c.posts.ratio >= 2 ? `<span class="up">▲ ${times(c.posts.ratio)}</span>` : times(c.posts.ratio));
-  const upItems = c => [c.posts.base && c.posts.ratio >= 2 && c.posts.value - c.posts.base >= 30 ? `글 수 <span class="up">▲ ${times(c.posts.ratio)}</span>` : null,
+  const upItems = c => [c.posts.base && c.posts.ratio >= 2 && c.posts.value - c.posts.base >= 30 ? `게시글 수 <span class="up">▲ ${times(c.posts.ratio)}</span>` : null,
     ...Object.entries(c.signals || {}).filter(([, s]) => sigOver(s)).map(([n, s]) => `${esc(n)} <span class="up">▲ ${times(s.ratio)}</span>`)].filter(Boolean);
   const head = surges.length
     ? `<span class="yd-k">${esc(when)} 급증 ${surges.length}곳</span><span>${surges.map(c => `${esc(shortCom(c.community))} ${upItems(c).join(" · ")}`).join(" / ")}</span>`
@@ -2335,20 +2408,20 @@ function ydayBar() {
       <td class="r num">${fmt(c.posts.value)}</td><td class="r num">${c.posts.base != null ? fmt(Math.round(c.posts.base)) : "–"}</td><td class="r num">${ratio(c)}</td>
       <td>${sig.join("<br>") || muted("–")}</td><td>${(c.rising || []).slice(0, 4).map(r => `${esc(r.word)} <span class="muted num">${fmt(r.count)}</span>`).join(" · ") || muted("–")}</td></tr>`;
   }).join("");
-  const table = `<div class="tablewrap"><table class="yd-t"><thead><tr><th>커뮤니티</th><th class="r">글 수</th><th class="r">평소</th><th class="r">평소 대비</th><th>신호 급증</th><th>떠오른 낱말</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-  const memo = dd.surge_memo ? memoBlock(dd.surge_memo, coms) : surges.length ? `<p class="note" style="margin-top:8px">급증 메모는 그날 글 분류가 끝나면 붙는다(보통 오전 9시 전후).</p>` : "";
+  const table = `<div class="tablewrap"><table class="yd-t"><thead><tr><th>커뮤니티</th><th class="r">게시글 수</th><th class="r">평소</th><th class="r">평소 대비</th><th>신호 급증</th><th>떠오른 낱말</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  const memo = dd.surge_memo ? memoBlock(dd.surge_memo, coms) : surges.length ? `<p class="note" style="margin-top:8px">급증 메모는 그날 게시글 분류가 끝나면 붙는다(보통 오전 9시 전후).</p>` : "";
   const tops = coms.filter(c => (c.top || []).length).map(c => `<div><h3>${esc(shortCom(c.community))}</h3><ul class="yd-top">${c.top.map(t => `<li><a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.title)}</a> <span class="muted num">${t.pick === "댓글" ? `댓글 ${fmt(t.comments)}` : `조회 ${fmt(t.views)}`}</span></li>`).join("")}</ul></div>`).join("");
   return `<details class="yday"><summary>${head}${newHead}<span class="jmore">${dd.surge_memo && surges.length ? "급증 메모 보기" : "자세히"}${CHEV}</span></summary>
-    <div class="yd-b">${table}${newBlock(nw)}${memo}<details class="tablefold" style="padding:0;margin-top:10px"><summary>반응 큰 글(댓글 순 3건 · 조회 순 2건)</summary><div class="yd-tops">${tops}</div></details>
-    <p class="note" style="margin-top:8px">평소는 같은 요일 직전 4주 평균이다(평일 공휴일은 주말 평균). 급증은 글 수가 평소의 2배 이상이면서 30건 이상 많거나, 신호 낱말이 2배 이상이면서 10건 이상 많을 때다.</p></div></details>`;
+    <div class="yd-b">${table}${newBlock(nw)}${memo}<details class="tablefold" style="padding:0;margin-top:10px"><summary>반응 상위 게시글(댓글 순 3건 · 조회 순 2건)</summary><div class="yd-tops">${tops}</div></details>
+    <p class="note" style="margin-top:8px">평소는 같은 요일 직전 4주 평균이다(평일 공휴일은 주말 평균). 급증은 게시글 수가 평소의 2배 이상이면서 30건 이상 많거나, 신호 낱말이 2배 이상이면서 10건 이상 많을 때다.</p></div></details>`;
 }
-// 새로 나온 이야기 표: 이야기(이름 · 한 줄) · 종류 · 커뮤니티별 글 수 · 며칠째 · 댓글 많은 글 하나
+// 새로 나온 이야기 표: 이야기(이름 · 한 줄) · 종류 · 커뮤니티별 게시글 수 · 며칠째 · 댓글 많은 게시글 하나
 function newBlock(nw) {
   if (!nw) return "";
   const one = r => `${esc(shortCom(r.community))} <span class="num">${fmt(r.count)}</span>건 <span class="muted">(${r.first_seen ? "처음 나옴" : r.base != null && r.base < 1 ? "평소 1건 미만" : r.ratio != null ? `평소의 ${times1(r.ratio)}` : "평소 없음"})</span>`;
-  const body = nw.items.length ? `<div class="tablewrap"><table class="yd-t yd-nt"><thead><tr><th>이야기</th><th>종류</th><th>커뮤니티별 글 수</th><th>지속</th><th>댓글 많은 글</th></tr></thead><tbody>${nw.items.map(x => `<tr><td><b>${dotKeep(x.name)}</b><br><span class="muted">${esc(x.evidence)}</span></td><td class="nw">${dotKeep(x.kind)}</td><td class="nw">${x.rows.map(one).join("<br>")}</td><td class="nw">${x.days > 1 ? `${esc(shortDay(x.since))}부터 ${x.days}일째` : "처음"}</td><td><a href="${esc(x.post.url)}" target="_blank" rel="noopener noreferrer">${esc(x.post.title)}</a> <span class="muted num">댓글 ${fmt(x.post.comments)}</span></td></tr>`).join("")}</tbody></table></div>`
+  const body = nw.items.length ? `<div class="tablewrap"><table class="yd-t yd-nt"><thead><tr><th>이야기</th><th>종류</th><th>커뮤니티별 게시글 수</th><th>지속</th><th>댓글 많은 게시글</th></tr></thead><tbody>${nw.items.map(x => `<tr><td><b>${dotKeep(x.name)}</b><br><span class="muted">${esc(x.evidence)}</span></td><td class="nw">${dotKeep(x.kind)}</td><td class="nw">${x.rows.map(one).join("<br>")}</td><td class="nw">${x.days > 1 ? `${esc(shortDay(x.since))}부터 ${x.days}일째` : "처음"}</td><td><a href="${esc(x.post.url)}" target="_blank" rel="noopener noreferrer">${esc(x.post.title)}</a> <span class="muted num">댓글 ${fmt(x.post.comments)}</span></td></tr>`).join("")}</tbody></table></div>`
     : `<p class="note">${nw.status === "fail" ? "AI가 답하지 않아 이날은 찾지 못했다." : "이날은 새로 나온 이야기가 없다."}</p>`;
-  return `<div class="yd-new"><h3>새로 나온 이야기 <span class="ai-l">AI</span></h3>${body}<p class="note" style="margin-top:6px">키워드 사전에 없는데 하루 사이 크게 늘어난 낱말의 글 제목을 AI가 읽고 게임 운영에 대한 불만 · 요구 · 문의만 골랐다. 본문은 읽지 않았다. 매주 월요일 분석에서 다시 보고, 기준을 넘으면 이슈 표에 오른다.</p></div>`;
+  return `<div class="yd-new"><h3>새로 나온 이야기 <span class="ai-l">AI</span></h3>${body}<p class="note" style="margin-top:6px">키워드 사전에 없는데 하루 사이 크게 늘어난 낱말의 게시글 제목을 AI가 읽고 게임 운영에 대한 불만 · 요구 · 문의만 골랐다. 본문은 읽지 않았다. 매주 월요일 분석에서 다시 보고, 기준을 넘으면 이슈 표에 오른다.</p></div>`;
 }
 function memoBlock(m, coms) {
   const cs = (m.communities || []).filter(c => coms.some(x => x.community_id === c.community_id));
@@ -2356,7 +2429,7 @@ function memoBlock(m, coms) {
   return `<div class="memo"><h3>급증 메모 <span class="ai-l">AI 정독 요약</span></h3>${cs.map(c => {
     const s = c.sentiment || {};
     const senti = s.classified ? `부정 비율 ${pct(s.neg)} <span class="muted">(같은 요일 직전 4주 ${pct(s.neg_base)}, ${pp(s.neg - s.neg_base)})</span> · 주제 ${(s.topics || []).filter(t => t.topic !== "other").slice(0, 3).map(t => `${esc(t.name)} ${pct(t.share, 0)}${t.base != null ? ` <span class="muted">(평소 ${pct(t.base, 0)})</span>` : ""}`).join(", ")}` : esc(s.note || "분류 전");
-    const reads = (c.reads || []).map(r => `<li><b>${esc(r.label)}</b> <span class="muted num">${fmt(r.count)}건</span><br>${r.result ? esc(r.result.summary) : muted(esc(r.status))}${r.read && r.read.length ? ` <span class="muted">읽은 글 ${r.read.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${x.n}</a>`).join(" ")}</span>` : ""}</li>`).join("");
+    const reads = (c.reads || []).map(r => `<li><b>${esc(r.label)}</b> <span class="muted num">${fmt(r.count)}건</span><br>${r.result ? esc(r.result.summary) : muted(esc(r.status))}${r.read && r.read.length ? ` <span class="muted">읽은 게시글 ${r.read.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${x.n}</a>`).join(" ")}</span>` : ""}</li>`).join("");
     const first = (c.reads || []).find(r => r.result), one = first ? first.result.summary.split(/(?<=다\.)\s/)[0] : "";
     return `<div class="memo-c"><p class="memo-h"><span class="cdot" style="--c:${comColor(c.community_id)}"></span><b>${esc(shortCom(c.community))}</b> ${senti}</p>${one ? `<p class="memo-one">${esc(one)}</p>` : ""}
       <details class="memo-more"><summary>정독 요약 ${(c.reads || []).filter(r => r.result).length}건 모두 보기</summary><ul class="memo-r" style="margin-top:6px">${reads}</ul></details></div>`;
@@ -2377,33 +2450,33 @@ function renderMonthly() {
   }
   const chg = (a, b) => a == null || !b ? "–" : `${a >= b ? "+" : "−"}${Math.abs((a / b - 1) * 100).toFixed(1)}%`;
   const ppz = d => Math.abs(d) < 0.0005 ? "0.0%p" : pp(d);
-  h += `<div class="tablewrap"><table class="mt mcoms"><thead><tr><th>커뮤니티</th><th class="r">글 수</th><th class="r">하루 평균</th><th class="r">전달 대비</th><th class="r">부정 비율</th><th class="r">전달 대비</th><th class="r">순긍정</th><th>떠오른 낱말</th></tr></thead><tbody>${coms.map(c => {
+  h += `<div class="tablewrap"><table class="mt mcoms"><thead><tr><th>커뮤니티</th><th class="r">게시글 수</th><th class="r">하루 평균</th><th class="r">전달 대비</th><th class="r">부정 비율</th><th class="r">전달 대비</th><th class="r">순긍정</th><th>떠오른 낱말</th></tr></thead><tbody>${coms.map(c => {
     const s = c.sentiment, ps = c.sentiment_prev;
     return `<tr><td class="nw"><span class="cdot" style="--c:${comColor(c.community_id)}"></span>${esc(shortCom(c.community))}</td><td class="r num">${fmt(c.posts)}</td><td class="r num">${fmt(c.posts_per_day)}</td><td class="r num">${chg(c.posts, c.posts_prev)}</td>
       <td class="r num">${s ? pct(s.neg) : muted("–")}</td><td class="r num">${s && ps ? ppz(s.neg - ps.neg) : "–"}</td><td class="r num">${s ? (s.net >= 0 ? "+" : "−") + Math.abs(s.net * 100).toFixed(1) : "–"}</td>
       <td>${(c.rising || []).slice(0, 5).map(r => esc(r.word)).join(" · ") || muted("–")}</td></tr>`;
   }).join("")}</tbody></table></div>`;
   const partial = coms.filter(c => !c.sentiment);
-  h += `<div class="card-note"><p class="note">부정 비율 · 순긍정은 제목 분류로 집계한다(게임과 상관없는 글은 뺀다). 순긍정은 긍정 비율에서 부정 비율을 뺀 값(%p)이다.${partial.length ? ` ${partial.map(c => `${esc(shortCom(c.community))}은 그달 글의 ${pct(c.classified_share, 0)}만 분류돼`).join(", ")} 긍정/부정 · 주제를 내지 않았다(분류는 7/22부터).` : ""} 떠오른 낱말은 글 1천 건당 나온 수가 직전 3개월 평균의 3배 이상이면서 30건 이상인 낱말이다.</p></div></section>`;
+  h += `<div class="card-note"><p class="note">부정 비율 · 순긍정은 제목 분류로 집계한다(게임과 상관없는 게시글은 뺀다). 순긍정은 긍정 비율에서 부정 비율을 뺀 값(%p)이다.${partial.length ? ` ${partial.map(c => `${esc(shortCom(c.community))}은 그달 게시글의 ${pct(c.classified_share, 0)}만 분류돼`).join(", ")} 긍정/부정 · 주제를 내지 않았다(분류는 7/22부터).` : ""} 떠오른 낱말은 게시글 1천 건당 나온 수가 직전 3개월 평균의 3배 이상이면서 30건 이상인 낱말이다.</p></div></section>`;
   if (!state.mcom || !coms.some(c => c.community_id === state.mcom)) state.mcom = (coms.find(c => c.topics) || coms[0]).community_id;
   const mc = coms.find(c => c.community_id === state.mcom);
   h += `<section class="card" aria-labelledby="h-mtop"><div class="card-h"><h2 id="h-mtop">주제 비중과 긍정/부정이 강한 주제</h2><button type="button" class="info" aria-expanded="false" aria-controls="i-mtop" aria-label="지표 설명">${INFO_ICON}</button></div>
-    <div class="info-pop" id="i-mtop" hidden><p>주제 비중은 그 주제가 붙은 글의 비율이다(한 글에 주제가 둘이면 두 주제에 모두 집계한다). 긍정/부정이 강한 주제는 그달 30건 이상인 주제에서 고른다.</p></div>
+    <div class="info-pop" id="i-mtop" hidden><p>주제 비중은 그 주제가 붙은 게시글의 비율이다(한 게시글에 주제가 둘이면 두 주제에 모두 집계한다). 긍정/부정이 강한 주제는 그달 30건 이상인 주제에서 고른다.</p></div>
     <div class="ctrl"><span class="g"><span class="clab">커뮤니티</span>${seg("mcom", coms.map(c => [c.community_id, shortCom(c.community)]), state.mcom, "커뮤니티")}</span></div>`;
-  if (!mc.topics) h += `<div class="card-b"><p class="frame-empty">이 달은 분류된 글이 모자라 주제를 내지 않았다.</p></div></section>`;
+  if (!mc.topics) h += `<div class="card-b"><p class="frame-empty">이 달은 분류된 게시글이 모자라 주제를 내지 않았다.</p></div></section>`;
   else {
     const trow = t => `<tr><td>${esc(t.name)}</td><td class="r num">${pct(t.share)}</td><td class="r num">${t.share_prev != null ? pct(t.share_prev) : "–"}</td><td class="r num">${t.share_prev != null ? ppz(t.share - t.share_prev) : "–"}</td></tr>`;
-    const slist = (xs, k, lab) => `<div><h3>${lab}</h3><table class="mt"><thead><tr><th>주제</th><th class="r">${k === "neg" ? "부정" : "긍정"} 비율</th><th class="r">글</th></tr></thead><tbody>${xs.map(x => `<tr><td>${esc(x.name)}</td><td class="r num">${pct(x[k])}</td><td class="r num">${fmt(x.n)}</td></tr>`).join("")}</tbody></table></div>`;
+    const slist = (xs, k, lab) => `<div><h3>${lab}</h3><table class="mt"><thead><tr><th>주제</th><th class="r">${k === "neg" ? "부정" : "긍정"} 비율</th><th class="r">게시글</th></tr></thead><tbody>${xs.map(x => `<tr><td>${esc(x.name)}</td><td class="r num">${pct(x[k])}</td><td class="r num">${fmt(x.n)}</td></tr>`).join("")}</tbody></table></div>`;
     h += `<div class="card-b two"><div class="mcol"><h3>주제 비중</h3><table class="mt"><thead><tr><th>주제</th><th class="r">이번 달</th><th class="r">전달</th><th class="r">차이</th></tr></thead><tbody>${mc.topics.map(trow).join("")}</tbody></table></div>
       <div class="mstrong">${slist(mc.strong_neg || [], "neg", "부정이 강한 주제")}${slist(mc.strong_pos || [], "pos", "긍정이 강한 주제")}</div></div></section>`;
   }
   const issues = rep.issues || [], ups = rep.updates || [], eff = rep.update_effects || [];
   h += `<section class="card" aria-labelledby="h-miss"><div class="card-h"><h2 id="h-miss">그달의 이슈와 업데이트</h2></div><div class="card-b two">
     <div class="mcol"><h3>이슈 후보 ${issues.length}건</h3>${issues.length ? `<ul class="mlist">${issues.map(x => `<li><span class="num muted">${esc(weekRange(x.week))}</span> ${esc(shortCom(x.community))} · ${esc(x.label)}${x.level ? ` <span class="pill ${LEVEL_CLS[x.level] || "p-ign"}" style="height:22px;line-height:22px;font-size:12.5px;padding:0 9px">${esc(x.level)}</span>` : ""}</li>`).join("")}</ul>` : `<p class="frame-empty">이 달에는 이슈 후보가 없었다.</p>`}</div>
-    <div class="mcol"><h3>업데이트 ${ups.length}건</h3>${ups.length ? `<ul class="mlist">${ups.map(u => { const e = eff.filter(x => x.date === u.date); return `<li><span class="num muted">${esc(shortDay(u.date))}</span> ${u.major ? "<b>" + esc(updNames([u.name])) + "</b>" : esc(updNames([u.name]))}${e.length ? `<br><span class="muted">점검 뒤 7일 글 수: ${e.map(x => `${esc(shortCom(x.community))} 평시의 ${x.posts_ratio != null ? times(x.posts_ratio) : "–"}`).join(" · ")}</span>` : ""}</li>`; }).join("")}</ul>` : `<p class="frame-empty">이 달에 수집한 업데이트 공지가 없다.</p>`}</div></div></section>`;
+    <div class="mcol"><h3>업데이트 ${ups.length}건</h3>${ups.length ? `<ul class="mlist">${ups.map(u => { const e = eff.filter(x => x.date === u.date); return `<li><span class="num muted">${esc(shortDay(u.date))}</span> ${u.major ? "<b>" + esc(updNames([u.name])) + "</b>" : esc(updNames([u.name]))}${e.length ? `<br><span class="muted">점검 뒤 7일 게시글 수: ${e.map(x => `${esc(shortCom(x.community))} 평시의 ${x.posts_ratio != null ? times(x.posts_ratio) : "–"}`).join(" · ")}</span>` : ""}</li>`; }).join("")}</ul>` : `<p class="frame-empty">이 달에 수집한 업데이트 공지가 없다.</p>`}</div></div></section>`;
   const ms = months.slice(-6), at = (m, id) => dm.reports[m].communities.find(c => c.community_id === id) || {};
   const items = coms.map(c => ({label: shortCom(c.community), color: comColor(c.community_id)}));
-  h += `<section class="card" aria-labelledby="h-mtr"><div class="card-h"><h2 id="h-mtr">최근 ${ms.length}개월 추이</h2></div><div class="card-b two"><div>${chartBox("mposts", "하루 평균 글 수(건, 로그 척도)", items, "short", false)}</div><div>${chartBox("mneg", "부정 비율(%)", items, "short", false)}</div></div></section>`;
+  h += `<section class="card" aria-labelledby="h-mtr"><div class="card-h"><h2 id="h-mtr">최근 ${ms.length}개월 추이</h2></div><div class="card-b two"><div>${chartBox("mposts", "하루 평균 게시글 수(건, 로그 척도)", items, "short", false)}</div><div>${chartBox("mneg", "부정 비율(%)", items, "short", false)}</div></div></section>`;
   el.innerHTML = h;
   const labels = ms.map(m => `${+m.slice(5)}월`);
   const ds = f => coms.map(c => ({label: shortCom(c.community), data: ms.map(m => f(at(m, c.community_id))), borderColor: comColor(c.community_id), backgroundColor: comColor(c.community_id)}));
@@ -2421,38 +2494,43 @@ function drawTrendMonthly() {
   ms.forEach(m => dm.reports[m].communities.filter(c => c.region === state.region).forEach(c => { coms[c.community_id] = c.community; }));
   const items = Object.entries(coms).map(([id, n]) => ({label: shortCom(n), color: comColor(id)}));
   const ds = Object.entries(coms).map(([id, n]) => ({label: shortCom(n), data: ms.map(m => { const c = dm.reports[m].communities.find(x => x.community_id === id); return c ? c.posts : null; }), borderColor: comColor(id), backgroundColor: comColor(id)}));
-  $("#trendChart").innerHTML = chartBox("trend", "한 달 글 수(건, 로그 척도)", items, "tall", true, "커뮤니티의 모든 게시판을 한 달 내내 수집한 달만 그린다.");
+  $("#trendChart").innerHTML = chartBox("trend", "한 달 게시글 수(건, 로그 척도)", items, "tall", true, "커뮤니티의 모든 게시판을 한 달 내내 수집한 달만 그린다.");
   chart("trend", $("#c-trend"), {type: "line", data: {labels: ms.map(m => `${m.slice(2, 4)}년 ${+m.slice(5)}월`), datasets: ds}, options: opts({log: true})});
 }
 
 // ---------- 키워드 지형(2026-11-01, pending/2026-11-01-VOC-키워드지형-설계안.md) ----------
-// 급상승 키워드를 평시 대비 배수(가로, 로그 눈금) × 이번 주 글 수(세로)에 점으로 놓고 같은 주 이슈 후보와 잇는다.
-// 잇는 기준 둘: 낱말의 대표 글을 그 이슈에서 정독했으면 '같은 글'(남색 실선), 낱말이 이슈 이름 · 판단 초안 · 정독 요약 ·
-// 정독한 글 제목에 글자로 들어 있으면 '글자만 겹침'(회색 점선). 둘 다 같은 이야기라는 판정이 아니다(급상승 키워드는 제목을 자동으로 나눈 낱말)
+// 급상승 키워드를 평시 대비 배수(가로, 로그 눈금) × 이번 주 게시글 수(세로)에 점으로 놓고 같은 주 이슈 후보와 잇는다.
+// 잇는 기준 둘: 낱말의 반응 상위 게시글을 그 이슈에서 정독했으면 '같은 게시글'(남색 실선), 낱말이 이슈 이름 · 판단 초안 · 정독 요약 ·
+// 정독한 게시글 제목에 글자로 들어 있으면 '글자만 겹침'(회색 점선). 둘 다 같은 이야기라는 판정이 아니다(급상승 키워드는 제목을 자동으로 나눈 낱말)
 let KT = null, ktT = null;
 const KT_MC = document.createElement("canvas").getContext("2d");
 const ktW = (t, size = 12, wt = 500) => { KT_MC.font = `${wt} ${size}px ${getComputedStyle(document.body).fontFamily}`; return KT_MC.measureText(t).width; };
 function ktData(R = state.region, W = state.week) {
-  const items = WK(W).items || [];
+  // 이슈는 주요 이슈 표와 같이 커뮤니티끼리 묶은 이슈를 쓴다(2026-11-30). 묶인 커뮤니티 가운데 한 곳이라도 이어지면 그 이슈와 이어진 것으로 본다
+  const items = mergedItems(W);
   const kws = ((((D.rising || {})[R] || {})[W]) || []).map((k, i) => {
     const w = String(k.word).toLowerCase(), has = s => s != null && String(s).toLowerCase().includes(w);
     const links = [];
-    for (const it of items) {
-      const d = (D.deepread || {})[it.id], res = (d && d.result) || {}, read = (d && d.read) || [], where = [];
-      if (has(it.issue) || has(it.headline && it.headline.lead)) where.push("이슈 이름");
-      if (it.draft && ["insight", "reason", "action"].some(f => has(it.draft[f]))) where.push("판단 초안");
-      if (has(res.summary)) where.push("정독 요약");
-      if ((res.subissues || []).some(s => has(s.name) || has(s.quote))) where.push("근거 게시글");
-      if ((res.causes || []).some(c => has(c.event) || has(c.hypothesis))) where.push("원인 가설");
-      if (read.some(p => has(p.title))) where.push("정독한 글 제목");
-      const same = (k.reps || []).some(p => read.some(q => q.url === p.url));
-      if (same || where.length) links.push({id: it.id, same, where});
+    for (const mi of items) {
+      const where = new Set();
+      let same = false;
+      for (const it of mi.members) {
+        const d = (D.deepread || {})[it.id], res = (d && d.result) || {}, read = (d && d.read) || [];
+        if (has(it.issue) || has(it.headline && it.headline.lead)) where.add("이슈명");
+        if (it.draft && ["insight", "reason", "action"].some(f => has(it.draft[f]))) where.add("판단 초안");
+        if (has(res.summary)) where.add("정독 요약");
+        if ((res.subissues || []).some(s => has(s.name) || has(s.quote))) where.add("주요 의견");
+        if ((res.causes || []).some(c => has(c.event) || has(c.hypothesis))) where.add("원인 가설");
+        if (read.some(p => has(p.title))) where.add("정독 게시글 제목");
+        if ((k.reps || []).some(p => read.some(q => q.url === p.url))) same = true;
+      }
+      if (same || where.size) links.push({id: mi.id, same, where: [...where]});
     }
     return Object.assign({}, k, {i, key: `${k.word}@${k.community_id}`, links, same: links.some(l => l.same)});
   });
   return {items, kws};
 }
-// 가장 많이 이어진 낱말이 먼저: 이어진 이슈 수 → 같은 글로 이어졌는지 → 글 수
+// 가장 많이 이어진 낱말이 먼저: 이어진 이슈 수 → 같은 게시글로 이어졌는지 → 게시글 수
 const ktRank = (a, b) => b.links.length - a.links.length || (b.same ? 1 : 0) - (a.same ? 1 : 0) || b.count - a.count;
 // 최근 13주 급상승 목록 등장: 든 주는 남색, 안 든 주는 회색, 그 커뮤니티를 평시와 비교하지 못한 주는 빗금(판단 표의 13주 띠와 같은 모양)
 function ktHist(k) {
@@ -2482,69 +2560,59 @@ function renderTerrain() {
   const sel = ktSel();
   const coms = [...new Map(kws.map(k => [k.community_id, k.community])).entries()];
   const lead = linked.length
-    ? `급상승 키워드 ${kws.length}개 가운데 <b class="num">${linked.length}개</b>가 이번 주 이슈 후보와 이어진다. 가장 많이 이어진 키워드는 ${esc(shortCom(top.community))} <b>'${esc(top.word)}'</b>(<span class="num">${fmt(top.count)}건</span>, ${top.new ? "평시에 없던 키워드" : `평시의 <span class="up">${times1(top.ratio)}</span>`})로 이슈 후보 ${top.links.length}건과 이어진다.`
-    : `${items.length ? `급상승 키워드 ${kws.length}개 모두 이번 주 이슈 후보 ${items.length}건과 겹치는 글자가 없다.` : `이번 주는 이슈 후보가 없어 급상승 키워드 ${kws.length}개를 이슈와 잇지 않았다.`} 글이 가장 많은 키워드는 ${esc(shortCom(top.community))} <b>'${esc(top.word)}'</b>(<span class="num">${fmt(top.count)}건</span>, ${top.new ? "평시에 없던 키워드" : `평시의 <span class="up">${times1(top.ratio)}</span>`})다.`;
+    ? `급상승 키워드 ${kws.length}개 가운데 <b class="num">${linked.length}개</b>가 이번 주 이슈와 연관된다. 연관 이슈가 가장 많은 키워드는 ${esc(shortCom(top.community))} <b>'${esc(top.word)}'</b>(<span class="num">${fmt(top.count)}건</span>, ${top.new ? "평시에 없던 키워드" : `평시의 <span class="up">${times1(top.ratio)}</span>`})로, 이슈 ${top.links.length}건과 연관된다.`
+    : `${items.length ? `급상승 키워드 ${kws.length}개 모두 이번 주 이슈 ${items.length}건과 일치하는 항목이 없다.` : `이번 주는 이슈가 없어 급상승 키워드 ${kws.length}개의 연관 이슈를 판정하지 않았다.`} 게시글이 가장 많은 키워드는 ${esc(shortCom(top.community))} <b>'${esc(top.word)}'</b>(<span class="num">${fmt(top.count)}건</span>, ${top.new ? "평시에 없던 키워드" : `평시의 <span class="up">${times1(top.ratio)}</span>`})다.`;
   const comCtl = coms.length > 1
     ? coms.map(([id, n]) => `<button type="button" class="lg" data-kc="${esc(id)}" aria-pressed="${!state.ktOff.has(id)}"><span class="sw dot" style="--c:${comColor(id)}"></span>${esc(shortCom(n))} <span class="num muted">${kws.filter(k => k.community_id === id).length}</span></button>`).join("")
     : `<span class="kt-static"><span class="cdot" style="--c:${comColor(coms[0][0])};margin-right:0"></span>${esc(shortCom(coms[0][1]))} ${kws.length}개</span>`;
   const ring = `<svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="${NAVY}" stroke-width="1.6"/><circle cx="8" cy="8" r="3.5" fill="#94a3b8"/></svg>`;
-  const nm = namer(items);
-  const issCol = items.length
-    ? `<p class="kt-ih">같은 주 이슈 후보 ${items.length}건</p><ol class="kt-il" id="ktIl">${items.map(it => {
-        const n = kws.filter(k => k.links.some(l => l.id === it.id)).length, lv = it.judgment && it.judgment.level;
-        return `<li data-id="${esc(it.id)}"><a href="${esc(queryFor("judge", it.id))}" class="kt-go" data-issue="${esc(it.id)}">
-          <span class="kt-ir1">${lv ? `<span class="pill sm ${LEVEL_CLS[lv] || "p-ign"}">${esc(lv)}</span>` : ""}<span class="kt-in">${esc(nm(it).name)}</span></span>
-          <span class="kt-ir2">${nm(it).dup ? "" : esc(shortCom(it.community)) + " · "}<span class="up num">▲ ${esc(it.change)}</span> · 이어진 키워드 ${n}개</span></a></li>`;
-      }).join("")}</ol>`
-    : `<p class="kt-ih">같은 주 이슈 후보</p><p class="frame-empty">이번 주 이슈 후보가 없다.</p>`;
   const card = `<section class="card" aria-labelledby="h-kt" style="margin-top:16px"><div class="card-h"><h2 id="h-kt">급상승 키워드 지형 · ${kws.length}개</h2></div>
     <p class="kt-lead">${lead}</p>
-    <div class="kt-ctrl">${comCtl}<label class="kt-chk"><input type="checkbox" id="ktOnly"${state.ktOnly ? " checked" : ""}${linked.length ? "" : " disabled"}><span>이슈와 이어진 키워드만 <span class="num muted">${linked.length}개</span></span></label>
-      <span class="kt-key"><span>${svgSwatch(NAVY)}같은 글로 이어짐</span><span>${svgSwatch(NOTE_LINE, "4 3")}글자만 겹침</span><span>${ring}이어진 키워드</span></span></div>
+    <div class="kt-ctrl">${comCtl}<label class="kt-chk"><input type="checkbox" id="ktOnly"${state.ktOnly ? " checked" : ""}${linked.length ? "" : " disabled"}><span class="kp-ring">${ring}이슈 연관 키워드만 <span class="num muted">${linked.length}개</span></span></label></div>
     <div class="kt-wrap" id="ktWrap"><svg class="kt-links" id="ktLinks" aria-hidden="true"></svg>
-      <div class="kt-plot"><div class="chead"><span class="ylab">이번 주 글 수(제목에 키워드가 든 글, 건)</span></div><div class="kt-svg" id="ktPlot"></div><p class="kt-xlab">평시 대비 배수(로그 눈금)</p></div>
-      <div class="kt-iss">${issCol}</div><div class="tip" hidden></div></div>
-    <div class="kt-notes"><p class="note">선은 같은 이야기라는 판정이 아니다.</p>
-      <p class="note">급상승 키워드는 제목을 자동으로 나눈 낱말이라 뜻 없는 조각이 섞일 수 있다.</p></div>
-    <div class="kt-det" id="ktDet" aria-live="polite">${ktDetail(sel)}</div></section>`;
+      <div class="kt-plot"><div class="chead"><span class="ylab">이번 주 게시글 수(제목에 키워드가 든 게시글, 건)</span></div><div class="kt-svg" id="ktPlot"></div><p class="kt-xlab">평시 대비 배수(로그 눈금)</p></div>
+      <div class="kt-pan" id="ktPan" aria-live="polite">${ktPanel(sel)}</div><div class="tip" hidden></div></div></section>`;
   const rows = kws.slice().sort((a, b) => b.count - a.count).map(k => {
     const h = ktHist(k), on = h.filter(x => x === true).length;
-    const ls = k.links.map(l => { const it = items.find(x => x.id === l.id); return it ? `${esc(nm(it).name)}${l.same ? " <b>(같은 글)</b>" : ""}` : ""; }).filter(Boolean);
+    const ls = k.links.map(l => { const it = items.find(x => x.id === l.id); return it ? `${esc(ktTitle(it))}${l.same ? " <b class=\"nw\">(게시글 일치)</b>" : ""}` : ""; }).filter(Boolean);
     return `<tr${k.key === sel.key ? ' class="sel"' : ""}><td class="nw"><button type="button" class="kt-pick" data-key="${esc(k.key)}">${esc(k.word)}</button></td><td class="nw">${esc(shortCom(k.community))}</td><td class="r">${fmt(k.count)}</td>
       <td class="r">${k.new ? "새 키워드<span class=\"sub\" style=\"display:block\">평시 0건</span>" : times1(k.ratio) + `<span class="sub" style="display:block">평시 ${k.base}건</span>`}</td>
-      <td class="nw">${strip(h, true)}<span class="num">${on}번</span></td><td>${ls.join("<br>") || muted("없음")}</td>
+      <td class="nw">${strip(h, true)}<span class="num">${on}회</span></td><td>${ls.join("<br>") || muted("없음")}</td>
       <td>${(k.reps || []).map(p => `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>`).join("<br>") || muted("없음")}</td></tr>`;
   }).join("");
   const table = `<section class="card" aria-labelledby="h-ktt" id="rising"><div class="card-h"><h2 id="h-ktt">급상승 키워드 표</h2><span class="sub">13주 등장은 급상승 목록에 든 주의 수</span></div>
-    <div class="tablewrap"><table class="kt-tab"><thead><tr><th>키워드</th><th>커뮤니티</th><th class="r">글 수</th><th class="r">평시 대비</th><th>최근 13주 등장</th><th>이어진 이슈 후보</th><th>대표 글</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="tablewrap"><table class="kt-tab"><thead><tr><th>키워드</th><th>커뮤니티</th><th class="r">게시글 수</th><th class="r">평시 대비</th><th>최근 13주 등장</th><th>연관 이슈</th><th>반응 상위 게시글</th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="note" style="padding:10px 18px 14px">${esc(crit)}</p></section>`;
   el.innerHTML = card + table;
   ktDraw();
 }
-function ktDetail(k) {
-  const items = KT.items, nm = namer(items), h = ktHist(k), on = h.filter(x => x === true).length;
-  const readIn = p => items.filter(it => (((D.deepread || {})[it.id] || {}).read || []).some(q => q.url === p.url));
-  const reps = (k.reps || []).map(p => { const ins = readIn(p); return `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
-      <span class="meta num">${esc(p.board || shortCom(p.community))} · ${esc(shortDay(p.date))}${p.comments != null ? ` · 댓글 ${fmt(p.comments)}` : ""}${p.views != null ? ` · 조회 ${fmt(p.views)}` : ""}${ins.length ? ` · <b style="color:var(--text)">이슈 '${esc(nm(ins[0]).name)}'에서 정독한 글</b>` : ""}</span></li>`; }).join("");
-  const links = k.links.map(l => {
+const ktTitle = it => (it.draft && it.draft.title) || it.issue;
+// 오른쪽 칸(2026-11-30 사용자 "키워드 눌렀을때 연결된글 좀더 잘보이게 해줘"): 고른 키워드의 반응 상위 게시글과 이어진 이슈(누르면 이슈 팝업)를 그림 옆에 둔다.
+// 게시글이 먼저다: 급상승 키워드는 제목을 나눈 낱말이라 낱말만으로는 무슨 이야기인지 알 수 없고, 이어진 이슈가 많아도 게시글이 칸 아래로 밀리지 않는다.
+// 줄의 꼬리표가 선의 뜻을 말한다: '같은 게시글'(실선) = 키워드의 반응 상위 게시글을 그 이슈에서 정독했다, '글자만 겹침'(점선) = 키워드가 이슈의 글자에 들어 있을 뿐이다
+function ktPanel(k) {
+  const items = KT.items, h = ktHist(k), on = h.filter(x => x === true).length;
+  const tag = (same, tip, text) => `<span class="kp-t ${same ? "kp-same" : "kp-text"}" title="${esc(tip)}">${text || (same ? "게시글 일치" : "키워드 일치")}</span>`;
+  const readIn = p => items.some(mi => mi.members.some(it => (((D.deepread || {})[it.id] || {}).read || []).some(q => q.url === p.url)));
+  const links = k.links.slice().sort((a, b) => (b.same ? 1 : 0) - (a.same ? 1 : 0)).map(l => {
     const it = items.find(x => x.id === l.id); if (!it) return "";
     const lv = it.judgment && it.judgment.level;
-    const how = [l.same ? "<b>같은 글</b>: 이 키워드의 대표 글을 이 이슈에서 정독했다" : "", l.where.length ? `글자 겹침: ${l.where.join(" · ")}` : ""].filter(Boolean).join(" · ");
-    return `<li><span class="kd-l1">${lv ? `<span class="pill sm ${LEVEL_CLS[lv] || "p-ign"}">${esc(lv)}</span>` : ""}<b>${esc(nm(it).name)}</b><span class="muted">${nm(it).dup ? "" : esc(shortCom(it.community)) + " · "}<span class="up num">▲ ${esc(it.change)}</span></span>
-      <a href="${esc(queryFor("judge", it.id))}" class="kt-go" data-issue="${esc(it.id)}">판단 표에서 보기</a></span><span class="kd-l2">${how}</span></li>`;
+    const tip = l.same ? "키워드의 반응 상위 게시글이 이 이슈의 정독 대상에 포함" : `키워드 포함 항목: ${l.where.join(" · ")}`;
+    return `<li><button type="button" class="kp-i" data-iss="${esc(it.id)}" aria-haspopup="dialog">${lv ? `<span class="pill sm ${LEVEL_CLS[lv] || "p-ign"}">${esc(lv)}</span>` : ""}<span class="kp-n">${dotKeep(ktTitle(it))}</span>${tag(l.same, tip)}</button></li>`;
   }).join("");
-  return `<div class="kd-h"><span class="kd-w">'${esc(k.word)}'</span><span><span class="cdot" style="--c:${comColor(k.community_id)}"></span>${esc(shortCom(k.community))}</span>
-      <span class="num">이번 주 ${fmt(k.count)}건 · 평시 ${k.new ? "0" : esc(String(k.base))}건 · ${k.new ? "평시에 없던 키워드" : `평시의 <span class="up">${times1(k.ratio)}</span>`}</span></div>
-    <div class="kd-grid"><div><h3 class="dh">최근 13주 급상승 목록 등장 ${on}번</h3><p>${strip(h)}</p>
-        <h3 class="dh">대표 글 ${(k.reps || []).length}건</h3>${reps ? `<ul class="reps">${reps}</ul>` : `<p class="muted">대표 글이 없다.</p>`}</div>
-      <div><h3 class="dh">이어진 이슈 후보 ${k.links.length}건</h3>${links ? `<ul class="kd-links">${links}</ul>` : `<p class="muted">${KT.items.length ? "이번 주 이슈 후보와 겹치는 글자가 없다." : "이번 주는 이슈 후보가 없다."}</p>`}</div></div>`;
+  const reps = (k.reps || []).map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" title="${esc(p.title)}">${esc(p.title)}</a>
+      <span class="meta num"><span>${esc(shortDay(p.date))}${p.comments != null ? ` · 댓글 ${fmt(p.comments)}` : ""}${p.views != null ? ` · 조회 ${fmt(p.views)}` : ""}</span>${readIn(p) ? tag(true, "연관 이슈의 정독 대상 게시글", "정독 대상") : ""}</span></li>`).join("");
+  return `<div class="kp-h"><span class="kp-w">${esc(k.word)}</span><span class="kp-m"><span class="cdot" style="--c:${comColor(k.community_id)}"></span>${esc(shortCom(k.community))} · <span class="num">${fmt(k.count)}건</span> · ${k.new ? "평시에 없던 키워드" : `평시의 <span class="up num">${times1(k.ratio)}</span>`}</span></div>
+    <h3 class="kp-s">반응 상위 게시글</h3>${reps ? `<ul class="reps">${reps}</ul>` : `<p class="kp-none">반응 상위 게시글 없음</p>`}
+    <h3 class="kp-s">연관 이슈 ${k.links.length}건</h3>${links ? `<ul class="kp-il">${links}</ul>` : `<p class="kp-none">${items.length ? "연관 이슈 없음" : "이번 주 이슈 없음"}</p>`}
+    <div class="kp-hist">${strip(h, true)}<span>최근 13주 등장 <span class="num">${on}회</span></span></div>`;
 }
 function ktDraw() {
   const box = $("#ktPlot"), wrap = $("#ktWrap");
   if (!KT || !box || !box.offsetParent) return;
   const {kws} = KT, sel = ktSel();
   const vis = kws.filter(k => !state.ktOff.has(k.community_id) && (!state.ktOnly || k.links.length));
-  const W = Math.max(260, Math.round(box.clientWidth)), narrow = W < 520, H = narrow ? 280 : 340;
+  const W = Math.max(260, Math.round(box.clientWidth)), narrow = W < 520, H = narrow ? 280 : 380;
   const hasNew = kws.some(k => k.new), NW = hasNew ? (narrow ? 58 : 76) : 0, GAP = hasNew ? 12 : 0;
   const L = 40, R = 6, T = 10, B = 24, pw = W - L - R - NW - GAP, ph = H - T - B;
   // 가로 눈금은 모든 낱말로 정한다(고르기를 바꿔도 점 자리가 움직이지 않게)
@@ -2553,7 +2621,7 @@ function ktDraw() {
   const X = r => L + (Math.log10(r) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo)) * pw;
   const {top, ticks} = niceScale(Math.max(...kws.map(k => k.count)));
   const Y = v => T + ph - v / top * ph, x0 = L + pw + GAP;
-  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="group" aria-label="급상승 키워드 ${vis.length}개: 가로는 평시 대비 배수, 세로는 이번 주 글 수">`;
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="group" aria-label="급상승 키워드 ${vis.length}개: 가로는 평시 대비 배수, 세로는 이번 주 게시글 수">`;
   for (const t of ticks) s += `<line x1="${L}" x2="${L + pw}" y1="${Y(t).toFixed(1)}" y2="${Y(t).toFixed(1)}" stroke="${t === 0 ? BASE_LINE : GRID}"/>`;
   s += `<g font-size="11" fill="${TICK}" text-anchor="end">${ticks.map(t => `<text x="${L - 6}" y="${(Y(t) + 4).toFixed(1)}">${fmt(t)}</text>`).join("")}</g>`;
   const xt = [lo, 10, 30, 100, 300, 1000, 3000, 10000].filter(v => v >= lo && v <= hi);
@@ -2572,11 +2640,11 @@ function ktDraw() {
     if (k.new) px = Math.max(x0 + 8, Math.min(x0 + NW - 8, px));
     pts.push({k, x: px, y: py});
   });
-  // 이름: 고른 낱말 → 이어진 낱말 → 글 수 순으로, 다른 이름 · 점과 겹치지 않을 때만 쓴다
+  // 이름: 고른 낱말 → 이어진 낱말 → 게시글 수 순으로, 다른 이름 · 점과 겹치지 않을 때만 쓴다
   const boxes = [], order = pts.slice().sort((a, b) => (b.k.key === sel.key) - (a.k.key === sel.key) || b.k.links.length - a.k.links.length || b.k.count - a.k.count);
   const labels = [];
   // 이름은 점 오른쪽에 먼저, 겹치면 왼쪽에 둔다(같은 높이의 새 낱말 둘이 나란히 설 때). 고리를 두른 점은 고리 밖에서 시작한다
-  const lim = narrow || !$("#ktIl") ? W : x0 + NW + 36;
+  const lim = narrow || !$("#ktPan") ? W : x0 + NW + 24;
   for (const p of order) {
     const bold = p.k.key === sel.key, tw = ktW(p.k.word, 12, bold ? 700 : 500), off = p.k.links.length ? 12 : 9;
     let put = null;
@@ -2593,7 +2661,7 @@ function ktDraw() {
   }
   for (const p of pts) {
     const k = p.k, on = k.key === sel.key;
-    const al = `${k.word}, ${shortCom(k.community)}, 이번 주 ${k.count}건, ${ktRatio(k)}${k.links.length ? `, 이슈 후보 ${k.links.length}건과 이어짐` : ""}`;
+    const al = `${k.word}, ${shortCom(k.community)}, 이번 주 ${k.count}건, ${ktRatio(k)}${k.links.length ? `, 연관 이슈 ${k.links.length}건` : ""}`;
     s += `<g class="kp" data-key="${esc(k.key)}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${esc(al)}"><circle class="hit" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="13" fill="transparent" stroke="none"/>`
       + (k.links.length ? `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="9" fill="none" stroke="${NAVY}" stroke-width="1.6"/>` : "")
       + `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${on ? 6.5 : 5}" fill="${comColor(k.community_id)}" stroke="${on ? "#0f172a" : "#fff"}" stroke-width="${on ? 2 : 1.5}"/></g>`;
@@ -2602,26 +2670,41 @@ function ktDraw() {
   box.innerHTML = s;
   KT.pts = pts;
   ktLinks();
+  const pan = $("#ktPan"); if (pan) pan.onscroll = () => ktLinks();
 }
-// 선: 점에서 오른쪽 이슈 칸의 줄 왼쪽 끝까지. 이슈 칸이 숨은 폭(760px 이하)에서는 그리지 않는다
-function ktLinks(hotIssue = null) {
-  const svg = $("#ktLinks"), wrap = $("#ktWrap"), box = $("#ktPlot"), il = $("#ktIl");
+// 선(2026-11-30 사용자 "엉키는것도 엉키는건데 표밖으로 나가잖아"): 고른 키워드의 점에서 오른쪽 칸의 이어진 이슈 줄까지만 긋는다.
+// 그림 안에는 점 높이의 가로 줄 하나만 지나가고, 그림과 오른쪽 칸 사이에서 세로 줄 하나로 내려가(올라가) 줄마다 짧은 가지를 낸다.
+// 가지끼리 만나지 않으니 엉키지 않고, 다른 키워드의 점 위를 비스듬히 지나가지 않아 다른 점과 이어진 것처럼 보이지 않는다.
+// 오른쪽 칸은 그림과 높이가 같아 선이 그림 아래로 내려가지 않는다. 칸 안에서 스크롤로 가려진 줄에는 긋지 않는다.
+// 오른쪽 칸이 그림 아래로 내려가는 폭(760px 이하)에서는 그리지 않는다
+const KT_WEAK = "#64748b";   // 키워드 일치(점선)의 선 색: 눈금 선(#94a3b8)보다 진하게(사용자 "점선이 잘안보이는데")
+function ktLinks() {
+  const svg = $("#ktLinks"), wrap = $("#ktWrap"), box = $("#ktPlot"), pan = $("#ktPan");
   if (!svg || !KT || !KT.pts) return;
-  if (!il || getComputedStyle(svg).display === "none") { svg.innerHTML = ""; return; }
-  const wr = wrap.getBoundingClientRect(), br = $("svg", box).getBoundingClientRect(), sel = ktSel();
-  const ends = {};
-  $$("li", il).forEach(li => { const r = li.getBoundingClientRect(); ends[li.dataset.id] = {x: r.left - wr.left - 6, y: r.top - wr.top + r.height / 2}; });
+  const sel = ktSel(), p = KT.pts.find(x => x.k.key === sel.key);
+  if (!pan || !p || getComputedStyle(svg).display === "none") { svg.innerHTML = ""; return; }
+  const wr = wrap.getBoundingClientRect(), br = $("svg", box).getBoundingClientRect(), pr = pan.getBoundingClientRect();
+  const sx = br.left - wr.left + p.x, sy = br.top - wr.top + p.y, tx = pr.left - wr.left - 44, f = v => v.toFixed(1);
+  const rows = $$(".kp-i", pan).map(b => {
+    const r = b.getBoundingClientRect(), cy = r.top + r.height / 2, l = sel.links.find(x => x.id === b.dataset.iss);
+    return {cy, ex: r.left - wr.left - 4, ey: cy - wr.top, same: !!(l && l.same)};
+  }).filter(r => r.cy > pr.top + 4 && r.cy < pr.bottom - 4);
+  if (!rows.length || tx < sx + 12) { svg.innerHTML = ""; return; }
   let s = "";
-  const segs = [];
-  for (const p of KT.pts) for (const l of p.k.links) {
-    const e = ends[l.id]; if (!e) continue;
-    const sx = br.left - wr.left + p.x, sy = br.top - wr.top + p.y, mx = sx + (e.x - sx) * 0.55;
-    const focus = hotIssue ? l.id === hotIssue : p.k.key === sel.key;
-    segs.push({focus, d: `M${sx.toFixed(1)} ${sy.toFixed(1)} C${mx.toFixed(1)} ${sy.toFixed(1)} ${mx.toFixed(1)} ${e.y.toFixed(1)} ${e.x.toFixed(1)} ${e.y.toFixed(1)}`, same: l.same});
+  // 글자만 겹친 이슈: 회색 점선 한 벌. 조각마다 한 번만 그어 점선이 겹쳐 뭉개지지 않는다
+  const weak = rows.filter(r => !r.same);
+  if (weak.length) {
+    const wy = weak.map(r => r.ey), top = Math.min(sy, ...wy), bot = Math.max(sy, ...wy);
+    s += `<path d="M${f(sx)} ${f(sy)}H${f(tx)}M${f(tx)} ${f(top)}V${f(bot)}${weak.map(r => `M${f(tx)} ${f(r.ey)}H${f(r.ex)}`).join("")}" fill="none" stroke="${KT_WEAK}" stroke-width="1.5" stroke-dasharray="5 4"/>`;
   }
-  segs.sort((a, b) => a.focus - b.focus);   // 강조할 선을 맨 위에
-  for (const g of segs) s += `<path d="${g.d}" fill="none" stroke="${g.same ? NAVY : NOTE_LINE}" stroke-width="${g.same ? 1.6 : 1.3}"${g.same ? "" : ' stroke-dasharray="4 3"'} opacity="${g.focus ? 1 : 0.22}"/>`;
-  s += Object.values(ends).map(e => `<circle cx="${e.x.toFixed(1)}" cy="${e.y.toFixed(1)}" r="2.5" fill="${NOTE_LINE}"/>`).join("");
+  // 같은 게시글로 이어진 이슈: 진한 실선을 모서리를 둥글려 점에서 줄까지 잇는다(회색 점선 위에 그린다)
+  for (const r of rows.filter(r => r.same)) {
+    const dy = r.ey - sy, q = Math.min(8, Math.abs(dy) / 2), sg = dy < 0 ? -1 : 1;
+    const d = Math.abs(dy) < 1 ? `M${f(sx)} ${f(sy)}H${f(r.ex)}`
+      : `M${f(sx)} ${f(sy)}H${f(tx - q)}Q${f(tx)} ${f(sy)} ${f(tx)} ${f(sy + sg * q)}V${f(r.ey - sg * q)}Q${f(tx)} ${f(r.ey)} ${f(tx + q)} ${f(r.ey)}H${f(r.ex)}`;
+    s += `<path d="${d}" fill="none" stroke="${NAVY}" stroke-width="1.7"/>`;
+  }
+  s += rows.map(r => `<circle cx="${f(r.ex)}" cy="${f(r.ey)}" r="3" fill="${r.same ? NAVY : KT_WEAK}"/>`).join("");
   svg.innerHTML = s;
 }
 function ktPick(key, focus) {
@@ -2633,7 +2716,7 @@ function ktTip(g, show) {
   if (!tip) return;
   if (!show) { tip.hidden = true; return; }
   const k = KT.kws.find(x => x.key === g.dataset.key); if (!k) return;
-  tip.innerHTML = `<b>${esc(k.word)}</b> · ${esc(shortCom(k.community))}<br>이번 주 ${fmt(k.count)}건 · 평시 ${k.new ? 0 : esc(String(k.base))}건<br>${esc(ktRatio(k))}${k.links.length ? `<br>이슈 후보 ${k.links.length}건과 이어짐${k.same ? "(같은 글 포함)" : ""}` : ""}`;
+  tip.innerHTML = `<b>${esc(k.word)}</b> · ${esc(shortCom(k.community))}<br>이번 주 ${fmt(k.count)}건 · 평시 ${k.new ? 0 : esc(String(k.base))}건<br>${esc(ktRatio(k))}${k.links.length ? `<br>연관 이슈 ${k.links.length}건${k.same ? "(게시글 일치 포함)" : ""}` : ""}`;
   tip.hidden = false;
   const wr = $("#ktWrap").getBoundingClientRect(), r = g.getBoundingClientRect(), tw = tip.offsetWidth;
   let x = r.right - wr.left + 6; if (x + tw > wr.width) x = r.left - wr.left - 6 - tw;
@@ -2642,6 +2725,7 @@ function ktTip(g, show) {
 document.addEventListener("click", e => {
   const t = e.target;
   const g = t.closest(".kp"); if (g) { ktPick(g.dataset.key); return; }
+  const ki = t.closest(".kp-i"); if (ki) { openIssue(ki.dataset.iss, ki); return; }
   const pk = t.closest(".kt-pick"); if (pk) { ktPick(pk.dataset.key); const c = $("#h-kt"); if (c) c.scrollIntoView({block: "start"}); return; }
   const kc = t.closest("[data-kc]"); if (kc) { const id = kc.dataset.kc; state.ktOff.has(id) ? state.ktOff.delete(id) : state.ktOff.add(id); renderTerrain(); return; }
   const kg = t.closest(".kt-go");
@@ -2664,8 +2748,11 @@ document.addEventListener("change", e => { if (e.target.id === "ktOnly") { state
 addEventListener("resize", () => { clearTimeout(ktT); ktT = setTimeout(() => { if (D && state.view === "terrain") ktDraw(); }, 120); });
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (D && state.view === "terrain") ktDraw(); });
 const RENDER = {terrain: renderTerrain, monthly: renderMonthly, judge: renderJudge, trend: renderTrendView, response: renderResponse, report: renderReport, mood: renderMoodView, updates: renderUpdates, method: renderMethod};
+// 프로젝트 소개의 '본문 n건'은 화면 자료를 만든 정독 설정(추천 상위 + 무작위)을 따른다(2026-11-30 사용자 "추천 상위 4건 무작위 4건으로 변경해줘": 서버가 새 설정으로 화면 자료를 만들면 8건으로 바뀐다)
+function setDeepN() { const dr = (D.method || {}).deepread || {}, n = (dr.n_top ?? 3) + (dr.n_random ?? 3); $$(".dr-n").forEach(e => { e.textContent = n; }); }
 function renderAll() {
   renderHead();
+  setDeepN();
   $$("#weekSel option").forEach(o => { o.selected = o.value === state.week; });
   $$("#regionSeg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.val === state.region)));
   $$(".view").forEach(s => { s.hidden = s.dataset.view !== state.view; });
