@@ -5,27 +5,27 @@
    "community": "인벤",
    "community_id": "inven",
    "posts": {
-    "base": 609.2,
-    "ratio": 0.48,
+    "base": 577.2,
+    "ratio": 0.5,
     "value": 290
    },
    "region": "국내",
    "rising": [],
    "signals": {
     "버그 신호": {
-     "base": 7.2,
-     "ratio": 0.28,
-     "value": 2
+     "base": 5.5,
+     "ratio": 0.18,
+     "value": 1
     },
     "복귀 · 신규 표현": {
-     "base": 12.8,
-     "ratio": 0.31,
-     "value": 4
+     "base": 5.2,
+     "ratio": 0.96,
+     "value": 5
     },
     "이탈 표현": {
-     "base": 4.2,
-     "ratio": 0.24,
-     "value": 1
+     "base": 3.0,
+     "ratio": 0.0,
+     "value": 0
     }
    },
    "surge": false,
@@ -33,63 +33,62 @@
    "top": [
     {
      "board": "자유 게시판",
-     "comments": 59,
+     "comments": 57,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "아이온2는 린라가아닌가??",
-     "url": "https://www.inven.co.kr/board/aion2/6388/309441",
-     "views": 370
+     "title": "그냥 개발진 의도가",
+     "url": "https://www.inven.co.kr/board/aion2/6388/309690",
+     "views": 551
     },
     {
      "board": "자유 게시판",
-     "comments": 47,
+     "comments": 55,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "시간이 없어서 루드라랑 시련 24단계 대리 맡기겠다는데 뭐가 문제임?",
-     "url": "https://www.inven.co.kr/board/aion2/6388/309429",
-     "views": 1045
+     "title": "내가말했지 뉴비가 할겜이 아니라고",
+     "url": "https://www.inven.co.kr/board/aion2/6388/309611",
+     "views": 817
     },
     {
      "board": "자유 게시판",
-     "comments": 35,
+     "comments": 51,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "뉴비인데 흑화할려고한다",
-     "url": "https://www.inven.co.kr/board/aion2/6388/309286",
-     "views": 2391
+     "title": "호법이 1위인 구간도 있네",
+     "url": "https://www.inven.co.kr/board/aion2/6388/309820",
+     "views": 2227
     },
     {
      "board": "자유 게시판",
-     "comments": 8,
+     "comments": 18,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "그만할게요",
-     "url": "https://www.inven.co.kr/board/aion2/6388/309258",
-     "views": 4606
+     "title": "고래 호소인들 스펙업 멈춰있는거 개웃기네 ㅋㅋㅋㅋ",
+     "url": "https://www.inven.co.kr/board/aion2/6388/309584",
+     "views": 3324
     },
     {
      "board": "자유 게시판",
-     "comments": 16,
+     "comments": 4,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "이번챕터부터 키나 존나 많이 드네",
-     "url": "https://www.inven.co.kr/board/aion2/6388/309272",
-     "views": 3487
+     "title": "오 콜라보 떳냐 ㅋㅋㅋㅋㅋ",
+     "url": "https://www.inven.co.kr/board/aion2/6388/309813",
+     "views": 2526
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -102,10 +101,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     545,
      255,
      207,
      534,
@@ -118,6 +117,7 @@
      422,
      668,
      322,
+     290,
      290
     ]
    }
@@ -127,22 +127,22 @@
    "community": "아카라이브",
    "community_id": "arca",
    "posts": {
-    "base": 173.0,
-    "ratio": 0.89,
-    "value": 154
+    "base": 163.8,
+    "ratio": 0.76,
+    "value": 125
    },
    "region": "국내",
    "rising": [],
    "signals": {
     "버그 신호": {
-     "base": 1.8,
-     "ratio": 0.0,
-     "value": 0
+     "base": 1.0,
+     "ratio": 1.0,
+     "value": 1
     },
     "복귀 · 신규 표현": {
      "base": 6.8,
-     "ratio": 0.74,
-     "value": 5
+     "ratio": 0.59,
+     "value": 4
     },
     "이탈 표현": {
      "base": 0.0,
@@ -155,63 +155,62 @@
    "top": [
     {
      "board": "아이온2 채널",
-     "comments": 39,
+     "comments": 52,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "내가 바로 『창룡왕』을 뛰어넘은 자",
-     "url": "https://arca.live/b/aion2/191062991",
-     "views": 230
+     "title": "내일(토) 루드라 챌린지 완",
+     "url": "https://arca.live/b/aion2/191184677",
+     "views": 329
     },
     {
      "board": "아이온2 채널",
-     "comments": 31,
+     "comments": 21,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "스펙업 상담 해줄사람...",
-     "url": "https://arca.live/b/aion2/191037288",
-     "views": 218
+     "title": "루드라 챌린지 컨닝페이퍼",
+     "url": "https://arca.live/b/aion2/191155349",
+     "views": 263
     },
     {
      "board": "아이온2 채널",
-     "comments": 25,
+     "comments": 21,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "1200까지 무난하게 갈 수 있는 방법 뭐가 있을지 추천좀",
-     "url": "https://arca.live/b/aion2/191049706",
-     "views": 200
+     "title": "구인 완(12월10일 목요일22시30분) 무스펠 본1부1 가자요~",
+     "url": "https://arca.live/b/aion2/191167440",
+     "views": 124
     },
     {
      "board": "아이온2 채널",
-     "comments": 6,
+     "comments": 4,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "18세 채널이나 커마탭 안보이는 사람",
-     "url": "https://arca.live/b/aion2/191038383",
-     "views": 316
+     "title": "루드라 챌린지 1, 2빙고 자리 (글로벌 국룰버전+구슬동선 추가)",
+     "url": "https://arca.live/b/aion2/191164420",
+     "views": 272
     },
     {
      "board": "아이온2 채널",
-     "comments": 10,
+     "comments": 8,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "누가 나에게 툴 1만 줘....",
-     "url": "https://arca.live/b/aion2/191069141",
-     "views": 207
+     "title": "회사에서 괜히 아이온 켰다가",
+     "url": "https://arca.live/b/aion2/191151474",
+     "views": 197
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -224,10 +223,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     124,
      106,
      152,
      120,
@@ -240,7 +239,8 @@
      132,
      185,
      209,
-     154
+     154,
+     125
     ]
    }
   },
@@ -249,35 +249,35 @@
    "community": "디시인사이드",
    "community_id": "dcinside",
    "posts": {
-    "base": 2394.0,
-    "ratio": 0.52,
-    "value": 1252
+    "base": 2545.5,
+    "ratio": 0.6,
+    "value": 1527
    },
    "region": "국내",
    "rising": [
     {
-     "base": 2.7,
-     "count": 17,
+     "base": 3.9,
+     "count": 33,
      "new": false,
-     "ratio": 6.3,
+     "ratio": 8.4,
      "word": "루챌"
     }
    ],
    "signals": {
     "버그 신호": {
-     "base": 23.8,
-     "ratio": 0.42,
-     "value": 10
+     "base": 15.0,
+     "ratio": 0.47,
+     "value": 7
     },
     "복귀 · 신규 표현": {
-     "base": 82.2,
-     "ratio": 0.29,
-     "value": 24
+     "base": 57.5,
+     "ratio": 0.64,
+     "value": 37
     },
     "이탈 표현": {
-     "base": 12.5,
-     "ratio": 0.16,
-     "value": 2
+     "base": 15.2,
+     "ratio": 0.2,
+     "value": 3
     }
    },
    "surge": false,
@@ -285,63 +285,62 @@
    "top": [
     {
      "board": "아이온2 마이너 갤러리",
-     "comments": 61,
+     "comments": 74,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "이야 이게 원트에 붙노 ㅋㅋㅋㅋㅋㅋ",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3176270",
-     "views": 7096
+     "title": "고인물이 느낀 유저 나락간 순위",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3177640",
+     "views": 798
     },
     {
      "board": "아이온2 마이너 갤러리",
-     "comments": 58,
+     "comments": 66,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "본캐 바꾸고 싶어서 고민중인데 조언해줄사람",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3176476",
-     "views": 568
+     "title": "루드라 호법 없어도 전혀 상관 없다고 생각하는게",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3178086",
+     "views": 638
     },
     {
      "board": "아이온2 마이너 갤러리",
-     "comments": 50,
+     "comments": 56,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "주신의기원 성흔 미친거아님?",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3176863",
-     "views": 880
+     "title": "아니 호법 이속 빨간약 제대로 먹었네 씨발 ㅋㅋ",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3178141",
+     "views": 705
     },
     {
      "board": "아이온2 마이너 갤러리",
-     "comments": 34,
+     "comments": 20,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "저는 방장이 아니애오",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3176154",
-     "views": 5486
+     "title": "장원냥이 비탄가서 울었어",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3178314",
+     "views": 2885
     },
     {
      "board": "아이온2 마이너 갤러리",
-     "comments": 23,
+     "comments": 10,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "터질듯한 슴가???",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3176903",
-     "views": 2993
+     "title": "여치유한테는 핑보라고 하면 큰일난대",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3177966",
+     "views": 2380
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -354,10 +353,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     2241,
      1618,
      1716,
      2203,
@@ -370,7 +369,8 @@
      1369,
      2132,
      1998,
-     1252
+     1252,
+     1527
     ]
    }
   },
@@ -379,42 +379,49 @@
    "community": "레딧",
    "community_id": "reddit",
    "posts": {
-    "base": 171.8,
-    "ratio": 0.66,
-    "value": 114
+    "base": 140.0,
+    "ratio": 0.78,
+    "value": 109
    },
    "region": "해외",
    "rising": [
     {
-     "base": 2.0,
-     "count": 7,
-     "new": false,
-     "ratio": 3.5,
-     "word": "player"
+     "base": 0.0,
+     "count": 6,
+     "new": true,
+     "ratio": null,
+     "word": "nania"
     },
     {
-     "base": 1.4,
+     "base": 1.7,
+     "count": 7,
+     "new": false,
+     "ratio": 4.1,
+     "word": "isr"
+    },
+    {
+     "base": 1.6,
      "count": 5,
      "new": false,
-     "ratio": 3.7,
-     "word": "isr"
+     "ratio": 3.0,
+     "word": "advice"
     }
    ],
    "signals": {
     "버그 신호": {
-     "base": 5.0,
-     "ratio": 0.2,
-     "value": 1
+     "base": 2.2,
+     "ratio": 0.91,
+     "value": 2
     },
     "복귀 · 신규 표현": {
      "base": 0.2,
-     "ratio": 15.0,
-     "value": 3
-    },
-    "이탈 표현": {
-     "base": 1.8,
      "ratio": 0.0,
      "value": 0
+    },
+    "이탈 표현": {
+     "base": 1.0,
+     "ratio": 1.0,
+     "value": 1
     }
    },
    "surge": false,
@@ -422,41 +429,40 @@
    "top": [
     {
      "board": "r/aion2",
-     "comments": 82,
+     "comments": 195,
      "community": "레딧",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "I have started avoiding rooms in dungeon that have multiple people from the same legion, exclusively due the recommendation system",
-     "url": "https://www.reddit.com/r/aion2/comments/1ybae4g/",
+     "title": "Do people quit AION2 because of Ludra?",
+     "url": "https://www.reddit.com/r/aion2/comments/1ych8u4/",
      "views": null
     },
     {
      "board": "r/aion2",
-     "comments": 79,
+     "comments": 104,
      "community": "레딧",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "hi guys can i complain about the supply of wrathful items being terrible again",
-     "url": "https://www.reddit.com/r/aion2/comments/1ybdyzs/",
+     "title": "Ludra is not fun",
+     "url": "https://www.reddit.com/r/aion2/comments/1yca872/",
      "views": null
     },
     {
      "board": "r/aion2",
-     "comments": 68,
+     "comments": 102,
      "community": "레딧",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "Went for a smoke and when i come back my character was looking like Muk the pokemon, but then i watched the recording. This should not happen",
-     "url": "https://www.reddit.com/r/aion2/comments/1ybdesf/",
+     "title": "Personaly, idm losing damage as a templar main, but why did the party buff get a hit?",
+     "url": "https://www.reddit.com/r/aion2/comments/1yc1abg/",
      "views": null
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -469,10 +475,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     116,
      101,
      100,
      104,
@@ -485,14 +491,15 @@
      86,
      111,
      131,
-     114
+     114,
+     109
     ]
    }
   }
  ],
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "game": "aion2",
- "generated_at": "2026-12-04T02:24:07+09:00",
+ "generated_at": "2026-12-05T02:37:33+09:00",
  "name": "아이온2",
  "new_issues": {
   "model": "claude-haiku-5-5",
@@ -501,34 +508,42 @@
     "items": [
      {
       "days": 1,
-      "evidence": "오드에너지 소모 증가와 주간 배급 부족 불만",
+      "evidence": "루드라 챌린지 파티에서 특정 직업만 받는 취업 제한에 대한 불만",
       "kind": "불만",
-      "name": "오드에너지 소모 · 배급 불만",
+      "name": "루드라 챌린지 파티 구성 제한",
       "post": {
-       "comments": 13,
-       "community": "인벤",
-       "title": "이쯤되면 캐릭별 오드 롤백 해야함",
-       "url": "https://www.inven.co.kr/board/aion2/6388/309420"
+       "comments": 52,
+       "community": "아카라이브",
+       "title": "내일(토) 루드라 챌린지 완",
+       "url": "https://arca.live/b/aion2/191184677"
       },
       "rows": [
        {
-        "base": 23.2,
+        "base": 4.5,
         "community": "디시인사이드",
         "community_id": "dcinside",
-        "count": 57,
+        "count": 49,
         "first_seen": false,
-        "ratio": 2.5
+        "ratio": 10.9
        },
        {
-        "base": 3.5,
+        "base": 1.8,
         "community": "인벤",
         "community_id": "inven",
-        "count": 6,
+        "count": 11,
         "first_seen": false,
-        "ratio": 1.7
+        "ratio": 6.1
+       },
+       {
+        "base": 0.2,
+        "community": "아카라이브",
+        "community_id": "arca",
+        "count": 7,
+        "first_seen": false,
+        "ratio": 35.0
        }
       ],
-      "since": "2026-12-03"
+      "since": "2026-12-04"
      }
     ],
     "status": "ok"
@@ -550,7 +565,6 @@
  },
  "series": {
   "dates": [
-   "2026-10-09",
    "2026-10-10",
    "2026-10-11",
    "2026-10-12",
@@ -605,15 +619,13 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
-  "holidays": {
-   "2026-10-09": "한글날"
-  },
+  "holidays": {},
   "posts": {
    "community:arca": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -668,10 +680,10 @@
      139.0,
      201.8,
      282.5,
-     173.0
+     173.0,
+     163.8
     ],
     "value": [
-     102,
      115,
      96,
      128,
@@ -726,12 +738,12 @@
      132,
      185,
      209,
-     154
+     154,
+     125
     ]
    },
    "community:dcinside": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -786,10 +798,10 @@
      2354.8,
      3191.2,
      4482.0,
-     2394.0
+     2394.0,
+     2545.5
     ],
     "value": [
-     1879,
      1862,
      2267,
      2692,
@@ -844,12 +856,12 @@
      1369,
      2132,
      1998,
-     1252
+     1252,
+     1527
     ]
    },
    "community:inven": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -904,10 +916,10 @@
      549.8,
      737.8,
      819.0,
-     609.2
+     609.2,
+     577.2
     ],
     "value": [
-     211,
      203,
      179,
      332,
@@ -962,6 +974,7 @@
      422,
      668,
      322,
+     290,
      290
     ]
    },
@@ -981,21 +994,20 @@
      null,
      null,
      null,
-     365.5,
      338.0,
      309.0,
      346.0,
      360.0,
      339.5,
      323.5,
-     324.3,
+     294.0,
      294.7,
      291.0,
      300.3,
      313.3,
      299.7,
      289.7,
-     296.0,
+     266.3,
      269.0,
      262.5,
      263.5,
@@ -1022,10 +1034,10 @@
      147.0,
      163.8,
      233.8,
-     171.8
+     171.8,
+     140.0
     ],
     "value": [
-     385,
      381,
      333,
      388,
@@ -1080,12 +1092,12 @@
      86,
      111,
      131,
-     114
+     114,
+     109
     ]
    },
    "region:국내": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -1140,10 +1152,10 @@
      3043.5,
      4130.8,
      5583.5,
-     3176.2
+     3176.2,
+     3286.5
     ],
     "value": [
-     2192,
      2180,
      2542,
      3152,
@@ -1198,7 +1210,8 @@
      1923,
      2985,
      2529,
-     1696
+     1696,
+     1942
     ]
    },
    "region:해외": {
@@ -1217,21 +1230,20 @@
      null,
      null,
      null,
-     365.5,
      338.0,
      309.0,
      346.0,
      360.0,
      339.5,
      323.5,
-     324.3,
+     294.0,
      294.7,
      291.0,
      300.3,
      313.3,
      299.7,
      289.7,
-     296.0,
+     266.3,
      269.0,
      262.5,
      263.5,
@@ -1258,10 +1270,10 @@
      147.0,
      163.8,
      233.8,
-     171.8
+     171.8,
+     140.0
     ],
     "value": [
-     385,
      381,
      333,
      388,
@@ -1316,7 +1328,8 @@
      86,
      111,
      131,
-     114
+     114,
+     109
     ]
    }
   },
@@ -1324,7 +1337,6 @@
    "community:arca": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1379,10 +1391,10 @@
       1.2,
       0.8,
       1.8,
-      1.8
+      1.8,
+      1.0
      ],
      "value": [
-      0,
       2,
       0,
       1,
@@ -1437,12 +1449,12 @@
       1,
       0,
       0,
-      0
+      0,
+      1
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1497,10 +1509,10 @@
       4.0,
       6.5,
       8.0,
+      6.8,
       6.8
      ],
      "value": [
-      2,
       2,
       1,
       7,
@@ -1555,12 +1567,12 @@
       3,
       4,
       11,
-      5
+      5,
+      4
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1615,13 +1627,13 @@
       0.0,
       0.0,
       0.5,
+      0.0,
       0.0
      ],
      "value": [
       0,
       0,
       0,
-      0,
       1,
       0,
       1,
@@ -1652,6 +1664,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -1680,7 +1693,6 @@
    "community:dcinside": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1735,10 +1747,10 @@
       9.5,
       13.2,
       49.2,
-      23.8
+      23.8,
+      15.0
      ],
      "value": [
-      18,
       14,
       11,
       10,
@@ -1793,12 +1805,12 @@
       13,
       9,
       21,
-      10
+      10,
+      7
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1853,10 +1865,10 @@
       72.8,
       84.8,
       101.8,
-      82.2
+      82.2,
+      57.5
      ],
      "value": [
-      39,
       28,
       42,
       52,
@@ -1911,12 +1923,12 @@
       43,
       37,
       48,
-      24
+      24,
+      37
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1971,10 +1983,10 @@
       14.2,
       14.5,
       21.0,
-      12.5
+      12.5,
+      15.2
      ],
      "value": [
-      6,
       11,
       21,
       24,
@@ -2029,14 +2041,14 @@
       8,
       11,
       5,
-      2
+      3,
+      3
      ]
     }
    },
    "community:inven": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2091,10 +2103,10 @@
       3.2,
       3.2,
       9.2,
-      7.2
+      7.2,
+      5.5
      ],
      "value": [
-      3,
       1,
       2,
       3,
@@ -2149,12 +2161,12 @@
       4,
       1,
       3,
-      2
+      2,
+      1
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2209,10 +2221,10 @@
       9.8,
       14.5,
       14.2,
-      12.8
+      12.8,
+      5.2
      ],
      "value": [
-      0,
       4,
       2,
       5,
@@ -2267,12 +2279,12 @@
       11,
       6,
       4,
-      4
+      4,
+      5
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2327,10 +2339,10 @@
       3.2,
       3.0,
       4.0,
-      4.2
+      4.2,
+      3.0
      ],
      "value": [
-      2,
       2,
       0,
       1,
@@ -2385,7 +2397,8 @@
       3,
       2,
       3,
-      1
+      1,
+      0
      ]
     }
    },
@@ -2406,21 +2419,20 @@
       null,
       null,
       null,
-      5.0,
       5.5,
       8.5,
       9.0,
       5.5,
       3.5,
       3.5,
-      4.7,
+      4.0,
       4.0,
       6.7,
       7.0,
       5.0,
       3.0,
       4.0,
-      4.5,
+      4.0,
       3.0,
       5.8,
       5.8,
@@ -2447,11 +2459,11 @@
       1.8,
       2.8,
       4.0,
-      5.0
+      5.0,
+      2.2
      ],
      "value": [
       6,
-      6,
       12,
       12,
       7,
@@ -2505,7 +2517,8 @@
       1,
       0,
       2,
-      1
+      1,
+      2
      ]
     },
     "복귀 · 신규 표현": {
@@ -2524,21 +2537,20 @@
       null,
       null,
       null,
-      4.5,
       2.0,
       1.0,
       1.0,
       1.0,
       0.5,
       2.0,
-      4.0,
+      2.5,
       1.3,
       0.7,
       1.0,
       0.7,
       1.3,
       1.7,
-      3.2,
+      2.0,
       1.2,
       0.5,
       1.5,
@@ -2565,10 +2577,10 @@
       1.5,
       0.5,
       0.5,
+      0.2,
       0.2
      ],
      "value": [
-      7,
       4,
       0,
       1,
@@ -2623,7 +2635,8 @@
       0,
       0,
       0,
-      3
+      3,
+      0
      ]
     },
     "이탈 표현": {
@@ -2642,21 +2655,20 @@
       null,
       null,
       null,
-      2.0,
       0.5,
       0.5,
       2.0,
       1.5,
       1.0,
       1.5,
-      1.3,
+      0.5,
       1.0,
       0.3,
       2.0,
       1.3,
       1.3,
       2.0,
-      1.2,
+      0.7,
       0.8,
       0.2,
       1.5,
@@ -2683,10 +2695,10 @@
       1.8,
       2.0,
       1.8,
-      1.8
+      1.8,
+      1.0
      ],
      "value": [
-      3,
       0,
       1,
       1,
@@ -2741,14 +2753,14 @@
       1,
       1,
       0,
-      0
+      0,
+      1
      ]
     }
    },
    "region:국내": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2803,10 +2815,10 @@
       14.0,
       17.2,
       60.2,
-      32.8
+      32.8,
+      21.5
      ],
      "value": [
-      21,
       17,
       13,
       14,
@@ -2861,12 +2873,12 @@
       18,
       10,
       24,
-      12
+      12,
+      9
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2921,10 +2933,10 @@
       86.5,
       105.8,
       124.0,
-      101.8
+      101.8,
+      69.5
      ],
      "value": [
-      41,
       34,
       45,
       64,
@@ -2979,12 +2991,12 @@
       57,
       47,
       63,
-      33
+      33,
+      46
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -3039,10 +3051,10 @@
       17.5,
       17.5,
       25.5,
-      16.8
+      16.8,
+      18.2
      ],
      "value": [
-      8,
       13,
       21,
       25,
@@ -3097,6 +3109,7 @@
       11,
       13,
       8,
+      4,
       3
      ]
     }
@@ -3118,21 +3131,20 @@
       null,
       null,
       null,
-      5.0,
       5.5,
       8.5,
       9.0,
       5.5,
       3.5,
       3.5,
-      4.7,
+      4.0,
       4.0,
       6.7,
       7.0,
       5.0,
       3.0,
       4.0,
-      4.5,
+      4.0,
       3.0,
       5.8,
       5.8,
@@ -3159,11 +3171,11 @@
       1.8,
       2.8,
       4.0,
-      5.0
+      5.0,
+      2.2
      ],
      "value": [
       6,
-      6,
       12,
       12,
       7,
@@ -3217,7 +3229,8 @@
       1,
       0,
       2,
-      1
+      1,
+      2
      ]
     },
     "복귀 · 신규 표현": {
@@ -3236,21 +3249,20 @@
       null,
       null,
       null,
-      4.5,
       2.0,
       1.0,
       1.0,
       1.0,
       0.5,
       2.0,
-      4.0,
+      2.5,
       1.3,
       0.7,
       1.0,
       0.7,
       1.3,
       1.7,
-      3.2,
+      2.0,
       1.2,
       0.5,
       1.5,
@@ -3277,10 +3289,10 @@
       1.5,
       0.5,
       0.5,
+      0.2,
       0.2
      ],
      "value": [
-      7,
       4,
       0,
       1,
@@ -3335,7 +3347,8 @@
       0,
       0,
       0,
-      3
+      3,
+      0
      ]
     },
     "이탈 표현": {
@@ -3354,21 +3367,20 @@
       null,
       null,
       null,
-      2.0,
       0.5,
       0.5,
       2.0,
       1.5,
       1.0,
       1.5,
-      1.3,
+      0.5,
       1.0,
       0.3,
       2.0,
       1.3,
       1.3,
       2.0,
-      1.2,
+      0.7,
       0.8,
       0.2,
       1.5,
@@ -3395,10 +3407,10 @@
       1.8,
       2.0,
       1.8,
-      1.8
+      1.8,
+      1.0
      ],
      "value": [
-      3,
       0,
       1,
       1,
@@ -3453,7 +3465,8 @@
       1,
       1,
       0,
-      0
+      0,
+      1
      ]
     }
    }
