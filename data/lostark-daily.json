@@ -5,63 +5,42 @@
    "community": "인벤",
    "community_id": "inven",
    "posts": {
-    "base": 2068.2,
-    "ratio": 0.79,
-    "value": 1635
+    "base": 2903.5,
+    "ratio": 0.54,
+    "value": 1558
    },
    "region": "국내",
    "rising": [
     {
-     "base": 18.4,
-     "count": 56,
+     "base": 2.6,
+     "count": 20,
      "new": false,
-     "ratio": 3.0,
-     "word": "닉네임"
+     "ratio": 7.6,
+     "word": "만화"
     },
     {
-     "base": 3.4,
-     "count": 21,
-     "new": false,
-     "ratio": 6.3,
-     "word": "파자마"
-    },
-    {
-     "base": 4.1,
-     "count": 18,
-     "new": false,
-     "ratio": 4.4,
-     "word": "응모"
-    },
-    {
-     "base": 2.9,
-     "count": 16,
-     "new": false,
-     "ratio": 5.5,
-     "word": "경쟁률"
-    },
-    {
-     "base": 4.6,
+     "base": 2.1,
      "count": 17,
      "new": false,
-     "ratio": 3.7,
-     "word": "깐부"
+     "ratio": 7.9,
+     "word": "manhwa"
     }
    ],
    "signals": {
     "버그 신호": {
-     "base": 11.2,
-     "ratio": 0.45,
-     "value": 5
+     "base": 9.8,
+     "ratio": 0.41,
+     "value": 4
     },
     "복귀 · 신규 표현": {
-     "base": 16.8,
-     "ratio": 0.65,
-     "value": 11
+     "base": 55.5,
+     "ratio": 0.11,
+     "value": 6
     },
     "이탈 표현": {
-     "base": 8.5,
-     "ratio": 1.18,
-     "value": 10
+     "base": 21.0,
+     "ratio": 0.19,
+     "value": 4
     }
    },
    "surge": false,
@@ -69,63 +48,62 @@
    "top": [
     {
      "board": "자유게시판",
-     "comments": 138,
+     "comments": 108,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "현재 난리 난 이경규 tv 댓글창",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4355188",
-     "views": 30837
+     "title": "한문철 티비에 나온 사건 재판 결과",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4357065",
+     "views": 23056
     },
     {
      "board": "자유게시판",
-     "comments": 119,
+     "comments": 100,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "장기미접 닉네임 회수기준 좀 ㅈ같음",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4355654",
-     "views": 22640
+     "title": "전투상태일때 스킬프리셋변경 왜 막는거지",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4356746",
+     "views": 21230
     },
     {
      "board": "자유게시판",
-     "comments": 103,
+     "comments": 89,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "국제결혼도 즐겁닼ㅋㅋㅋ",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4355466",
-     "views": 7725
+     "title": "섹스중 발기풀려서 싼척한적있음",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4357858",
+     "views": 14752
     },
     {
      "board": "자유게시판",
-     "comments": 48,
+     "comments": 86,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "20...40...60...80(!?)...99.....",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4355074",
-     "views": 21459
+     "title": "사실혼 초기 이혼이 증가하는 이유라는데...ㄷㄷㄷ..",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4357673",
+     "views": 21732
     },
     {
      "board": "자유게시판",
-     "comments": 31,
+     "comments": 34,
      "community": "인벤",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "3인 할모시 신고관련 답변이네",
-     "url": "https://www.inven.co.kr/board/lostark/6271/4355860",
-     "views": 18914
+     "title": "성인태권도 열풍의 이유.jpg",
+     "url": "https://www.inven.co.kr/board/lostark/6271/4356908",
+     "views": 20956
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -138,10 +116,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     3865,
      2956,
      1551,
      2311,
@@ -154,7 +132,8 @@
      1783,
      1927,
      2343,
-     1635
+     1635,
+     1558
     ]
    }
   },
@@ -163,25 +142,25 @@
    "community": "아카라이브",
    "community_id": "arca",
    "posts": {
-    "base": 863.0,
-    "ratio": 0.73,
-    "value": 630
+    "base": 1132.0,
+    "ratio": 0.52,
+    "value": 590
    },
    "region": "국내",
    "rising": [],
    "signals": {
     "버그 신호": {
-     "base": 2.5,
-     "ratio": 0.4,
-     "value": 1
+     "base": 3.2,
+     "ratio": 0.62,
+     "value": 2
     },
     "복귀 · 신규 표현": {
-     "base": 4.0,
-     "ratio": 0.75,
-     "value": 3
+     "base": 7.8,
+     "ratio": 0.64,
+     "value": 5
     },
     "이탈 표현": {
-     "base": 1.5,
+     "base": 0.5,
      "ratio": 0.0,
      "value": 0
     }
@@ -191,63 +170,62 @@
    "top": [
     {
      "board": "로스트아크 채널",
-     "comments": 61,
+     "comments": 55,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "내 닉이 그정돈가???",
-     "url": "https://arca.live/b/lostark/191018010",
-     "views": 288
+     "title": "아내가 저보고 200따리라고 로아 하던 컴퓨터 박살냇습니다.",
+     "url": "https://arca.live/b/lostark/191163254",
+     "views": 301
     },
     {
      "board": "로스트아크 채널",
-     "comments": 46,
+     "comments": 33,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "자꾸 귓하는 아저씨 마지막 이야기",
-     "url": "https://arca.live/b/lostark/191101464",
-     "views": 223
+     "title": "최고의 순간 선정 기준이 뭐냐",
+     "url": "https://arca.live/b/lostark/191154181",
+     "views": 596
     },
     {
      "board": "로스트아크 채널",
-     "comments": 43,
+     "comments": 29,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "전에 챈에서 자꾸 귓거는 아저씨 얘기했는데",
-     "url": "https://arca.live/b/lostark/191016446",
-     "views": 253
+     "title": "아니근데 내 피자호빵 언제오는데",
+     "url": "https://arca.live/b/lostark/191215203",
+     "views": 110
     },
     {
      "board": "로스트아크 채널",
-     "comments": 6,
+     "comments": 11,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "갑자기 공앱 18탭 안보이는놈들 봐라",
-     "url": "https://arca.live/b/lostark/191028702",
-     "views": 950
+     "title": "어라",
+     "url": "https://arca.live/b/lostark/191179132",
+     "views": 362
     },
     {
      "board": "로스트아크 채널",
-     "comments": 38,
+     "comments": 14,
      "community": "아카라이브",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "벨나 한명 공전",
-     "url": "https://arca.live/b/lostark/191060701",
-     "views": 302
+     "title": "미쓰. 로. 아직. 저나번호가. 없내? ㅋㅋ~~",
+     "url": "https://arca.live/b/lostark/191169722",
+     "views": 284
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -260,10 +238,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     1641,
      776,
      638,
      654,
@@ -276,7 +254,8 @@
      571,
      695,
      994,
-     630
+     630,
+     590
     ]
    }
   },
@@ -285,26 +264,26 @@
    "community": "로스트아크 공식 자유게시판",
    "community_id": "lostark_free",
    "posts": {
-    "base": 16.0,
-    "ratio": 0.62,
-    "value": 10
+    "base": 14.5,
+    "ratio": 0.55,
+    "value": 8
    },
    "region": "국내",
    "rising": [],
    "signals": {
     "버그 신호": {
-     "base": 0.8,
-     "ratio": 0.0,
-     "value": 0
+     "base": 0.0,
+     "ratio": null,
+     "value": 1
     },
     "복귀 · 신규 표현": {
-     "base": 0.8,
+     "base": 0.2,
      "ratio": 0.0,
      "value": 0
     },
     "이탈 표현": {
-     "base": 0.2,
-     "ratio": 0.0,
+     "base": 0.0,
+     "ratio": null,
      "value": 0
     }
    },
@@ -313,63 +292,62 @@
    "top": [
     {
      "board": "공식 자유게시판",
-     "comments": 7,
+     "comments": 8,
      "community": "로스트아크 공식 자유게시판",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
+     "pick": "댓글",
+     "sentiment": null,
+     "title": "cc",
+     "url": "https://lostark.game.onstove.com/Community/Free/Views/14663729",
+     "views": 41
+    },
+    {
+     "board": "공식 자유게시판",
+     "comments": 6,
+     "community": "로스트아크 공식 자유게시판",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
      "title": "ㅊㅊ",
-     "url": "https://lostark.game.onstove.com/Community/Free/Views/14662158",
-     "views": 38
+     "url": "https://lostark.game.onstove.com/Community/Free/Views/14663926",
+     "views": 29
     },
     {
      "board": "공식 자유게시판",
      "comments": 4,
      "community": "로스트아크 공식 자유게시판",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "아니 말이되나 ;;?",
-     "url": "https://lostark.game.onstove.com/Community/Free/Views/14661943",
-     "views": 104
+     "title": "내년 이후 클래스 개편 1순위는 뭘까",
+     "url": "https://lostark.game.onstove.com/Community/Free/Views/14663500",
+     "views": 74
     },
     {
      "board": "공식 자유게시판",
-     "comments": 3,
+     "comments": 4,
      "community": "로스트아크 공식 자유게시판",
-     "date": "2026-12-03",
-     "pick": "댓글",
-     "sentiment": null,
-     "title": "15번째 9/7돌",
-     "url": "https://lostark.game.onstove.com/Community/Free/Views/14661834",
-     "views": 102
-    },
-    {
-     "board": "공식 자유게시판",
-     "comments": 1,
-     "community": "로스트아크 공식 자유게시판",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "니나브 진짜 이쁘당~",
-     "url": "https://lostark.game.onstove.com/Community/Free/Views/14662220",
-     "views": 40
+     "title": "유튜브 나만 렉걸림?",
+     "url": "https://lostark.game.onstove.com/Community/Free/Views/14663105",
+     "views": 68
     },
     {
      "board": "공식 자유게시판",
      "comments": 2,
      "community": "로스트아크 공식 자유게시판",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "아 ** 멋짓을 하는거여",
-     "url": "https://lostark.game.onstove.com/Community/Free/Views/14662275",
-     "views": 36
+     "title": "근데 우리가 시위할려고 트럭을 보낸다라고하잖아?",
+     "url": "https://lostark.game.onstove.com/Community/Free/Views/14663096",
+     "views": 64
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -382,10 +360,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     18,
      13,
      20,
      17,
@@ -398,7 +376,8 @@
      9,
      7,
      11,
-     10
+     11,
+     8
     ]
    }
   },
@@ -407,35 +386,27 @@
    "community": "디시인사이드",
    "community_id": "dcinside",
    "posts": {
-    "base": 921.5,
-    "ratio": 0.74,
-    "value": 679
+    "base": 1605.5,
+    "ratio": 0.44,
+    "value": 710
    },
    "region": "국내",
-   "rising": [
-    {
-     "base": 1.6,
-     "count": 17,
-     "new": false,
-     "ratio": 10.3,
-     "word": "파자마"
-    }
-   ],
+   "rising": [],
    "signals": {
     "버그 신호": {
-     "base": 4.5,
-     "ratio": 0.22,
-     "value": 1
+     "base": 3.5,
+     "ratio": 0.86,
+     "value": 3
     },
     "복귀 · 신규 표현": {
-     "base": 7.2,
-     "ratio": 0.69,
-     "value": 5
+     "base": 13.5,
+     "ratio": 0.74,
+     "value": 10
     },
     "이탈 표현": {
-     "base": 2.0,
-     "ratio": 3.0,
-     "value": 6
+     "base": 7.5,
+     "ratio": 0.13,
+     "value": 1
     }
    },
    "surge": false,
@@ -443,63 +414,62 @@
    "top": [
     {
      "board": "로아온 마이너 갤러리",
+     "comments": 49,
+     "community": "디시인사이드",
+     "date": "2026-12-04",
+     "pick": "댓글",
+     "sentiment": null,
+     "title": "신상 아바타 삿읍니다,,,, *^^*",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2897773",
+     "views": 716
+    },
+    {
+     "board": "로아온 마이너 갤러리",
+     "comments": 35,
+     "community": "디시인사이드",
+     "date": "2026-12-04",
+     "pick": "댓글",
+     "sentiment": null,
+     "title": "어제 글쓴거 메숭이몰이 ㅈㄴ무섭노 ㅋㅋ",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2897237",
+     "views": 1943
+    },
+    {
+     "board": "로아온 마이너 갤러리",
      "comments": 30,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "로아 바탕화면에서 바로실행하기",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2896693",
-     "views": 1516
+     "title": "시.발 남자 파마 왤케비싸",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2897715",
+     "views": 167
     },
     {
      "board": "로아온 마이너 갤러리",
-     "comments": 26,
+     "comments": 12,
      "community": "디시인사이드",
-     "date": "2026-12-03",
-     "pick": "댓글",
-     "sentiment": null,
-     "title": "실린 애니츠 이번압 금지",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2896539",
-     "views": 245
-    },
-    {
-     "board": "로아온 마이너 갤러리",
-     "comments": 26,
-     "community": "디시인사이드",
-     "date": "2026-12-03",
-     "pick": "댓글",
-     "sentiment": null,
-     "title": "아가로빙들 귀여운콘좀 달아주세요",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2896651",
-     "views": 94
-    },
-    {
-     "board": "로아온 마이너 갤러리",
-     "comments": 14,
-     "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "와 입보지 와...",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2896660",
-     "views": 1616
+     "title": "사시하는새끼들중엔 정상이 없네 시발 ㅋㅋ좆같다",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2897437",
+     "views": 1388
     },
     {
      "board": "로아온 마이너 갤러리",
      "comments": 17,
      "community": "디시인사이드",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "조회",
      "sentiment": null,
-     "title": "지피티 씨발 념글 화가쟝 환수쟝 gif에 기상쟝 넣어줘",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2896534",
-     "views": 1419
+     "title": "시사 뉴스 1위에 로스트아크를 꼭 보내줄게",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2897707",
+     "views": 921
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -512,10 +482,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     2586,
      1443,
      788,
      815,
@@ -528,7 +498,8 @@
      750,
      800,
      1284,
-     679
+     679,
+     710
     ]
    }
   },
@@ -537,16 +508,16 @@
    "community": "레딧",
    "community_id": "reddit",
    "posts": {
-    "base": 7.8,
-    "ratio": 0.9,
-    "value": 7
+    "base": 5.0,
+    "ratio": 1.0,
+    "value": 5
    },
    "region": "해외",
    "rising": [],
    "signals": {
     "버그 신호": {
-     "base": 0.2,
-     "ratio": 0.0,
+     "base": 0.0,
+     "ratio": null,
      "value": 0
     },
     "복귀 · 신규 표현": {
@@ -555,8 +526,8 @@
      "value": 0
     },
     "이탈 표현": {
-     "base": 0.2,
-     "ratio": 0.0,
+     "base": 0.0,
+     "ratio": null,
      "value": 0
     }
    },
@@ -565,41 +536,40 @@
    "top": [
     {
      "board": "r/lostarkgame",
+     "comments": 19,
+     "community": "레딧",
+     "date": "2026-12-04",
+     "pick": "댓글",
+     "sentiment": null,
+     "title": "good time to return?",
+     "url": "https://www.reddit.com/r/lostarkgame/comments/1yc97ot/",
+     "views": null
+    },
+    {
+     "board": "r/lostarkgame",
      "comments": 10,
      "community": "레딧",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "If you haven't played Belgardin with background music on, you should give it a shot",
-     "url": "https://www.reddit.com/r/lostarkgame/comments/1ybgfkp/",
+     "title": "I forgot how cool Prokel really was.",
+     "url": "https://www.reddit.com/r/lostarkgame/comments/1ybwkzi/",
      "views": null
     },
     {
      "board": "r/lostarkgame",
-     "comments": 8,
+     "comments": 7,
      "community": "레딧",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "pick": "댓글",
      "sentiment": null,
-     "title": "Hello Reddit, vestiges guy here, taking over for week 3, thx Diana",
-     "url": "https://www.reddit.com/r/lostarkgame/comments/1ybhf85/",
-     "views": null
-    },
-    {
-     "board": "r/lostarkgame",
-     "comments": 5,
-     "community": "레딧",
-     "date": "2026-12-03",
-     "pick": "댓글",
-     "sentiment": null,
-     "title": "Anyone higher than this?",
-     "url": "https://www.reddit.com/r/lostarkgame/comments/1yb3fmr/",
+     "title": "Hyper awakening off cd btw but I decided to BM the boss on stagger check for a clip and got FPS drop one milisecond before it ends. I hit the Higuruma pose and logged off for my 9-5. :)",
+     "url": "https://www.reddit.com/r/lostarkgame/comments/1ybycq3/",
      "views": null
     }
    ],
    "trend": {
     "dates": [
-     "2026-11-20",
      "2026-11-21",
      "2026-11-22",
      "2026-11-23",
@@ -612,10 +582,10 @@
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
-     "2026-12-03"
+     "2026-12-03",
+     "2026-12-04"
     ],
     "posts": [
-     8,
      7,
      1,
      5,
@@ -628,60 +598,21 @@
      2,
      1,
      4,
-     7
+     7,
+     5
     ]
    }
   }
  ],
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "game": "lostark",
- "generated_at": "2026-12-04T02:23:27+09:00",
+ "generated_at": "2026-12-05T02:36:54+09:00",
  "name": "로스트아크",
  "new_issues": {
   "model": "claude-haiku-5-5",
   "regions": {
    "국내": {
-    "items": [
-     {
-      "days": 2,
-      "evidence": "닉네임 회수 기준과 응모 추첨 방식에 대한 불만과 경쟁률 혼란",
-      "kind": "불만",
-      "name": "닉네임 회수 · 추첨 방식",
-      "post": {
-       "comments": 119,
-       "community": "인벤",
-       "title": "장기미접 닉네임 회수기준 좀 ㅈ같음",
-       "url": "https://www.inven.co.kr/board/lostark/6271/4355654"
-      },
-      "rows": [
-       {
-        "base": 3.5,
-        "community": "인벤",
-        "community_id": "inven",
-        "count": 98,
-        "first_seen": false,
-        "ratio": 28.0
-       },
-       {
-        "base": 3.5,
-        "community": "디시인사이드",
-        "community_id": "dcinside",
-        "count": 34,
-        "first_seen": false,
-        "ratio": 9.7
-       },
-       {
-        "base": 1.0,
-        "community": "아카라이브",
-        "community_id": "arca",
-        "count": 17,
-        "first_seen": false,
-        "ratio": 17.0
-       }
-      ],
-      "since": "2026-12-02"
-     }
-    ],
+    "items": [],
     "status": "ok"
    }
   }
@@ -701,7 +632,6 @@
  },
  "series": {
   "dates": [
-   "2026-10-09",
    "2026-10-10",
    "2026-10-11",
    "2026-10-12",
@@ -756,15 +686,13 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
-  "holidays": {
-   "2026-10-09": "한글날"
-  },
+  "holidays": {},
   "posts": {
    "community:arca": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -819,10 +747,10 @@
      738.5,
      725.8,
      1119.8,
-     863.0
+     863.0,
+     1132.0
     ],
     "value": [
-     880,
      787,
      788,
      981,
@@ -877,12 +805,12 @@
      571,
      695,
      994,
-     630
+     630,
+     590
     ]
    },
    "community:dcinside": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -937,10 +865,10 @@
      1004.8,
      930.8,
      1422.0,
-     921.5
+     921.5,
+     1605.5
     ],
     "value": [
-     1272,
      1256,
      1144,
      1715,
@@ -995,12 +923,12 @@
      750,
      800,
      1284,
-     679
+     679,
+     710
     ]
    },
    "community:inven": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -1055,10 +983,10 @@
      2395.2,
      2160.8,
      2726.5,
-     2068.2
+     2068.2,
+     2903.5
     ],
     "value": [
-     1703,
      1887,
      1847,
      2540,
@@ -1113,12 +1041,12 @@
      1783,
      1927,
      2343,
-     1635
+     1635,
+     1558
     ]
    },
    "community:lostark_free": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -1173,10 +1101,10 @@
      13.0,
      10.5,
      16.5,
-     16.0
+     16.0,
+     14.5
     ],
     "value": [
-     17,
      9,
      13,
      12,
@@ -1231,7 +1159,8 @@
      9,
      7,
      11,
-     10
+     11,
+     8
     ]
    },
    "community:reddit": {
@@ -1250,21 +1179,20 @@
      null,
      null,
      null,
-     7.5,
      11.5,
      4.0,
      8.0,
      11.0,
      11.0,
      9.5,
-     8.7,
+     10.5,
      13.0,
      7.7,
      13.3,
      11.0,
      11.7,
      12.7,
-     10.8,
+     12.7,
      12.2,
      8.0,
      12.2,
@@ -1291,10 +1219,10 @@
      6.8,
      4.2,
      7.2,
-     7.8
+     7.8,
+     5.0
     ],
     "value": [
-     5,
      12,
      8,
      9,
@@ -1349,12 +1277,12 @@
      2,
      1,
      4,
-     7
+     7,
+     5
     ]
    },
    "region:국내": {
     "base": [
-     null,
      null,
      null,
      null,
@@ -1409,10 +1337,10 @@
      4151.5,
      3827.8,
      5284.8,
-     3868.8
+     3868.8,
+     5655.5
     ],
     "value": [
-     3872,
      3939,
      3792,
      5248,
@@ -1467,7 +1395,8 @@
      3113,
      3429,
      4632,
-     2954
+     2955,
+     2866
     ]
    },
    "region:해외": {
@@ -1486,21 +1415,20 @@
      null,
      null,
      null,
-     7.5,
      11.5,
      4.0,
      8.0,
      11.0,
      11.0,
      9.5,
-     8.7,
+     10.5,
      13.0,
      7.7,
      13.3,
      11.0,
      11.7,
      12.7,
-     10.8,
+     12.7,
      12.2,
      8.0,
      12.2,
@@ -1527,10 +1455,10 @@
      6.8,
      4.2,
      7.2,
-     7.8
+     7.8,
+     5.0
     ],
     "value": [
-     5,
      12,
      8,
      9,
@@ -1585,7 +1513,8 @@
      2,
      1,
      4,
-     7
+     7,
+     5
     ]
    }
   },
@@ -1593,7 +1522,6 @@
    "community:arca": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1648,10 +1576,10 @@
       0.5,
       3.5,
       8.0,
-      2.5
+      2.5,
+      3.2
      ],
      "value": [
-      3,
       2,
       1,
       5,
@@ -1706,12 +1634,12 @@
       5,
       4,
       1,
-      1
+      1,
+      2
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1766,10 +1694,10 @@
       6.0,
       7.8,
       5.2,
-      4.0
+      4.0,
+      7.8
      ],
      "value": [
-      8,
       8,
       6,
       2,
@@ -1824,12 +1752,12 @@
       3,
       0,
       3,
-      3
+      3,
+      5
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -1884,10 +1812,10 @@
       0.8,
       2.8,
       1.0,
-      1.5
+      1.5,
+      0.5
      ],
      "value": [
-      1,
       3,
       10,
       6,
@@ -1942,6 +1870,7 @@
       1,
       0,
       0,
+      0,
       0
      ]
     }
@@ -1949,7 +1878,6 @@
    "community:dcinside": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2004,10 +1932,10 @@
       1.0,
       1.2,
       14.0,
-      4.5
+      4.5,
+      3.5
      ],
      "value": [
-      5,
       1,
       3,
       1,
@@ -2062,12 +1990,12 @@
       1,
       0,
       1,
-      1
+      1,
+      3
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2122,10 +2050,10 @@
       12.8,
       9.5,
       8.5,
-      7.2
+      7.2,
+      13.5
      ],
      "value": [
-      12,
       6,
       12,
       11,
@@ -2180,12 +2108,12 @@
       6,
       4,
       5,
-      5
+      5,
+      10
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2240,10 +2168,10 @@
       4.5,
       4.0,
       3.5,
-      2.0
+      2.0,
+      7.5
      ],
      "value": [
-      8,
       6,
       6,
       10,
@@ -2298,14 +2226,14 @@
       6,
       8,
       4,
-      6
+      6,
+      1
      ]
     }
    },
    "community:inven": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2360,10 +2288,10 @@
       2.5,
       4.5,
       19.5,
-      11.2
+      11.2,
+      9.8
      ],
      "value": [
-      7,
       7,
       5,
       3,
@@ -2418,12 +2346,12 @@
       3,
       6,
       1,
-      5
+      5,
+      4
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2478,10 +2406,10 @@
       26.8,
       20.8,
       20.0,
-      16.8
+      16.8,
+      55.5
      ],
      "value": [
-      4,
       5,
       14,
       15,
@@ -2536,12 +2464,12 @@
       15,
       11,
       9,
-      11
+      11,
+      6
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2596,10 +2524,10 @@
       20.8,
       15.5,
       17.2,
-      8.5
+      8.5,
+      21.0
      ],
      "value": [
-      18,
       8,
       23,
       33,
@@ -2654,14 +2582,14 @@
       5,
       13,
       5,
-      10
+      10,
+      4
      ]
     }
    },
    "community:lostark_free": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2716,10 +2644,10 @@
       0.0,
       0.0,
       0.2,
-      0.8
+      0.8,
+      0.0
      ],
      "value": [
-      0,
       0,
       0,
       0,
@@ -2774,12 +2702,12 @@
       0,
       0,
       1,
-      0
+      0,
+      1
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2834,10 +2762,10 @@
       1.0,
       0.2,
       1.0,
-      0.8
+      0.8,
+      0.2
      ],
      "value": [
-      0,
       0,
       0,
       0,
@@ -2892,12 +2820,12 @@
       1,
       0,
       0,
+      0,
       0
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -2952,7 +2880,8 @@
       0.0,
       0.0,
       0.2,
-      0.2
+      0.2,
+      0.0
      ],
      "value": [
       0,
@@ -2975,7 +2904,6 @@
       0,
       0,
       0,
-      0,
       1,
       0,
       0,
@@ -3009,6 +2937,7 @@
       0,
       0,
       1,
+      0,
       0,
       0
      ]
@@ -3035,7 +2964,6 @@
       0.0,
       0.0,
       0.0,
-      0.0,
       0.5,
       1.0,
       0.0,
@@ -3072,7 +3000,8 @@
       0.5,
       0.0,
       0.0,
-      0.2
+      0.2,
+      0.0
      ],
      "value": [
       0,
@@ -3086,7 +3015,6 @@
       0,
       0,
       0,
-      0,
       1,
       2,
       0,
@@ -3126,6 +3054,7 @@
       1,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -3149,21 +3078,20 @@
       null,
       null,
       null,
-      0.0,
       0.5,
       0.0,
       1.5,
       1.0,
       1.5,
       0.5,
-      0.3,
+      0.5,
       0.7,
       0.0,
       1.0,
       0.7,
       1.3,
       1.0,
-      0.2,
+      0.3,
       0.5,
       0.2,
       0.8,
@@ -3190,10 +3118,10 @@
       0.2,
       0.2,
       1.5,
+      0.5,
       0.5
      ],
      "value": [
-      0,
       1,
       0,
       3,
@@ -3248,6 +3176,7 @@
       0,
       0,
       1,
+      0,
       0
      ]
     },
@@ -3267,7 +3196,6 @@
       null,
       null,
       null,
-      0.0,
       1.0,
       0.5,
       0.0,
@@ -3308,10 +3236,10 @@
       0.0,
       0.0,
       0.0,
-      0.2
+      0.2,
+      0.0
      ],
      "value": [
-      0,
       2,
       1,
       0,
@@ -3366,6 +3294,7 @@
       0,
       0,
       0,
+      0,
       0
      ]
     }
@@ -3373,7 +3302,6 @@
    "region:국내": {
     "버그 신호": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -3428,10 +3356,10 @@
       4.0,
       9.2,
       41.8,
-      19.0
+      19.0,
+      16.5
      ],
      "value": [
-      15,
       10,
       9,
       9,
@@ -3486,12 +3414,12 @@
       9,
       10,
       4,
-      7
+      7,
+      10
      ]
     },
     "복귀 · 신규 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -3546,10 +3474,10 @@
       46.5,
       38.2,
       34.8,
-      28.8
+      28.8,
+      77.0
      ],
      "value": [
-      24,
       19,
       32,
       28,
@@ -3604,12 +3532,12 @@
       25,
       15,
       17,
-      19
+      19,
+      21
      ]
     },
     "이탈 표현": {
      "base": [
-      null,
       null,
       null,
       null,
@@ -3664,10 +3592,10 @@
       26.0,
       22.2,
       22.0,
-      12.2
+      12.2,
+      29.0
      ],
      "value": [
-      27,
       17,
       39,
       49,
@@ -3722,7 +3650,8 @@
       12,
       22,
       9,
-      16
+      16,
+      5
      ]
     }
    },
@@ -3747,7 +3676,6 @@
       0.0,
       0.0,
       0.0,
-      0.0,
       0.5,
       1.0,
       0.0,
@@ -3784,7 +3712,8 @@
       0.5,
       0.0,
       0.0,
-      0.2
+      0.2,
+      0.0
      ],
      "value": [
       0,
@@ -3798,7 +3727,6 @@
       0,
       0,
       0,
-      0,
       1,
       2,
       0,
@@ -3838,6 +3766,7 @@
       1,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -3861,21 +3790,20 @@
       null,
       null,
       null,
-      0.0,
       0.5,
       0.0,
       1.5,
       1.0,
       1.5,
       0.5,
-      0.3,
+      0.5,
       0.7,
       0.0,
       1.0,
       0.7,
       1.3,
       1.0,
-      0.2,
+      0.3,
       0.5,
       0.2,
       0.8,
@@ -3902,10 +3830,10 @@
       0.2,
       0.2,
       1.5,
+      0.5,
       0.5
      ],
      "value": [
-      0,
       1,
       0,
       3,
@@ -3960,6 +3888,7 @@
       0,
       0,
       1,
+      0,
       0
      ]
     },
@@ -3979,7 +3908,6 @@
       null,
       null,
       null,
-      0.0,
       1.0,
       0.5,
       0.0,
@@ -4020,10 +3948,10 @@
       0.0,
       0.0,
       0.0,
-      0.2
+      0.2,
+      0.0
      ],
      "value": [
-      0,
       2,
       1,
       0,
@@ -4072,6 +4000,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
