@@ -4058,6 +4058,699 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0422,
+      "count": 1120,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 106,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 81,
+        "title": "투력 안되면 모든 컨텐츠 입장 못하게 했으면 좋겠네",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360145"
+       },
+       {
+        "body": "있음",
+        "comments": 133,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 62,
+        "title": "증명 버그 있는데 여기 고객센터 맞나요...?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360502"
+       },
+       {
+        "body": "있음",
+        "comments": 64,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 55,
+        "title": "그놈의 뉴비타령은 좀꺼져라 시발련아",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360225"
+       },
+       {
+        "body": "있음",
+        "comments": 26,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 55,
+        "title": "AGF 왔는데 도로롱 지쳤어 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360295"
+       },
+       {
+        "body": "있음",
+        "comments": 23,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "70 가토 최소투력이 몇이라고봄?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360091"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "마격 부탁드립니다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4359940"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "로아온 너무 늦다...",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360727"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "혈석길드인 형들...길마가 혈석 어찌한데..?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4359962"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시량 감소 국면으로 특정 이벤트 연관성 미확인"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 투력 매칭 불만·증명 버그 중심, 무작위 게시글은 최소 투력 질문·잡담 등 분산된 주제",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "레벨 대비 낮은 투력 이용자 매칭 불만 및 최소 투력 기준 논쟁",
+         "posts": [
+          1,
+          3,
+          5
+         ],
+         "quote": "레벨대비 투력 낮으면 모든 컨텐츠를 혼자 싱글만 돌게 하던가",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "증명 콘텐츠 내 입장 시 직업각인에 따른 딜 차이 버그 제보",
+         "posts": [
+          2
+         ],
+         "quote": "증명 내에선 아크패시브가 적용이 안되어야 정상입니다.",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "AGF 행사 도로롱 관련 후기",
+         "posts": [
+          4
+         ],
+         "quote": "AGF 왔는데 도로롱 지쳤어",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "로아온 일정 지연 및 게임 재미 저하 불만",
+         "posts": [
+          7
+         ],
+         "quote": "게임이 이렇게까지 재미없을줄이야..",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "길드 혈석 분배 문의",
+         "posts": [
+          8
+         ],
+         "quote": "800만개 쌓여있던데..분배도 안하고 이거 나눠주려나..?",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "마격 요청 게시글, 마격 의미 불분명",
+         "posts": [
+          6
+         ],
+         "quote": "빨딱 가고싶어요",
+         "quote_post": 6
+        }
+       ],
+       "summary": "게시글 1120건으로 평소 대비 0.72배, 증가 아닌 감소\n투력 미달 이용자 매칭 불만 및 컷 논쟁 다수\n증명 내 직업각인별 딜 차이 버그 제보\n관련 업데이트·공지 없음, 급증 근거 불충분"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0442,
+      "count": 44,
+      "label": "'증명'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 133,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 62,
+        "title": "증명 버그 있는데 여기 고객센터 맞나요...?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360502"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 3,
+        "title": "지금 증명 1등인데 내 노력들이 버그 였다고??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360642"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 2,
+        "title": "증명 앜패적용 버그",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360534"
+       },
+       {
+        "body": "있음",
+        "comments": 17,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "증명 저거 어케하려나;",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360547"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "ㅋㅋㅋㅋㅋ시즌5부턴 그냥 증명 닫고 지옥만 남겨",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360661"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "무수면 13시간 증명 치니까 정신 나가겠네",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360078"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "증명 버그고 나발이고 나는 갱신했다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360634"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "증명 버그 최악의 후속조치",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4360635"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "이용자의 증명 직각 버그 검증 게시글 게시 및 확산에 따른 언급 증가"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "버그 후속조치 및 랭킹 기록 처리 방식에 대한 관심 증가"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 버그 수치 검증과 기록 처리 문제 중심, 무작위 게시글은 콘텐츠 불만과 피로감 등 짧은 감정 표출 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "증명 내 직업각인·아크패시브 적용 버그",
+         "posts": [
+          1,
+          3,
+          7
+         ],
+         "quote": "참고로 증명 내에선 아크패시브가 적용이 안되어야 정상입니다.",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "랭킹 기록 공정성 및 노력 무효화 불만",
+         "posts": [
+          2
+         ],
+         "quote": "내 노력이 그냥 물거품이야...?",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "기록 처리 방식 및 후속조치 우려",
+         "posts": [
+          4,
+          8
+         ],
+         "quote": "수정하고 기록을 날리든",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "증명 콘텐츠 자체에 대한 불만 및 피로감",
+         "posts": [
+          5,
+          6
+         ],
+         "quote": "개판이네 컨텐츠가",
+         "quote_post": 5
+        }
+       ],
+       "summary": "증명 콘텐츠 내 직업각인별 딜 차이 버그 제보 게시글 게시\n입장 시 적용된 직각에 따라 1~6% 딜 차이 발생 주장\n랭킹 기록 무효화 여부 및 후속조치 우려 증가\n관련 공지 없음, 이용자 제보 확산이 증가 원인으로 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "버그 신호 19건(평소 4건의 4.75배)"
+    ],
+    "sentiment": {
+     "base_classified": 6245,
+     "classified": 1120,
+     "neg": 0.3889,
+     "neg_base": 0.3335,
+     "of": 1120,
+     "topics": [
+      {
+       "base": 0.4248,
+       "name": "기타",
+       "share": 0.5018,
+       "topic": "other"
+      },
+      {
+       "base": 0.1409,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1366,
+       "topic": "content"
+      },
+      {
+       "base": 0.0918,
+       "name": "파티 · 커뮤니티",
+       "share": 0.1045,
+       "topic": "social"
+      },
+      {
+       "base": 0.1235,
+       "name": "성장 · 강화",
+       "share": 0.0902,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0618,
+       "name": "운영 · 이벤트",
+       "share": 0.0437,
+       "topic": "operation"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0341,
+      "count": 579,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 25,
+        "title": "세르카",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898521"
+       },
+       {
+        "body": "있음",
+        "comments": 24,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 18,
+        "title": "ㅅㅂ 못참겠다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898889"
+       },
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 16,
+        "title": "갤을 살릴수있는 유일한 방법",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898639"
+       },
+       {
+        "body": "있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 14,
+        "title": "로아 광고 왤케 웃기지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898535"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "왜봄아온 가아온은 없음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2899010"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "어 뺄꺼면 니가빼",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898572"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "광화문으로 나와",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898591"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 1,
+        "title": "칭구야 생일추카해",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898600"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 수가 평소보다 적어 급증으로 보기 어렵고, 연결할 업데이트·공지가 확인되지 않는다."
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 광고 조롱과 갤러리 잡담을 다루고, 무작위 게시글은 게임과 무관한 짧은 잡담을 다루며 공통 쟁점은 확인되지 않는다.",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "로아 광고 보상 구성에 대한 조롱",
+         "posts": [
+          4
+         ],
+         "quote": "아제나 3개줄것도아니면서",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "로아온 행사 개최 빈도 언급",
+         "posts": [
+          5
+         ],
+         "quote": "로아온 1년에 4번하삼",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "갤러리 활성화 관련 잡담",
+         "posts": [
+          3
+         ],
+         "quote": "전어게인",
+         "quote_post": 3
+        },
+        {
+         "count": 5,
+         "name": "게임과 무관한 잡담 및 낙서",
+         "posts": [
+          1,
+          2,
+          6,
+          7,
+          8
+         ],
+         "quote": "찡구야 생일쭈까헤",
+         "quote_post": 8
+        }
+       ],
+       "summary": "이날 게시글은 579건으로 평소 717.5건보다 적어 0.81배 수준이다.\n추천 상위 게시글은 낙서, 잡담, 로아 광고 조롱이 대부분이다.\n무작위 게시글은 생일 축하 등 게임과 무관한 잡담이 대부분이다.\n특정 이슈가 게시글 수를 끌어올린 근거는 확인되지 않는다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0424,
+      "count": 20,
+      "label": "'증명'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "증명 기록 초기화 예정 목록 txt.",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898974"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "데모닉 증명 1등은 도대체 무슨 빌드지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898477"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "증명 버그떡밥이나 ㄱㄱ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898936"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "증명 저가하는 거 안 하는 거 왜케 차이를 모르겟지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898967"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "증명 버구 있다구함",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898961"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "증명 1등런은 진짜 난이도가 다르네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898709"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "증명 버그 에스더의 기운 78개만큼 화나내",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2898980"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "배마 증명 이번주 유기해?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2899011"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "증명 콘텐츠 직업 각인별 피해량 버그 소문 확산에 따른 언급 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "버그 관련 기록 초기화 가능성 논의에 따른 언급 증가 추정"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글의 버그 상세 정리와 기록 분석 중심, 무작위 게시글의 불만·보상 요구·참여 포기 의향 중심으로 동일 주제의 강조점 차이",
+       "subissues": [
+        {
+         "count": 5,
+         "name": "직업 각인별 피해량 차이 버그",
+         "posts": [
+          1,
+          3,
+          5,
+          7,
+          8
+         ],
+         "quote": "직각별 딜차이 버그 있다는데",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "기록 초기화 예상 및 대상 직업 추정",
+         "posts": [
+          1
+         ],
+         "quote": "블래데모닉 양직각 같은데 안찍은놈들 때문에 할수도",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "버그 발견 시점 및 대응 불만",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "증명 버구는 왜 다끝날쯤에 알려지는건지 모루겠네",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "보상 요구",
+         "posts": [
+          7
+         ],
+         "quote": "아무튼 줘",
+         "quote_post": 7
+        },
+        {
+         "count": 2,
+         "name": "상위권 기록 격차 및 빌드 문의",
+         "posts": [
+          2,
+          6
+         ],
+         "quote": "10등런이랑 체급차가 너무커",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "공략 숙련도 고민",
+         "posts": [
+          4
+         ],
+         "quote": "내가 못굴리는건가 연습이 더 필요해",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "버그로 인한 참여 포기 의향",
+         "posts": [
+          8
+         ],
+         "quote": "버그있다매",
+         "quote_post": 8
+        }
+       ],
+       "summary": "'증명' 콘텐츠의 직업 각인별 피해량 차이 버그 소문 확산\n버그로 인한 기록 초기화 예정 직업 목록 게시\n상위권 기록 격차와 빌드 문의 게시글 동반 게시\n버그 언급 게시글 집중이 언급량 증가 원인으로 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "버그 신호 13건(평소 2.2건의 5.91배)"
+    ],
+    "sentiment": {
+     "base_classified": 2870,
+     "classified": 579,
+     "neg": 0.3885,
+     "neg_base": 0.3449,
+     "of": 579,
+     "topics": [
+      {
+       "base": 0.2091,
+       "name": "기타",
+       "share": 0.2798,
+       "topic": "other"
+      },
+      {
+       "base": 0.2111,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1969,
+       "topic": "content"
+      },
+      {
+       "base": 0.1206,
+       "name": "파티 · 커뮤니티",
+       "share": 0.1537,
+       "topic": "social"
+      },
+      {
+       "base": 0.1801,
+       "name": "성장 · 강화",
+       "share": 0.1209,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0833,
+       "name": "운영 · 이벤트",
+       "share": 0.0898,
+       "topic": "operation"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.1629,
+  "date": "2026-12-06",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-07T02:21:39+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
