@@ -2,14 +2,14 @@
  "games": [
   {
    "file": "data/lostark.json",
-   "generated_at": "2026-12-16T22:06:28+09:00",
+   "generated_at": "2026-12-16T23:26:42+09:00",
    "id": "lostark",
    "latest_week": "2026-12-07",
    "name": "로스트아크"
   },
   {
    "file": "data/aion2.json",
-   "generated_at": "2026-12-16T22:09:10+09:00",
+   "generated_at": "2026-12-16T23:29:23+09:00",
    "id": "aion2",
    "latest_week": "2026-12-07",
    "name": "아이온2"

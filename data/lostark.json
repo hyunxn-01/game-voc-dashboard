@@ -65846,7 +65846,7 @@
       "quote_post": 5
      }
     ],
-    "summary": "큐브 삭제 또는 개편 예정 관련 티켓 일괄 소진 언급 증가\n수백 장 단위 티켓 보유 및 일괄 소진 부담 호소 다수\n큐브 소멸 시점·겨울 업데이트 전 소진 여부 질문 게시\n이 주 목록상 관련 업데이트·공지 없음, 예고 내용은 게시글로만 추정"
+    "summary": "큐브 삭제 또는 개편 예정 관련 티켓 일괄 소진 언급 증가\n수백 장 단위 티켓 보유 및 일괄 소진 부담 호소 다수\n큐브 소멸 시점·겨울 업데이트 전 소진 여부 질문 게시\n이 주 목록에서 관련 업데이트·공지 미확인, 예고 내용은 게시글로만 추정"
    }
   },
   "2026-11-23/dcinside/signal:복귀 · 신규 표현": {
@@ -69725,7 +69725,7 @@
    "minutes_apart": 82
   }
  },
- "generated_at": "2026-12-16T22:06:28+09:00",
+ "generated_at": "2026-12-16T23:26:42+09:00",
  "holiday_excluded_weeks": [],
  "holidays": {
   "2025-12-22": [
@@ -70296,7 +70296,7 @@
    "시범 · 모델 비교": 2.11,
    "주제 설명": 0.38,
    "통합 이슈 요약": 0.74,
-   "판단 초안": 4.25
+   "판단 초안": 6.27
   }
  },
  "metrics": [
@@ -120378,7 +120378,7 @@
        "views": 96
       }
      ],
-     "word": "사건부"
+     "word": "범인들의"
     },
     {
      "base": 0.0,
@@ -120412,7 +120412,7 @@
        "views": 96
       }
      ],
-     "word": "범인들의"
+     "word": "사건부"
     },
     {
      "base": 7.8,
@@ -400415,27 +400415,30 @@
     "topic_notes": null
    },
    "2026-09-28": {
-    "conclusion": "디렉터 공지 뒤 너프 논의와 해명 반발이 겹쳤으나 후속 공지는 없다.",
+    "conclusion": "이용자들이 모르둠 체력 하향 · 긴급 밸런스 패치 결정을 비판한다",
     "insights": [
-     "2026-09-28/arca/topic_neg:operation",
-     "2026-09-28/lostark_free/neg"
+     "2026-09-28/dcinside/topic_neg:operation",
+     "2026-09-28/dcinside/topic_neg:churn"
     ],
     "issue_summaries": {
      "topic:balance": "모르둠 · 카제 등 레이드 간 직업 성능 격차 체감 게시글 다수\n레이드 체력 너프 찬반 및 너프 전 클리어 경험 언급\n딜 부족 보완책으로 보석조율 기능 강화 제안, 모르둠 관련 너프 예정 소문\n공간술사 강세 · 스카우터 선택 후회 · 서포터 불만 등 직업별 체감 게시글 게시\n디렉터 공지의 밸런스 방향 언급이 관심 증가 배경으로 추정",
      "topic_neg:operation": "디렉터 및 운영 방향 직접 비판 게시글 집중, 밸런스 패치 지연 비판 포함\n모르둠 이모티콘 나이트메어 클리어 한정 지급 불만\n운영 측 '고의성 없음' 해명에 대한 불신 및 반발 확산\n서포터 구분 없는 파티 매칭 방식 불만, 치지직 드랍스 보상 미작동 불만\n디렉터 명의 공지 이후 반발 집중이 부정 비율 증가 배경으로 추정"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "topic:balance": "밸런스 패치와 직업별 성능 평가",
+     "topic_neg:operation": "운영 · 이벤트 · 점검 불만"
+    },
     "items": [
      {
-      "change": "+11.8%p",
-      "community": "아카라이브",
-      "community_id": "arca",
-      "count": 170,
-      "den": 292,
-      "diff": 0.11811,
+      "change": "+14.1%p",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 556,
+      "den": 946,
+      "diff": 0.14071,
       "draft": {
-       "action": "해명 후 여론 · 후속 공지 확인",
-       "insight": "디렉터의 고의성 없음 해명을 불신하고 밸런스 패치 지연도 비판한다.",
+       "action": "후속 소통 방안 검토",
+       "insight": "이용자들이 디렉터의 레이드 체력 하향 결정 번복과 보상 차등을 비판한다",
        "level": "높음",
        "notice": {
         "date": "2026-10-02",
@@ -400443,20 +400446,20 @@
         "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
        },
        "reaction": "불만 집중",
-       "reason": "디렉터 해명 반발 · 공식 게시판 동반",
-       "response": "answered",
-       "title": "디렉터 해명 불신 · 운영 비판"
+       "reason": "대형 커뮤니티 디렉터 비판 집중",
+       "response": "trigger",
+       "title": "디렉터 방침 번복 비판"
       },
-      "facts": "58.2%(평시 46.4%) · 분류 게시글 292건 · 본문 정독 6건",
+      "facts": "58.8%(평시 44.7%) · 분류 게시글 946건 · 본문 정독 6건",
       "headline": {
-       "em": "평시보다 +11.8%p",
-       "lead": "아카라이브 운영 · 이벤트 게시글 부정 비율",
+       "em": "평시보다 +14.1%p",
+       "lead": "디시인사이드 운영 · 이벤트 게시글 부정 비율",
        "tail": ""
       },
       "history": [
-       null,
-       null,
-       null,
+       false,
+       false,
+       false,
        false,
        false,
        false,
@@ -400468,7 +400471,7 @@
        false,
        true
       ],
-      "id": "2026-09-28/arca/topic_neg:operation",
+      "id": "2026-09-28/dcinside/topic_neg:operation",
       "issue": "운영 · 이벤트 게시글 부정 비율",
       "judgment": {
        "by": "AI 초안",
@@ -400477,7 +400480,113 @@
       "kind": "topic_neg",
       "ratio": null,
       "streak": 1,
-      "value": "58.2% · 평시 46.4%"
+      "value": "58.8% · 평시 44.7%"
+     },
+     {
+      "change": "+15.7%p",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 180,
+      "den": 304,
+      "diff": 0.15675,
+      "draft": {
+       "action": "다음 주 비율 재확인",
+       "insight": "이용자들이 디렉터 결정 뒤 이탈 의사와 무기력감을 드러낸다",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
+       },
+       "reaction": "불만 집중",
+       "reason": "2주 연속 상승 · 이탈 후보와 중복",
+       "response": "trigger",
+       "title": "이용자 이탈 선언 · 해석"
+      },
+      "facts": "59.2%(평시 43.5%) · 분류 게시글 304건 · 본문 정독 6건",
+      "headline": {
+       "em": "2주 연속",
+       "lead": "디시인사이드 복귀 · 이탈 게시글 부정 비율",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "id": "2026-09-28/dcinside/topic_neg:churn",
+      "issue": "복귀 · 이탈 게시글 부정 비율",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic_neg",
+      "ratio": null,
+      "streak": 2,
+      "value": "59.2% · 평시 43.5%"
+     },
+     {
+      "change": "3.0배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 78,
+      "den": 12982,
+      "diff": null,
+      "draft": {
+       "action": "접속 · 잔존 지표와 대조",
+       "insight": "이용자들이 모르둠 체력 하향을 이탈 증가 신호로 보고 실제 규모를 논쟁한다",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
+       },
+       "reaction": "찬반 혼재",
+       "reason": "2주 연속 상승 · 표본 작음",
+       "response": "trigger",
+       "title": "이용자 이탈 규모 논쟁"
+      },
+      "facts": "0.6%(평시 0.2%) · 78건 · 본문 정독 6건",
+      "headline": {
+       "em": "2주 연속",
+       "lead": "디시인사이드 이탈 표현",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "id": "2026-09-28/dcinside/signal:이탈 표현",
+      "issue": "이탈 표현",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "signal",
+      "ratio": 2.955,
+      "streak": 2,
+      "value": "0.6% · 평시 0.2%"
      },
      {
       "change": "+20.6%p",
@@ -400487,18 +400596,18 @@
       "den": 60,
       "diff": 0.20635,
       "draft": {
-       "action": "복구 보상 범위 안내 검토",
-       "insight": "익스트림 모르둠 중 접속 종료 뒤 복구 티켓 미지급과 너프 방침을 비판한다.",
+       "action": "복구 티켓 지급 문의 대응 확인",
+       "insight": "이용자들이 모르둠 체력 하향을 비판하고 일부는 복구 티켓 지급을 요구한다",
        "level": "보통",
        "notice": {
-        "date": "2026-10-04",
-        "kind": "문제 안내",
-        "title": "카단 서버 일부 캐릭터의 비정상 접속 종료 현상 안내"
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
        },
        "reaction": "불만 집중",
-       "reason": "서버 장애 보상 불만 · 표본 작음",
-       "response": "answered",
-       "title": "복구 티켓 미지급 · 너프 방침 비판"
+       "reason": "표본 작음 · 체력 하향 비판 집중",
+       "response": "trigger",
+       "title": "모르둠 체력 하향 · 디렉터 비판"
       },
       "facts": "66.7%(평시 46.0%) · 분류 게시글 60건 · 본문 정독 6건",
       "headline": {
@@ -400533,6 +400642,59 @@
       "value": "66.7% · 평시 46.0%"
      },
      {
+      "change": "+11.8%p",
+      "community": "아카라이브",
+      "community_id": "arca",
+      "count": 170,
+      "den": 292,
+      "diff": 0.11811,
+      "draft": {
+       "action": "후속 소통 방안 검토",
+       "insight": "이용자들이 디렉터의 긴급 밸런스 패치 결정과 일관성 부족을 비판한다",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
+       },
+       "reaction": "불만 집중",
+       "reason": "디시인사이드와 같은 비판 · 규모 작음",
+       "response": "trigger",
+       "title": "디렉터 긴급 패치 결정 비판"
+      },
+      "facts": "58.2%(평시 46.4%) · 분류 게시글 292건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시보다 +11.8%p",
+       "lead": "아카라이브 운영 · 이벤트 게시글 부정 비율",
+       "tail": ""
+      },
+      "history": [
+       null,
+       null,
+       null,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-09-28/arca/topic_neg:operation",
+      "issue": "운영 · 이벤트 게시글 부정 비율",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic_neg",
+      "ratio": null,
+      "streak": 1,
+      "value": "58.2% · 평시 46.4%"
+     },
+     {
       "change": "2.6배",
       "community": "아카라이브",
       "community_id": "arca",
@@ -400540,8 +400702,8 @@
       "den": 6901,
       "diff": null,
       "draft": {
-       "action": "밸런스 패치 방향 반응 추적",
-       "insight": "디렉터 공지 뒤 레이드 너프 찬반과 레이드별 직업 성능 격차 불만이 나온다.",
+       "action": "패치 적용 뒤 직업별 반응 재확인",
+       "insight": "일부 이용자들이 레이드 체력 하향 시점과 서포터 구조를 비판한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-02",
@@ -400549,9 +400711,9 @@
         "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
        },
        "reaction": "찬반 혼재",
-       "reason": "디렉터 공지 뒤 너프 · 격차 논의",
+       "reason": "공지 뒤 밸런스 게시글 급증 · 의견 갈림",
        "response": "trigger",
-       "title": "레이드 너프 찬반 · 직업 격차 불만"
+       "title": "밸런스 패치 직업별 성능"
       },
       "facts": "8.2%(평시 3.1%) · 567건 · 본문 정독 6건",
       "headline": {
@@ -400586,6 +400748,165 @@
       "value": "8.2% · 평시 3.1%"
      },
      {
+      "change": "2.5배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 2881,
+      "den": 12982,
+      "diff": null,
+      "draft": {
+       "action": "서포터 관련 의견 정리",
+       "insight": "긴급 밸런스 패치 발표 뒤 일부 이용자들이 서포터 의존도를 비판한다",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
+       },
+       "reaction": "찬반 혼재",
+       "reason": "대형 커뮤니티 급증 · 의견 갈림",
+       "response": "trigger",
+       "title": "밸런스 패치 직업별 성능"
+      },
+      "facts": "22.2%(평시 8.9%) · 2,881건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 2.5배",
+       "lead": "디시인사이드 밸런스 · 직업 게시글",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-09-28/dcinside/topic:balance",
+      "issue": "밸런스 · 직업 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 2.485,
+      "streak": 1,
+      "value": "22.2% · 평시 8.9%"
+     },
+     {
+      "change": "1.7배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 946,
+      "den": 12982,
+      "diff": null,
+      "draft": {
+       "action": "이모티콘 보상 기준 반응 확인",
+       "insight": "이용자들이 디렉터 공지 뒤 보상 차등과 결정 번복을 비판한다",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
+       },
+       "reaction": "불만 일부",
+       "reason": "부정 비율 후보와 같은 사안",
+       "response": "trigger",
+       "title": "디렉터 공지 · 보상 결정 반응"
+      },
+      "facts": "7.3%(평시 4.3%) · 946건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 1.7배",
+       "lead": "디시인사이드 운영 · 이벤트 게시글",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       true
+      ],
+      "id": "2026-09-28/dcinside/topic:operation",
+      "issue": "운영 · 이벤트 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 1.677,
+      "streak": 1,
+      "value": "7.3% · 평시 4.3%"
+     },
+     {
+      "change": "1.5배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 304,
+      "den": 12982,
+      "diff": null,
+      "draft": {
+       "action": "접속 · 잔존 지표와 대조",
+       "insight": "이용자들이 모르둠 난이도와 체력 하향을 계기로 이탈 의사를 밝힌다",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-02",
+        "kind": "소통",
+        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
+       },
+       "reaction": "불만 일부",
+       "reason": "이탈 게시글 증가 · 이탈 표현 후보와 중복",
+       "response": "trigger",
+       "title": "유저 이탈 · 복귀 이야기"
+      },
+      "facts": "2.3%(평시 1.5%) · 304건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 1.5배",
+       "lead": "디시인사이드 복귀 · 이탈 게시글",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-09-28/dcinside/topic:churn",
+      "issue": "복귀 · 이탈 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 1.521,
+      "streak": 1,
+      "value": "2.3% · 평시 1.5%"
+     },
+     {
       "change": "+11.9%p",
       "community": "아카라이브",
       "community_id": "arca",
@@ -400593,14 +400914,14 @@
       "den": 139,
       "diff": 0.11874,
       "draft": {
-       "action": "다음 주 부정 비율 재확인",
-       "insight": "핫타임 이벤트 금괴 기간제 지급과 보상 확률에 대한 불만이 일부 나온다.",
+       "action": "금괴 기간제 지급 반응 확인",
+       "insight": "일부 이용자들이 금괴 기간제 지급과 송편 보상 확률에 불만을 제기한다",
        "level": "관찰",
        "notice": null,
        "reaction": "불만 일부",
-       "reason": "타 게임 지출 게시글 다수 · 근거 약함",
+       "reason": "타 게임 지출 게시글 혼재 · 원인 불명확",
        "response": "none",
-       "title": "이벤트 금괴 기간제 지급 불만"
+       "title": "여러 게임 지출 · 가격 불만"
       },
       "facts": "50.4%(평시 38.5%) · 분류 게시글 139건 · 본문 정독 6건",
       "headline": {
@@ -400642,14 +400963,14 @@
       "den": 6901,
       "diff": null,
       "draft": {
-       "action": "다음 주 언급 비중 재확인",
-       "insight": "보상 증가로 보석 매물이 늘며 시세 하락 여부를 두고 관찰이 엇갈린다.",
+       "action": "다음 주 비율 재확인",
+       "insight": "이용자들이 보석 공급 증가에 따른 시세 변동과 구매 시점을 이야기한다",
        "level": "관찰",
        "notice": null,
        "reaction": "정보 공유",
-       "reason": "시세 잡담 위주 · 표본 작음",
+       "reason": "표본 작음 · 시세 이야기 중심",
        "response": "none",
-       "title": "보석 매물 증가 · 시세 전망 엇갈림"
+       "title": "보석 시세 변동"
       },
       "facts": "1.0%(평시 0.5%) · 67건 · 본문 정독 6건",
       "headline": {
@@ -400682,228 +401003,6 @@
       "ratio": 1.896,
       "streak": 1,
       "value": "1.0% · 평시 0.5%"
-     },
-     {
-      "change": "+15.7%p",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 180,
-      "den": 304,
-      "diff": 0.15675,
-      "draft": null,
-      "facts": "59.2%(평시 43.5%) · 분류 게시글 304건 · 본문 정독 6건",
-      "headline": {
-       "em": "2주 연속",
-       "lead": "디시인사이드 복귀 · 이탈 게시글 부정 비율",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true
-      ],
-      "id": "2026-09-28/dcinside/topic_neg:churn",
-      "issue": "복귀 · 이탈 게시글 부정 비율",
-      "judgment": null,
-      "kind": "topic_neg",
-      "ratio": null,
-      "streak": 2,
-      "value": "59.2% · 평시 43.5%"
-     },
-     {
-      "change": "3.0배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 78,
-      "den": 12982,
-      "diff": null,
-      "draft": null,
-      "facts": "0.6%(평시 0.2%) · 78건 · 본문 정독 6건",
-      "headline": {
-       "em": "2주 연속",
-       "lead": "디시인사이드 이탈 표현",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true
-      ],
-      "id": "2026-09-28/dcinside/signal:이탈 표현",
-      "issue": "이탈 표현",
-      "judgment": null,
-      "kind": "signal",
-      "ratio": 2.955,
-      "streak": 2,
-      "value": "0.6% · 평시 0.2%"
-     },
-     {
-      "change": "+14.1%p",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 556,
-      "den": 946,
-      "diff": 0.14071,
-      "draft": null,
-      "facts": "58.8%(평시 44.7%) · 분류 게시글 946건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시보다 +14.1%p",
-       "lead": "디시인사이드 운영 · 이벤트 게시글 부정 비율",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-09-28/dcinside/topic_neg:operation",
-      "issue": "운영 · 이벤트 게시글 부정 비율",
-      "judgment": null,
-      "kind": "topic_neg",
-      "ratio": null,
-      "streak": 1,
-      "value": "58.8% · 평시 44.7%"
-     },
-     {
-      "change": "2.5배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 2881,
-      "den": 12982,
-      "diff": null,
-      "draft": null,
-      "facts": "22.2%(평시 8.9%) · 2,881건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 2.5배",
-       "lead": "디시인사이드 밸런스 · 직업 게시글",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-09-28/dcinside/topic:balance",
-      "issue": "밸런스 · 직업 게시글",
-      "judgment": null,
-      "kind": "topic",
-      "ratio": 2.485,
-      "streak": 1,
-      "value": "22.2% · 평시 8.9%"
-     },
-     {
-      "change": "1.7배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 946,
-      "den": 12982,
-      "diff": null,
-      "draft": null,
-      "facts": "7.3%(평시 4.3%) · 946건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 1.7배",
-       "lead": "디시인사이드 운영 · 이벤트 게시글",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       false,
-       true
-      ],
-      "id": "2026-09-28/dcinside/topic:operation",
-      "issue": "운영 · 이벤트 게시글",
-      "judgment": null,
-      "kind": "topic",
-      "ratio": 1.677,
-      "streak": 1,
-      "value": "7.3% · 평시 4.3%"
-     },
-     {
-      "change": "1.5배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 304,
-      "den": 12982,
-      "diff": null,
-      "draft": null,
-      "facts": "2.3%(평시 1.5%) · 304건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 1.5배",
-       "lead": "디시인사이드 복귀 · 이탈 게시글",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-09-28/dcinside/topic:churn",
-      "issue": "복귀 · 이탈 게시글",
-      "judgment": null,
-      "kind": "topic",
-      "ratio": 1.521,
-      "streak": 1,
-      "value": "2.3% · 평시 1.5%"
      }
     ],
     "responses": [
@@ -400940,16 +401039,67 @@
     "topic_notes": null
    },
    "2026-10-05": {
-    "conclusion": "업데이트 주간 반응이 분산됐고 운영 불만에 대한 공식 대응은 없다",
+    "conclusion": "게임 이탈 · 복귀 이야기에 불만과 질문이 가장 많이 나온다.",
     "insights": [
-     "2026-10-05/lostark_free/neg",
-     "2026-10-05/arca/group:보석"
+     "2026-10-05/dcinside/topic_neg:churn",
+     "2026-10-05/lostark_free/neg"
     ],
     "issue_summaries": {
      "signal:이탈 표현": "10월 7일 업데이트 직후 '접는다' 등 이탈 표현 게시글 증가, 내용은 분산\n주간 숙제 리셋 부담에 따른 이탈 고민, 곰수사(환수사 야성) 이탈 선언 등장\n신규 레이드 기믹 단조로움에 따른 이탈 주장과 난이도 불만 반박으로 의견 분분\n이탈 선언의 진정성에 대한 냉소 및 '알데바란' 미체험 이탈 아쉬움 게시\n타 게임 이탈 · 잔류 의사 · 복귀 문의 등 무관한 이탈 표현 게시글 혼재"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "signal:이탈 표현": "로스트아크 게임 이탈 언급·체감"
+    },
     "items": [
+     {
+      "change": "+11.0%p",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 188,
+      "den": 330,
+      "diff": 0.10988,
+      "draft": {
+       "action": "이탈 사유 정리 · 밸런스 대응 검토",
+       "insight": "일부 이용자들이 레이드 단조로움 · 직업 성능 격차를 들어 이탈을 말한다.",
+       "level": "높음",
+       "notice": null,
+       "reaction": "불만 일부",
+       "reason": "3주 연속 상승 · 큰 표본 · 부정 게시글 집중",
+       "response": "none",
+       "title": "이탈 고민 · 이용자 감소 체감"
+      },
+      "facts": "57.0%(평시 46.0%) · 분류 게시글 330건 · 본문 정독 6건",
+      "headline": {
+       "em": "3주 연속",
+       "lead": "디시인사이드 복귀 · 이탈 게시글 부정 비율",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "id": "2026-10-05/dcinside/topic_neg:churn",
+      "issue": "복귀 · 이탈 게시글 부정 비율",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "높음"
+      },
+      "kind": "topic_neg",
+      "ratio": null,
+      "streak": 3,
+      "value": "57.0% · 평시 46.0%"
+     },
      {
       "change": "+18.5%p",
       "community": "로스트아크 공식 자유게시판",
@@ -400959,13 +401109,13 @@
       "diff": 0.18484,
       "draft": {
        "action": "다음 주 부정 비율 재확인",
-       "insight": "업데이트 뒤 확률형 콘텐츠 실패 반복과 소통 없는 패치를 비판한다",
+       "insight": "이용자들이 소통 없는 패치 방식 · 밸런스 패치 부재를 비판한다.",
        "level": "보통",
        "notice": null,
        "reaction": "불만 집중",
-       "reason": "확률 콘텐츠 · 운영 불만 · 표본 작음",
+       "reason": "운영 비판 반복 · 표본 작아 변동 큼",
        "response": "none",
-       "title": "확률 콘텐츠 실패 · 운영 소통 비판"
+       "title": "운영 · 콘텐츠 전반 불만"
       },
       "facts": "64.5%(평시 46.0%) · 분류 게시글 31건 · 본문 정독 6건",
       "headline": {
@@ -401007,14 +401157,14 @@
       "den": 6345,
       "diff": null,
       "draft": {
-       "action": "보석 시세 추이 확인",
-       "insight": "보석 시세 하락이 이어지며 구매 시점 고민과 구매 후기가 나온다",
-       "level": "관찰",
+       "action": "보석 거래 시세 추이 확인",
+       "insight": "이용자들이 보석값 하락 속 구매 시점을 고민하고 일부는 가치 하락을 우려한다.",
+       "level": "보통",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "시세 하락 속 구매 고민 · 불만 아님",
+       "reaction": "문의 위주",
+       "reason": "시세 하락 속 구매 고민 · 표본 작음",
        "response": "none",
-       "title": "보석 시세 하락 속 구매 시점 고민"
+       "title": "보석 시세 하락 속 구매 고민"
       },
       "facts": "1.0%(평시 0.5%) · 63건 · 본문 정독 6건",
       "headline": {
@@ -401041,12 +401191,163 @@
       "issue": "보석 언급",
       "judgment": {
        "by": "AI 초안",
-       "level": "관찰"
+       "level": "보통"
       },
       "kind": "group",
       "ratio": 1.804,
       "streak": 2,
       "value": "1.0% · 평시 0.5%"
+     },
+     {
+      "change": "1.8배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 330,
+      "den": 11180,
+      "diff": null,
+      "draft": {
+       "action": "이탈 사유별 비중 다음 주 재확인",
+       "insight": "일부 이용자들이 레이드 단조로움 · 직업 성능 격차를 이탈 이유로 든다.",
+       "level": "보통",
+       "notice": null,
+       "reaction": "불만 일부",
+       "reason": "큰 표본 · 2주 연속 상승 · 게시글 성격 혼재",
+       "response": "none",
+       "title": "게임 이탈 · 복귀 이야기"
+      },
+      "facts": "3.0%(평시 1.7%) · 330건 · 본문 정독 6건",
+      "headline": {
+       "em": "2주 연속",
+       "lead": "디시인사이드 복귀 · 이탈 게시글",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "id": "2026-10-05/dcinside/topic:churn",
+      "issue": "복귀 · 이탈 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 1.755,
+      "streak": 2,
+      "value": "3.0% · 평시 1.7%"
+     },
+     {
+      "change": "+11.5%p",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 75,
+      "den": 101,
+      "diff": 0.11479,
+      "draft": {
+       "action": "버그 제보 목록 정리 · 수정 여부 확인",
+       "insight": "이용자들이 업데이트 뒤 레이드 버그 · 화면 오류와 임시 점검을 비판한다.",
+       "level": "보통",
+       "notice": {
+        "date": "2026-10-08",
+        "kind": "문제 안내",
+        "title": "10월 9일(금) 로스트아크 임시 점검 안내"
+       },
+       "reaction": "불만 집중",
+       "reason": "업데이트 뒤 오류 제보 분산 · 1주 상승",
+       "response": "trigger",
+       "title": "업데이트 뒤 버그 · 접속 오류 불만"
+      },
+      "facts": "74.3%(평시 62.8%) · 분류 게시글 101건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시보다 +11.5%p",
+       "lead": "디시인사이드 버그 · 서버 게시글 부정 비율",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-10-05/dcinside/topic_neg:bug",
+      "issue": "버그 · 서버 게시글 부정 비율",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic_neg",
+      "ratio": null,
+      "streak": 1,
+      "value": "74.3% · 평시 62.8%"
+     },
+     {
+      "change": "3.4배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 100,
+      "den": 11180,
+      "diff": null,
+      "draft": {
+       "action": "이탈 게시글 건과 묶어 보고",
+       "insight": "일부 이용자들이 신규 레이드를 못 깨 접는 이용자를 비판한다.",
+       "level": "관찰",
+       "notice": null,
+       "reaction": "불만 일부",
+       "reason": "같은 커뮤니티 이탈 게시글 건과 중복",
+       "response": "none",
+       "title": "게임 접는다는 언급"
+      },
+      "facts": "0.9%(평시 0.3%) · 100건 · 본문 정독 6건",
+      "headline": {
+       "em": "3주 연속",
+       "lead": "디시인사이드 이탈 표현",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "id": "2026-10-05/dcinside/signal:이탈 표현",
+      "issue": "이탈 표현",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "관찰"
+      },
+      "kind": "signal",
+      "ratio": 3.427,
+      "streak": 3,
+      "value": "0.9% · 평시 0.3%"
      },
      {
       "change": "5.1배",
@@ -401056,14 +401357,14 @@
       "den": 6345,
       "diff": null,
       "draft": {
-       "action": "다음 주 비율 재확인",
-       "insight": "업데이트 뒤 주간 반복 과제 부담과 환수사 관련 이탈 언급이 섞여 나온다",
+       "action": "디시인사이드 이탈 건과 함께 확인",
+       "insight": "이용자들이 주변 이탈을 체감하며 이탈 고민과 복귀 문의를 나눈다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "잡담 위주",
-       "reason": "표본 작음 · 무관한 게시글 다수 포함",
+       "reaction": "불만 일부",
+       "reason": "표본 작음 · 디시인사이드 이탈 건과 중복",
        "response": "none",
-       "title": "주간 과제 부담 · 환수사 이탈 언급"
+       "title": "주변 이용자 이탈 체감"
       },
       "facts": "0.5%(평시 0.1%) · 31건 · 본문 정독 6건",
       "headline": {
@@ -401096,154 +401397,6 @@
       "ratio": 5.13,
       "streak": 1,
       "value": "0.5% · 평시 0.1%"
-     },
-     {
-      "change": "+11.0%p",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 188,
-      "den": 330,
-      "diff": 0.10988,
-      "draft": null,
-      "facts": "57.0%(평시 46.0%) · 분류 게시글 330건 · 본문 정독 6건",
-      "headline": {
-       "em": "3주 연속",
-       "lead": "디시인사이드 복귀 · 이탈 게시글 부정 비율",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true,
-       true
-      ],
-      "id": "2026-10-05/dcinside/topic_neg:churn",
-      "issue": "복귀 · 이탈 게시글 부정 비율",
-      "judgment": null,
-      "kind": "topic_neg",
-      "ratio": null,
-      "streak": 3,
-      "value": "57.0% · 평시 46.0%"
-     },
-     {
-      "change": "3.4배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 100,
-      "den": 11180,
-      "diff": null,
-      "draft": null,
-      "facts": "0.9%(평시 0.3%) · 100건 · 본문 정독 6건",
-      "headline": {
-       "em": "3주 연속",
-       "lead": "디시인사이드 이탈 표현",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true,
-       true
-      ],
-      "id": "2026-10-05/dcinside/signal:이탈 표현",
-      "issue": "이탈 표현",
-      "judgment": null,
-      "kind": "signal",
-      "ratio": 3.427,
-      "streak": 3,
-      "value": "0.9% · 평시 0.3%"
-     },
-     {
-      "change": "1.8배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 330,
-      "den": 11180,
-      "diff": null,
-      "draft": null,
-      "facts": "3.0%(평시 1.7%) · 330건 · 본문 정독 6건",
-      "headline": {
-       "em": "2주 연속",
-       "lead": "디시인사이드 복귀 · 이탈 게시글",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true
-      ],
-      "id": "2026-10-05/dcinside/topic:churn",
-      "issue": "복귀 · 이탈 게시글",
-      "judgment": null,
-      "kind": "topic",
-      "ratio": 1.755,
-      "streak": 2,
-      "value": "3.0% · 평시 1.7%"
-     },
-     {
-      "change": "+11.5%p",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 75,
-      "den": 101,
-      "diff": 0.11479,
-      "draft": null,
-      "facts": "74.3%(평시 62.8%) · 분류 게시글 101건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시보다 +11.5%p",
-       "lead": "디시인사이드 버그 · 서버 게시글 부정 비율",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-10-05/dcinside/topic_neg:bug",
-      "issue": "버그 · 서버 게시글 부정 비율",
-      "judgment": null,
-      "kind": "topic_neg",
-      "ratio": null,
-      "streak": 1,
-      "value": "74.3% · 평시 62.8%"
      }
     ],
     "responses": [
@@ -401265,15 +401418,17 @@
     "topic_notes": null
    },
    "2026-10-12": {
-    "conclusion": "라이브 방송 전후 운영 비판이 집중됐으나 후속 대응은 확인되지 않는다",
+    "conclusion": "이용자 불만과 질문이 라이브 방송 · 디렉터 평가에 가장 많이 몰린다.",
     "insights": [
      "2026-10-12/arca/topic:operation",
-     "2026-10-12/lostark_free/neg"
+     "2026-10-12/dcinside/topic:operation"
     ],
     "issue_summaries": {
      "topic:operation": "10월 16일 라이브 방송 전후 운영 · 개발 방식 관련 게시글 집중\n시즌3 설계, 알데바란 연기, 모르둠 이슈 재발 근거 개발 지연 · 태업 비판\n디렉터 역량 · 운영 신뢰도 하락 지적 및 디렉터 등판 이후에도 불안감 지속\n고대코어 선택권 · 전설아바타 · 재련 재료 등 방송 보상 요구와 대리 관련 발언 조롱\n라이브 전 공지 부재 불만, 나이스단 수치 의문, PC방 요금 2배 책정 불만"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "topic:operation": "라이브 방송 · 디렉터 평가"
+    },
     "items": [
      {
       "change": "4.8배",
@@ -401283,8 +401438,8 @@
       "den": 8142,
       "diff": null,
       "draft": {
-       "action": "라이브 방송 후속 공지 여부 확인",
-       "insight": "라이브 방송 뒤 개발 지연과 대리 플레이 관련 발언을 비판한다",
+       "action": "방송 뒤 반응 추이 확인",
+       "insight": "이용자들이 라이브 방송 전후로 개발 지연과 디렉터 역량을 비판한다.",
        "level": "높음",
        "notice": {
         "date": "2026-10-16",
@@ -401292,9 +401447,9 @@
         "title": "2026년 10월 16일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "불만 집중",
-       "reason": "라이브 방송 뒤 개발 지연 비판 집중",
+       "reason": "큰 커뮤니티 급증 · 방송 뒤 비판",
        "response": "trigger",
-       "title": "라이브 방송 뒤 개발 지연 비판"
+       "title": "라이브 방송 · 디렉터 반응"
       },
       "facts": "15.3%(평시 3.2%) · 1,243건 · 본문 정독 6건",
       "headline": {
@@ -401329,6 +401484,59 @@
       "value": "15.3% · 평시 3.2%"
      },
      {
+      "change": "3.6배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 2479,
+      "den": 13149,
+      "diff": null,
+      "draft": {
+       "action": "방송 약속 이행 안내 검토",
+       "insight": "이용자들이 라이브 방송 발표를 빈 약속으로 보고 디렉터를 비판한다.",
+       "level": "높음",
+       "notice": {
+        "date": "2026-10-16",
+        "kind": "소통",
+        "title": "2026년 10월 16일(금) 로스트아크 라이브 방송 사전 안내"
+       },
+       "reaction": "불만 집중",
+       "reason": "큰 커뮤니티 급증 · 반복 후보",
+       "response": "trigger",
+       "title": "라이브 방송 · 디렉터 평가"
+      },
+      "facts": "18.9%(평시 5.3%) · 2,479건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 3.6배",
+       "lead": "디시인사이드 운영 · 이벤트 게시글",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       true,
+       false,
+       true
+      ],
+      "id": "2026-10-12/dcinside/topic:operation",
+      "issue": "운영 · 이벤트 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "높음"
+      },
+      "kind": "topic",
+      "ratio": 3.588,
+      "streak": 1,
+      "value": "18.9% · 평시 5.3%"
+     },
+     {
       "change": "+19.9%p",
       "community": "로스트아크 공식 자유게시판",
       "community_id": "lostark_free",
@@ -401336,8 +401544,8 @@
       "den": 64,
       "diff": 0.1992,
       "draft": {
-       "action": "다음 주 비율 재확인",
-       "insight": "라이브 방송 공지 지연과 모르둠 난이도 하향 운영을 비판한다",
+       "action": "운영 불만 항목 정리",
+       "insight": "이용자들이 라이브 방송 공지 지연과 운영 방향 전반을 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-10-16",
@@ -401345,9 +401553,9 @@
         "title": "2026년 10월 16일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "불만 집중",
-       "reason": "3주 연속 상승 · 표본 작아 변동 큼",
-       "response": "answered",
-       "title": "라이브 방송 공지 지연 · 운영 비판"
+       "reason": "3주 연속 상승 · 표본 작음",
+       "response": "trigger",
+       "title": "운영 전반 · 라이브 방송 불만"
       },
       "facts": "70.3%(평시 50.4%) · 분류 게시글 64건 · 본문 정독 6건",
       "headline": {
@@ -401389,18 +401597,14 @@
       "den": 181,
       "diff": 0.11323,
       "draft": {
-       "action": "라이브 방송 후 이탈 언급 추적",
-       "insight": "라이브 방송 실망과 성장 수단 고갈을 이유로 이탈을 말한다",
+       "action": "이탈 언급 추이 확인",
+       "insight": "일부 이용자들이 캐릭터 성장 수단 부족을 이유로 게임 접기를 고민한다.",
        "level": "보통",
-       "notice": {
-        "date": "2026-10-16",
-        "kind": "소통",
-        "title": "2026년 10월 16일(금) 로스트아크 라이브 방송 사전 안내"
-       },
+       "notice": null,
        "reaction": "불만 일부",
-       "reason": "이탈 사유 분산 · 무관한 게시글 포함",
-       "response": "trigger",
-       "title": "라이브 방송 실망 · 성장 한계 이탈"
+       "reason": "이탈 언급 증가 · 사유 분산",
+       "response": "none",
+       "title": "게임 접기 고민 · 이탈 언급"
       },
       "facts": "50.8%(평시 39.5%) · 분류 게시글 181건 · 본문 정독 6건",
       "headline": {
@@ -401435,59 +401639,6 @@
       "value": "50.8% · 평시 39.5%"
      },
      {
-      "change": "3.6배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 2479,
-      "den": 13149,
-      "diff": null,
-      "draft": {
-       "action": "보상 요구 항목 정리",
-       "insight": "라이브 방송 당일 보상 지급과 운영진의 성의를 요구한다",
-       "level": "보통",
-       "notice": {
-        "date": "2026-10-16",
-        "kind": "소통",
-        "title": "2026년 10월 16일(금) 로스트아크 라이브 방송 사전 안내"
-       },
-       "reaction": "찬반 혼재",
-       "reason": "방송 반응 혼재 · 보상 요구 중심",
-       "response": "trigger",
-       "title": "라이브 방송 보상 지급 요구"
-      },
-      "facts": "18.9%(평시 5.3%) · 2,479건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 3.6배",
-       "lead": "디시인사이드 운영 · 이벤트 게시글",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       false,
-       true,
-       false,
-       true
-      ],
-      "id": "2026-10-12/dcinside/topic:operation",
-      "issue": "운영 · 이벤트 게시글",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "보통"
-      },
-      "kind": "topic",
-      "ratio": 3.588,
-      "streak": 1,
-      "value": "18.9% · 평시 5.3%"
-     },
-     {
       "change": "3.3배",
       "community": "로스트아크 공식 자유게시판",
       "community_id": "lostark_free",
@@ -401495,18 +401646,18 @@
       "den": 113,
       "diff": null,
       "draft": {
-       "action": "부정 비율 후보와 함께 확인",
-       "insight": "공지 부재와 디렉터 등장 이후에도 남은 불안을 말한다",
-       "level": "관찰",
+       "action": "다음 주 비율 재확인",
+       "insight": "이용자들이 공지 지연과 라이브 방송 운영 방식을 비판한다.",
+       "level": "보통",
        "notice": {
         "date": "2026-10-16",
         "kind": "소통",
         "title": "2026년 10월 16일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "불만 집중",
-       "reason": "표본 작음 · 부정 비율 후보와 중복",
-       "response": "answered",
-       "title": "공지 부재 불만 · 디렉터 등판 뒤 불안"
+       "reason": "불만 집중 · 표본 작아 변동 큼",
+       "response": "trigger",
+       "title": "운영 · 라이브 방송 불만"
       },
       "facts": "29.2%(평시 8.8%) · 33건 · 본문 정독 6건",
       "headline": {
@@ -401533,7 +401684,7 @@
       "issue": "운영 · 이벤트 게시글",
       "judgment": {
        "by": "AI 초안",
-       "level": "관찰"
+       "level": "보통"
       },
       "kind": "topic",
       "ratio": 3.317,
@@ -401560,7 +401711,7 @@
     "topic_notes": null
    },
    "2026-10-19": {
-    "conclusion": "이탈 언급이 늘었으나 구체적 원인과 관련 공지는 확인되지 않는다.",
+    "conclusion": "이번 주 이슈는 모두 이용자의 게임 이탈을 다룬다.",
     "insights": [
      "2026-10-19/dcinside/topic:churn",
      "2026-10-19/dcinside/signal:이탈 표현"
@@ -401577,13 +401728,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 이탈 게시글 비율 재확인",
-       "insight": "이탈 고민과 다른 게임으로 옮기는 유저 조롱이 오가나 원인은 드러나지 않는다.",
+       "insight": "일부 이용자는 고난도 레이드 칭호 · 난이도를 이탈 이유로 든다.",
        "level": "보통",
        "notice": null,
-       "reaction": "잡담 위주",
-       "reason": "이탈 언급 증가 · 구체적 원인 불명",
+       "reaction": "불만 일부",
+       "reason": "이탈 언급 증가 · 사유 분산",
        "response": "none",
-       "title": "이탈 고민 · 타 게임 이동 유저 조롱"
+       "title": "게임 이탈 선언 · 이탈 고민"
       },
       "facts": "3.1%(평시 2.0%) · 337건 · 본문 정독 6건",
       "headline": {
@@ -401625,14 +401776,14 @@
       "den": 10888,
       "diff": null,
       "draft": {
-       "action": "이탈 게시글 후보와 함께 추적",
-       "insight": "접겠다면서 반복 콘텐츠는 유지한다는 자조와 레이드 실패 비난이 섞인다.",
+       "action": "복귀 · 이탈 후보와 함께 확인",
+       "insight": "일부 이용자는 기간제 익스트림 레이드 클리어 실패를 이탈 계기로 든다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "잡담 위주",
-       "reason": "이탈 게시글 후보와 중복 · 표본 작음",
+       "reaction": "불만 일부",
+       "reason": "같은 이탈 사안 중복 · 표본 작음",
        "response": "none",
-       "title": "이탈 선언 자조 · 이용자 간 비난"
+       "title": "게임 이탈 언급"
       },
       "facts": "0.8%(평시 0.4%) · 92건 · 본문 정독 6건",
       "headline": {
@@ -401687,7 +401838,7 @@
     "topic_notes": null
    },
    "2026-10-26": {
-    "conclusion": "라이브 방송 발표에 반응이 몰렸고 후속 공지는 없다.",
+    "conclusion": "이용자들이 라이브 방송 전후 운영 논란을 가장 많이 비판하고 묻는다",
     "insights": [
      "2026-10-26/dcinside/topic:operation",
      "2026-10-26/arca/group:보석"
@@ -401698,7 +401849,12 @@
      "group:팔찌": "10월 29일 라이브 방송 팔찌 최대 성장 기준 · 이관 방침 언급 이후 리셋 · 이관 논의 집중\n이관 시 투력 기준 적용 여부 추측, 리셋 · 종결급 팔찌 · 신규 유저 팔찌 지급 기대\n골드 다수 투자 이용자의 손실 우려, 관련 상품 판매 직후 리셋 결정 불만\n팔찌 시스템 스트레스 지적과 삭제 지지 등 유저 간 의견 대립",
      "topic:operation": "10월 29일 라이브 방송 전후 디렉터 평가 · 방송 소감 게시글 집중\n디렉터 감사 인사 · 방송 호평과 문제 해결 지연 · 미래 계획 위주 발언 불만으로 평가 엇갈림\n전 디렉터 책임 부각 논란, 패키지 매출 비중 7% 미만 수치 두고 경제 책임 공방\n리셋에 따른 골드 투입 악세서리 가치 하락 불만과 종막 골드 보상 너프 우려\n직업 간 불균형 · 서포터 의존도, 레이드 인원 부족과 유저 이탈 지적"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "group:보석": "보석 원정대 공유 · 시세 변동",
+     "group:아바타 · 꾸미기": "아바타 출시 · 탈것 개편 등 꾸미기",
+     "group:팔찌": "팔찌 리셋 방침 속 팔찌 이야기",
+     "topic:operation": "라이브 방송 전후 운영 논란"
+    },
     "items": [
      {
       "change": "2.3배",
@@ -401708,18 +401864,18 @@
       "den": 13680,
       "diff": null,
       "draft": {
-       "action": "방송 후 여론 정리 보고",
-       "insight": "전 디렉터와 신임 디렉터 평가, 패키지 매출 비중을 두고 공방이 이어진다.",
+       "action": "라이브 방송 후속 소통 계획 점검",
+       "insight": "이용자들이 라이브 방송 뒤 전임과 신임 디렉터 책임 · 운영 방향을 비판한다",
        "level": "높음",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "찬반 혼재",
-       "reason": "대형 커뮤니티 방송 뒤 비판 집중",
+       "reaction": "불만 집중",
+       "reason": "큰 커뮤니티 급증 · 부정 다수",
        "response": "trigger",
-       "title": "디렉터 평가 · 패키지 비중 공방"
+       "title": "라이브 방송 · 디렉터 교체 반응"
       },
       "facts": "18.7%(평시 8.1%) · 2,554건 · 본문 정독 6건",
       "headline": {
@@ -401761,8 +401917,8 @@
       "den": 9353,
       "diff": null,
       "draft": {
-       "action": "적용 방식 안내 여부 확인",
-       "insight": "보석 계정 공유화 발표 뒤 적용 방식 문의와 스펙 상승 기대가 이어진다.",
+       "action": "보석 통합 적용 방식 안내 검토",
+       "insight": "일부 이용자들이 보석 계정 통합 뒤 귀속 보석 처리 방식을 우려한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
@@ -401770,9 +401926,9 @@
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "문의 위주",
-       "reason": "방송 발표 뒤 문의 · 기대 위주",
+       "reason": "방송 뒤 문의 · 시세 논의 위주",
        "response": "trigger",
-       "title": "보석 원정대 공유 문의 · 기대"
+       "title": "보석 계정 통합 개편 · 시세"
       },
       "facts": "2.4%(평시 0.6%) · 222건 · 본문 정독 6건",
       "headline": {
@@ -401814,18 +401970,18 @@
       "den": 13680,
       "diff": null,
       "draft": {
-       "action": "후속 안내 필요성 검토",
-       "insight": "보석 계정 공유화 발표 뒤 기존 구매자 손해와 시세 하락을 우려한다.",
+       "action": "귀속 보석 처리 기준 안내 검토",
+       "insight": "일부 이용자들이 기존 보석 구매자 손해와 귀속 보석 처리를 우려한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 집중",
-       "reason": "기존 구매자 손해 우려 · 시세 하락",
+       "reaction": "찬반 혼재",
+       "reason": "큰 커뮤니티 상승 · 반응 혼재",
        "response": "trigger",
-       "title": "보석 공유화 기존 구매자 손해 우려"
+       "title": "보석 계정 통합 발표 · 시세 변동"
       },
       "facts": "4.6%(평시 1.6%) · 633건 · 본문 정독 6건",
       "headline": {
@@ -401867,18 +402023,18 @@
       "den": 9353,
       "diff": null,
       "draft": {
-       "action": "골드 보상 축소 우려 추적",
-       "insight": "방송 당일 디렉터 감사 인사와 호평이 중심이고 골드 보상 축소 우려도 있다.",
+       "action": "방송 뒤 여론 추이 재확인",
+       "insight": "이용자들이 라이브 방송을 호평하면서도 개편까지 기다려야 하는 점을 우려한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "호평 위주",
-       "reason": "방송 소감 · 감사 인사 위주",
+       "reaction": "찬반 혼재",
+       "reason": "방송 호평과 우려 혼재",
        "response": "trigger",
-       "title": "라이브 방송 호평 · 디렉터 감사"
+       "title": "라이브 방송 · 디렉터 교체 반응"
       },
       "facts": "13.8%(평시 4.9%) · 1,289건 · 본문 정독 6건",
       "headline": {
@@ -401921,7 +402077,7 @@
       "diff": null,
       "draft": {
        "action": "아바타 출시 일정 안내 검토",
-       "insight": "할로윈 아바타 미출시와 단조로운 디자인에 대한 불만이 나온다.",
+       "insight": "일부 이용자들이 할로윈 아바타가 나오지 않은 점을 비판한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
@@ -401929,9 +402085,9 @@
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "불만 일부",
-       "reason": "할로윈 아바타 부재 불만 · 표본 작음",
+       "reason": "출시 불만 반복 · 표본 작음",
        "response": "trigger",
-       "title": "할로윈 아바타 미출시 불만"
+       "title": "아바타 출시 주기 · 신규 발표"
       },
       "facts": "0.7%(평시 0.2%) · 66건 · 본문 정독 6건",
       "headline": {
@@ -401973,18 +402129,18 @@
       "den": 13680,
       "diff": null,
       "draft": {
-       "action": "이관 기준 공지 시점 확인",
-       "insight": "방송 뒤 팔찌 이관 기준과 초기화 여부를 두고 추측이 이어진다.",
+       "action": "팔찌 이관 기준 안내 검토",
+       "insight": "일부 이용자들이 팔찌 리셋으로 기존 투자 가치를 잃을까 우려한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "문의 위주",
-       "reason": "본문 없는 추측 게시글 위주",
+       "reaction": "찬반 혼재",
+       "reason": "이관 기준 추측 · 찬반 혼재",
        "response": "trigger",
-       "title": "팔찌 이관 기준 · 초기화 추측"
+       "title": "팔찌 이관 기준 · 리셋 여부"
       },
       "facts": "1.2%(평시 0.5%) · 166건 · 본문 정독 6건",
       "headline": {
@@ -402026,18 +402182,18 @@
       "den": 9353,
       "diff": null,
       "draft": {
-       "action": "팔찌 이관 기준 안내 확인",
-       "insight": "팔찌 이관 · 초기화 발표 뒤 기존 투자 손실 우려와 삭제 지지가 나뉜다.",
+       "action": "팔찌 이관 기준 안내 검토",
+       "insight": "이용자들이 팔찌 리셋 발표 뒤 기존에 들인 골드 손실을 우려한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "찬반 혼재",
-       "reason": "투자 손실 우려 · 표본 작음",
+       "reaction": "불만 일부",
+       "reason": "투자 손실 불만 · 표본 작음",
        "response": "trigger",
-       "title": "팔찌 초기화 투자 손실 우려"
+       "title": "팔찌 리셋 · 이관 방침"
       },
       "facts": "0.7%(평시 0.3%) · 62건 · 본문 정독 6건",
       "headline": {
@@ -402079,18 +402235,18 @@
       "den": 13680,
       "diff": null,
       "draft": {
-       "action": "탈것 모션 판매 방식 반응 확인",
-       "insight": "방송에서 나온 탈것 모션 마일리지 판매 방식에 불만이 나온다.",
+       "action": "아바타 출시 일정 안내 검토",
+       "insight": "일부 이용자들이 할로윈 아바타가 나오지 않은 점을 비판한다",
        "level": "보통",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 집중",
-       "reason": "마일리지 판매 불만 · 본문 없음",
+       "reaction": "불만 일부",
+       "reason": "출시 · 판매 방식 불만 일부",
        "response": "trigger",
-       "title": "탈것 모션 마일리지 판매 불만"
+       "title": "아바타 출시 · 판매 방식"
       },
       "facts": "0.9%(평시 0.5%) · 126건 · 본문 정독 6건",
       "headline": {
@@ -402133,7 +402289,7 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "카드 도감화 발표 뒤 효과 기대가 있으나 게임 외 게시글이 섞여 있다.",
+       "insight": "이용자들이 카드 수집 효과 개편 발표를 반기며 효과 변화를 묻는다",
        "level": "관찰",
        "notice": {
         "date": "2026-10-26",
@@ -402141,9 +402297,9 @@
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "문의 위주",
-       "reason": "게임 외 카드 언급 혼입 · 표본 작음",
+       "reason": "표본 작음 · 게임 외 게시글 혼입",
        "response": "trigger",
-       "title": "카드 도감화 효과 기대 · 문의"
+       "title": "카드 수집 효과 개편"
       },
       "facts": "0.4%(평시 0.2%) · 34건 · 본문 정독 6건",
       "headline": {
@@ -402186,17 +402342,17 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "방송이 기존 문제 해결 대신 향후 계획만 다뤘다는 불만이 나온다.",
+       "insight": "이용자들이 라이브 방송의 리셋 방침과 운영 방향을 비판한다",
        "level": "관찰",
        "notice": {
         "date": "2026-10-26",
         "kind": "소통",
         "title": "2026년 10월 29일(목) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 집중",
-       "reason": "표본 작음 · 운영 전반 비판",
+       "reaction": "불만 일부",
+       "reason": "표본 매우 작음 · 방송 비판",
        "response": "trigger",
-       "title": "방송 문제 해결 지연 불만"
+       "title": "라이브 방송 · 리셋 방침 반응"
       },
       "facts": "27.0%(평시 12.5%) · 30건 · 본문 정독 6건",
       "headline": {
@@ -402867,7 +403023,7 @@
     }
    },
    "2026-11-09": {
-    "conclusion": "8주년 직후 잡담과 신규 이용자 논쟁이 늘었고 관련 공지는 없다.",
+    "conclusion": "로스트아크 외 일상 · 시사 잡담에서 불만과 질문이 가장 많이 나온다.",
     "insights": [
      "2026-11-09/inven/signal:복귀 · 신규 표현",
      "2026-11-09/inven/topic:other"
@@ -402876,7 +403032,10 @@
      "signal:복귀 · 신규 표현": "보석 원대화 · 10겁작 논의 속 반대 측 '뉴비 피해' 논리 비판 집중\n뉴비 배척하던 이용자의 '뉴비방패' 사용 지적 및 신규 이용자 존재 자체 회의\n신규 장벽은 보석보다 펫 특성 · 크리스탈 비용 · 반복 퀘스트라는 주장\n신규 · 복귀 이용자의 1770 달성 · 벨가르딘 하드 진입 등 성장 공유 게시글\n1640~1660 재련 부담, 젬 가공 · 장비강화 책 사용 질문 및 공팟 조건과 뉴비 이탈 관계 의견 분분",
      "topic:other": "결혼식 · AI 안경 · KFC 신메뉴 등 게임 무관 일상 잡담 게시글 비중 증가\n로스트아크 8주년 축하 팬아트 · 만화 등 유저 창작 게시글 다수\n2부 기대와 보석 · 서폿 의존도 · 아크그리드 · 캐릭터 편차 불만의 반어적 언급\n8주년 직후 2부 업데이트 대기 기간의 잡담성 게시글 증가 가능성"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "signal:복귀 · 신규 표현": "신규 · 복귀 유저 진입과 보석 개편",
+     "topic:other": "로스트아크 외 일상 · 시사 잡담"
+    },
     "items": [
      {
       "change": "2.9배",
@@ -402886,14 +403045,14 @@
       "den": 13684,
       "diff": null,
       "draft": {
-       "action": "보석 관련 방송 반응 확인",
-       "insight": "보석 개편 반대 측의 신규 이용자 피해 논리가 위선적이라는 비판이 나온다.",
+       "action": "보석 개편 논쟁 추이 확인",
+       "insight": "일부 이용자는 보석 개편 논쟁에서 신규 이용자를 근거로 삼는 주장을 비판한다.",
        "level": "보통",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "보석 논쟁 속 신규 이용자 논리 공방",
+       "reason": "보석 논쟁 동반 증가 · 게시글 성격 혼재",
        "response": "none",
-       "title": "보석 논쟁 속 신규 이용자 논리 비판"
+       "title": "신규 · 복귀 이용자 진입 여건"
       },
       "facts": "1.9%(평시 0.7%) · 263건 · 본문 정독 6건",
       "headline": {
@@ -402936,13 +403095,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "8주년 팬아트와 일상 잡담이 섞여 있고 구체적 불만은 적다.",
+       "insight": "이용자들이 게임과 무관한 일상 잡담을 주로 올린다.",
        "level": "관찰",
        "notice": null,
        "reaction": "잡담 위주",
-       "reason": "게임 무관 잡담 중심 · 원인 불명",
+       "reason": "게임 무관 일상 잡담 위주",
        "response": "none",
-       "title": "일상 잡담 · 8주년 팬아트"
+       "title": "게임 무관 일상 잡담"
       },
       "facts": "45.5%(평시 26.2%) · 6,225건 · 본문 정독 6건",
       "headline": {
@@ -402985,13 +403144,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "8주년 축하 팬아트와 게임 외 잡담이 늘었고 불만은 보이지 않는다.",
+       "insight": "이용자들이 일상 잡담과 8주년 축하 창작물을 주로 올린다.",
        "level": "관찰",
        "notice": null,
        "reaction": "잡담 위주",
-       "reason": "8주년 창작 게시글 · 일상 잡담 증가",
+       "reason": "일상 잡담 · 8주년 창작물 위주",
        "response": "none",
-       "title": "8주년 축하 창작 게시글 · 일상 잡담"
+       "title": "게임 무관 일상 잡담"
       },
       "facts": "23.4%(평시 15.0%) · 1,391건 · 본문 정독 6건",
       "headline": {
@@ -403033,14 +403192,14 @@
       "den": 5941,
       "diff": null,
       "draft": {
-       "action": "인벤 흐름과 함께 추이 확인",
-       "insight": "신규 · 복귀 이용자가 성장 진행을 공유하고 장비 강화 부담을 묻는다.",
+       "action": "다음 주 비율 재확인",
+       "insight": "신규 · 복귀 이용자들이 직업 추천과 복귀 시기, 성장 방법을 묻는다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "성장 공유 중심 · 표본 작음",
+       "reaction": "문의 위주",
+       "reason": "문의 위주 · 표본 작아 변동 큼",
        "response": "none",
-       "title": "신규 · 복귀 이용자 성장 공유 · 질문"
+       "title": "신규 · 복귀 이용자 성장 문의"
       },
       "facts": "1.1%(평시 0.7%) · 63건 · 본문 정독 6건",
       "headline": {
@@ -403087,10 +403246,10 @@
     "topic_notes": null
    },
    "2026-11-16": {
-    "conclusion": "라이브 방송 개편 발표와 업데이트에 반응이 몰렸으나 후속 공지는 없다.",
+    "conclusion": "이용자들은 직업 밸런스 패치 · 다중치명타를 가장 많이 비판한다.",
     "insights": [
-     "2026-11-16/inven/group:팔찌",
-     "2026-11-16/inven/topic:balance"
+     "2026-11-16/inven/topic:balance",
+     "2026-11-16/dcinside/group:재련 · 장비 강화"
     ],
     "issue_summaries": {
      "group:각인": "11월 20일 라이브 방송 전후 각인 개편 논의 집중\n고대 각인서 미출시 · 각인 슬롯 강화 발표에 '조삼모사' 비판과 불만\n각인 업그레이드의 어빌리티 스톤 대체 · 기존 돌 이관 전망 및 대비 팁 공유\n어빌리티 스톤 유효각인 표시 등 편의 개선 긍정 반응, 슬롯 지급 대상 질문\n정밀단도 등 특정 각인 개편 예상, 승부사 등 비유효 각인 활용 요구",
@@ -403101,61 +403260,16 @@
      "topic:balance": "11월 18일 업데이트 서포터 밸런스 패치에 대한 평가 엇갈림\n특화 중심 세팅 변경에 따른 딜러 마나 부족, 바드 고점 컨셉 형평성 비판\n다중치명타 패치 이후 피해량 · 상태이상 적용 범위와 직업별 패치 결과 평가\n핸드거너 설계 · 익르둠 너프 비판, 도화가 밸런스 풍자 게시글\n12월 밸런스 패치 일정과 '앜패간소화' · '룬삭제' 적용 시점 불만",
      "topic:growth": "11월 18일 업데이트 이후 다중치명타 옵션 효율 · 치명 세팅 재검토 논의\n보석 신뢰도 패치(음수 처리 · 페온 수수료) 평가, 광휘와 겁작 보석 효율 비교\n악세서리 · 팔찌 옵션 티어 평가 기준 불만, 서포터 특화 · 코어 · 룬 세팅 변경\n'뭉가' 각인 효율 재평가, 영웅 등급 합성 · 룬 제거 등 변경 불만\n라이브 방송 이후 1770 레벨 · 장비 · 팔찌 성장 방향 불확실성"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "group:각인": "각인 개편 · 각인 전투력 조정",
+     "group:보석": "보석 신뢰도 · 원정대 공유 개편",
+     "group:재련 · 장비 강화": "재련 개편 · 숨결 등 재료 처리",
+     "group:팔찌": "팔찌 이관 기준 · 등급",
+     "signal:버그 신호": "서포터 게이지 · 공격력 증가 버그",
+     "topic:balance": "직업 밸런스 패치 · 다중치명타",
+     "topic:growth": "성장 시스템 개편과 강화 · 세팅 고민"
+    },
     "items": [
-     {
-      "change": "2.9배",
-      "community": "인벤",
-      "community_id": "inven",
-      "count": 280,
-      "den": 19268,
-      "diff": null,
-      "draft": {
-       "action": "팔찌 이관 기준 설명 공지 검토",
-       "insight": "이용자들이 라이브 방송의 팔찌 이관 등급 산정과 소통 방식을 비판한다.",
-       "level": "높음",
-       "notice": {
-        "date": "2026-11-18",
-        "kind": "소통",
-        "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
-       },
-       "reaction": "불만 집중",
-       "reason": "이관 등급 기준 비판 · 후속 공지 없음",
-       "response": "trigger",
-       "title": "팔찌 이관 등급 기준 · 소통 비판"
-      },
-      "facts": "1.5%(평시 0.5%) · 280건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 2.9배",
-       "lead": "인벤 팔찌 언급",
-       "tail": ""
-      },
-      "history": [
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-11-16/inven/group:팔찌",
-      "issue": "팔찌 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "높음"
-      },
-      "kind": "group",
-      "ratio": 2.907,
-      "streak": 1,
-      "value": "1.5% · 평시 0.5%"
-     },
      {
       "change": "2.1배",
       "community": "인벤",
@@ -403164,14 +403278,14 @@
       "den": 19268,
       "diff": null,
       "draft": {
-       "action": "서포터 조정 후속 대응 검토",
-       "insight": "이용자들이 서포터 패치 뒤 딜러 마나 부족과 바드 형평성을 비판한다.",
+       "action": "서포터 패치 후속 조정 검토",
+       "insight": "서포터 패치 뒤 이용자들이 딜러 마나 부족과 바드 형평성을 비판한다.",
        "level": "높음",
        "notice": null,
        "reaction": "불만 집중",
-       "reason": "서포터 패치 불만 집중 · 공지 없음",
+       "reason": "대형 커뮤니티 상승 · 같은 불만 반복",
        "response": "none",
-       "title": "서포터 패치 뒤 딜러 마나 부족 불만"
+       "title": "서포터 밸런스 패치"
       },
       "facts": "14.8%(평시 7.2%) · 2,855건 · 본문 정독 6건",
       "headline": {
@@ -403213,8 +403327,8 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "기존 강화 진행분 처리 안내 검토",
-       "insight": "이용자들이 재련 개편 전 강화를 계속할지와 기존 진행분 계승을 묻는다.",
+       "action": "재련 재료 처리 안내 수요 확인",
+       "insight": "라이브 방송 뒤 일부 이용자가 기존 재련 재료와 숨결 처리를 걱정한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
@@ -403222,9 +403336,9 @@
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "문의 위주",
-       "reason": "재련 개편 문의 집중 · 표본 작음",
+       "reason": "방송 뒤 문의 집중 · 표본 작음",
        "response": "trigger",
-       "title": "재련 개편 전 강화 지속 여부 문의"
+       "title": "슬롯 재련 개편"
       },
       "facts": "0.6%(평시 0.1%) · 63건 · 본문 정독 6건",
       "headline": {
@@ -403266,18 +403380,18 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "각인 개편 후속 안내 여부 확인",
-       "insight": "이용자들이 라이브 방송의 각인 슬롯 강화 발표에 문의와 불만을 낸다.",
+       "action": "각인 개편 세부 안내 수요 확인",
+       "insight": "라이브 방송 뒤 일부 이용자가 각인 슬롯 강화를 고대 각인서와 같다고 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "찬반 혼재",
-       "reason": "각인 개편 반응 혼재 · 표본 작음",
+       "reaction": "문의 위주",
+       "reason": "방송 뒤 문의 위주 · 표본 작음",
        "response": "trigger",
-       "title": "각인 슬롯 강화 발표 문의 · 불만"
+       "title": "각인 슬롯 강화 개편"
       },
       "facts": "0.6%(평시 0.1%) · 63건 · 본문 정독 6건",
       "headline": {
@@ -403319,18 +403433,18 @@
       "den": 6909,
       "diff": null,
       "draft": {
-       "action": "인벤 팔찌 후보와 함께 보고",
-       "insight": "이용자들이 공격 속도 팔찌가 이관 대상에서 빠진 기준을 비판한다.",
+       "action": "팔찌 이관 기준 설명 검토",
+       "insight": "라이브 방송 뒤 일부 이용자가 공격 속도 옵션 팔찌의 낮은 평가를 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 집중",
-       "reason": "이관 기준 반발 · 표본 작음",
+       "reaction": "불만 일부",
+       "reason": "이관 기준 불만 · 표본 작음",
        "response": "trigger",
-       "title": "공격 속도 팔찌 이관 제외 비판"
+       "title": "팔찌 이관 기준"
       },
       "facts": "1.0%(평시 0.3%) · 70건 · 본문 정독 6건",
       "headline": {
@@ -403365,6 +403479,59 @@
       "value": "1.0% · 평시 0.3%"
      },
      {
+      "change": "2.9배",
+      "community": "인벤",
+      "community_id": "inven",
+      "count": 280,
+      "den": 19268,
+      "diff": null,
+      "draft": {
+       "action": "팔찌 등급 산정 기준 안내 검토",
+       "insight": "라이브 방송 뒤 일부 이용자가 공격 속도 · 무기 공격력 옵션의 낮은 등급을 비판한다.",
+       "level": "보통",
+       "notice": {
+        "date": "2026-11-18",
+        "kind": "소통",
+        "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
+       },
+       "reaction": "문의 위주",
+       "reason": "등급 문의 위주 · 불만 일부 동반",
+       "response": "trigger",
+       "title": "팔찌 이관 등급 산정"
+      },
+      "facts": "1.5%(평시 0.5%) · 280건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 2.9배",
+       "lead": "인벤 팔찌 언급",
+       "tail": ""
+      },
+      "history": [
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-11-16/inven/group:팔찌",
+      "issue": "팔찌 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "group",
+      "ratio": 2.907,
+      "streak": 1,
+      "value": "1.5% · 평시 0.5%"
+     },
+     {
       "change": "2.8배",
       "community": "디시인사이드",
       "community_id": "dcinside",
@@ -403372,18 +403539,18 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "공식 점수표 공개 요구 확인",
-       "insight": "이용자들이 계산기로 팔찌 이관 등급을 확인하며 낮은 등급에 불만을 낸다.",
+       "action": "팔찌 점수 기준 안내 검토",
+       "insight": "라이브 방송 뒤 일부 이용자가 공격 속도 옵션에 점수를 주지 않는 기준을 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "정보 공유",
-       "reason": "이관 등급 확인 위주 · 불만 일부",
+       "reaction": "문의 위주",
+       "reason": "방송 뒤 등급 확인 집중",
        "response": "trigger",
-       "title": "팔찌 이관 등급 확인 · 낮은 등급 불만"
+       "title": "팔찌 이관 예상 등급"
       },
       "facts": "1.7%(평시 0.6%) · 171건 · 본문 정독 6건",
       "headline": {
@@ -403425,18 +403592,18 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "버그 수정 완료 여부 확인",
-       "insight": "이용자들이 바드 공격력 증가 버프 소실 버그와 수정 지연을 지적한다.",
+       "action": "버그 수정 반영 여부 확인",
+       "insight": "업데이트 뒤 이용자들이 바드 버그를 확인하며 수정이 늦다고 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "문제 안내",
         "title": "알려진 이슈를 안내해 드립니다. (11/20 수정)"
        },
-       "reaction": "불만 집중",
-       "reason": "바드 버프 버그 · 표본 작음",
+       "reaction": "불만 일부",
+       "reason": "바드 버그 보고 집중 · 표본 작음",
        "response": "answered",
-       "title": "바드 공격력 버프 소실 버그 불만"
+       "title": "바드 게이지 · 버프 버그"
       },
       "facts": "0.6%(평시 0.3%) · 64건 · 본문 정독 6건",
       "headline": {
@@ -403478,14 +403645,14 @@
       "den": 6909,
       "diff": null,
       "draft": {
-       "action": "인벤 밸런스 후보와 함께 확인",
-       "insight": "이용자들이 업데이트 뒤 직업별 밸런스 결과와 다중 치명타 피해를 확인한다.",
+       "action": "직업별 불만 추이 확인",
+       "insight": "업데이트 뒤 일부 이용자가 다중 치명타 도입이 극단적이라고 비판한다.",
        "level": "보통",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "패치 결과 확인 위주 · 반응 혼재",
+       "reaction": "불만 일부",
+       "reason": "업데이트 뒤 상승 · 직업별 반응 분산",
        "response": "none",
-       "title": "직업별 밸런스 패치 결과 확인"
+       "title": "직업별 밸런스 패치 결과"
       },
       "facts": "8.7%(평시 4.2%) · 598건 · 본문 정독 6건",
       "headline": {
@@ -403528,13 +403695,17 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "이용자들이 업데이트의 다중 치명타 · 보석 변경 효율을 계산하며 논의한다.",
+       "insight": "방송 뒤 일부 이용자가 보석 거래 제한과 팔찌 이관 기준에 불만을 보인다.",
        "level": "보통",
-       "notice": null,
-       "reaction": "정보 공유",
-       "reason": "업데이트 효율 논의 중심 · 불만 일부",
-       "response": "none",
-       "title": "다중 치명타 · 보석 변경 효율 계산"
+       "notice": {
+        "date": "2026-11-18",
+        "kind": "소통",
+        "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
+       },
+       "reaction": "문의 위주",
+       "reason": "큰 표본 상승 · 주제 분산",
+       "response": "trigger",
+       "title": "성장 · 강화 시스템 변경"
       },
       "facts": "22.9%(평시 11.1%) · 2,287건 · 본문 정독 6건",
       "headline": {
@@ -403577,17 +403748,17 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "이용자들이 업데이트 뒤 각인 효율과 라이브 방송 뒤 성장 방향을 논의한다.",
+       "insight": "업데이트와 방송 뒤 일부 이용자가 다중 치명타와 팔찌 이관에 불만을 보인다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "정보 공유",
-       "reason": "세팅 재검토 · 성장 방향 논의 혼재",
+       "reaction": "문의 위주",
+       "reason": "큰 표본 상승 · 주제 분산",
        "response": "trigger",
-       "title": "각인 효율 재평가 · 성장 방향 고민"
+       "title": "캐릭터 성장 · 강화 세팅"
       },
       "facts": "16.7%(평시 8.3%) · 1,152건 · 본문 정독 6건",
       "headline": {
@@ -403629,8 +403800,8 @@
       "den": 19268,
       "diff": null,
       "draft": {
-       "action": "보석 귀속 범위 안내 여부 확인",
-       "insight": "이용자들이 보석 귀속 · 회수 불가 변경을 두고 찬반으로 논쟁한다.",
+       "action": "보석 신뢰도 정책 여론 추적",
+       "insight": "라이브 방송 뒤 일부 이용자가 보석 거래 신뢰도 차감으로 복귀가 어렵다고 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
@@ -403638,9 +403809,9 @@
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "찬반 혼재",
-       "reason": "보석 회수 논쟁 · 찬반 혼재",
+       "reason": "방송 뒤 상승 · 찬반 갈림",
        "response": "trigger",
-       "title": "보석 귀속 · 회수 불가 찬반 논쟁"
+       "title": "보석 거래 신뢰도 차감"
       },
       "facts": "4.7%(평시 2.5%) · 898건 · 본문 정독 6건",
       "headline": {
@@ -403683,7 +403854,7 @@
       "diff": null,
       "draft": {
        "action": "버그 수정 반영 여부 확인",
-       "insight": "이용자들이 바드 고유 게이지 버그를 제보하고 다른 버그 방치를 비판한다.",
+       "insight": "업데이트 뒤 일부 이용자가 유리한 버그만 빨리 고친다고 운영을 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
@@ -403691,9 +403862,9 @@
         "title": "알려진 이슈를 안내해 드립니다. (11/20 수정)"
        },
        "reaction": "불만 일부",
-       "reason": "바드 게이지 버그 · 운영진 인정",
+       "reason": "바드 버그 불만 · 표본 작음",
        "response": "answered",
-       "title": "바드 게이지 버그 제보 · 방치 비판"
+       "title": "바드 · 도화가 버그"
       },
       "facts": "0.5%(평시 0.3%) · 102건 · 본문 정독 6건",
       "headline": {
@@ -403735,18 +403906,18 @@
       "den": 19268,
       "diff": null,
       "draft": {
-       "action": "팔찌 후보와 묶어 재확인",
-       "insight": "이용자들이 장신구 옵션 등급 평가 기준과 패치 뒤 세팅 변경을 논의한다.",
+       "action": "다음 주 비율 재확인",
+       "insight": "라이브 방송 뒤 일부 이용자가 보석 거래 신뢰도 차감에 반대한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 일부",
-       "reason": "세팅 변경 논의 분산 · 불만 일부",
+       "reaction": "문의 위주",
+       "reason": "큰 표본 상승 · 문의 위주",
        "response": "trigger",
-       "title": "장신구 옵션 등급 기준 · 세팅 변경"
+       "title": "성장 · 강화 세팅"
       },
       "facts": "14.9%(평시 8.3%) · 2,876건 · 본문 정독 6건",
       "headline": {
@@ -403788,8 +403959,8 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "거래 제한 정책 반응 추적",
-       "insight": "이용자들이 라이브 방송의 거래 신뢰도 차감 · 보석 수수료에 찬반으로 갈린다.",
+       "action": "거래 제한 정책 여론 추적",
+       "insight": "라이브 방송 뒤 일부 이용자가 골드 현금 판매 차단이 지나치다고 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
@@ -403797,9 +403968,9 @@
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "찬반 혼재",
-       "reason": "거래 제한 정책 찬반 논쟁",
+       "reason": "방송 뒤 논쟁 확대 · 찬반 갈림",
        "response": "trigger",
-       "title": "거래 신뢰도 차감 · 보석 수수료 찬반"
+       "title": "골드 현금 판매 차단 정책"
       },
       "facts": "6.2%(평시 3.6%) · 622건 · 본문 정독 6건",
       "headline": {
@@ -403841,8 +404012,8 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "보석 수수료 반응 추적",
-       "insight": "이용자들이 보석 수수료와 여러 캐릭터 간 돌려쓰기 제한에 찬반을 낸다.",
+       "action": "보석 수수료 여론 추적",
+       "insight": "일부 이용자가 보석 수수료로 계정 간 돌려쓰기가 막힌다고 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
@@ -403850,9 +404021,9 @@
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "찬반 혼재",
-       "reason": "반복 후보 · 보석 수수료 찬반 혼재",
+       "reason": "여러 주 반복 · 찬반 갈림",
        "response": "trigger",
-       "title": "보석 수수료 · 돌려쓰기 제한 찬반"
+       "title": "보석 거래 신뢰도 · 수수료"
       },
       "facts": "3.7%(평시 2.2%) · 375건 · 본문 정독 6건",
       "headline": {
@@ -403894,8 +404065,8 @@
       "den": 19268,
       "diff": null,
       "draft": {
-       "action": "골드 시세 반응 추적",
-       "insight": "이용자들이 골드 현금 판매 제재 효과와 골드 소모 증가를 두고 논쟁한다.",
+       "action": "골드 시세 · 여론 추적",
+       "insight": "라이브 방송 뒤 일부 이용자가 골드 소모 증가와 시세 변동을 걱정한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
@@ -403903,9 +404074,9 @@
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
        "reaction": "찬반 혼재",
-       "reason": "골드 판매 제재 논쟁 · 의견 엇갈림",
+       "reason": "방송 뒤 상승 · 찬반 갈림",
        "response": "trigger",
-       "title": "골드 현금 판매 제재 효과 논쟁"
+       "title": "골드 판매 차단 · 시세 전망"
       },
       "facts": "1.9%(평시 1.3%) · 369건 · 본문 정독 6건",
       "headline": {
@@ -403947,14 +404118,14 @@
       "den": 10004,
       "diff": null,
       "draft": {
-       "action": "12월 밸런스 일정 반응 확인",
-       "insight": "이용자들이 서포터 패치를 호평하면서 12월 밸런스 일정에 불만을 낸다.",
+       "action": "직업별 불만 추이 확인",
+       "insight": "업데이트 뒤 일부 이용자가 자기 직업이 하향되거나 조정에서 빠졌다고 비판한다.",
        "level": "보통",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "서포터 패치 호평 · 일정 불만 혼재",
+       "reason": "상승 폭 작음 · 호평과 불만 혼재",
        "response": "none",
-       "title": "서포터 패치 호평 · 12월 일정 불만"
+       "title": "직업별 밸런스 패치 평가"
       },
       "facts": "17.9%(평시 11.9%) · 1,788건 · 본문 정독 6건",
       "headline": {
@@ -403996,18 +404167,18 @@
       "den": 6909,
       "diff": null,
       "draft": {
-       "action": "다음 주 비율 재확인",
-       "insight": "이용자들이 라이브 방송 뒤 보석 보유량이 캐릭터 체급에 미칠 영향을 우려한다.",
+       "action": "보석 원정대 공유 일정 문의 확인",
+       "insight": "라이브 방송 뒤 일부 이용자가 보석 원정대 공유 적용을 빨리 해 달라고 요구한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 일부",
-       "reason": "반복 후보 · 표본 작음",
+       "reaction": "문의 위주",
+       "reason": "여러 주 반복 · 문의 위주",
        "response": "trigger",
-       "title": "보석 보유량 따른 체급 하락 우려"
+       "title": "보석 원정대 공유 · 시세"
       },
       "facts": "1.7%(평시 1.1%) · 116건 · 본문 정독 6건",
       "headline": {
@@ -404049,18 +404220,18 @@
       "den": 19268,
       "diff": null,
       "draft": {
-       "action": "디시 재련 후보와 묶어 관찰",
-       "insight": "이용자들이 라이브 방송의 슬롯 재련 개편 설명 방식에 불만을 낸다.",
+       "action": "디시인사이드 재련 후보와 함께 확인",
+       "insight": "라이브 방송 뒤 이용자들이 개편 전 강화 진행 범위와 재료 처리를 묻는다.",
        "level": "관찰",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 일부",
-       "reason": "표본 작음 · 디시 재련 후보와 중복",
+       "reaction": "문의 위주",
+       "reason": "표본 작음 · 다른 재련 후보와 중복",
        "response": "trigger",
-       "title": "슬롯 재련 개편 방식 불만"
+       "title": "슬롯 재련 개편"
       },
       "facts": "0.3%(평시 0.1%) · 66건 · 본문 정독 6건",
       "headline": {
@@ -404102,18 +404273,18 @@
       "den": 19268,
       "diff": null,
       "draft": {
-       "action": "디시 각인 후보와 묶어 관찰",
-       "insight": "이용자들이 어빌리티 스톤 이관 대비 방법을 공유하고 각인 변경을 비판한다.",
+       "action": "디시인사이드 각인 후보와 함께 확인",
+       "insight": "라이브 방송 뒤 이용자들이 각인 업그레이드와 어빌리티 스톤 이관 방식을 묻는다.",
        "level": "관찰",
        "notice": {
         "date": "2026-11-18",
         "kind": "소통",
         "title": "2026년 11월 20일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "정보 공유",
-       "reason": "표본 작음 · 디시 각인 후보와 중복",
+       "reaction": "문의 위주",
+       "reason": "표본 매우 작음 · 문의 위주",
        "response": "trigger",
-       "title": "어빌리티 스톤 이관 대비 · 각인 비판"
+       "title": "각인 업그레이드 개편"
       },
       "facts": "0.2%(평시 0.1%) · 35건 · 본문 정독 6건",
       "headline": {
@@ -404155,18 +404326,18 @@
       "den": 6909,
       "diff": null,
       "draft": {
-       "action": "인벤 버그 후보와 묶어 관찰",
-       "insight": "이용자들이 바드 고유 게이지 버그와 개발사의 수정 방식에 불만을 낸다.",
+       "action": "인벤 버그 후보와 함께 확인",
+       "insight": "업데이트 뒤 이용자들이 바드 게이지 버그 여부와 수정 시점을 묻는다.",
        "level": "관찰",
        "notice": {
         "date": "2026-11-18",
         "kind": "문제 안내",
         "title": "알려진 이슈를 안내해 드립니다. (11/20 수정)"
        },
-       "reaction": "불만 집중",
-       "reason": "표본 작음 · 인벤 버그 후보와 중복",
+       "reaction": "문의 위주",
+       "reason": "표본 매우 작음 · 같은 버그 중복",
        "response": "answered",
-       "title": "바드 고유 게이지 버그 · 수정 불만"
+       "title": "바드 게이지 버그"
       },
       "facts": "0.6%(평시 0.3%) · 40건 · 본문 정독 6건",
       "headline": {
@@ -404252,18 +404423,75 @@
     }
    },
    "2026-11-23": {
-    "conclusion": "2부 개편 사전 안내 뒤 유산 업적 · 큐브 · 이관 논의가 몰렸으나 후속 공지는 없다",
+    "conclusion": "2부 개편을 앞두고 골드 · 시세 · 재련에 이용자 관심이 모인다.",
     "insights": [
-     "2026-11-23/inven/group:재련 · 장비 강화",
-     "2026-11-23/dcinside/topic:economy"
+     "2026-11-23/dcinside/topic:economy",
+     "2026-11-23/inven/group:재련 · 장비 강화"
     ],
     "issue_summaries": {
      "group:유산 업적": "유산 업적 점수의 업적 점수 복구 · 환급 방침을 둘러싼 논쟁 집중\n천리안 칭호 일괄 달성에 따른 허탈감 및 칭호 희소성 저하 불만\n올드비 대우 지지와 후발 이용자 격차 우려로 의견 대립\n뉴비 진입장벽 주장과 이에 대한 반발, 기존 달성자의 형평성 불만 게시\n2부 이관 시 유산행 예상 업적 정리 및 천리안 커트라인 하향 등 대안 제시",
      "group:큐브 입장권": "큐브 입장권 폐지 · 전환 예고에 따른 보유 티켓 소진 부담 호소 집중\n수백 장 단위 대량 보유자의 일괄 소진 부담 및 큐브 매칭 이용자 급증 언급\n소멸 시점 · 소진 기한 문의 및 교환 대비 소진 유불리 고민 게시\n일괄 입장(n배수) · 연속 진입 등 편의 기능 부재 불만\n성장 재료 전환 시 가치 하락 및 배럭 캐릭터 · 카던 의미 감소 우려",
      "signal:복귀 · 신규 표현": "전 디렉터(학디 · 재스학) 복귀 밈 및 젠슨황 복귀 등 게임 외 화제 게시글 다수\n라방 발표 개인거래 신뢰도 적용에 대한 복귀 이용자 반발 및 재이탈 의사\n복귀 이용자의 숙제 구조 · 스토리 보상 등 변경점 체감 및 긍정 소감 게시\n신규 이용자의 배럭 육성 · 카드 덱 · 추천 직업 질문 및 보석 구매 인증"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "group:유산 업적": "유산 업적 점수 · 천리안 칭호",
+     "group:큐브 입장권": "큐브 입장권 폐지와 소진 시점",
+     "signal:복귀 · 신규 표현": "로스트아크 복귀 · 신규 이용자"
+    },
     "items": [
+     {
+      "change": "1.8배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 412,
+      "den": 5844,
+      "diff": null,
+      "draft": {
+       "action": "재료 교환 비율 문의 정리",
+       "insight": "이용자들이 2부 개편 예고 뒤 재료와 보석 시세 급락을 우려하고 매도 시점을 묻는다.",
+       "level": "높음",
+       "notice": {
+        "date": "2026-11-25",
+        "kind": "변경 예고",
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
+       },
+       "reaction": "불만 일부",
+       "reason": "2주 연속 상승 · 시세 하락 불만 다수",
+       "response": "trigger",
+       "title": "2부 앞둔 골드 · 시세 · 현금거래"
+      },
+      "facts": "7.0%(평시 4.0%) · 412건 · 본문 정독 8건",
+      "headline": {
+       "em": "2주 연속",
+       "lead": "디시인사이드 거래 · 경제 게시글",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "id": "2026-11-23/dcinside/topic:economy",
+      "issue": "거래 · 경제 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "높음"
+      },
+      "kind": "topic",
+      "ratio": 1.764,
+      "streak": 2,
+      "value": "7.0% · 평시 4.0%"
+     },
      {
       "change": "2.7배",
       "community": "인벤",
@@ -404272,18 +404500,18 @@
       "den": 12723,
       "diff": null,
       "draft": {
-       "action": "이관 재료 기준 안내 보강 검토",
-       "insight": "이용자들이 장비 이관 예고 뒤 재련 재료 처분과 재련 시점을 묻는다",
+       "action": "재료 전환 비율 문의 정리",
+       "insight": "이용자들이 장비 이관 전후 재련 비용과 상급 재련 폐지 여부를 묻는다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-25",
         "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
        },
        "reaction": "문의 위주",
-       "reason": "이관 예고 뒤 문의 증가 · 표본 작음",
+       "reason": "2주 연속 · 재련 시점 문의 위주",
        "response": "trigger",
-       "title": "장비 이관 앞 재련 재료 처분 고민"
+       "title": "2부 재련 개편 · 재련 재료 변경"
       },
       "facts": "0.4%(평시 0.1%) · 50건 · 본문 정독 8건",
       "headline": {
@@ -404318,59 +404546,6 @@
       "value": "0.4% · 평시 0.1%"
      },
      {
-      "change": "1.8배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 412,
-      "den": 5844,
-      "diff": null,
-      "draft": {
-       "action": "교환비 · 이관 수치 공개 일정 확인",
-       "insight": "이용자들이 현금화 목적 이용자를 비난하고 교환비 비공개를 우려한다",
-       "level": "보통",
-       "notice": {
-        "date": "2026-11-25",
-        "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
-       },
-       "reaction": "찬반 혼재",
-       "reason": "이용자 간 논쟁 위주 · 2주 연속 상승",
-       "response": "trigger",
-       "title": "현금화 목적 이용자 비난 논쟁"
-      },
-      "facts": "7.0%(평시 4.0%) · 412건 · 본문 정독 8건",
-      "headline": {
-       "em": "2주 연속",
-       "lead": "디시인사이드 거래 · 경제 게시글",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       true,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true
-      ],
-      "id": "2026-11-23/dcinside/topic:economy",
-      "issue": "거래 · 경제 게시글",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "보통"
-      },
-      "kind": "topic",
-      "ratio": 1.764,
-      "streak": 2,
-      "value": "7.0% · 평시 4.0%"
-     },
-     {
       "change": "17.3배",
       "community": "아카라이브",
       "community_id": "arca",
@@ -404378,18 +404553,18 @@
       "den": 4627,
       "diff": null,
       "draft": {
-       "action": "입장권 일괄 사용 요청 전달 검토",
-       "insight": "이용자들이 개편 전 남은 큐브 입장권을 모두 써야 하는 부담을 호소한다",
+       "action": "일괄 사용 기능 · 기한 안내 검토",
+       "insight": "이용자들이 폐지 전 입장권 소진 부담을 말하고 일괄 사용 기능을 요구한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-25",
         "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
        },
        "reaction": "불만 일부",
-       "reason": "개편 예고 따른 소진 부담 · 표본 작음",
+       "reason": "폐지 전 소진 부담 · 표본 작음",
        "response": "trigger",
-       "title": "큐브 입장권 소멸 전 소진 부담"
+       "title": "큐브 입장권 폐지 전 일괄 소진"
       },
       "facts": "1.1%(평시 0.1%) · 49건 · 본문 정독 8건",
       "headline": {
@@ -404424,6 +404599,59 @@
       "value": "1.1% · 평시 0.1%"
      },
      {
+      "change": "13.5배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 51,
+      "den": 5844,
+      "diff": null,
+      "draft": {
+       "action": "연속 진입 기능 요구 전달",
+       "insight": "이용자들이 대량 보유 입장권 소진 부담과 연속 진입 기능 부재를 지적한다.",
+       "level": "보통",
+       "notice": {
+        "date": "2026-11-25",
+        "kind": "변경 예고",
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
+       },
+       "reaction": "불만 일부",
+       "reason": "대량 보유 소진 부담 · 표본 작음",
+       "response": "trigger",
+       "title": "큐브 입장권 삭제 전 소진"
+      },
+      "facts": "0.9%(평시 0.1%) · 51건 · 본문 정독 8건",
+      "headline": {
+       "em": "평시의 13.5배",
+       "lead": "디시인사이드 큐브 입장권 언급",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-11-23/dcinside/group:큐브 입장권",
+      "issue": "큐브 입장권 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "group",
+      "ratio": 13.536,
+      "streak": 1,
+      "value": "0.9% · 평시 0.1%"
+     },
+     {
       "change": "11.9배",
       "community": "인벤",
       "community_id": "inven",
@@ -404431,18 +404659,18 @@
       "den": 12723,
       "diff": null,
       "draft": {
-       "action": "유산 업적 점수 방침 공지 확인",
-       "insight": "유산 업적 점수 반영을 두고 기존 이용자 우대 의견과 후발 이용자 격차 우려가 맞선다",
+       "action": "업적 점수 복구 기준 안내 검토",
+       "insight": "일부 이용자들은 점수 복구로 천리안 칭호를 모두가 얻게 된다고 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-25",
         "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
        },
        "reaction": "찬반 혼재",
-       "reason": "여러 커뮤니티 동반 상승 · 찬반 혼재",
+       "reason": "점수 복구 찬반 논쟁 · 질문 다수",
        "response": "trigger",
-       "title": "유산 업적 점수 반영 찬반 논쟁"
+       "title": "유산 업적 점수 복구 방침"
       },
       "facts": "1.1%(평시 0.1%) · 134건 · 본문 정독 8건",
       "headline": {
@@ -404484,18 +404712,18 @@
       "den": 5844,
       "diff": null,
       "draft": {
-       "action": "인벤 동향과 함께 추적",
-       "insight": "이용자들이 유산 점수 반영이 신규 이용자 진입 장벽을 키우는지 논쟁한다",
+       "action": "커뮤니티별 반응 차이 확인",
+       "insight": "이용자들이 유산 점수 환급에 따른 천리안 칭호 형평성을 두고 다툰다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-25",
         "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
        },
        "reaction": "찬반 혼재",
-       "reason": "인벤과 같은 논쟁 · 표본 100건 미만",
+       "reason": "인벤과 같은 논쟁 · 표본 작음",
        "response": "trigger",
-       "title": "유산 점수 반영 신규 장벽 논쟁"
+       "title": "유산 점수 환급과 천리안 칭호"
       },
       "facts": "1.6%(평시 0.1%) · 91건 · 본문 정독 8건",
       "headline": {
@@ -404530,59 +404758,6 @@
       "value": "1.6% · 평시 0.1%"
      },
      {
-      "change": "2.1배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 87,
-      "den": 5844,
-      "diff": null,
-      "draft": {
-       "action": "다음 주 복귀 언급 비율 재확인",
-       "insight": "이용자들이 개인거래 신뢰도 적용 발표 뒤 복귀 포기 의견을 낸다",
-       "level": "보통",
-       "notice": {
-        "date": "2026-11-25",
-        "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
-       },
-       "reaction": "불만 일부",
-       "reason": "신뢰도 정책 비판 · 표본 작아 변동 큼",
-       "response": "trigger",
-       "title": "거래 신뢰도 적용에 복귀 포기"
-      },
-      "facts": "1.5%(평시 0.7%) · 87건 · 본문 정독 8건",
-      "headline": {
-       "em": "평시의 2.1배",
-       "lead": "디시인사이드 복귀 · 신규 표현",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       false,
-       true
-      ],
-      "id": "2026-11-23/dcinside/signal:복귀 · 신규 표현",
-      "issue": "복귀 · 신규 표현",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "보통"
-      },
-      "kind": "signal",
-      "ratio": 2.066,
-      "streak": 1,
-      "value": "1.5% · 평시 0.7%"
-     },
-     {
       "change": "1.7배",
       "community": "디시인사이드",
       "community_id": "dcinside",
@@ -404590,18 +404765,18 @@
       "den": 5844,
       "diff": null,
       "draft": {
-       "action": "골드 보상 변경 보완 안내 검토",
-       "insight": "이용자들이 2부 개편 예고의 종막 이하 레이드 골드 삭제에 불만을 낸다",
+       "action": "레이드 골드 변경 반응 추적",
+       "insight": "이용자들이 종막 이하 레이드 골드 지급 중단을 우려하고 현금 거래 이용자를 비난한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-25",
         "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
        },
        "reaction": "불만 일부",
-       "reason": "골드 삭제 불만 반복 · 답변 공지 없음",
+       "reason": "골드 축소 불만 · 경제 후보와 겹침",
        "response": "trigger",
-       "title": "종막 등 레이드 골드 삭제 불만"
+       "title": "2부 개편 앞둔 골드 · 거래 변화"
       },
       "facts": "2.2%(평시 1.3%) · 129건 · 본문 정독 8건",
       "headline": {
@@ -404636,59 +404811,6 @@
       "value": "2.2% · 평시 1.3%"
      },
      {
-      "change": "13.5배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 51,
-      "den": 5844,
-      "diff": null,
-      "draft": {
-       "action": "큐브 접속 끊김 제보 확인",
-       "insight": "이용자들이 쌓인 큐브 입장권 소진 시점을 묻고 연속 입장 기능 미구현을 비판한다",
-       "level": "관찰",
-       "notice": {
-        "date": "2026-11-25",
-        "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
-       },
-       "reaction": "불만 일부",
-       "reason": "개편 예고 따른 소진 화제 · 중복",
-       "response": "trigger",
-       "title": "큐브 입장권 누적 · 연속 입장 비판"
-      },
-      "facts": "0.9%(평시 0.1%) · 51건 · 본문 정독 8건",
-      "headline": {
-       "em": "평시의 13.5배",
-       "lead": "디시인사이드 큐브 입장권 언급",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-11-23/dcinside/group:큐브 입장권",
-      "issue": "큐브 입장권 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "관찰"
-      },
-      "kind": "group",
-      "ratio": 13.536,
-      "streak": 1,
-      "value": "0.9% · 평시 0.1%"
-     },
-     {
       "change": "5.8배",
       "community": "인벤",
       "community_id": "inven",
@@ -404696,18 +404818,18 @@
       "den": 12723,
       "diff": null,
       "draft": {
-       "action": "아카라이브 후보와 함께 확인",
-       "insight": "이용자들이 개편 전 큐브 입장권을 소진하며 보석 보상 획득을 기대한다",
+       "action": "소진 기한 문의 추이 확인",
+       "insight": "이용자들이 폐지 전 소진 여부를 묻고 일부는 일괄 사용 기능을 요구한다.",
        "level": "관찰",
        "notice": {
         "date": "2026-11-25",
         "kind": "변경 예고",
-        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (내용 추가)"
+        "title": "로스트아크 2부 업데이트에 따른 주요 개편 사항 사전 안내 (12/7 내용 수정)"
        },
-       "reaction": "정보 공유",
-       "reason": "개편 예고 따른 소진 화제 · 중복",
+       "reaction": "문의 위주",
+       "reason": "소진 시점 문의 위주 · 타 커뮤니티 중복",
        "response": "trigger",
-       "title": "개편 전 큐브 입장권 소진"
+       "title": "큐브 입장권 폐지와 소진 시점"
       },
       "facts": "0.5%(평시 0.1%) · 66건 · 본문 정독 8건",
       "headline": {
@@ -404742,6 +404864,55 @@
       "value": "0.5% · 평시 0.1%"
      },
      {
+      "change": "2.1배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 87,
+      "den": 5844,
+      "diff": null,
+      "draft": {
+       "action": "다음 주 비율 재확인",
+       "insight": "복귀 이용자들이 육성 방법을 묻고 일부는 신규 이용자 적응이 어렵다고 말한다.",
+       "level": "관찰",
+       "notice": null,
+       "reaction": "문의 위주",
+       "reason": "육성 질문 위주 · 밈 게시글 혼재",
+       "response": "none",
+       "title": "복귀 · 신규 이용자 육성 질문"
+      },
+      "facts": "1.5%(평시 0.7%) · 87건 · 본문 정독 8건",
+      "headline": {
+       "em": "평시의 2.1배",
+       "lead": "디시인사이드 복귀 · 신규 표현",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       true
+      ],
+      "id": "2026-11-23/dcinside/signal:복귀 · 신규 표현",
+      "issue": "복귀 · 신규 표현",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "관찰"
+      },
+      "kind": "signal",
+      "ratio": 2.066,
+      "streak": 1,
+      "value": "1.5% · 평시 0.7%"
+     },
+     {
       "change": "1.7배",
       "community": "인벤",
       "community_id": "inven",
@@ -404749,14 +404920,14 @@
       "den": 12723,
       "diff": null,
       "draft": {
-       "action": "다음 주 비율 재확인",
-       "insight": "게임 외 잡담 속에 골드 보상 구조와 운영 책임자 비판 게시글이 나온다",
+       "action": "분류 기준 점검",
+       "insight": "이용자들이 피시방 흡연 등 게임 외 화제로 잡담한다.",
        "level": "관찰",
        "notice": null,
        "reaction": "잡담 위주",
-       "reason": "게임 외 잡담 위주 · 원인 설명력 낮음",
+       "reason": "게임 무관 잡담 위주",
        "response": "none",
-       "title": "게임 외 잡담 · 운영 비판 증가"
+       "title": "게임 외 잡담"
       },
       "facts": "49.5%(평시 29.5%) · 6,292건 · 본문 정독 8건",
       "headline": {
@@ -404799,13 +404970,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "신규 · 복귀 이용자들이 질문과 재적응 후기를 올리고 게임 외 화제도 섞인다",
+       "insight": "이용자들이 젠슨 황 복귀 등 게임 외 화제로 잡담하고 일부는 복귀 소감을 남긴다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "게임 외 화제 포함 · 표본 작음",
+       "reaction": "잡담 위주",
+       "reason": "게임 외 화제 혼입 · 표본 작음",
        "response": "none",
-       "title": "신규 · 복귀 이용자 질문과 후기"
+       "title": "젠슨 황 복귀 등 게임 외 화제"
       },
       "facts": "0.9%(평시 0.6%) · 43건 · 본문 정독 8건",
       "headline": {
@@ -404869,7 +405040,7 @@
     }
    },
    "2026-11-30": {
-    "conclusion": "닉네임 응모 · 신규 아바타 출시 반응이 중심이며 관련 대응 공지는 없다.",
+    "conclusion": "이용자 불만과 질문이 가장 많은 이슈는 게임 외 일상 잡담이다.",
     "insights": [
      "2026-11-30/arca/group:큐브 입장권",
      "2026-11-30/inven/group:닉네임 응모"
@@ -404881,7 +405052,13 @@
      "topic:monetization": "12월 2일 겨울 토끼 파자마 아바타 출시 관련 게시글 증가\n실린 · 요즈 · 데모닉 등 종족 · 직업별 착용 외형 호평 및 구매 인증 다수\n염색 코드 · 영지 마네킹 공유 및 기존 7주년 머리와의 조합 언급\n염색약 · 아제나의 축복 판매 중단 공지 및 출시일 추정 게시글\n노출 부족 등 아바타 콘셉트 불만 일부 존재",
      "topic:other": "창작 만화 · 악보 · 일상 잡담 등 게임 외 게시글 위주 구성\n가상 선택 질문 유머 · 연예 · 사회 이슈 화제 게시글 다수\n레어 닉네임 검색 도구 배포 및 닉네임 공유 게시글 일부 존재\n게임 내용은 겁화 보석 세팅 고민 등 소수"
     },
-    "issue_titles": null,
+    "issue_titles": {
+     "group:닉네임 응모": "닉네임 응모 이벤트",
+     "group:아바타 · 꾸미기": "신규 아바타 등 꾸미기 아이템",
+     "group:큐브 입장권": "큐브 삭제 앞둔 큐브 플레이",
+     "topic:monetization": "신규 아바타 등 유료 상품",
+     "topic:other": "게임 외 일상 잡담"
+    },
     "items": [
      {
       "change": "5.5배",
@@ -404891,14 +405068,14 @@
       "den": 4608,
       "diff": null,
       "draft": {
-       "action": "입장권 삭제 · 보상 안내 여부 확인",
-       "insight": "이용자들이 큐브 입장권 삭제 예정에 따라 소진 기한과 보상 방식을 묻는다.",
+       "action": "입장권 삭제 보상 문의 확인",
+       "insight": "이용자들이 큐브 입장권 삭제 예정 소식에 남은 입장권 소진 방법을 묻는다.",
        "level": "보통",
        "notice": null,
        "reaction": "문의 위주",
-       "reason": "입장권 삭제 예정 문의 · 표본 작음",
+       "reason": "삭제 예정 문의 반복 · 표본 작음",
        "response": "none",
-       "title": "큐브 입장권 삭제 · 보상 문의"
+       "title": "큐브 입장권 삭제 전 소진"
       },
       "facts": "1.0%(평시 0.2%) · 48건 · 본문 정독 8건",
       "headline": {
@@ -404940,12 +405117,12 @@
       "den": 11480,
       "diff": null,
       "draft": {
-       "action": "회수 기준 · 응모 기간 불만 추이 확인",
-       "insight": "이용자들이 닉네임 응모 이벤트에서 희귀 닉네임 목록과 경쟁률을 공유한다.",
+       "action": "닉네임 회수 기준 불만 추이 확인",
+       "insight": "이용자들이 닉네임 응모 이벤트에서 희귀 닉네임과 경쟁률 정보를 공유한다.",
        "level": "보통",
        "notice": null,
        "reaction": "정보 공유",
-       "reason": "응모 이벤트 개시 · 정보 공유 위주",
+       "reason": "큰 표본 급증 · 이벤트 정보 공유 위주",
        "response": "none",
        "title": "닉네임 응모 희귀 닉네임 공유"
       },
@@ -404982,55 +405159,6 @@
       "value": "5.1% · 평시 0.2%"
      },
      {
-      "change": "22.5배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 271,
-      "den": 5360,
-      "diff": null,
-      "draft": {
-       "action": "추첨 방식 · 응모 기간 불만 확인",
-       "insight": "이용자들이 닉네임 응모 경쟁률 상승과 추첨 방식에 불만을 보인다.",
-       "level": "보통",
-       "notice": null,
-       "reaction": "불만 일부",
-       "reason": "응모 이벤트 개시 · 경쟁률 불만 일부",
-       "response": "none",
-       "title": "닉네임 응모 경쟁률 과열 불만"
-      },
-      "facts": "5.1%(평시 0.2%) · 271건 · 본문 정독 8건",
-      "headline": {
-       "em": "평시의 22.5배",
-       "lead": "디시인사이드 닉네임 응모 언급",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-11-30/dcinside/group:닉네임 응모",
-      "issue": "닉네임 응모 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "보통"
-      },
-      "kind": "group",
-      "ratio": 22.544,
-      "streak": 1,
-      "value": "5.1% · 평시 0.2%"
-     },
-     {
       "change": "2.3배",
       "community": "인벤",
       "community_id": "inven",
@@ -405038,14 +405166,14 @@
       "den": 11480,
       "diff": null,
       "draft": {
-       "action": "아바타 가격 · 염색약 반응 모니터링",
-       "insight": "이용자들이 신규 겨울 아바타의 골드 가격이 비싸다고 비판한다.",
+       "action": "아바타 가격 반응 추이 확인",
+       "insight": "일부 이용자들이 신규 겨울 아바타의 골드 가격이 비싸다고 지적한다.",
        "level": "보통",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "가격 · 품질 불만 다수 · 관련 공지 없음",
+       "reason": "출시 뒤 호평 · 가격 불만 혼재",
        "response": "none",
-       "title": "신규 아바타 골드 가격 부담 불만"
+       "title": "12월 신규 겨울 아바타"
       },
       "facts": "1.9%(평시 0.8%) · 217건 · 본문 정독 8건",
       "headline": {
@@ -405080,6 +405208,55 @@
       "value": "1.9% · 평시 0.8%"
      },
      {
+      "change": "1.7배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 308,
+      "den": 5360,
+      "diff": null,
+      "draft": {
+       "action": "아바타 가격 반응 추이 확인",
+       "insight": "일부 이용자들이 아바타 상자의 골드 가격이 지나치게 비싸다고 지적한다.",
+       "level": "보통",
+       "notice": null,
+       "reaction": "찬반 혼재",
+       "reason": "부정 비중 높음 · 가격 불만 반복",
+       "response": "none",
+       "title": "신규 파자마 아바타"
+      },
+      "facts": "5.7%(평시 3.3%) · 308건 · 본문 정독 8건",
+      "headline": {
+       "em": "평시의 1.7배",
+       "lead": "디시인사이드 과금 · 상품 게시글",
+       "tail": ""
+      },
+      "history": [
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-11-30/dcinside/topic:monetization",
+      "issue": "과금 · 상품 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 1.731,
+      "streak": 1,
+      "value": "5.7% · 평시 3.3%"
+     },
+     {
       "change": "1.9배",
       "community": "인벤",
       "community_id": "inven",
@@ -405087,14 +405264,14 @@
       "den": 11480,
       "diff": null,
       "draft": {
-       "action": "아카라이브 큐브 건과 함께 확인",
-       "insight": "이용자들이 누적 큐브 입장권 소진 방법과 효율을 묻는다.",
+       "action": "아카라이브 후보와 함께 추적",
+       "insight": "이용자들이 쌓인 큐브 입장권을 언제까지 어떻게 소진할지 묻는다.",
        "level": "관찰",
        "notice": null,
        "reaction": "문의 위주",
-       "reason": "표본 작음 · 반복성 게시글 영향",
+       "reason": "표본 작음 · 반복 운세 게시글 포함",
        "response": "none",
-       "title": "누적 큐브 입장권 소진 문의"
+       "title": "큐브 입장권 소진"
       },
       "facts": "0.3%(평시 0.1%) · 31건 · 본문 정독 8건",
       "headline": {
@@ -405137,13 +405314,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "이용자들이 가상 선택 질문 · 연예 화제 등 게임 외 잡담을 나눈다.",
+       "insight": "이용자들이 사회 이슈와 일상 이야기 등 게임 외 잡담을 올린다.",
        "level": "관찰",
        "notice": null,
        "reaction": "잡담 위주",
-       "reason": "게임 무관 유머 · 잡담 위주",
+       "reason": "게임 외 잡담 위주 · 2주 연속",
        "response": "none",
-       "title": "게임 외 유머 · 잡담 증가"
+       "title": "게임 외 일상 · 사회 이슈 잡담"
       },
       "facts": "53.4%(평시 32.0%) · 6,136건 · 본문 정독 8건",
       "headline": {
@@ -405178,6 +405355,55 @@
       "value": "53.4% · 평시 32.0%"
      },
      {
+      "change": "22.5배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 271,
+      "den": 5360,
+      "diff": null,
+      "draft": {
+       "action": "인벤 후보와 함께 추적",
+       "insight": "일부 이용자들이 응모한 닉네임의 경쟁률 상승에 불만을 보인다.",
+       "level": "관찰",
+       "notice": null,
+       "reaction": "잡담 위주",
+       "reason": "인벤과 같은 이벤트 · 불만 일부",
+       "response": "none",
+       "title": "닉네임 응모 경쟁률"
+      },
+      "facts": "5.1%(평시 0.2%) · 271건 · 본문 정독 8건",
+      "headline": {
+       "em": "평시의 22.5배",
+       "lead": "디시인사이드 닉네임 응모 언급",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-11-30/dcinside/group:닉네임 응모",
+      "issue": "닉네임 응모 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "관찰"
+      },
+      "kind": "group",
+      "ratio": 22.544,
+      "streak": 1,
+      "value": "5.1% · 평시 0.2%"
+     },
+     {
       "change": "21.0배",
       "community": "아카라이브",
       "community_id": "arca",
@@ -405185,14 +405411,14 @@
       "den": 4608,
       "diff": null,
       "draft": {
-       "action": "인벤 후보와 함께 추이 확인",
-       "insight": "이용자들이 경쟁률이 낮은 닉네임 선택 등 응모 전략과 목록을 공유한다.",
+       "action": "인벤 후보와 함께 추적",
+       "insight": "이용자들이 닉네임 응모 이벤트의 경쟁률을 보며 응모 전략을 이야기한다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "인벤 동일 사안 · 표본 작음",
+       "reaction": "잡담 위주",
+       "reason": "인벤과 같은 이벤트 · 표본 작음",
        "response": "none",
-       "title": "닉네임 응모 전략 공유"
+       "title": "닉네임 응모 대상 · 경쟁률"
       },
       "facts": "2.1%(평시 0.1%) · 99건 · 본문 정독 8건",
       "headline": {
@@ -405234,14 +405460,14 @@
       "den": 5360,
       "diff": null,
       "draft": {
-       "action": "골드 가격 반응 다음 주 확인",
-       "insight": "이용자들이 아바타 디자인을 호평하나 골드 가격 부담도 언급한다.",
+       "action": "과금 후보와 함께 추적",
+       "insight": "일부 이용자들이 골드 가치 하락으로 아바타 상자 가격 부담이 크다고 말한다.",
        "level": "관찰",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "호평 속 가격 부담 언급 · 표본 작음",
+       "reason": "표본 작음 · 과금 후보와 같은 사안",
        "response": "none",
-       "title": "신규 아바타 호평 · 가격 부담"
+       "title": "신규 겨울 아바타"
       },
       "facts": "1.5%(평시 0.7%) · 78건 · 본문 정독 8건",
       "headline": {
@@ -405279,67 +405505,18 @@
       "change": "1.7배",
       "community": "디시인사이드",
       "community_id": "dcinside",
-      "count": 308,
-      "den": 5360,
-      "diff": null,
-      "draft": {
-       "action": "아바타 후보와 함께 추적",
-       "insight": "이용자들이 신규 아바타의 종족별 착용 외형을 호평한다.",
-       "level": "관찰",
-       "notice": null,
-       "reaction": "호평 위주",
-       "reason": "아바타 출시 호평 위주 · 중복 사안",
-       "response": "none",
-       "title": "신규 아바타 외형 호평"
-      },
-      "facts": "5.7%(평시 3.3%) · 308건 · 본문 정독 8건",
-      "headline": {
-       "em": "평시의 1.7배",
-       "lead": "디시인사이드 과금 · 상품 게시글",
-       "tail": ""
-      },
-      "history": [
-       true,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-11-30/dcinside/topic:monetization",
-      "issue": "과금 · 상품 게시글",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "관찰"
-      },
-      "kind": "topic",
-      "ratio": 1.731,
-      "streak": 1,
-      "value": "5.7% · 평시 3.3%"
-     },
-     {
-      "change": "1.7배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
       "count": 1511,
       "den": 5360,
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "이용자들이 창작 만화 · 닉네임 검색 도구 등 게임 외 게시글을 공유한다.",
+       "insight": "이용자들이 창작 만화와 일상 이야기 등 게임 외 잡담을 올린다.",
        "level": "관찰",
        "notice": null,
        "reaction": "잡담 위주",
-       "reason": "게임 외 창작물 · 잡담 위주",
+       "reason": "게임 외 잡담 위주",
        "response": "none",
-       "title": "게임 외 창작물 · 잡담 증가"
+       "title": "게임 외 일상 잡담"
       },
       "facts": "28.2%(평시 17.1%) · 1,511건 · 본문 정독 8건",
       "headline": {
@@ -405382,13 +405559,13 @@
       "diff": null,
       "draft": {
        "action": "아바타 후보와 함께 추적",
-       "insight": "이용자들이 토끼 파자마 아바타 염색 코드와 구매 인증을 공유한다.",
+       "insight": "일부 이용자들이 토끼 파자마 아바타 가격과 염색약 판매 중단을 아쉬워한다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "인벤 아바타 건과 동일 사안",
+       "reaction": "찬반 혼재",
+       "reason": "아바타 후보와 같은 사안",
        "response": "none",
-       "title": "파자마 아바타 염색 정보 공유"
+       "title": "토끼 파자마 아바타 출시"
       },
       "facts": "4.9%(평시 3.1%) · 557건 · 본문 정독 8건",
       "headline": {
@@ -406371,7 +406548,7 @@
     "topic_notes": null
    },
    "2026-09-28": {
-    "conclusion": "한국 서버 너프 소식에 대한 부정 반응이 작은 표본에서 늘었다.",
+    "conclusion": "밸런스 · 과금 · 접속 오류 게시글에 불만과 질문이 몰린다",
     "insights": [
      "2026-09-28/reddit/neg"
     ],
@@ -406386,18 +406563,14 @@
       "den": 39,
       "diff": 0.16197,
       "draft": {
-       "action": "글로벌 너프 적용 시 반응 확인",
-       "insight": "한국 서버 Mordum 너프 예고 소식에 직업 밸런스 불만이 함께 나온다.",
+       "action": "다음 주 부정 비율 재확인",
+       "insight": "일부 이용자들이 Mordum 너프 예고와 직업 밸런스 조정을 비판한다",
        "level": "관찰",
-       "notice": {
-        "date": "2026-10-02",
-        "kind": "소통",
-        "title": "모험가 여러분 안녕하세요, 로스트아크 디렉터 전재학입니다."
-       },
+       "notice": null,
        "reaction": "불만 일부",
-       "reason": "표본 작음 · 접속 문의 혼재",
-       "response": "trigger",
-       "title": "Mordum 너프 · 직업 밸런스 불만"
+       "reason": "표본 작고 주제 분산 · 첫 주 상승",
+       "response": "none",
+       "title": "밸런스 · 과금 · 접속 오류 게시글"
       },
       "facts": "38.5%(평시 22.3%) · 분류 게시글 39건 · 본문 정독 6건",
       "headline": {
@@ -406445,7 +406618,7 @@
     "topic_notes": null
    },
    "2026-10-12": {
-    "conclusion": "레이드 난이도 하향 불만이 있으나 표본이 작고 계기가 불명확하다",
+    "conclusion": "레이드 난이도 · 개별 불만 이슈는 불만 게시글이 대부분이다.",
     "insights": [
      "2026-10-12/reddit/neg"
     ],
@@ -406461,13 +406634,13 @@
       "diff": 0.12641,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "신규 레이드 난이도 하향과 이전 클리어자 보상 처리를 비판한다",
+       "insight": "이용자들이 신규 레이드 난이도 하향과 보상 처리 방식을 비판한다.",
        "level": "관찰",
        "notice": null,
        "reaction": "불만 일부",
-       "reason": "표본 작음 · 주제 분산 · 계기 불명",
+       "reason": "표본 작음 · 주제 분산",
        "response": "none",
-       "title": "신규 레이드 난이도 하향 · 보상 처리 비판"
+       "title": "레이드 난이도 · 개별 불만"
       },
       "facts": "35.7%(평시 23.1%) · 분류 게시글 42건 · 본문 정독 6건",
       "headline": {
@@ -406506,7 +406679,7 @@
     "topic_notes": null
    },
    "2026-10-19": {
-    "conclusion": "신규 레이드 출시 반응이 중심이며 콘텐츠 누락 관련 안내는 없다.",
+    "conclusion": "이용자들이 신규 레이드 벨가르딘 클리어 영상 · 공략을 공유한다.",
     "insights": [
      "2026-10-19/reddit/topic:content"
     ],
@@ -406521,14 +406694,14 @@
       "den": 89,
       "diff": null,
       "draft": {
-       "action": "Risky Descent 누락 여부 확인",
-       "insight": "신규 레이드 벨가르딘 출시에 솔로 모드 호평과 공략 공유가 집중된다.",
+       "action": "누락 콘텐츠 제보 추이 확인",
+       "insight": "이용자들이 신규 레이드 벨가르딘 클리어 영상 · 공략을 공유한다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "호평 위주",
+       "reaction": "정보 공유",
        "reason": "신규 레이드 출시 반응 · 표본 작음",
        "response": "none",
-       "title": "벨가르딘 솔로 모드 호평"
+       "title": "벨가르딘 레이드 클리어 영상 공유"
       },
       "facts": "42.7%(평시 20.9%) · 38건 · 본문 정독 6건",
       "headline": {
@@ -406569,7 +406742,7 @@
     }
    },
    "2026-10-26": {
-    "conclusion": "레이드 클리어 공유로 콘텐츠 게시글이 늘었고 공식 계기는 없다.",
+    "conclusion": "이용자들이 벨가르딘 나이트메어 난이도 클리어 영상을 공유한다",
     "insights": [
      "2026-10-26/reddit/topic:content"
     ],
@@ -406585,11 +406758,11 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "벨가르딘 나이트메어 클리어 영상과 인증 게시글 공유가 이어진다.",
+       "insight": "이용자들이 벨가르딘 나이트메어 난이도 클리어 영상을 공유한다",
        "level": "관찰",
        "notice": null,
        "reaction": "정보 공유",
-       "reason": "표본 작음 · 레이드 클리어 공유",
+       "reason": "클리어 공유 위주 · 표본 작음",
        "response": "none",
        "title": "벨가르딘 나이트메어 클리어 공유"
       },
