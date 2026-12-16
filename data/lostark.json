@@ -6642,7 +6642,7 @@
        "community": "로스트아크 공식 자유게시판",
        "count": 1,
        "ratio": null,
-       "value": 0.01613
+       "value": 0.01639
       },
       {
        "community": "디시인사이드",
@@ -6687,7 +6687,7 @@
        "community": "로스트아크 공식 자유게시판",
        "count": 1,
        "ratio": null,
-       "value": 0.01613
+       "value": 0.01639
       },
       {
        "community": "디시인사이드",
@@ -6738,7 +6738,7 @@
        "community": "로스트아크 공식 자유게시판",
        "count": 1,
        "ratio": null,
-       "value": 0.01613
+       "value": 0.01639
       }
      ],
      "ratio": 22.521,
@@ -6803,12 +6803,12 @@
      "count": 117,
      "den": 4905,
      "found": true,
-     "id": "2026-12-07/dcinside/group:증명 버그",
+     "id": "2026-12-07/dcinside/group:증명",
      "importance": null,
      "kind": "group",
-     "label": "증명 버그 언급",
-     "metric": "group:증명 버그",
-     "name": "증명 버그",
+     "label": "증명 언급",
+     "metric": "group:증명",
+     "name": "증명",
      "new": false,
      "note": "",
      "others": [
@@ -6893,12 +6893,12 @@
      "count": 195,
      "den": 11910,
      "found": true,
-     "id": "2026-12-07/inven/group:증명 버그",
+     "id": "2026-12-07/inven/group:증명",
      "importance": null,
      "kind": "group",
-     "label": "증명 버그 언급",
-     "metric": "group:증명 버그",
-     "name": "증명 버그",
+     "label": "증명 언급",
+     "metric": "group:증명",
+     "name": "증명",
      "new": false,
      "note": "",
      "others": [
@@ -25514,15 +25514,15 @@
      "growth": 3,
      "monetization": 1,
      "operation": 2,
-     "other": 29,
+     "other": 28,
      "social": 15
     },
-    "n": 62,
+    "n": 61,
     "n_senti": 33,
     "net": -0.7647,
     "net_n": 17,
     "opinion": {
-     "chat": 37,
+     "chat": 36,
      "complaint": 14,
      "info": 2,
      "praise": 1,
@@ -25544,7 +25544,7 @@
      "growth": 3,
      "monetization": 1,
      "operation": 2,
-     "other": 29,
+     "other": 28,
      "social": 15
     },
     "topic_opinion": {
@@ -25605,7 +25605,7 @@
       "request": 1
      },
      "other": {
-      "chat": 24,
+      "chat": 23,
       "complaint": 2,
       "info": 0,
       "praise": 1,
@@ -42370,15 +42370,15 @@
      "growth": 3,
      "monetization": 1,
      "operation": 2,
-     "other": 29,
+     "other": 28,
      "social": 15
     },
-    "n": 62,
+    "n": 61,
     "n_senti": 33,
     "net": -0.7647,
     "net_n": 17,
     "opinion": {
-     "chat": 37,
+     "chat": 36,
      "complaint": 14,
      "info": 2,
      "praise": 1,
@@ -42400,7 +42400,7 @@
      "growth": 3,
      "monetization": 1,
      "operation": 2,
-     "other": 29,
+     "other": 28,
      "social": 15
     },
     "topic_opinion": {
@@ -42461,7 +42461,7 @@
       "request": 1
      },
      "other": {
-      "chat": 24,
+      "chat": 23,
       "complaint": 2,
       "info": 0,
       "praise": 1,
@@ -47927,15 +47927,15 @@
      "growth": 1296,
      "monetization": 627,
      "operation": 2262,
-     "other": 9899,
+     "other": 9898,
      "social": 2475
     },
-    "n": 21240,
+    "n": 21239,
     "n_senti": 11341,
     "net": -0.5042,
     "net_n": 5430,
     "opinion": {
-     "chat": 10581,
+     "chat": 10580,
      "complaint": 3474,
      "info": 1601,
      "praise": 830,
@@ -47957,7 +47957,7 @@
      "growth": 1305,
      "monetization": 631,
      "operation": 2270,
-     "other": 9899,
+     "other": 9898,
      "social": 2481
     },
     "topic_opinion": {
@@ -48026,7 +48026,7 @@
       "request": 204
      },
      "other": {
-      "chat": 7409,
+      "chat": 7408,
       "complaint": 605,
       "info": 350,
       "praise": 210,
@@ -52809,7 +52809,7 @@
    104,
    97,
    85,
-   62
+   61
   ],
   "reddit:lostarkgame": [
    null,
@@ -52868,8 +52868,6 @@
  },
  "daily": {
   "dates": [
-   "2026-10-19",
-   "2026-10-20",
    "2026-10-21",
    "2026-10-22",
    "2026-10-23",
@@ -52923,7 +52921,9 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15"
   ],
   "holidays": {},
   "posts": {
@@ -52943,22 +52943,20 @@
      null,
      null,
      null,
-     962.5,
-     981.0,
      1288.5,
      2338.0,
      1040.0,
      799.0,
      805.0,
-     911.3,
-     914.0,
+     897.0,
+     881.5,
      1230.7,
      1855.3,
      1222.3,
      793.3,
      794.7,
-     888.0,
-     886.0,
+     870.7,
+     855.0,
      1162.8,
      1588.5,
      1093.2,
@@ -52984,11 +52982,11 @@
      798.0,
      882.8,
      632.5,
-     632.0
+     632.0,
+     624.8,
+     632.8
     ],
     "value": [
-     940,
-     979,
      1401,
      1146,
      970,
@@ -53042,7 +53040,9 @@
      716,
      798,
      501,
-     510
+     510,
+     581,
+     594
     ]
    },
    "board:dcinside:loaon": {
@@ -53061,22 +53061,20 @@
      null,
      null,
      null,
-     1386.5,
-     1373.5,
      1872.5,
      3252.5,
      2008.5,
      1250.5,
      1140.0,
-     1319.7,
-     1303.3,
+     1212.0,
+     1245.0,
      1705.7,
      2473.7,
      2024.0,
      1165.3,
      1027.7,
-     1206.5,
-     1172.5,
+     1097.0,
+     1090.0,
      1518.5,
      2101.2,
      1762.2,
@@ -53102,11 +53100,11 @@
      862.2,
      1269.2,
      858.5,
-     661.5
+     661.5,
+     846.0,
+     799.5
     ],
     "value": [
-     1535,
-     1420,
      2170,
      1778,
      1573,
@@ -53160,7 +53158,9 @@
      763,
      811,
      624,
-     760
+     760,
+     845,
+     762
     ]
    },
    "board:inven:4821": {
@@ -53179,22 +53179,20 @@
      null,
      null,
      null,
-     0.5,
-     0.5,
      2.0,
      0.5,
      3.0,
      1.0,
      2.0,
-     0.7,
-     0.7,
+     0.5,
+     0.5,
      3.0,
      0.7,
      2.0,
      1.0,
      2.3,
-     0.5,
-     0.5,
+     0.3,
+     0.3,
      2.2,
      0.5,
      2.0,
@@ -53220,11 +53218,11 @@
      0.5,
      1.2,
      1.0,
-     0.8
+     0.8,
+     0.8,
+     0.5
     ],
     "value": [
-     1,
-     1,
      3,
      0,
      3,
@@ -53278,6 +53276,8 @@
      0,
      0,
      0,
+     1,
+     0,
      1
     ]
    },
@@ -53297,22 +53297,20 @@
      null,
      null,
      null,
-     2.5,
-     0.0,
      1.0,
      1.5,
      2.5,
      4.5,
      2.0,
      3.0,
-     0.3,
+     0.5,
      1.0,
      2.3,
      2.3,
      4.3,
      2.0,
-     4.0,
-     1.5,
+     4.3,
+     2.0,
      1.2,
      2.0,
      3.0,
@@ -53338,11 +53336,11 @@
      2.0,
      4.2,
      3.5,
-     4.5
+     4.5,
+     5.2,
+     4.0
     ],
     "value": [
-     3,
-     0,
      0,
      1,
      0,
@@ -53396,6 +53394,8 @@
      1,
      1,
      3,
+     6,
+     2,
      6
     ]
    },
@@ -53415,22 +53415,20 @@
      null,
      null,
      null,
-     3016.5,
-     2788.5,
      3515.0,
      4968.5,
      4145.5,
      2568.5,
      2404.0,
-     2941.7,
-     2678.3,
+     2958.0,
+     2619.5,
      3217.0,
      4012.3,
      4020.7,
      2484.7,
      2155.0,
-     2760.2,
-     2530.5,
+     2710.7,
+     2442.0,
      2872.5,
      3465.5,
      3570.8,
@@ -53456,11 +53454,11 @@
      1948.2,
      2344.2,
      1733.2,
-     1420.5
+     1420.5,
+     1981.0,
+     1909.8
     ],
     "value": [
-     2909,
-     2796,
      3981,
      3101,
      3226,
@@ -53514,7 +53512,9 @@
      1530,
      2191,
      1559,
-     1282
+     1282,
+     1797,
+     1886
     ]
    },
    "board:lostark_free:free": {
@@ -53533,22 +53533,20 @@
      null,
      null,
      null,
-     16.5,
-     13.0,
      14.0,
      16.0,
      16.5,
      14.0,
      10.5,
-     14.3,
-     12.0,
+     12.5,
+     13.0,
      17.0,
      17.0,
      18.0,
      13.7,
      15.7,
-     13.0,
-     11.2,
+     11.3,
+     11.7,
      15.8,
      16.8,
      15.5,
@@ -53574,11 +53572,11 @@
      14.0,
      12.2,
      12.5,
-     14.2
+     14.2,
+     15.0,
+     10.5
     ],
     "value": [
-     18,
-     10,
      15,
      12,
      8,
@@ -53632,7 +53630,9 @@
      6,
      11,
      6,
-     4
+     3,
+     3,
+     6
     ]
    },
    "board:reddit:lostarkgame": {
@@ -53651,22 +53651,20 @@
      null,
      null,
      null,
-     15.5,
-     10.0,
      14.0,
      17.5,
      14.0,
      13.0,
      12.0,
-     13.3,
-     8.0,
+     16.5,
+     7.5,
      11.0,
      12.3,
      11.3,
      10.7,
      9.3,
-     12.5,
-     7.5,
+     14.3,
+     7.0,
      10.2,
      11.0,
      9.2,
@@ -53692,11 +53690,11 @@
      9.0,
      4.8,
      7.0,
-     7.5
+     7.5,
+     5.2,
+     4.5
     ],
     "value": [
-     7,
-     9,
      15,
      16,
      11,
@@ -53750,7 +53748,9 @@
      8,
      8,
      3,
-     3
+     3,
+     3,
+     5
     ]
    },
    "region:국내": {
@@ -53769,22 +53769,20 @@
      null,
      null,
      null,
-     5385.0,
-     5156.5,
      6693.0,
      10577.0,
      7216.0,
      4637.5,
      4363.5,
-     5190.7,
-     4908.7,
+     5083.0,
+     4760.0,
      6174.3,
      8361.3,
      7289.3,
      4462.3,
      3997.3,
-     4872.2,
-     4602.2,
+     4694.3,
+     4401.0,
      5573.0,
      7174.5,
      6446.8,
@@ -53810,11 +53808,11 @@
      3625.0,
      4514.0,
      3241.2,
-     2733.5
+     2733.5,
+     3472.8,
+     3357.0
     ],
     "value": [
-     5406,
-     5206,
      7570,
      6038,
      5780,
@@ -53868,7 +53866,9 @@
      3016,
      3812,
      2693,
-     2563
+     2562,
+     3228,
+     3255
     ]
    },
    "region:해외": {
@@ -53887,22 +53887,20 @@
      null,
      null,
      null,
-     15.5,
-     10.0,
      14.0,
      17.5,
      14.0,
      13.0,
      12.0,
-     13.3,
-     8.0,
+     16.5,
+     7.5,
      11.0,
      12.3,
      11.3,
      10.7,
      9.3,
-     12.5,
-     7.5,
+     14.3,
+     7.0,
      10.2,
      11.0,
      9.2,
@@ -53928,11 +53926,11 @@
      9.0,
      4.8,
      7.0,
-     7.5
+     7.5,
+     5.2,
+     4.5
     ],
     "value": [
-     7,
-     9,
      15,
      16,
      11,
@@ -53986,7 +53984,9 @@
      8,
      8,
      3,
-     3
+     3,
+     3,
+     5
     ]
    }
   },
@@ -54008,22 +54008,20 @@
       null,
       null,
       null,
-      12.5,
-      7.5,
       24.0,
       19.0,
       21.0,
       13.0,
       25.5,
-      10.7,
-      10.0,
+      9.5,
+      11.5,
       28.0,
       18.3,
       19.0,
       15.3,
       21.0,
-      9.2,
-      9.2,
+      8.0,
+      10.0,
       24.0,
       16.5,
       19.2,
@@ -54049,11 +54047,11 @@
       16.5,
       15.2,
       9.2,
-      14.5
+      14.5,
+      12.0,
+      8.0
      ],
      "value": [
-      13,
-      7,
       24,
       15,
       22,
@@ -54107,7 +54105,9 @@
       7,
       8,
       5,
-      3
+      3,
+      5,
+      4
      ]
     },
     "복귀 · 신규 표현": {
@@ -54126,22 +54126,20 @@
       null,
       null,
       null,
-      31.0,
-      30.0,
       33.5,
       61.5,
       60.5,
       40.0,
       32.5,
-      36.0,
-      29.7,
+      39.0,
+      30.5,
       31.7,
       50.7,
       56.0,
       45.3,
       38.0,
-      38.2,
-      28.8,
+      41.0,
+      29.0,
       30.0,
       43.5,
       87.0,
@@ -54167,11 +54165,11 @@
       26.2,
       70.5,
       48.5,
-      31.2
+      31.2,
+      37.0,
+      32.2
      ],
      "value": [
-      30,
-      28,
       42,
       28,
       25,
@@ -54225,7 +54223,9 @@
       28,
       22,
       23,
-      22
+      22,
+      32,
+      14
      ]
     },
     "이탈 표현": {
@@ -54244,22 +54244,20 @@
       null,
       null,
       null,
-      42.5,
-      35.5,
       35.0,
       50.5,
       59.5,
       24.5,
       32.0,
-      42.7,
-      36.7,
+      40.5,
+      37.5,
       30.3,
       37.7,
       53.0,
       19.3,
       23.7,
-      41.0,
-      29.5,
+      39.0,
+      27.7,
       27.0,
       32.2,
       42.0,
@@ -54285,11 +54283,11 @@
       13.2,
       20.2,
       28.5,
-      13.8
+      13.8,
+      10.5,
+      20.0
      ],
      "value": [
-      47,
-      35,
       29,
       45,
       55,
@@ -54343,7 +54341,9 @@
       13,
       24,
       4,
-      10
+      10,
+      23,
+      7
      ]
     }
    },
@@ -54365,20 +54365,18 @@
       null,
       null,
       0.5,
-      0.0,
-      0.5,
       1.5,
       0.0,
       0.0,
       0.0,
-      1.0,
+      1.5,
       0.0,
       0.3,
       1.0,
       0.0,
       0.0,
       0.0,
-      0.8,
+      1.0,
       0.0,
       0.2,
       0.8,
@@ -54405,11 +54403,11 @@
       0.2,
       0.0,
       0.2,
+      0.0,
+      0.0,
       0.0
      ],
      "value": [
-      0,
-      0,
       1,
       2,
       0,
@@ -54462,6 +54460,8 @@
       0,
       0,
       1,
+      0,
+      0,
       0,
       0
      ]
@@ -54482,8 +54482,6 @@
       null,
       null,
       null,
-      0.0,
-      0.0,
       1.5,
       1.0,
       0.5,
@@ -54496,7 +54494,7 @@
       0.3,
       0.3,
       0.3,
-      0.2,
+      0.3,
       0.0,
       1.8,
       0.8,
@@ -54523,11 +54521,11 @@
       0.5,
       0.5,
       0.8,
-      1.8
+      1.8,
+      0.5,
+      0.8
      ],
      "value": [
-      0,
-      0,
       2,
       0,
       1,
@@ -54581,7 +54579,9 @@
       0,
       0,
       1,
-      2
+      2,
+      0,
+      0
      ]
     },
     "이탈 표현": {
@@ -54629,8 +54629,6 @@
       0.0,
       0.0,
       0.0,
-      0.0,
-      0.0,
       0.2,
       0.0,
       0.0,
@@ -54641,6 +54639,8 @@
       0.2,
       0.0,
       0.0,
+      0.0,
+      0.2,
       0.0
      ],
      "value": [
@@ -54680,8 +54680,6 @@
       0,
       0,
       0,
-      0,
-      0,
       1,
       0,
       0,
@@ -54694,6 +54692,8 @@
       0,
       0,
       1,
+      0,
+      0,
       0,
       0,
       0,
@@ -68405,7 +68405,7 @@
     "summary": "12월 11일 오후 8시 로아온 티켓 예매 당일 관련 게시글 집중 게시\n예매 방식(1인 1매, 좌석 선택) 문의 및 즉시 매진 체감 언급\n예매 성공자 조롱·자격 검증 요구 등 유머성 게시글 다수\n응모제에서 선착순 티켓팅으로 변경된 경위 언급"
    }
   },
-  "2026-12-07/dcinside/group:증명 버그": {
+  "2026-12-07/dcinside/group:증명": {
    "model": "claude-opus-5-5",
    "read": [
     {
@@ -68768,7 +68768,7 @@
     "summary": "로아온 예매용 멤버십 번호 발급 마감 및 티켓팅 일정 안내 게시\n티켓팅 당일 실패자 불만 및 성공자 자랑 반감 게시 증가\n티켓팅 연기설과 대기열 지연 관련 게시글 혼재\n로아온 티켓팅 일정이 이번 주에 집중된 것이 비중 상승 원인으로 추정"
    }
   },
-  "2026-12-07/inven/group:증명 버그": {
+  "2026-12-07/inven/group:증명": {
    "model": "claude-opus-5-5",
    "read": [
     {
@@ -69725,7 +69725,7 @@
    "minutes_apart": 82
   }
  },
- "generated_at": "2026-12-14T03:07:05+09:00",
+ "generated_at": "2026-12-16T22:06:28+09:00",
  "holiday_excluded_weeks": [],
  "holidays": {
   "2025-12-22": [
@@ -69960,7 +69960,7 @@
      "ark grid"
     ]
    },
-   "증명 버그": {
+   "증명": {
     "exclude": [],
     "found_region": "국내",
     "found_since": "2026-12-07",
@@ -70296,7 +70296,7 @@
    "시범 · 모델 비교": 2.11,
    "주제 설명": 0.38,
    "통합 이슈 요약": 0.74,
-   "판단 초안": 2.85
+   "판단 초안": 4.25
   }
  },
  "metrics": [
@@ -70391,9 +70391,9 @@
    "topic": "content"
   },
   {
-   "id": "group:증명 버그",
+   "id": "group:증명",
    "kind": "group",
-   "label": "증명 버그 언급",
+   "label": "증명 언급",
    "topic": "bug"
   },
   {
@@ -71365,7 +71365,7 @@
    1.128,
    0.981,
    0.865,
-   0.625
+   0.615
   ],
   "reddit:lostarkgame": [
    null,
@@ -90241,7 +90241,7 @@
       ]
      }
     ],
-    "group:증명 버그": [
+    "group:증명": [
      {
       "community": "인벤",
       "posts": [
@@ -94859,7 +94859,7 @@
       ]
      }
     ],
-    "group:증명 버그": [
+    "group:증명": [
      {
       "community": "인벤",
       "posts": [
@@ -99302,7 +99302,7 @@
       ]
      }
     ],
-    "group:증명 버그": [
+    "group:증명": [
      {
       "community": "인벤",
       "posts": [
@@ -102256,7 +102256,7 @@
         "sentiment": "neu",
         "title": "이번에야말로 신규각인들좀 추가했으면",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373706",
-        "views": 136
+        "views": 313
        }
       ]
      },
@@ -102272,7 +102272,7 @@
         "sentiment": "pos",
         "title": "순수 투력뻥 각인이 돌대아원둔에서",
         "url": "https://arca.live/b/lostark/191956787",
-        "views": 97
+        "views": 107
        },
        {
         "board": "로스트아크 채널",
@@ -102310,7 +102310,7 @@
         "sentiment": "neu",
         "title": "각인지금 사는게 저점이겠지?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2902839",
-        "views": 109
+        "views": 114
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -102377,7 +102377,7 @@
         "sentiment": "neu",
         "title": "그 혹시 병실 침대도 쌀먹되나?",
         "url": "https://arca.live/b/lostark/191930715",
-        "views": 230
+        "views": 249
        },
        {
         "board": "로스트아크 채널",
@@ -102388,7 +102388,7 @@
         "sentiment": "pos",
         "title": "골드비키니 개꼴린다",
         "url": "https://arca.live/b/lostark/191973384",
-        "views": 143
+        "views": 145
        },
        {
         "board": "로스트아크 채널",
@@ -102442,7 +102442,7 @@
         "sentiment": "neg",
         "title": "보석 골드값이 떨어질지가 문제지",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903417",
-        "views": 157
+        "views": 176
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -102475,14 +102475,14 @@
       "posts": [
        {
         "board": "자유게시판",
-        "comments": 33,
+        "comments": 32,
         "community": "인벤",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "명조한달150과금 vs로아3달 무과금",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372651",
-        "views": 832
+        "views": 915
        },
        {
         "board": "자유게시판",
@@ -102647,7 +102647,7 @@
         "sentiment": "neu",
         "title": "닉네임 경쟁률 정신차리니까",
         "url": "https://arca.live/b/lostark/192069834",
-        "views": 141
+        "views": 182
        },
        {
         "board": "로스트아크 채널",
@@ -102675,12 +102675,12 @@
         "board": "로스트아크 채널",
         "comments": 4,
         "community": "아카라이브",
-        "date": "2026-12-09",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "neu",
-        "title": "경쟁률보소",
-        "url": "https://arca.live/b/lostark/191640946",
-        "views": 150
+        "sentiment": "neg",
+        "title": "뭐야 1:1이던 닉네임 2:1 됐어",
+        "url": "https://arca.live/b/lostark/192026654",
+        "views": 169
        }
       ]
      },
@@ -103048,7 +103048,7 @@
         "sentiment": "neu",
         "title": "나는 이때 보석을 사버려",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903879",
-        "views": 137
+        "views": 160
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103059,7 +103059,7 @@
         "sentiment": "neu",
         "title": "보석 떡상은 대체 근거가 뭐임????",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903421",
-        "views": 259
+        "views": 280
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103110,7 +103110,7 @@
         "sentiment": "neu",
         "title": "메이플 스킨 몸매 ㄷㄷㄷㄷㄷㄷㄷㄷㄷ",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371845",
-        "views": 2235
+        "views": 2338
        }
       ]
      },
@@ -103137,7 +103137,7 @@
         "sentiment": "neu",
         "title": "메이플 오버워치 디바 스킨 부럽다..",
         "url": "https://arca.live/b/lostark/192057066",
-        "views": 143
+        "views": 168
        },
        {
         "board": "로스트아크 채널",
@@ -103298,7 +103298,7 @@
         "sentiment": "neu",
         "title": "새벽이라 말랑말랑 해질것같으면 업적작을 해버려",
         "url": "https://arca.live/b/lostark/191928713",
-        "views": 87
+        "views": 106
        },
        {
         "board": "로스트아크 채널",
@@ -103376,18 +103376,18 @@
         "sentiment": "neu",
         "title": "님들님들 숨결vs귀골",
         "url": "https://www.inven.co.kr/board/lostark/6271/4374062",
-        "views": 208
+        "views": 450
        },
        {
         "board": "자유게시판",
-        "comments": 3,
+        "comments": 1,
         "community": "인벤",
-        "date": "2026-12-09",
+        "date": "2026-12-13",
         "pick": "조회",
         "sentiment": "neu",
-        "title": "지금 지옥 재련재료 받으면 손해인가?",
-        "url": "https://www.inven.co.kr/board/lostark/6271/4366354",
-        "views": 388
+        "title": "재련 20강 상재만 남은 캐릭터들 여러분의 생각은?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4373412",
+        "views": 414
        }
       ]
      },
@@ -103403,7 +103403,7 @@
         "sentiment": "neg",
         "title": "무지성 상재하다가 모코코딱지 날라갔어",
         "url": "https://arca.live/b/lostark/191935118",
-        "views": 132
+        "views": 150
        },
        {
         "board": "로스트아크 채널",
@@ -103425,7 +103425,7 @@
         "sentiment": "neg",
         "title": "숨결 가격 많이 오르네",
         "url": "https://arca.live/b/lostark/192097351",
-        "views": 62
+        "views": 72
        }
       ]
      },
@@ -103452,7 +103452,7 @@
         "sentiment": "neu",
         "title": "올 겨울 로아온 30~40 상재완화는 없겠져?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903452",
-        "views": 105
+        "views": 112
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103463,7 +103463,7 @@
         "sentiment": "neg",
         "title": "2부부터 재련 골드 엄청많이먹을듯",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903865",
-        "views": 75
+        "views": 85
        }
       ]
      }
@@ -103492,7 +103492,7 @@
         "sentiment": "neg",
         "title": "복귀입장에서 코어 최소 유물까지는 기본이었으면 싶습니다",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372500",
-        "views": 327
+        "views": 434
        },
        {
         "board": "자유게시판",
@@ -103503,7 +103503,7 @@
         "sentiment": "pos",
         "title": "고대코어 100개 먹었다",
         "url": "https://www.inven.co.kr/board/lostark/6271/4374053",
-        "views": 767
+        "views": 1006
        }
       ]
      },
@@ -103530,7 +103530,7 @@
         "sentiment": "neu",
         "title": "슬비 유물코어 없는데 유코선으로 받을까",
         "url": "https://arca.live/b/lostark/192057111",
-        "views": 81
+        "views": 92
        },
        {
         "board": "로스트아크 채널",
@@ -103557,7 +103557,7 @@
         "sentiment": "neg",
         "title": "난 진짜 젬깍이 너무 싫어 진심으로 ㅋㅋㅋ",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903739",
-        "views": 102
+        "views": 115
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103584,7 +103584,7 @@
       ]
      }
     ],
-    "group:증명 버그": [
+    "group:증명": [
      {
       "community": "인벤",
       "posts": [
@@ -103706,7 +103706,7 @@
         "sentiment": "pos",
         "title": "이런미친개씨발증명갱신성공",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2904173",
-        "views": 133
+        "views": 305
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103721,25 +103721,25 @@
        },
        {
         "board": "로아온 마이너 갤러리",
-        "comments": 8,
+        "comments": 3,
         "community": "디시인사이드",
-        "date": "2026-12-07",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "neg",
-        "title": "증명땜에 접고싶네",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2899698",
-        "views": 283
+        "sentiment": "neu",
+        "title": "어디 증명소스 풀렸나 5위에서 9위되있네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903550",
+        "views": 299
        },
        {
         "board": "로아온 마이너 갤러리",
-        "comments": 2,
+        "comments": 5,
         "community": "디시인사이드",
-        "date": "2026-12-10",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "pos",
-        "title": "증명 ai한테 빌드맡기니까 in10 들었다 ㄷㄷㄷㄷ",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2901145",
-        "views": 255
+        "sentiment": "neu",
+        "title": "브커 증명 이사람은 뭐냐",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903552",
+        "views": 297
        }
       ]
      }
@@ -103755,20 +103755,20 @@
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
-        "title": "직변권 25만원 존나 비싼거 맞음",
-        "url": "https://www.inven.co.kr/board/lostark/6271/4372339",
-        "views": 1957
+        "title": "로아 직변권 못낸다는 이유 자체가 웃김",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4372010",
+        "views": 29157
        },
        {
         "board": "자유게시판",
-        "comments": 56,
+        "comments": 57,
         "community": "인벤",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
-        "title": "로아 직변권 못낸다는 이유 자체가 웃김",
-        "url": "https://www.inven.co.kr/board/lostark/6271/4372010",
-        "views": 26938
+        "title": "직변권 25만원 존나 비싼거 맞음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4372339",
+        "views": 2049
        },
        {
         "board": "자유게시판",
@@ -103779,7 +103779,7 @@
         "sentiment": "neu",
         "title": "메이플 직변권이랑 비교될 수밖에 없는 이유",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371974",
-        "views": 25114
+        "views": 26893
        },
        {
         "board": "자유게시판",
@@ -103790,7 +103790,7 @@
         "sentiment": "neg",
         "title": "이번 로아온에서 직변권나온다? 로아 전재산 다뿌림",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372789",
-        "views": 1832
+        "views": 1924
        },
        {
         "board": "자유게시판",
@@ -103801,7 +103801,7 @@
         "sentiment": "neg",
         "title": "직변권은 진짜 마지막 끝물 상품인데",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371937",
-        "views": 1784
+        "views": 1879
        }
       ]
      },
@@ -103817,7 +103817,7 @@
         "sentiment": "neu",
         "title": "메이플에 직변권이 없었구나",
         "url": "https://arca.live/b/lostark/191976311",
-        "views": 223
+        "views": 229
        }
       ]
      },
@@ -103833,7 +103833,7 @@
         "sentiment": "neu",
         "title": "직변권은 먼떡밥이야",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903260",
-        "views": 149
+        "views": 154
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103844,7 +103844,7 @@
         "sentiment": "neu",
         "title": "직변권 << 단점 말해보셈",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903666",
-        "views": 190
+        "views": 196
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103855,7 +103855,18 @@
         "sentiment": "neu",
         "title": "현실적인 직변권 방안",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903218",
-        "views": 98
+        "views": 99
+       },
+       {
+        "board": "로아온 마이너 갤러리",
+        "comments": 10,
+        "community": "디시인사이드",
+        "date": "2026-12-12",
+        "pick": "조회",
+        "sentiment": "neg",
+        "title": "메에서 직변권 25만인데 칭찬만 나온다고?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903195",
+        "views": 1442
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -103866,18 +103877,7 @@
         "sentiment": "neg",
         "title": "로아에서 25만원 직변권 출시할시 벌어질일..",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903200",
-        "views": 1198
-       },
-       {
-        "board": "로아온 마이너 갤러리",
-        "comments": 9,
-        "community": "디시인사이드",
-        "date": "2026-12-12",
-        "pick": "조회",
-        "sentiment": "neg",
-        "title": "메에서 직변권 25만인데 칭찬만 나온다고?",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903195",
-        "views": 1197
+        "views": 1430
        }
       ]
      }
@@ -103895,7 +103895,7 @@
         "sentiment": "neu",
         "title": "카드 다 모으신 많나?",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373006",
-        "views": 467
+        "views": 648
        },
        {
         "board": "자유게시판",
@@ -104022,7 +104022,7 @@
         "sentiment": "neg",
         "title": "큐브랑 지옥 빨리할껄",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371216",
-        "views": 713
+        "views": 803
        },
        {
         "board": "자유게시판",
@@ -104033,7 +104033,7 @@
         "sentiment": "neu",
         "title": "큐브티켓 쌓인분들 참고 하세요",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373586",
-        "views": 609
+        "views": 894
        }
       ]
      },
@@ -104071,7 +104071,18 @@
         "sentiment": "neu",
         "title": "근데 큐브 없앤다고 했던가",
         "url": "https://arca.live/b/lostark/191965113",
-        "views": 90
+        "views": 99
+       },
+       {
+        "board": "로스트아크 채널",
+        "comments": 7,
+        "community": "아카라이브",
+        "date": "2026-12-12",
+        "pick": "조회",
+        "sentiment": "neg",
+        "title": "23일에 패치되고 큐브티켓 없어지는거 마즘?",
+        "url": "https://arca.live/b/lostark/191953840",
+        "views": 117
        },
        {
         "board": "로스트아크 채널",
@@ -104083,17 +104094,6 @@
         "title": "큐브몹에 무적은 왜처넣는건데 뇌빵꾸처뚫린새끼야",
         "url": "https://arca.live/b/lostark/191449713",
         "views": 117
-       },
-       {
-        "board": "로스트아크 채널",
-        "comments": 10,
-        "community": "아카라이브",
-        "date": "2026-12-12",
-        "pick": "조회",
-        "sentiment": "neu",
-        "title": "큐브티켓 남겨두면 그냥 증발인가?",
-        "url": "https://arca.live/b/lostark/191959392",
-        "views": 101
        }
       ]
      },
@@ -104120,7 +104120,7 @@
         "sentiment": "neg",
         "title": "큐브 들어가자마자 튕김",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903036",
-        "views": 100
+        "views": 101
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -104149,7 +104149,7 @@
         "sentiment": "neu",
         "title": "팔찌 무공+공이속",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372896",
-        "views": 554
+        "views": 747
        },
        {
         "board": "자유게시판",
@@ -104160,7 +104160,7 @@
         "sentiment": "pos",
         "title": "뭔가 이관 발표하고 치특팔찌 잘 뜨는것 같지 않음?",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371656",
-        "views": 277
+        "views": 368
        },
        {
         "board": "자유게시판",
@@ -104187,7 +104187,7 @@
         "sentiment": "neg",
         "title": "제 팔찌 이제 못쓰는건가요 ㅠㅠ",
         "url": "https://arca.live/b/lostark/192041115",
-        "views": 131
+        "views": 150
        },
        {
         "board": "로스트아크 채널",
@@ -104209,7 +104209,7 @@
         "sentiment": "neu",
         "title": "근데 팔찌 이관되는거",
         "url": "https://arca.live/b/lostark/192081122",
-        "views": 58
+        "views": 68
        }
       ]
      },
@@ -104258,14 +104258,14 @@
       "posts": [
        {
         "board": "자유게시판",
-        "comments": 329,
+        "comments": 355,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "메이플 쇼케이스 로유법",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373374",
-        "views": 25673
+        "views": 39375
        },
        {
         "board": "자유게시판",
@@ -104412,25 +104412,25 @@
       "posts": [
        {
         "board": "자유게시판",
-        "comments": 397,
+        "comments": 398,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neu",
         "title": "어제 깐부관련 글 작성자에요 (기프티콘 나눔해요)",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373172",
-        "views": 9536
+        "views": 13355
        },
        {
         "board": "자유게시판",
-        "comments": 329,
+        "comments": 355,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "메이플 쇼케이스 로유법",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373374",
-        "views": 25673
+        "views": 39375
        },
        {
         "board": "자유게시판",
@@ -104472,14 +104472,14 @@
        },
        {
         "board": "로스트아크 채널",
-        "comments": 29,
+        "comments": 42,
         "community": "아카라이브",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "pick": "조회",
-        "sentiment": "neu",
-        "title": "할아버지. 엄마랑 비 그친 뒤 무지개 보고 왔다면서",
-        "url": "https://arca.live/b/lostark/191914716",
-        "views": 964
+        "sentiment": "unk",
+        "title": "2021 04 04 ~ 2026 12 12",
+        "url": "https://arca.live/b/lostark/192007927",
+        "views": 1042
        }
       ]
      },
@@ -104499,14 +104499,14 @@
        },
        {
         "board": "공식 자유게시판",
-        "comments": 11,
+        "comments": 12,
         "community": "로스트아크 공식 자유게시판",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "unk",
         "title": "ㅊㅊ",
         "url": "https://lostark.game.onstove.com/Community/Free/Views/14673994",
-        "views": 97
+        "views": 106
        },
        {
         "board": "공식 자유게시판",
@@ -104727,7 +104727,7 @@
         "sentiment": "neu",
         "title": "뉴비 지고라스 방벽 어셈블",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372298",
-        "views": 10722
+        "views": 11325
        }
       ]
      },
@@ -104908,7 +104908,7 @@
         "sentiment": "neg",
         "title": "진짜 유산만 리멬 안했었으면 미련없이 또 접었었을텐데",
         "url": "https://arca.live/b/lostark/192015956",
-        "views": 48
+        "views": 49
        }
       ]
      },
@@ -104935,18 +104935,18 @@
         "sentiment": "neg",
         "title": "이번 쇼케 평범하면 걍 쳐접을란다",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903513",
-        "views": 224
+        "views": 234
        },
        {
         "board": "로아온 마이너 갤러리",
-        "comments": 9,
+        "comments": 10,
         "community": "디시인사이드",
         "date": "2026-12-13",
         "pick": "조회",
         "sentiment": "unk",
         "title": "나슝좍들이 접는 이유를 진짜 몰라서 묻는거냐",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2904080",
-        "views": 689
+        "views": 1769
        }
       ]
      }
@@ -105013,7 +105013,7 @@
         "sentiment": "neg",
         "title": "특화폿이 고점찍는 메타는 두번다시 안오면 좋겠네",
         "url": "https://arca.live/b/lostark/192021171",
-        "views": 119
+        "views": 141
        },
        {
         "board": "로스트아크 채널",
@@ -105189,12 +105189,12 @@
         "board": "로아온 마이너 갤러리",
         "comments": 10,
         "community": "디시인사이드",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "pick": "댓글",
-        "sentiment": "neu",
-        "title": "컴 와이파이로 하는데 예매 늦나",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2902370",
-        "views": 109
+        "sentiment": "neg",
+        "title": "나만 벨가 프레임 드랍 심한가",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2902760",
+        "views": 110
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -105205,7 +105205,7 @@
         "sentiment": "neg",
         "title": "인벤 들어가자마자 존나 터졌네 ㅋㅋㅋㅋㅋ",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903035",
-        "views": 1939
+        "views": 2088
        }
       ]
      }
@@ -105265,14 +105265,14 @@
        },
        {
         "board": "로스트아크 채널",
-        "comments": 41,
+        "comments": 42,
         "community": "아카라이브",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "unk",
         "title": "2021 04 04 ~ 2026 12 12",
         "url": "https://arca.live/b/lostark/192007927",
-        "views": 847
+        "views": 1042
        },
        {
         "board": "로스트아크 채널",
@@ -105310,7 +105310,7 @@
         "sentiment": "pos",
         "title": "오늘부터 게임 시작해보려고 합니다.",
         "url": "https://lostark.game.onstove.com/Community/Free/Views/14675011",
-        "views": 96
+        "views": 127
        }
       ]
      },
@@ -105337,7 +105337,7 @@
         "sentiment": "neu",
         "title": "유입 로부이 7300이우",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903863",
-        "views": 115
+        "views": 127
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -105370,14 +105370,14 @@
        },
        {
         "board": "자유게시판",
-        "comments": 111,
+        "comments": 113,
         "community": "인벤",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "놀랍게도 로아온 썸머의 반응은 대 재 학 이였다......",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372444",
-        "views": 18782
+        "views": 21850
        },
        {
         "board": "자유게시판",
@@ -105388,7 +105388,7 @@
         "sentiment": "pos",
         "title": "로아 공식 금손 근황",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371038",
-        "views": 36207
+        "views": 38194
        }
       ]
      },
@@ -105446,14 +105446,14 @@
        },
        {
         "board": "공식 자유게시판",
-        "comments": 6,
+        "comments": 7,
         "community": "로스트아크 공식 자유게시판",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "pos",
         "title": "로아 이번 겨울 패치로 다시 흥하자!!",
         "url": "https://lostark.game.onstove.com/Community/Free/Views/14674671",
-        "views": 164
+        "views": 193
        },
        {
         "board": "공식 자유게시판",
@@ -105520,7 +105520,7 @@
         "sentiment": "neg",
         "title": "일단 홀딩 저가는 실패한게 맞는듯",
         "url": "https://www.inven.co.kr/board/lostark/6271/4371343",
-        "views": 26918
+        "views": 28710
        },
        {
         "board": "자유게시판",
@@ -105569,7 +105569,7 @@
         "sentiment": "neu",
         "title": "그 혹시 병실 침대도 쌀먹되나?",
         "url": "https://arca.live/b/lostark/191930715",
-        "views": 230
+        "views": 249
        },
        {
         "board": "로스트아크 채널",
@@ -105623,7 +105623,7 @@
         "sentiment": "neu",
         "title": "보석 떡상은 대체 근거가 뭐임????",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903421",
-        "views": 259
+        "views": 280
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -105656,14 +105656,14 @@
        },
        {
         "board": "자유게시판",
-        "comments": 66,
+        "comments": 74,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neu",
         "title": "이거 키워야됨..?",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373591",
-        "views": 15998
+        "views": 27948
        },
        {
         "board": "자유게시판",
@@ -105690,7 +105690,7 @@
         "sentiment": "pos",
         "title": "나는야 강화 고수",
         "url": "https://arca.live/b/lostark/191968497",
-        "views": 516
+        "views": 594
        },
        {
         "board": "로스트아크 채널",
@@ -105821,14 +105821,14 @@
        },
        {
         "board": "자유게시판",
-        "comments": 56,
+        "comments": 57,
         "community": "인벤",
         "date": "2026-12-12",
         "pick": "조회",
         "sentiment": "neg",
         "title": "로아 직변권 못낸다는 이유 자체가 웃김",
         "url": "https://www.inven.co.kr/board/lostark/6271/4372010",
-        "views": 26938
+        "views": 29157
        }
       ]
      },
@@ -105844,7 +105844,7 @@
         "sentiment": "pos",
         "title": "단발캐릭터 잘 뽑혓네",
         "url": "https://arca.live/b/lostark/191966486",
-        "views": 218
+        "views": 223
        },
        {
         "board": "로스트아크 채널",
@@ -105866,7 +105866,7 @@
         "sentiment": "neu",
         "title": "알중여신 매출액 대충 계산해서 13,320,000,000원 정도 벌었네",
         "url": "https://arca.live/b/lostark/192027126",
-        "views": 177
+        "views": 213
        }
       ]
      },
@@ -105909,7 +105909,7 @@
         "sentiment": "neu",
         "title": "반지 다샀다",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903989",
-        "views": 148
+        "views": 155
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -105931,14 +105931,14 @@
       "posts": [
        {
         "board": "자유게시판",
-        "comments": 329,
+        "comments": 355,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "메이플 쇼케이스 로유법",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373374",
-        "views": 25673
+        "views": 39375
        },
        {
         "board": "자유게시판",
@@ -106041,7 +106041,7 @@
         "sentiment": "neu",
         "title": "익스가 칭호 때문이 아니면 대체 뭐임?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903537",
-        "views": 178
+        "views": 182
        },
        {
         "board": "로아온 마이너 갤러리",
@@ -106056,14 +106056,14 @@
        },
        {
         "board": "로아온 마이너 갤러리",
-        "comments": 6,
+        "comments": 7,
         "community": "디시인사이드",
         "date": "2026-12-13",
         "pick": "조회",
         "sentiment": "neg",
         "title": "걍 씨발 의도가 너무 투명함 ㅋㅋㅋ",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903634",
-        "views": 1474
+        "views": 2272
        }
       ]
      }
@@ -106134,14 +106134,14 @@
        },
        {
         "board": "로스트아크 채널",
-        "comments": 29,
+        "comments": 10,
         "community": "아카라이브",
-        "date": "2026-12-11",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "neu",
-        "title": "할아버지. 엄마랑 비 그친 뒤 무지개 보고 왔다면서",
-        "url": "https://arca.live/b/lostark/191914716",
-        "views": 964
+        "sentiment": "unk",
+        "title": "ㅍ) ㅋㅋㅋㅋㅋㅋㅋ",
+        "url": "https://arca.live/b/lostark/192020081",
+        "views": 1025
        }
       ]
      },
@@ -106150,14 +106150,14 @@
       "posts": [
        {
         "board": "공식 자유게시판",
-        "comments": 11,
+        "comments": 12,
         "community": "로스트아크 공식 자유게시판",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "unk",
         "title": "ㅊㅊ",
         "url": "https://lostark.game.onstove.com/Community/Free/Views/14673994",
-        "views": 97
+        "views": 106
        },
        {
         "board": "공식 자유게시판",
@@ -106228,14 +106228,14 @@
       "posts": [
        {
         "board": "자유게시판",
-        "comments": 397,
+        "comments": 398,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neu",
         "title": "어제 깐부관련 글 작성자에요 (기프티콘 나눔해요)",
         "url": "https://www.inven.co.kr/board/lostark/6271/4373172",
-        "views": 9536
+        "views": 13355
        },
        {
         "board": "자유게시판",
@@ -106266,14 +106266,14 @@
       "posts": [
        {
         "board": "로스트아크 채널",
-        "comments": 44,
+        "comments": 46,
         "community": "아카라이브",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "pos",
         "title": "내동생 예쁘게 봐줬던 로붕이들 고마워",
         "url": "https://arca.live/b/lostark/191960296",
-        "views": 762
+        "views": 923
        },
        {
         "board": "로스트아크 채널",
@@ -106284,7 +106284,7 @@
         "sentiment": "pos",
         "title": "문득새삼 로챈 규정 ㅈㄴ널널하네",
         "url": "https://arca.live/b/lostark/192065537",
-        "views": 207
+        "views": 217
        },
        {
         "board": "로스트아크 채널",
@@ -109058,7 +109058,7 @@
      "community_id": "dcinside",
      "count": 186,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 4.6,
@@ -114780,7 +114780,7 @@
      "community_id": "dcinside",
      "count": 218,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 3.1,
@@ -120378,7 +120378,7 @@
        "views": 96
       }
      ],
-     "word": "범인들의"
+     "word": "사건부"
     },
     {
      "base": 0.0,
@@ -120412,7 +120412,7 @@
        "views": 96
       }
      ],
-     "word": "사건부"
+     "word": "범인들의"
     },
     {
      "base": 7.8,
@@ -120764,7 +120764,7 @@
      "community_id": "dcinside",
      "count": 154,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 3.1,
@@ -121278,7 +121278,7 @@
      "community_id": "dcinside",
      "count": 286,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 4.3,
@@ -121966,7 +121966,7 @@
      "community_id": "dcinside",
      "count": 311,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 3.2,
@@ -131716,7 +131716,7 @@
      "community_id": "inven",
      "count": 107,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 6.2,
@@ -131996,7 +131996,7 @@
      "community_id": "dcinside",
      "count": 55,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 3.6,
@@ -132527,25 +132527,25 @@
      "reps": [
       {
        "board": "자유게시판",
-       "comments": 111,
-       "community": "인벤",
-       "date": "2026-12-12",
-       "pick": "댓글",
-       "sentiment": "neg",
-       "title": "놀랍게도 로아온 썸머의 반응은 대 재 학 이였다......",
-       "url": "https://www.inven.co.kr/board/lostark/6271/4372444",
-       "views": 18782
-      },
-      {
-       "board": "자유게시판",
-       "comments": 98,
+       "comments": 121,
        "community": "인벤",
        "date": "2026-12-13",
        "pick": "댓글",
        "sentiment": "neu",
        "title": "로아온 가는 사람들아 이런거 나눠주면 받을의향있음?",
        "url": "https://www.inven.co.kr/board/lostark/6271/4373762",
-       "views": 13285
+       "views": 23946
+      },
+      {
+       "board": "자유게시판",
+       "comments": 113,
+       "community": "인벤",
+       "date": "2026-12-12",
+       "pick": "댓글",
+       "sentiment": "neg",
+       "title": "놀랍게도 로아온 썸머의 반응은 대 재 학 이였다......",
+       "url": "https://www.inven.co.kr/board/lostark/6271/4372444",
+       "views": 21850
       }
      ],
      "word": "로아온"
@@ -132556,7 +132556,7 @@
      "community_id": "inven",
      "count": 168,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 5.7,
@@ -132628,7 +132628,7 @@
      "community_id": "dcinside",
      "count": 91,
      "groups": [
-      "증명 버그"
+      "증명"
      ],
      "new": false,
      "ratio": 4.7,
@@ -132676,20 +132676,20 @@
        "date": "2026-12-12",
        "pick": "댓글",
        "sentiment": "neg",
-       "title": "직변권 25만원 존나 비싼거 맞음",
-       "url": "https://www.inven.co.kr/board/lostark/6271/4372339",
-       "views": 1957
+       "title": "로아 직변권 못낸다는 이유 자체가 웃김",
+       "url": "https://www.inven.co.kr/board/lostark/6271/4372010",
+       "views": 29157
       },
       {
        "board": "자유게시판",
-       "comments": 56,
+       "comments": 57,
        "community": "인벤",
        "date": "2026-12-12",
        "pick": "댓글",
        "sentiment": "neg",
-       "title": "로아 직변권 못낸다는 이유 자체가 웃김",
-       "url": "https://www.inven.co.kr/board/lostark/6271/4372010",
-       "views": 26938
+       "title": "직변권 25만원 존나 비싼거 맞음",
+       "url": "https://www.inven.co.kr/board/lostark/6271/4372339",
+       "views": 2049
       }
      ],
      "word": "직변권"
@@ -132705,14 +132705,14 @@
      "reps": [
       {
        "board": "자유게시판",
-       "comments": 71,
+       "comments": 68,
        "community": "인벤",
        "date": "2026-12-13",
        "pick": "댓글",
        "sentiment": "neg",
        "title": "메이플 쇼케 봤는데 계속 부럽다 하면서봄.. ㅠ",
        "url": "https://www.inven.co.kr/board/lostark/6271/4373036",
-       "views": 9521
+       "views": 10052
       },
       {
        "board": "자유게시판",
@@ -132723,7 +132723,7 @@
        "sentiment": "neg",
        "title": "메이플 쇼케 보고 왔는데 운영진차이 ㅈ되네",
        "url": "https://www.inven.co.kr/board/lostark/6271/4373117",
-       "views": 4369
+       "views": 4871
       }
      ],
      "word": "쇼케"
@@ -132775,14 +132775,14 @@
      "reps": [
       {
        "board": "자유게시판",
-       "comments": 55,
+       "comments": 57,
        "community": "인벤",
        "date": "2026-12-12",
        "pick": "댓글",
        "sentiment": "neu",
        "title": "위쳐 콜라보가 안팔린 이유",
        "url": "https://www.inven.co.kr/board/lostark/6271/4371880",
-       "views": 19917
+       "views": 21718
       },
       {
        "board": "자유게시판",
@@ -132793,7 +132793,7 @@
        "sentiment": "neu",
        "title": "솔직히 위쳐 콜라보 내려치는거 잘모르겠음",
        "url": "https://www.inven.co.kr/board/lostark/6271/4372798",
-       "views": 689
+       "views": 847
       }
      ],
      "word": "콜라보"
@@ -132888,7 +132888,7 @@
        "sentiment": "neu",
        "title": "직변권은 먼떡밥이야",
        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903260",
-       "views": 149
+       "views": 154
       },
       {
        "board": "로아온 마이너 갤러리",
@@ -132899,7 +132899,7 @@
        "sentiment": "neu",
        "title": "직변권 << 단점 말해보셈",
        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903666",
-       "views": 190
+       "views": 196
       }
      ],
      "word": "직변권"
@@ -132956,7 +132956,7 @@
        "sentiment": "neu",
        "title": "너네 크리스마스 계획 세웠냐",
        "url": "https://www.inven.co.kr/board/lostark/6271/4371454",
-       "views": 1370
+       "views": 1456
       },
       {
        "board": "자유게시판",
@@ -132990,7 +132990,7 @@
        "sentiment": "neu",
        "title": "열쇠 36개 남았는데 언제 다 빼지",
        "url": "https://arca.live/b/lostark/191956245",
-       "views": 82
+       "views": 93
       },
       {
        "board": "로스트아크 채널",
@@ -133001,7 +133001,7 @@
        "sentiment": "neu",
        "title": "열쇠가 이번 수요일에 사라지는거임?",
        "url": "https://arca.live/b/lostark/192048478",
-       "views": 96
+       "views": 117
       }
      ],
      "word": "열쇠"
@@ -133069,7 +133069,7 @@
        "sentiment": "neg",
        "title": "내용은 뭣도 없는데 김창섭 하나로 쇼케 좋아하는게",
        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2903449",
-       "views": 222
+       "views": 230
       }
      ],
      "word": "쇼케"
@@ -139214,7 +139214,7 @@
      -1.47
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -157076,7 +157076,7 @@
      -1.46
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -174938,7 +174938,7 @@
      -0.52
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -192800,7 +192800,7 @@
      -0.64
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -210662,7 +210662,7 @@
      -1.93
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -224125,7 +224125,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -224505,7 +224505,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -224613,7 +224613,7 @@
      1.505,
      1.358,
      2.12,
-     0.574
+     0.584
     ],
     "value": [
      null,
@@ -224667,7 +224667,7 @@
      0.04808,
      0.05155,
      0.09412,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -224721,7 +224721,7 @@
      0.55,
      0.51,
      2.23,
-     -1.18
+     -1.16
     ]
    },
    "group:과금 · 결제": {
@@ -224885,7 +224885,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -225265,7 +225265,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -225645,7 +225645,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -225807,7 +225807,7 @@
      0.0,
      0.0,
      0.0,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -226025,7 +226025,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -226133,7 +226133,7 @@
      1.37,
      1.497,
      0.719,
-     0.997
+     1.013
     ],
     "value": [
      null,
@@ -226187,7 +226187,7 @@
      0.01923,
      0.02062,
      0.01176,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -226241,7 +226241,7 @@
      0.3,
      0.39,
      -0.28,
-     -0.0
+     0.01
     ]
    },
    "group:아바타 · 꾸미기": {
@@ -226405,7 +226405,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -226785,7 +226785,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -227165,7 +227165,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -227545,7 +227545,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -227925,7 +227925,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -228305,7 +228305,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -228524,7 +228524,7 @@
      -1.01
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -228685,7 +228685,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -229065,7 +229065,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -229445,7 +229445,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -229825,7 +229825,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -230205,7 +230205,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -230911,7 +230911,7 @@
      34,
      46,
      40,
-     37
+     36
     ],
     "den": [
      null,
@@ -230965,7 +230965,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -231073,7 +231073,7 @@
      0.712,
      1.107,
      1.109,
-     1.435
+     1.419
     ],
     "value": [
      null,
@@ -231127,7 +231127,7 @@
      0.32692,
      0.47423,
      0.47059,
-     0.59677
+     0.59016
     ],
     "z": [
      null,
@@ -231181,7 +231181,7 @@
      -1.61,
      0.58,
      0.61,
-     2.86
+     2.75
     ]
    },
    "opinion:complaint": {
@@ -231345,7 +231345,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -231453,7 +231453,7 @@
      1.092,
      0.765,
      0.882,
-     0.946
+     0.962
     ],
     "value": [
      null,
@@ -231507,7 +231507,7 @@
      0.26923,
      0.19588,
      0.21176,
-     0.22581
+     0.22951
     ],
     "z": [
      null,
@@ -231561,7 +231561,7 @@
      0.34,
      -0.96,
      -0.48,
-     -0.21
+     -0.15
     ]
    },
    "opinion:info": {
@@ -231725,7 +231725,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -231833,7 +231833,7 @@
      0.86,
      0.845,
      0.563,
-     0.533
+     0.542
     ],
     "value": [
      null,
@@ -231887,7 +231887,7 @@
      0.05769,
      0.05155,
      0.03529,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -231941,7 +231941,7 @@
      -0.36,
      -0.46,
      -1.44,
-     -1.33
+     -1.31
     ]
    },
    "opinion:praise": {
@@ -232105,7 +232105,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -232213,7 +232213,7 @@
      2.183,
      1.997,
      1.519,
-     0.377
+     0.383
     ],
     "value": [
      null,
@@ -232267,7 +232267,7 @@
      0.05769,
      0.06186,
      0.05882,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -232321,7 +232321,7 @@
      1.38,
      1.23,
      0.85,
-     -1.11
+     -1.1
     ]
    },
    "opinion:question": {
@@ -232485,7 +232485,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -232593,7 +232593,7 @@
      1.836,
      1.234,
      1.104,
-     0.722
+     0.734
     ],
     "value": [
      null,
@@ -232647,7 +232647,7 @@
      0.18269,
      0.14433,
      0.14118,
-     0.09677
+     0.09836
     ],
     "z": [
      null,
@@ -232701,7 +232701,7 @@
      1.93,
      0.61,
      0.34,
-     -1.04
+     -0.99
     ]
    },
    "opinion:request": {
@@ -232865,7 +232865,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -232973,7 +232973,7 @@
      1.044,
      0.677,
      0.776,
-     0.298
+     0.303
     ],
     "value": [
      null,
@@ -233027,7 +233027,7 @@
      0.10577,
      0.07216,
      0.08235,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -233081,7 +233081,7 @@
      0.12,
      -1.06,
      -0.72,
-     -2.49
+     -2.48
     ]
    },
    "posts": {
@@ -233191,7 +233191,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "den": [
      null,
@@ -233353,7 +233353,7 @@
      1.128,
      0.981,
      0.865,
-     0.625
+     0.615
     ],
     "value": [
      null,
@@ -233407,7 +233407,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "z": [
      null,
@@ -233461,7 +233461,7 @@
      0.47,
      -0.1,
      -0.75,
-     -2.26
+     -2.32
     ]
    },
    "signal:버그 신호": {
@@ -233625,7 +233625,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -233733,7 +233733,7 @@
      1.551,
      0.0,
      3.179,
-     1.56
+     1.585
     ],
     "value": [
      null,
@@ -233787,7 +233787,7 @@
      0.00962,
      0.0,
      0.02353,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -233841,7 +233841,7 @@
      0.36,
      -0.82,
      1.78,
-     0.57
+     0.6
     ]
    },
    "signal:복귀 · 신규 표현": {
@@ -234005,7 +234005,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -234113,7 +234113,7 @@
      2.918,
      0.848,
      0.875,
-     1.215
+     1.235
     ],
     "value": [
      null,
@@ -234167,7 +234167,7 @@
      0.05769,
      0.02062,
      0.02353,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -234221,7 +234221,7 @@
      1.53,
      -0.13,
      -0.13,
-     0.21
+     0.23
     ]
    },
    "signal:이탈 표현": {
@@ -234385,7 +234385,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -234765,7 +234765,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -234873,7 +234873,7 @@
      0.706,
      1.317,
      1.048,
-     1.023
+     1.04
     ],
     "value": [
      null,
@@ -234927,7 +234927,7 @@
      0.02885,
      0.05155,
      0.03529,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -234981,7 +234981,7 @@
      -0.47,
      0.48,
      0.11,
-     0.06
+     0.11
     ]
    },
    "topic:bug": {
@@ -235145,7 +235145,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -235525,7 +235525,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -235633,7 +235633,7 @@
      0.986,
      1.195,
      0.536,
-     0.52
+     0.529
     ],
     "value": [
      null,
@@ -235687,7 +235687,7 @@
      0.05769,
      0.07216,
      0.03529,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -235741,7 +235741,7 @@
      -0.03,
      0.54,
      -1.69,
-     -1.41
+     -1.39
     ]
    },
    "topic:content": {
@@ -235905,7 +235905,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -236013,7 +236013,7 @@
      1.458,
      1.779,
      1.287,
-     1.003
+     1.019
     ],
     "value": [
      null,
@@ -236067,7 +236067,7 @@
      0.13462,
      0.17526,
      0.14118,
-     0.1129
+     0.11475
     ],
     "z": [
      null,
@@ -236121,7 +236121,7 @@
      1.35,
      2.23,
      0.73,
-     0.01
+     0.05
     ]
    },
    "topic:economy": {
@@ -236285,7 +236285,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -236393,7 +236393,7 @@
      1.213,
      1.066,
      0.767,
-     0.196
+     0.199
     ],
     "value": [
      null,
@@ -236447,7 +236447,7 @@
      0.07692,
      0.07216,
      0.05882,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -236501,7 +236501,7 @@
      0.3,
      0.1,
      -0.5,
-     -2.52
+     -2.51
     ]
    },
    "topic:growth": {
@@ -236665,7 +236665,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -236773,7 +236773,7 @@
      1.352,
      0.674,
      0.811,
-     0.821
+     0.834
     ],
     "value": [
      null,
@@ -236827,7 +236827,7 @@
      0.07692,
      0.04124,
      0.04706,
-     0.04839
+     0.04918
     ],
     "z": [
      null,
@@ -236881,7 +236881,7 @@
      0.5,
      -0.5,
      -0.27,
-     -0.26
+     -0.24
     ]
    },
    "topic:monetization": {
@@ -237045,7 +237045,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -237153,7 +237153,7 @@
      2.575,
      0.783,
      0.887,
-     0.379
+     0.385
     ],
     "value": [
      null,
@@ -237207,7 +237207,7 @@
      0.07692,
      0.03093,
      0.03529,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -237261,7 +237261,7 @@
      2.82,
      -0.45,
      -0.24,
-     -1.68
+     -1.66
     ]
    },
    "topic:operation": {
@@ -237425,7 +237425,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -237533,7 +237533,7 @@
      0.712,
      0.685,
      0.401,
-     0.188
+     0.191
     ],
     "value": [
      null,
@@ -237587,7 +237587,7 @@
      0.125,
      0.12371,
      0.07059,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -237751,7 +237751,7 @@
      35,
      36,
      37,
-     29
+     28
     ],
     "den": [
      null,
@@ -237805,7 +237805,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -237913,7 +237913,7 @@
      0.769,
      0.892,
      1.065,
-     1.202
+     1.18
     ],
     "value": [
      null,
@@ -237967,7 +237967,7 @@
      0.33654,
      0.37113,
      0.43529,
-     0.46774
+     0.45902
     ],
     "z": [
      null,
@@ -238021,7 +238021,7 @@
      -1.03,
      -0.45,
      0.27,
-     1.13
+     1.0
     ]
    },
    "topic:social": {
@@ -238185,7 +238185,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -238293,7 +238293,7 @@
      1.78,
      1.466,
      2.881,
-     2.882
+     2.929
     ],
     "value": [
      null,
@@ -238347,7 +238347,7 @@
      0.11538,
      0.09278,
      0.18824,
-     0.24194
+     0.2459
     ],
     "z": [
      null,
@@ -238401,7 +238401,7 @@
      1.49,
      0.96,
      3.79,
-     3.03
+     3.11
     ]
    },
    "topic_neg:balance": {
@@ -246386,7 +246386,7 @@
      0.62
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -264248,7 +264248,7 @@
      -1.47
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -282110,7 +282110,7 @@
      -1.46
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -299972,7 +299972,7 @@
      -2.01
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -313435,7 +313435,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -313815,7 +313815,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -313923,7 +313923,7 @@
      1.505,
      1.358,
      2.12,
-     0.574
+     0.584
     ],
     "value": [
      null,
@@ -313977,7 +313977,7 @@
      0.04808,
      0.05155,
      0.09412,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -314031,7 +314031,7 @@
      0.55,
      0.51,
      2.23,
-     -1.18
+     -1.16
     ]
    },
    "group:과금 · 결제": {
@@ -314195,7 +314195,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -314575,7 +314575,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -314955,7 +314955,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -315117,7 +315117,7 @@
      0.0,
      0.0,
      0.0,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -315335,7 +315335,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -315443,7 +315443,7 @@
      1.37,
      1.497,
      0.719,
-     0.997
+     1.013
     ],
     "value": [
      null,
@@ -315497,7 +315497,7 @@
      0.01923,
      0.02062,
      0.01176,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -315551,7 +315551,7 @@
      0.3,
      0.39,
      -0.28,
-     -0.0
+     0.01
     ]
    },
    "group:아바타 · 꾸미기": {
@@ -315715,7 +315715,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -316095,7 +316095,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -316475,7 +316475,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -316855,7 +316855,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -317235,7 +317235,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -317615,7 +317615,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -317834,7 +317834,7 @@
      -1.01
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -317995,7 +317995,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -318375,7 +318375,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -318755,7 +318755,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -319135,7 +319135,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -319515,7 +319515,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -320221,7 +320221,7 @@
      34,
      46,
      40,
-     37
+     36
     ],
     "den": [
      null,
@@ -320275,7 +320275,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -320383,7 +320383,7 @@
      0.712,
      1.107,
      1.109,
-     1.435
+     1.419
     ],
     "value": [
      null,
@@ -320437,7 +320437,7 @@
      0.32692,
      0.47423,
      0.47059,
-     0.59677
+     0.59016
     ],
     "z": [
      null,
@@ -320491,7 +320491,7 @@
      -1.61,
      0.58,
      0.61,
-     2.86
+     2.75
     ]
    },
    "opinion:complaint": {
@@ -320655,7 +320655,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -320763,7 +320763,7 @@
      1.092,
      0.765,
      0.882,
-     0.946
+     0.962
     ],
     "value": [
      null,
@@ -320817,7 +320817,7 @@
      0.26923,
      0.19588,
      0.21176,
-     0.22581
+     0.22951
     ],
     "z": [
      null,
@@ -320871,7 +320871,7 @@
      0.34,
      -0.96,
      -0.48,
-     -0.21
+     -0.15
     ]
    },
    "opinion:info": {
@@ -321035,7 +321035,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -321143,7 +321143,7 @@
      0.86,
      0.845,
      0.563,
-     0.533
+     0.542
     ],
     "value": [
      null,
@@ -321197,7 +321197,7 @@
      0.05769,
      0.05155,
      0.03529,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -321251,7 +321251,7 @@
      -0.36,
      -0.46,
      -1.44,
-     -1.33
+     -1.31
     ]
    },
    "opinion:praise": {
@@ -321415,7 +321415,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -321523,7 +321523,7 @@
      2.183,
      1.997,
      1.519,
-     0.377
+     0.383
     ],
     "value": [
      null,
@@ -321577,7 +321577,7 @@
      0.05769,
      0.06186,
      0.05882,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -321631,7 +321631,7 @@
      1.38,
      1.23,
      0.85,
-     -1.11
+     -1.1
     ]
    },
    "opinion:question": {
@@ -321795,7 +321795,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -321903,7 +321903,7 @@
      1.836,
      1.234,
      1.104,
-     0.722
+     0.734
     ],
     "value": [
      null,
@@ -321957,7 +321957,7 @@
      0.18269,
      0.14433,
      0.14118,
-     0.09677
+     0.09836
     ],
     "z": [
      null,
@@ -322011,7 +322011,7 @@
      1.93,
      0.61,
      0.34,
-     -1.04
+     -0.99
     ]
    },
    "opinion:request": {
@@ -322175,7 +322175,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -322283,7 +322283,7 @@
      1.044,
      0.677,
      0.776,
-     0.298
+     0.303
     ],
     "value": [
      null,
@@ -322337,7 +322337,7 @@
      0.10577,
      0.07216,
      0.08235,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -322391,7 +322391,7 @@
      0.12,
      -1.06,
      -0.72,
-     -2.49
+     -2.48
     ]
    },
    "posts": {
@@ -322501,7 +322501,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "den": [
      null,
@@ -322663,7 +322663,7 @@
      1.128,
      0.981,
      0.865,
-     0.625
+     0.615
     ],
     "value": [
      null,
@@ -322717,7 +322717,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "z": [
      null,
@@ -322771,7 +322771,7 @@
      0.47,
      -0.1,
      -0.75,
-     -2.26
+     -2.32
     ]
    },
    "signal:버그 신호": {
@@ -322935,7 +322935,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -323043,7 +323043,7 @@
      1.551,
      0.0,
      3.179,
-     1.56
+     1.585
     ],
     "value": [
      null,
@@ -323097,7 +323097,7 @@
      0.00962,
      0.0,
      0.02353,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -323151,7 +323151,7 @@
      0.36,
      -0.82,
      1.78,
-     0.57
+     0.6
     ]
    },
    "signal:복귀 · 신규 표현": {
@@ -323315,7 +323315,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -323423,7 +323423,7 @@
      2.918,
      0.848,
      0.875,
-     1.215
+     1.235
     ],
     "value": [
      null,
@@ -323477,7 +323477,7 @@
      0.05769,
      0.02062,
      0.02353,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -323531,7 +323531,7 @@
      1.53,
      -0.13,
      -0.13,
-     0.21
+     0.23
     ]
    },
    "signal:이탈 표현": {
@@ -323695,7 +323695,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -324075,7 +324075,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -324183,7 +324183,7 @@
      0.706,
      1.317,
      1.048,
-     1.023
+     1.04
     ],
     "value": [
      null,
@@ -324237,7 +324237,7 @@
      0.02885,
      0.05155,
      0.03529,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -324291,7 +324291,7 @@
      -0.47,
      0.48,
      0.11,
-     0.06
+     0.11
     ]
    },
    "topic:bug": {
@@ -324455,7 +324455,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -324835,7 +324835,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -324943,7 +324943,7 @@
      0.986,
      1.195,
      0.536,
-     0.52
+     0.529
     ],
     "value": [
      null,
@@ -324997,7 +324997,7 @@
      0.05769,
      0.07216,
      0.03529,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -325051,7 +325051,7 @@
      -0.03,
      0.54,
      -1.69,
-     -1.41
+     -1.39
     ]
    },
    "topic:content": {
@@ -325215,7 +325215,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -325323,7 +325323,7 @@
      1.458,
      1.779,
      1.287,
-     1.003
+     1.019
     ],
     "value": [
      null,
@@ -325377,7 +325377,7 @@
      0.13462,
      0.17526,
      0.14118,
-     0.1129
+     0.11475
     ],
     "z": [
      null,
@@ -325431,7 +325431,7 @@
      1.35,
      2.23,
      0.73,
-     0.01
+     0.05
     ]
    },
    "topic:economy": {
@@ -325595,7 +325595,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -325703,7 +325703,7 @@
      1.213,
      1.066,
      0.767,
-     0.196
+     0.199
     ],
     "value": [
      null,
@@ -325757,7 +325757,7 @@
      0.07692,
      0.07216,
      0.05882,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -325811,7 +325811,7 @@
      0.3,
      0.1,
      -0.5,
-     -2.52
+     -2.51
     ]
    },
    "topic:growth": {
@@ -325975,7 +325975,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -326083,7 +326083,7 @@
      1.352,
      0.674,
      0.811,
-     0.821
+     0.834
     ],
     "value": [
      null,
@@ -326137,7 +326137,7 @@
      0.07692,
      0.04124,
      0.04706,
-     0.04839
+     0.04918
     ],
     "z": [
      null,
@@ -326191,7 +326191,7 @@
      0.5,
      -0.5,
      -0.27,
-     -0.26
+     -0.24
     ]
    },
    "topic:monetization": {
@@ -326355,7 +326355,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -326463,7 +326463,7 @@
      2.575,
      0.783,
      0.887,
-     0.379
+     0.385
     ],
     "value": [
      null,
@@ -326517,7 +326517,7 @@
      0.07692,
      0.03093,
      0.03529,
-     0.01613
+     0.01639
     ],
     "z": [
      null,
@@ -326571,7 +326571,7 @@
      2.82,
      -0.45,
      -0.24,
-     -1.68
+     -1.66
     ]
    },
    "topic:operation": {
@@ -326735,7 +326735,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -326843,7 +326843,7 @@
      0.712,
      0.685,
      0.401,
-     0.188
+     0.191
     ],
     "value": [
      null,
@@ -326897,7 +326897,7 @@
      0.125,
      0.12371,
      0.07059,
-     0.03226
+     0.03279
     ],
     "z": [
      null,
@@ -327061,7 +327061,7 @@
      35,
      36,
      37,
-     29
+     28
     ],
     "den": [
      null,
@@ -327115,7 +327115,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -327223,7 +327223,7 @@
      0.769,
      0.892,
      1.065,
-     1.202
+     1.18
     ],
     "value": [
      null,
@@ -327277,7 +327277,7 @@
      0.33654,
      0.37113,
      0.43529,
-     0.46774
+     0.45902
     ],
     "z": [
      null,
@@ -327331,7 +327331,7 @@
      -1.03,
      -0.45,
      0.27,
-     1.13
+     1.0
     ]
    },
    "topic:social": {
@@ -327495,7 +327495,7 @@
      104,
      97,
      85,
-     62
+     61
     ],
     "n_base": [
      0,
@@ -327603,7 +327603,7 @@
      1.78,
      1.466,
      2.881,
-     2.882
+     2.929
     ],
     "value": [
      null,
@@ -327657,7 +327657,7 @@
      0.11538,
      0.09278,
      0.18824,
-     0.24194
+     0.2459
     ],
     "z": [
      null,
@@ -327711,7 +327711,7 @@
      1.49,
      0.96,
      3.79,
-     3.03
+     3.11
     ]
    },
    "topic_neg:balance": {
@@ -335696,7 +335696,7 @@
      0.62
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -349159,7 +349159,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -349539,7 +349539,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -349755,7 +349755,7 @@
      2.14,
      2.18,
      -0.77,
-     -0.98
+     -0.97
     ]
    },
    "group:과금 · 결제": {
@@ -349919,7 +349919,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -350299,7 +350299,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -350679,7 +350679,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -350787,7 +350787,7 @@
      7.779,
      12.313,
      9.54,
-     26.254
+     26.255
     ],
     "value": [
      null,
@@ -351059,7 +351059,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -351439,7 +351439,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -351819,7 +351819,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -352199,7 +352199,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -352579,7 +352579,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -352959,7 +352959,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -353339,7 +353339,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -353558,7 +353558,7 @@
      -1.99
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -353719,7 +353719,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -354099,7 +354099,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -354479,7 +354479,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -354859,7 +354859,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -355239,7 +355239,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -355945,7 +355945,7 @@
      13989,
      10788,
      10897,
-     10581
+     10580
     ],
     "den": [
      null,
@@ -355999,7 +355999,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -356161,7 +356161,7 @@
      0.38553,
      0.46318,
      0.50606,
-     0.49816
+     0.49814
     ],
     "z": [
      null,
@@ -356379,7 +356379,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -356541,7 +356541,7 @@
      0.20121,
      0.15701,
      0.14814,
-     0.16356
+     0.16357
     ],
     "z": [
      null,
@@ -356759,7 +356759,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -357139,7 +357139,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -357247,7 +357247,7 @@
      0.913,
      0.822,
      0.892,
-     0.879
+     0.88
     ],
     "value": [
      null,
@@ -357519,7 +357519,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -357681,7 +357681,7 @@
      0.22954,
      0.2294,
      0.19147,
-     0.1879
+     0.18791
     ],
     "z": [
      null,
@@ -357735,7 +357735,7 @@
      2.22,
      1.53,
      -0.54,
-     -0.69
+     -0.68
     ]
    },
    "opinion:request": {
@@ -357899,7 +357899,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -358225,7 +358225,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "den": [
      null,
@@ -358441,7 +358441,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "z": [
      null,
@@ -358659,7 +358659,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -359039,7 +359039,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -359419,7 +359419,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -359799,7 +359799,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -360179,7 +360179,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -360559,7 +360559,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -360939,7 +360939,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -361101,7 +361101,7 @@
      0.12055,
      0.13469,
      0.12163,
-     0.13573
+     0.13574
     ],
     "z": [
      null,
@@ -361319,7 +361319,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -361699,7 +361699,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -362079,7 +362079,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -362459,7 +362459,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -362621,7 +362621,7 @@
      0.08053,
      0.06741,
      0.11192,
-     0.10687
+     0.10688
     ],
     "z": [
      null,
@@ -362785,7 +362785,7 @@
      10264,
      10188,
      10298,
-     9899
+     9898
     ],
     "den": [
      null,
@@ -362839,7 +362839,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -363001,7 +363001,7 @@
      0.28287,
      0.43742,
      0.47824,
-     0.46605
+     0.46603
     ],
     "z": [
      null,
@@ -363219,7 +363219,7 @@
      36285,
      23291,
      21533,
-     21240
+     21239
     ],
     "n_base": [
      0,
@@ -371420,7 +371420,7 @@
      0.62
     ]
    },
-   "group:증명 버그": {
+   "group:증명": {
     "base": [
      null,
      null,
@@ -384937,7 +384937,7 @@
    30,
    20,
    24,
-   21
+   22
   ],
   "reddit:lostarkgame": [
    0,
@@ -389616,10 +389616,10 @@
        "ratio": 0.659
       },
       {
-       "count": 62,
+       "count": 61,
        "key": "lostark_free:free",
        "name": "로스트아크 공식 자유게시판",
-       "ratio": 0.625
+       "ratio": 0.615
       },
       {
        "count": 4905,
@@ -389628,7 +389628,7 @@
        "ratio": 0.535
       }
      ],
-     "posts": 21240,
+     "posts": 21239,
      "ratio": 0.626,
      "surge": false,
      "z": -1.27
@@ -389644,9 +389644,9 @@
       "2026-12-07/inven/group:로아온 예매",
       "2026-12-07/dcinside/group:로아온 예매",
       "2026-12-07/dcinside/group:직업 변경권",
-      "2026-12-07/dcinside/group:증명 버그",
+      "2026-12-07/dcinside/group:증명",
       "2026-12-07/inven/group:직업 변경권",
-      "2026-12-07/inven/group:증명 버그",
+      "2026-12-07/inven/group:증명",
       "2026-12-07/arca/group:큐브 입장권",
       "2026-12-07/arca/group:닉네임 응모",
       "2026-12-07/dcinside/group:닉네임 응모"
@@ -397145,6 +397145,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -397153,6 +397154,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -397183,6 +397185,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -397199,6 +397202,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -397232,6 +397236,7 @@
      "2026-01-12/dcinside/group:보석"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "5.6배",
@@ -397333,6 +397338,7 @@
      "2026-01-19/dcinside/signal:버그 신호"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -397381,6 +397387,7 @@
      "2026-01-26/dcinside/group:과금 · 결제"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.4배",
@@ -397435,6 +397442,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -397446,6 +397454,7 @@
      "2026-02-09/dcinside/group:과금 · 결제"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.2배",
@@ -397546,6 +397555,7 @@
      "2026-02-16/dcinside/group:각인"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.5배",
@@ -397592,6 +397602,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -397603,6 +397614,7 @@
      "2026-03-02/dcinside/group:골드 · 거래소"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.0배",
@@ -397696,6 +397708,7 @@
      "2026-03-09/dcinside/group:보석"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.7배",
@@ -397753,6 +397766,7 @@
      "2026-03-16/dcinside/group:팔찌"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "7.1배",
@@ -397839,6 +397853,7 @@
      "2026-03-23/dcinside/group:골드 · 거래소"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.9배",
@@ -397922,6 +397937,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -397932,6 +397948,7 @@
      "2026-04-06/dcinside/group:젬 · 아크 그리드"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -397978,6 +397995,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -397996,6 +398014,7 @@
      "2026-04-20/dcinside/signal:버그 신호"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.8배",
@@ -398066,6 +398085,7 @@
      "2026-04-27/dcinside/group:아바타 · 꾸미기"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -398123,6 +398143,7 @@
      "2026-05-04/dcinside/signal:이탈 표현"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "3.9배",
@@ -398206,6 +398227,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -398216,6 +398238,7 @@
      "2026-05-18/dcinside/group:카드"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.1배",
@@ -398293,6 +398316,7 @@
      "2026-05-25/dcinside/group:팔찌"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -398342,6 +398366,7 @@
      "2026-06-01/dcinside/group:각인"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.7배",
@@ -398465,6 +398490,7 @@
      "2026-06-08/dcinside/group:재련 · 장비 강화"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -398609,6 +398635,7 @@
      "2026-06-15/dcinside/signal:복귀 · 신규 표현"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.6배",
@@ -398666,6 +398693,7 @@
      "2026-06-22/dcinside/group:재련 · 장비 강화"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "5.9배",
@@ -398855,6 +398883,7 @@
      "2026-06-29/dcinside/signal:복귀 · 신규 표현"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.9배",
@@ -398904,6 +398933,7 @@
      "2026-07-06/dcinside/group:과금 · 결제"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.5배",
@@ -399004,6 +399034,7 @@
      "2026-07-13/dcinside/group:팔찌"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.7배",
@@ -399050,6 +399081,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -399061,6 +399093,7 @@
      "2026-07-27/arca/group:보석"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.8배",
@@ -399164,6 +399197,7 @@
     "issue_summaries": {
      "signal:버그 신호": "8월 5일 업데이트 · 그림자 레이드 벨가르딘 출시 직후 버그 제보 게시 집중\n보스 소멸 · 시간 제한 미적용 · 카운터 판정 오류 및 미표시 등 레이드 버그 제보\n캐릭터 머리 소멸 그래픽 오류, 클리어 직전 튕김 등 클라이언트 오류 제보\n필드보스 렉에 따른 기여도 손실, 인방 드롭스 보상 미수령 제보\n레이드 2관 버그 잔존 제보, 신규 레이드 관문 관련 오류 가능성 제기"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.0배",
@@ -399286,6 +399320,7 @@
      "2026-08-10/dcinside/group:팔찌"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.8배",
@@ -399352,6 +399387,7 @@
     "issue_summaries": {
      "group:과금 · 결제": "8월 19일 신규 패키지 출시 후 젬(지옥) · 낙원 · 3+1 성장 · 중생기 · 실링 패키지 구매 여부 · 효율 비교 게시글 집중\n젬 패키지 효율 호평과 구매 결과 불만 공존, 낙원 패키지 랜덤상자 꽝 확률 지적\n패키지 마일리지 도입 요구와 과금 모델 전반 비판, 카드팩 과금 후회 게시글 게시\n커스텀 패키지 구성 선택 · 아크 축복 과금 여부 등 개인 구매 문의와 게임 외 결제 잡담 혼재"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "5.5배",
@@ -399522,6 +399558,7 @@
     "issue_summaries": {
      "group:과금 · 결제": "8월 26일 신규 패키지 출시 이후 패키지 구성 · 가격 논쟁 게시글 집중\n패키지 가격 대비 효율 불만 및 패키지 수 증가 · 잦은 출시 빈도 우려\n구매 이득형 패키지 거부감 속 구매 가치 두고 의견 분분, 시세 하락 원인 주장엔 반박\n잔영 추가보상 패키지 수령 방식 불편, 완갑 강화 재료 수급 부담에 열쇠 패키지 구매 고민\n33000원 선택형 패키지 효율 지적, 다음 젬 패키지 기대 의견도 확인"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.8배",
@@ -399660,6 +399697,7 @@
      "2026-08-31/dcinside/group:골드 · 거래소"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.5배",
@@ -399757,6 +399795,7 @@
      "group:과금 · 결제": "9월 9일 신규 상품 출시 직후 패키지 관련 게시글 다수 게시\n패키지 출시 빈도 증가 불만 및 유저 감소 연결 비판\n쌀값(골드 시세) 하락에 따른 패키지 재료 가치와 판매가 괴리 비판\n열쇠 패키지 본캐 · 배럭 사용처 문의 및 패키지 아바타 디자인 불만\n낙원 관련 패키지 출시 반응 및 낙원 스타터 패키지 부재 언급",
      "group:아바타 · 꾸미기": "9월 9일 신규 상품 출시 전후 아바타 공급 · 구성 논의 집중\n신규 아바타 출시 주기 장기화 및 전설아바타 수년째 미출시 지적\n차원술사 신규 아바타 적용 후기 및 어깨 · 팔 장식 디자인 불만 게시\n클래스별 전용 부위 부족 지적, 원인으로 언리얼엔진3 · 다수 체형 구조 거론\n아누비스 아바타 · 신규 전설아바타 모핑 적용 여부 문의 및 랜덤 가챠 출시 요청"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "1.9배",
@@ -400102,6 +400141,7 @@
      "2026-09-14/dcinside/topic:operation"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -400198,6 +400238,7 @@
     "issue_summaries": {
      "topic_neg:churn": "9월 23일 업데이트 직후 '접는다' · '다팔고접는다' 등 이탈 선언 게시글 증가\n신규 콘텐츠 입장 스펙 컷 · 벨가르딘 난이도 과다 불만 집중 · 대규모 이탈 예상\n8000~8500대 전투력의 하드 진입 부담 · 짧은 기간으로 스펙업 동기 부재 지적\n즉시 이탈 선언에 대한 반론 · 조롱 게시글도 있어 의견 엇갈림\n추석 연휴 플레이 중단 · 패키지 대신 타 게임 구매 언급 · 복귀 유저 동기 부족 고민"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+15.7%p",
@@ -400383,6 +400424,7 @@
      "topic:balance": "모르둠 · 카제 등 레이드 간 직업 성능 격차 체감 게시글 다수\n레이드 체력 너프 찬반 및 너프 전 클리어 경험 언급\n딜 부족 보완책으로 보석조율 기능 강화 제안, 모르둠 관련 너프 예정 소문\n공간술사 강세 · 스카우터 선택 후회 · 서포터 불만 등 직업별 체감 게시글 게시\n디렉터 공지의 밸런스 방향 언급이 관심 증가 배경으로 추정",
      "topic_neg:operation": "디렉터 및 운영 방향 직접 비판 게시글 집중, 밸런스 패치 지연 비판 포함\n모르둠 이모티콘 나이트메어 클리어 한정 지급 불만\n운영 측 '고의성 없음' 해명에 대한 불신 및 반발 확산\n서포터 구분 없는 파티 매칭 방식 불만, 치지직 드랍스 보상 미작동 불만\n디렉터 명의 공지 이후 반발 집중이 부정 비율 증가 배경으로 추정"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+11.8%p",
@@ -400906,6 +400948,7 @@
     "issue_summaries": {
      "signal:이탈 표현": "10월 7일 업데이트 직후 '접는다' 등 이탈 표현 게시글 증가, 내용은 분산\n주간 숙제 리셋 부담에 따른 이탈 고민, 곰수사(환수사 야성) 이탈 선언 등장\n신규 레이드 기믹 단조로움에 따른 이탈 주장과 난이도 불만 반박으로 의견 분분\n이탈 선언의 진정성에 대한 냉소 및 '알데바란' 미체험 이탈 아쉬움 게시\n타 게임 이탈 · 잔류 의사 · 복귀 문의 등 무관한 이탈 표현 게시글 혼재"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+18.5%p",
@@ -401230,6 +401273,7 @@
     "issue_summaries": {
      "topic:operation": "10월 16일 라이브 방송 전후 운영 · 개발 방식 관련 게시글 집중\n시즌3 설계, 알데바란 연기, 모르둠 이슈 재발 근거 개발 지연 · 태업 비판\n디렉터 역량 · 운영 신뢰도 하락 지적 및 디렉터 등판 이후에도 불안감 지속\n고대코어 선택권 · 전설아바타 · 재련 재료 등 방송 보상 요구와 대리 관련 발언 조롱\n라이브 전 공지 부재 불만, 나이스단 수치 의문, PC방 요금 2배 책정 불만"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "4.8배",
@@ -401522,6 +401566,7 @@
      "2026-10-19/dcinside/signal:이탈 표현"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -401653,6 +401698,7 @@
      "group:팔찌": "10월 29일 라이브 방송 팔찌 최대 성장 기준 · 이관 방침 언급 이후 리셋 · 이관 논의 집중\n이관 시 투력 기준 적용 여부 추측, 리셋 · 종결급 팔찌 · 신규 유저 팔찌 지급 기대\n골드 다수 투자 이용자의 손실 우려, 관련 상품 판매 직후 리셋 결정 불만\n팔찌 시스템 스트레스 지적과 삭제 지지 등 유저 간 의견 대립",
      "topic:operation": "10월 29일 라이브 방송 전후 디렉터 평가 · 방송 소감 게시글 집중\n디렉터 감사 인사 · 방송 호평과 문제 해결 지연 · 미래 계획 위주 발언 불만으로 평가 엇갈림\n전 디렉터 책임 부각 논란, 패키지 매출 비중 7% 미만 수치 두고 경제 책임 공방\n리셋에 따른 골드 투입 악세서리 가치 하락 불만과 종막 골드 보상 너프 우려\n직업 간 불균형 · 서포터 의존도, 레이드 인원 부족과 유저 이탈 지적"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.3배",
@@ -402213,66 +402259,22 @@
     "topic_notes": null
    },
    "2026-11-02": {
-    "conclusion": "8주년 상품과 라이브 방송에 반응이 몰렸으나 아바타 불만 대응 공지는 없다",
+    "conclusion": "이용자 불만은 8주년 상품 · 과금 전반에 가장 많이 나온다.",
     "insights": [
-     "2026-11-02/inven/group:아바타 · 꾸미기",
-     "2026-11-02/dcinside/group:아바타 · 꾸미기"
+     "2026-11-02/dcinside/group:아바타 · 꾸미기",
+     "2026-11-02/arca/group:아바타 · 꾸미기"
     ],
     "issue_summaries": {
      "group:보석": "보석 개편(원대화) 앞두고 보석 매수 시점 고민 게시글 집중\n시세 체감 의견 갈림 · 저레벨 시세 하락 vs 가격 재상승 불만\n원대화 도입과 보석 패치의 조속한 적용 요구\n고레벨 보석 성능 강화의 클래스별 투력 격차 · 신규 유입 부담 우려\n11월 4일 업데이트 · 11월 6일 라이브 방송 전후 변경 기대와 시세 변동 겹침 추정",
      "group:아바타 · 꾸미기": "8주년 기념 아바타 출시 지연 지적과 품질 · 버그 불만, 디자인 평가 공존\n공모전 아바타 일러스트 · 인게임 구현 차이 및 당선작 선정 불만\n탈것 휘파람(호루라기) 삭제 요청, 마일리지 상품 출시 후 뒤늦은 삭제 · 환불 불만\n직업 전용 아바타 · 신규 직업 호환 문제와 오래된 상시판매 아바타 구성 불만\n8주년 이벤트 · 신규 상품 출시 · 탈것 업데이트의 같은 주 중복이 배경으로 추정",
      "topic:monetization": "11월 6일 공개된 8주년 아바타 · 신규 펫 외형 평가, 호평과 조롱으로 의견 갈림\n아바타 표지 이미지와 실물 차이(치마→바지), 컨테스트 · 투표 방식 불만\n보석 원정대화 예고 후 보석 정리 · 재구매 및 구매 시점 고민 게시글\n라이브 방송 진행 방식 불신과 유저 이탈에 따른 보석 가격 하락 불만\n더보기 무료 · 귀속골드 지급 여부 문의, 직업 전용 머리 아바타 적용 요구"
     },
+    "issue_titles": {
+     "group:보석": "보석 원정대 공유 개편 · 구매 고민",
+     "group:아바타 · 꾸미기": "8주년 아바타 · 탈것 바로 탑승 변경",
+     "topic:monetization": "8주년 상품 · 과금 전반"
+    },
     "items": [
-     {
-      "change": "3.0배",
-      "community": "인벤",
-      "community_id": "inven",
-      "count": 385,
-      "den": 17746,
-      "diff": null,
-      "draft": {
-       "action": "공모전 아바타 구현 차이 대응 검토",
-       "insight": "공모전 아바타의 구현 차이와 탈것 동작의 뒤늦은 삭제를 비판한다",
-       "level": "높음",
-       "notice": null,
-       "reaction": "불만 집중",
-       "reason": "공모전 아바타 구현 비판 · 공지 없음",
-       "response": "none",
-       "title": "공모전 아바타 구현 · 탈것 동작 비판"
-      },
-      "facts": "2.2%(평시 0.7%) · 385건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 3.0배",
-       "lead": "인벤 아바타 · 꾸미기 언급",
-       "tail": ""
-      },
-      "history": [
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       true
-      ],
-      "id": "2026-11-02/inven/group:아바타 · 꾸미기",
-      "issue": "아바타 · 꾸미기 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "높음"
-      },
-      "kind": "group",
-      "ratio": 3.016,
-      "streak": 1,
-      "value": "2.2% · 평시 0.7%"
-     },
      {
       "change": "3.5배",
       "community": "디시인사이드",
@@ -402281,14 +402283,14 @@
       "den": 8490,
       "diff": null,
       "draft": {
-       "action": "8주년 아바타 반응 재확인",
-       "insight": "8주년 아바타 출시 지연과 오래된 상시판매 아바타 구성을 지적한다",
+       "action": "다음 주 비율 재확인",
+       "insight": "일부 이용자가 8주년 여성 캐릭터 아바타 디자인과 투표 결과를 비판한다.",
        "level": "보통",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "2주 연속 상승 · 기대와 불만 혼재",
+       "reaction": "찬반 혼재",
+       "reason": "2주 연속 상승 · 아바타 · 탈것 혼재",
        "response": "none",
-       "title": "8주년 아바타 지연 · 상시판매 불만"
+       "title": "8주년 아바타 · 탈것 탑승 변경"
       },
       "facts": "1.9%(평시 0.5%) · 164건 · 본문 정독 6건",
       "headline": {
@@ -402330,14 +402332,14 @@
       "den": 6737,
       "diff": null,
       "draft": {
-       "action": "8주년 아바타 버그 제보 확인",
-       "insight": "8주년 아바타의 버그와 디자인, 직업 전용 아바타 호환 문제를 언급한다",
+       "action": "아바타 버그 제보 내용 확인",
+       "insight": "일부 이용자가 8주년 아바타의 디자인과 표시 버그를 비판한다.",
        "level": "보통",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "표본 작음 · 8주년 아바타 버그 불만",
+       "reaction": "찬반 혼재",
+       "reason": "2주 연속 상승 · 표본 작음",
        "response": "none",
-       "title": "8주년 아바타 버그 · 디자인 불만"
+       "title": "8주년 아바타 · 탈것 탑승 변경"
       },
       "facts": "1.0%(평시 0.3%) · 66건 · 본문 정독 6건",
       "headline": {
@@ -402379,18 +402381,18 @@
       "den": 6737,
       "diff": null,
       "draft": {
-       "action": "보석 개편 세부 공지 일정 확인",
-       "insight": "보석 계정 공유 개편을 앞두고 구매 시점과 직업별 전투력 격차를 우려한다",
+       "action": "보석 개편 적용 일정 안내 검토",
+       "insight": "이용자들이 라이브 방송의 보석 계정 공유 개편 예고 뒤 구매 시점을 묻는다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-04",
         "kind": "소통",
         "title": "2026년 11월 6일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 일부",
-       "reason": "반복 상승 · 방송에서 개편 언급됨",
+       "reaction": "문의 위주",
+       "reason": "반복 상승 · 구매 시점 문의 위주",
        "response": "trigger",
-       "title": "보석 개편 앞 구매 시점 · 격차 우려"
+       "title": "보석 공유 개편 앞 구매 고민"
       },
       "facts": "2.0%(평시 0.9%) · 133건 · 본문 정독 6건",
       "headline": {
@@ -402432,18 +402434,18 @@
       "den": 8490,
       "diff": null,
       "draft": {
-       "action": "보석 시세 변동 추이 확인",
-       "insight": "보석 가격 상승에 불만을 보이며 계정 공유 도입을 요구한다",
+       "action": "보석 개편 적용 일정 안내 검토",
+       "insight": "일부 이용자가 보석 계정 공유 개편을 앞당겨 달라고 요구한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-04",
         "kind": "소통",
         "title": "2026년 11월 6일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "불만 집중",
-       "reason": "가격 불만 반복 · 방송에서 개편 언급",
+       "reaction": "문의 위주",
+       "reason": "2주 연속 상승 · 문의와 요구 혼재",
        "response": "trigger",
-       "title": "보석 가격 상승 불만 · 공유 요구"
+       "title": "보석 공유 개편 · 시세 고민"
       },
       "facts": "3.3%(평시 1.8%) · 277건 · 본문 정독 6건",
       "headline": {
@@ -402485,18 +402487,18 @@
       "den": 8490,
       "diff": null,
       "draft": {
-       "action": "2주 뒤 추가 설명 반응 확인",
-       "insight": "라이브 방송 뒤 신임 디렉터 소통을 긍정 평가하나 세부 내용 부족을 지적한다",
+       "action": "방송 후속 설명 반응 확인",
+       "insight": "일부 이용자가 이전 디렉터 운영을 비판하며 신뢰 회복을 요구한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-04",
         "kind": "소통",
         "title": "2026년 11월 6일(금) 로스트아크 라이브 방송 사전 안내"
        },
-       "reaction": "호평 위주",
-       "reason": "방송 평가 긍정 · 세부 내용 부족 지적",
+       "reaction": "찬반 혼재",
+       "reason": "반복 상승 · 방송 평가 호불호 혼재",
        "response": "trigger",
-       "title": "라이브 방송 신임 디렉터 소통 호평"
+       "title": "라이브 방송 · 8주년 이벤트"
       },
       "facts": "15.3%(평시 9.9%) · 1,295건 · 본문 정독 6건",
       "headline": {
@@ -402531,6 +402533,104 @@
       "value": "15.3% · 평시 9.9%"
      },
      {
+      "change": "3.0배",
+      "community": "인벤",
+      "community_id": "inven",
+      "count": 385,
+      "den": 17746,
+      "diff": null,
+      "draft": {
+       "action": "아바타 디자인 불만 내용 정리",
+       "insight": "일부 이용자가 8주년 아바타의 표지와 다른 디자인 · 공모전 선정을 비판한다.",
+       "level": "보통",
+       "notice": null,
+       "reaction": "찬반 혼재",
+       "reason": "호불호 혼재 · 세 커뮤니티 동반 상승",
+       "response": "none",
+       "title": "8주년 아바타 출시"
+      },
+      "facts": "2.2%(평시 0.7%) · 385건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 3.0배",
+       "lead": "인벤 아바타 · 꾸미기 언급",
+       "tail": ""
+      },
+      "history": [
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       true
+      ],
+      "id": "2026-11-02/inven/group:아바타 · 꾸미기",
+      "issue": "아바타 · 꾸미기 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "group",
+      "ratio": 3.016,
+      "streak": 1,
+      "value": "2.2% · 평시 0.7%"
+     },
+     {
+      "change": "1.8배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 516,
+      "den": 8490,
+      "diff": null,
+      "draft": {
+       "action": "투표 결과 불만 추이 확인",
+       "insight": "일부 이용자가 8주년 아바타 투표 결과에 의문을 제기한다.",
+       "level": "보통",
+       "notice": null,
+       "reaction": "찬반 혼재",
+       "reason": "신규 상품 출시 뒤 호불호 혼재",
+       "response": "none",
+       "title": "신규 펫 · 아바타 상품"
+      },
+      "facts": "6.1%(평시 3.4%) · 516건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 1.8배",
+       "lead": "디시인사이드 과금 · 상품 게시글",
+       "tail": ""
+      },
+      "history": [
+       false,
+       true,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-11-02/dcinside/topic:monetization",
+      "issue": "과금 · 상품 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 1.773,
+      "streak": 1,
+      "value": "6.1% · 평시 3.4%"
+     },
+     {
       "change": "1.6배",
       "community": "인벤",
       "community_id": "inven",
@@ -402538,18 +402638,18 @@
       "den": 17746,
       "diff": null,
       "draft": {
-       "action": "알려진 이슈 공지 반영 여부 확인",
-       "insight": "업데이트 뒤 낙원 보상 미지급과 8주년 아바타 표시 오류를 제보한다",
+       "action": "알려진 이슈 공지 포함 여부 확인",
+       "insight": "이용자들이 업데이트 뒤 게임 튕김과 카제로스 돌 충돌 버그 미수정을 비판한다.",
        "level": "보통",
        "notice": {
         "date": "2026-11-04",
         "kind": "문제 안내",
         "title": "알려진 이슈를 안내해 드립니다. (11/6 수정)"
        },
-       "reaction": "불만 일부",
-       "reason": "표본 작음 · 산발적 버그 제보",
+       "reaction": "불만 집중",
+       "reason": "버그 불만 집중 · 표본 작음",
        "response": "answered",
-       "title": "낙원 보상 · 8주년 아바타 버그 제보"
+       "title": "업데이트 뒤 버그 · 튕김 제보"
       },
       "facts": "0.4%(평시 0.3%) · 75건 · 본문 정독 6건",
       "headline": {
@@ -402591,18 +402691,14 @@
       "den": 17746,
       "diff": null,
       "draft": {
-       "action": "아바타 후보와 묶어 보고",
-       "insight": "8주년 아바타가 표지와 다르게 출시됐다는 불만과 호평이 섞여 있다",
+       "action": "표지 이미지 차이 불만 공유",
+       "insight": "일부 이용자가 8주년 아바타가 표지 이미지와 다르다고 비판한다.",
        "level": "보통",
-       "notice": {
-        "date": "2026-11-04",
-        "kind": "소통",
-        "title": "2026년 11월 6일(금) 로스트아크 라이브 방송 사전 안내"
-       },
-       "reaction": "불만 집중",
-       "reason": "아바타 후보와 중복 · 방송 불신 일부",
+       "notice": null,
+       "reaction": "찬반 혼재",
+       "reason": "대형 커뮤니티 · 불만과 잡담 혼재",
        "response": "none",
-       "title": "8주년 아바타 표지 차이 불만"
+       "title": "8주년 아바타 · 과금 전반"
       },
       "facts": "5.0%(평시 3.2%) · 884건 · 본문 정독 6건",
       "headline": {
@@ -402637,6 +402733,55 @@
       "value": "5.0% · 평시 3.2%"
      },
      {
+      "change": "1.6배",
+      "community": "아카라이브",
+      "community_id": "arca",
+      "count": 265,
+      "den": 6737,
+      "diff": null,
+      "draft": {
+       "action": "상품 디자인 · 가격 반응 정리",
+       "insight": "일부 이용자가 8주년 아바타 디자인과 상품 가격을 비판한다.",
+       "level": "보통",
+       "notice": null,
+       "reaction": "찬반 혼재",
+       "reason": "신규 상품 출시 뒤 호불호 혼재",
+       "response": "none",
+       "title": "8주년 신규 아바타 · 펫 상품"
+      },
+      "facts": "3.9%(평시 2.5%) · 265건 · 본문 정독 6건",
+      "headline": {
+       "em": "평시의 1.6배",
+       "lead": "아카라이브 과금 · 상품 게시글",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-11-02/arca/topic:monetization",
+      "issue": "과금 · 상품 게시글",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "topic",
+      "ratio": 1.577,
+      "streak": 1,
+      "value": "3.9% · 평시 2.5%"
+     },
+     {
       "change": "2.7배",
       "community": "디시인사이드",
       "community_id": "dcinside",
@@ -402645,13 +402790,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "카드 확장 요청과 카드 과금 강화 논의에 대한 반발이 섞여 있다",
+       "insight": "일부 이용자가 카드 관련 과금 상품 강화 논의에 반발한다.",
        "level": "관찰",
        "notice": null,
        "reaction": "불만 일부",
-       "reason": "표본 매우 작음 · 계기 불명확",
+       "reason": "표본 작음 · 이번 주 첫 상승",
        "response": "none",
-       "title": "카드 확장 요청 · 과금 강화 반발"
+       "title": "카드 수집 · 개편 논의"
       },
       "facts": "0.4%(평시 0.1%) · 30건 · 본문 정독 6건",
       "headline": {
@@ -402684,108 +402829,6 @@
       "ratio": 2.671,
       "streak": 1,
       "value": "0.4% · 평시 0.1%"
-     },
-     {
-      "change": "1.8배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 516,
-      "den": 8490,
-      "diff": null,
-      "draft": {
-       "action": "다음 주 비율 재확인",
-       "insight": "신규 펫과 아바타 외형을 두고 호평과 조롱이 함께 나온다",
-       "level": "관찰",
-       "notice": null,
-       "reaction": "찬반 혼재",
-       "reason": "신규 상품 공개 반응 · 호평 혼재",
-       "response": "none",
-       "title": "신규 펫 · 아바타 외형 평가 엇갈림"
-      },
-      "facts": "6.1%(평시 3.4%) · 516건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 1.8배",
-       "lead": "디시인사이드 과금 · 상품 게시글",
-       "tail": ""
-      },
-      "history": [
-       false,
-       true,
-       false,
-       false,
-       true,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-11-02/dcinside/topic:monetization",
-      "issue": "과금 · 상품 게시글",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "관찰"
-      },
-      "kind": "topic",
-      "ratio": 1.773,
-      "streak": 1,
-      "value": "6.1% · 평시 3.4%"
-     },
-     {
-      "change": "1.6배",
-      "community": "아카라이브",
-      "community_id": "arca",
-      "count": 265,
-      "den": 6737,
-      "diff": null,
-      "draft": {
-       "action": "보석 후보와 함께 추적",
-       "insight": "라이브 방송의 보석 공유화 예고 뒤 보석 구매 시점을 묻는 게시글이 많다",
-       "level": "관찰",
-       "notice": {
-        "date": "2026-11-04",
-        "kind": "소통",
-        "title": "2026년 11월 6일(금) 로스트아크 라이브 방송 사전 안내"
-       },
-       "reaction": "문의 위주",
-       "reason": "라이브 방송 발표 뒤 질문 위주",
-       "response": "trigger",
-       "title": "보석 원정대 공유 예고 뒤 구매 문의"
-      },
-      "facts": "3.9%(평시 2.5%) · 265건 · 본문 정독 6건",
-      "headline": {
-       "em": "평시의 1.6배",
-       "lead": "아카라이브 과금 · 상품 게시글",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-11-02/arca/topic:monetization",
-      "issue": "과금 · 상품 게시글",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "관찰"
-      },
-      "kind": "topic",
-      "ratio": 1.577,
-      "streak": 1,
-      "value": "3.9% · 평시 2.5%"
      }
     ],
     "responses": [
@@ -402833,6 +402876,7 @@
      "signal:복귀 · 신규 표현": "보석 원대화 · 10겁작 논의 속 반대 측 '뉴비 피해' 논리 비판 집중\n뉴비 배척하던 이용자의 '뉴비방패' 사용 지적 및 신규 이용자 존재 자체 회의\n신규 장벽은 보석보다 펫 특성 · 크리스탈 비용 · 반복 퀘스트라는 주장\n신규 · 복귀 이용자의 1770 달성 · 벨가르딘 하드 진입 등 성장 공유 게시글\n1640~1660 재련 부담, 젬 가공 · 장비강화 책 사용 질문 및 공팟 조건과 뉴비 이탈 관계 의견 분분",
      "topic:other": "결혼식 · AI 안경 · KFC 신메뉴 등 게임 무관 일상 잡담 게시글 비중 증가\n로스트아크 8주년 축하 팬아트 · 만화 등 유저 창작 게시글 다수\n2부 기대와 보석 · 서폿 의존도 · 아크그리드 · 캐릭터 편차 불만의 반어적 언급\n8주년 직후 2부 업데이트 대기 기간의 잡담성 게시글 증가 가능성"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.9배",
@@ -403057,6 +403101,7 @@
      "topic:balance": "11월 18일 업데이트 서포터 밸런스 패치에 대한 평가 엇갈림\n특화 중심 세팅 변경에 따른 딜러 마나 부족, 바드 고점 컨셉 형평성 비판\n다중치명타 패치 이후 피해량 · 상태이상 적용 범위와 직업별 패치 결과 평가\n핸드거너 설계 · 익르둠 너프 비판, 도화가 밸런스 풍자 게시글\n12월 밸런스 패치 일정과 '앜패간소화' · '룬삭제' 적용 시점 불만",
      "topic:growth": "11월 18일 업데이트 이후 다중치명타 옵션 효율 · 치명 세팅 재검토 논의\n보석 신뢰도 패치(음수 처리 · 페온 수수료) 평가, 광휘와 겁작 보석 효율 비교\n악세서리 · 팔찌 옵션 티어 평가 기준 불만, 서포터 특화 · 코어 · 룬 세팅 변경\n'뭉가' 각인 효율 재평가, 영웅 등급 합성 · 룬 제거 등 변경 불만\n라이브 방송 이후 1770 레벨 · 장비 · 팔찌 성장 방향 불확실성"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.9배",
@@ -404217,6 +404262,7 @@
      "group:큐브 입장권": "큐브 입장권 폐지 · 전환 예고에 따른 보유 티켓 소진 부담 호소 집중\n수백 장 단위 대량 보유자의 일괄 소진 부담 및 큐브 매칭 이용자 급증 언급\n소멸 시점 · 소진 기한 문의 및 교환 대비 소진 유불리 고민 게시\n일괄 입장(n배수) · 연속 진입 등 편의 기능 부재 불만\n성장 재료 전환 시 가치 하락 및 배럭 캐릭터 · 카던 의미 감소 우려",
      "signal:복귀 · 신규 표현": "전 디렉터(학디 · 재스학) 복귀 밈 및 젠슨황 복귀 등 게임 외 화제 게시글 다수\n라방 발표 개인거래 신뢰도 적용에 대한 복귀 이용자 반발 및 재이탈 의사\n복귀 이용자의 숙제 구조 · 스토리 보상 등 변경점 체감 및 긍정 소감 게시\n신규 이용자의 배럭 육성 · 카드 덱 · 추천 직업 질문 및 보석 구매 인증"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.7배",
@@ -404835,6 +404881,7 @@
      "topic:monetization": "12월 2일 겨울 토끼 파자마 아바타 출시 관련 게시글 증가\n실린 · 요즈 · 데모닉 등 종족 · 직업별 착용 외형 호평 및 구매 인증 다수\n염색 코드 · 영지 마네킹 공유 및 기존 7주년 머리와의 조합 언급\n염색약 · 아제나의 축복 판매 중단 공지 및 출시일 추정 게시글\n노출 부족 등 아바타 콘셉트 불만 일부 존재",
      "topic:other": "창작 만화 · 악보 · 일상 잡담 등 게임 외 게시글 위주 구성\n가상 선택 질문 유머 · 연예 · 사회 이슈 화제 게시글 다수\n레어 닉네임 검색 도구 배포 및 닉네임 공유 게시글 일부 존재\n게임 내용은 겁화 보석 세팅 고민 등 소수"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "5.5배",
@@ -405390,116 +405437,24 @@
     }
    },
    "2026-12-07": {
-    "conclusion": "로아온 예매와 증명 버그 반응이 컸으나 이번 주 관련 공지는 없다",
+    "conclusion": "이용자들의 불만은 로아온 티켓 예매에 가장 많이 몰린다.",
     "insights": [
-     "2026-12-07/arca/group:큐브 입장권",
-     "2026-12-07/dcinside/group:닉네임 응모"
+     "2026-12-07/inven/group:로아온 예매",
+     "2026-12-07/dcinside/group:직업 변경권"
     ],
     "issue_summaries": {
      "group:닉네임 응모": "닉네임 응모 이벤트 진행 중 경쟁률 확인 · 응모 전략 공유 게시글 다수\n응모 인원 0명 레어닉 공유 및 응모 닉네임 변경 고민\n당첨 후 23일부터 변경 가능한 일정에 대한 불만 및 변경 절차 문의\n응모 내역 소실 · 무효 처리 여부와 로아온 티켓팅 권한 연계 문의",
      "group:로아온 예매": "12월 11일 20시 로아온 티켓 예매 당일 전후 관련 게시글 집중\n티켓링크 예매 요령 · F5 주의 등 실수 방지 팁 공유 및 1인 1매 · 결제 절차 문의\n예매 성공 기대 · 긴장 표현과 실패자 불만, 성공자 조롱 · 자격 검증 요구 유머 혼재\n즉시 매진 체감에 따른 매크로 의심과 대기열 지연 불만 제기\n응모제에서 선착순 티켓팅으로 변경된 경위, 멤버십 번호 발급 마감 안내 언급",
-     "group:증명 버그": "증명 아크 패시브 피해 증가 수치 버그 조치 공지, 12/9 점검에서 높은 수치로 통일 예정\n버그 직각 사용 허용에 대한 불만 및 기록말소 가능성 · 보상 유지 여부 언급\n순위 경쟁 과열로 소스 판매 · 빌드 먹튀 · 길드 내 빌드 독점 등 갈등 제기\n순위 유지를 위한 장시간 반복 플레이 피로도와 콘텐츠 구조 비판\n직업별 공략 · 빌드 공유 및 in30 달성 공략 수요",
+     "group:증명": "증명 아크 패시브 피해 증가 수치 버그 조치 공지, 12/9 점검에서 높은 수치로 통일 예정\n버그 직각 사용 허용에 대한 불만 및 기록말소 가능성 · 보상 유지 여부 언급\n순위 경쟁 과열로 소스 판매 · 빌드 먹튀 · 길드 내 빌드 독점 등 갈등 제기\n순위 유지를 위한 장시간 반복 플레이 피로도와 콘텐츠 구조 비판\n직업별 공략 · 빌드 공유 및 in30 달성 공략 수요",
      "group:직업 변경권": "메이플 25만원 직업 변경권 소식 이후 로아 직변권 비교 논쟁 집중\n밸런스 붕괴를 미출시 이유로 드는 데 대한 반박과 게임사 태도 비판\n신규 캐릭터 육성 비용 유도 목적 의심 및 유료 출시 시 과금 비판 예상\n직변권 요구 이용자 비판과 희망 직업 · 제한 조건 제안으로 의견 엇갈림"
     },
+    "issue_titles": {
+     "group:닉네임 응모": "닉네임 변경 응모 이벤트",
+     "group:로아온 예매": "로아온 티켓 예매",
+     "group:증명": "증명 순위 경쟁 · 공략 비법",
+     "group:직업 변경권": "직업 변경권 도입 논쟁"
+    },
     "items": [
-     {
-      "change": "2.5배",
-      "community": "아카라이브",
-      "community_id": "arca",
-      "count": 35,
-      "den": 4363,
-      "diff": null,
-      "draft": {
-       "action": "큐브 폐지 여부 · 입장권 처리 안내 검토",
-       "insight": "이용자들이 큐브 폐지 전 입장권 일괄 소진과 소멸 여부를 문의한다",
-       "level": "보통",
-       "notice": null,
-       "reaction": "문의 위주",
-       "reason": "폐지 예정 인식 확산 · 관련 공지 없음",
-       "response": "none",
-       "title": "큐브 폐지 앞둔 입장권 소진 문의"
-      },
-      "facts": "0.8%(평시 0.3%) · 35건 · 본문 정독 8건",
-      "headline": {
-       "em": "3주 연속",
-       "lead": "아카라이브 큐브 입장권 언급",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true,
-       true
-      ],
-      "id": "2026-12-07/arca/group:큐브 입장권",
-      "issue": "큐브 입장권 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "보통"
-      },
-      "kind": "group",
-      "ratio": 2.536,
-      "streak": 3,
-      "value": "0.8% · 평시 0.3%"
-     },
-     {
-      "change": "2.3배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 94,
-      "den": 4905,
-      "diff": null,
-      "draft": {
-       "action": "닉네임 변경 일정 안내 여부 확인",
-       "insight": "이용자들이 희귀 닉네임과 경쟁률을 공유하고 당첨 뒤 변경 지연을 비판한다",
-       "level": "보통",
-       "notice": null,
-       "reaction": "정보 공유",
-       "reason": "경쟁률 공유 중심 · 변경 일정 불만 일부",
-       "response": "none",
-       "title": "닉네임 응모 공유 · 변경 일정 불만"
-      },
-      "facts": "1.9%(평시 0.8%) · 94건 · 본문 정독 8건",
-      "headline": {
-       "em": "2주 연속",
-       "lead": "디시인사이드 닉네임 응모 언급",
-       "tail": "평시 초과"
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true,
-       true
-      ],
-      "id": "2026-12-07/dcinside/group:닉네임 응모",
-      "issue": "닉네임 응모 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "보통"
-      },
-      "kind": "group",
-      "ratio": 2.262,
-      "streak": 2,
-      "value": "1.9% · 평시 0.8%"
-     },
      {
       "change": "27.0배",
       "community": "인벤",
@@ -405508,14 +405463,14 @@
       "den": 11910,
       "diff": null,
       "draft": {
-       "action": "예매 사이트 오류 문의 현황 확인",
-       "insight": "이용자들이 예매 사이트 회차정보 지연과 멤버십 번호 미발급을 토로한다.",
+       "action": "행사 운영팀에 예매 불만 전달",
+       "insight": "이용자들이 예매 절차를 묻고, 일부는 예매 사이트 지연과 실패를 불평한다.",
        "level": "보통",
        "notice": null,
        "reaction": "불만 일부",
-       "reason": "예매 일회성 · 사이트 지연 불만 다수",
+       "reason": "예매 실패 · 사이트 지연 불만 일부",
        "response": "none",
-       "title": "로아온 예매 사이트 지연 불만"
+       "title": "로아온 티켓 예매"
       },
       "facts": "2.4%(평시 0.1%) · 289건 · 본문 정독 8건",
       "headline": {
@@ -405550,26 +405505,26 @@
       "value": "2.4% · 평시 0.1%"
      },
      {
-      "change": "22.5배",
+      "change": "8.9배",
       "community": "디시인사이드",
       "community_id": "dcinside",
-      "count": 133,
+      "count": 77,
       "den": 4905,
       "diff": null,
       "draft": {
-       "action": "예매 자격 기준 의견 정리",
-       "insight": "이용자들이 예매 사이트 지연을 비판하고 레벨 기준 예매 제한을 요구한다.",
+       "action": "로아온 발표 전 여론 추이 확인",
+       "insight": "타 게임의 유료 직업 변경권 출시 뒤 이용자들이 도입 찬반을 다툰다.",
        "level": "보통",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "예매 일회성 · 지연 · 자격 기준 불만",
+       "reaction": "찬반 혼재",
+       "reason": "타 게임 소식 계기 · 찬반 혼재",
        "response": "none",
-       "title": "로아온 예매 지연 · 자격 기준 요구"
+       "title": "유료 직업 변경권 찬반 논쟁"
       },
-      "facts": "2.7%(평시 0.1%) · 133건 · 본문 정독 8건",
+      "facts": "1.6%(평시 0.2%) · 77건 · 본문 정독 8건",
       "headline": {
-       "em": "평시의 22.5배",
-       "lead": "디시인사이드 로아온 예매 언급",
+       "em": "평시의 8.9배",
+       "lead": "디시인사이드 직업 변경권 언급",
        "tail": ""
       },
       "history": [
@@ -405587,16 +405542,65 @@
        false,
        true
       ],
-      "id": "2026-12-07/dcinside/group:로아온 예매",
-      "issue": "로아온 예매 언급",
+      "id": "2026-12-07/dcinside/group:직업 변경권",
+      "issue": "직업 변경권 언급",
       "judgment": {
        "by": "AI 초안",
        "level": "보통"
       },
       "kind": "group",
-      "ratio": 22.521,
+      "ratio": 8.871,
       "streak": 1,
-      "value": "2.7% · 평시 0.1%"
+      "value": "1.6% · 평시 0.2%"
+     },
+     {
+      "change": "7.2배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 117,
+      "den": 4905,
+      "diff": null,
+      "draft": {
+       "action": "증명 버그 조치 반응 확인",
+       "insight": "이용자들이 증명 순위 경쟁 속 공략을 묻고, 일부는 피로를 호소한다.",
+       "level": "보통",
+       "notice": null,
+       "reaction": "불만 일부",
+       "reason": "순위 경쟁 피로 · 공략 문의 혼재",
+       "response": "none",
+       "title": "증명 순위 경쟁 · 공략 문의"
+      },
+      "facts": "2.4%(평시 0.3%) · 117건 · 본문 정독 8건",
+      "headline": {
+       "em": "평시의 7.2배",
+       "lead": "디시인사이드 증명 언급",
+       "tail": ""
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true
+      ],
+      "id": "2026-12-07/dcinside/group:증명",
+      "issue": "증명 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "보통"
+      },
+      "kind": "group",
+      "ratio": 7.199,
+      "streak": 1,
+      "value": "2.4% · 평시 0.3%"
      },
      {
       "change": "6.2배",
@@ -405606,14 +405610,14 @@
       "den": 11910,
       "diff": null,
       "draft": {
-       "action": "로아온 전후 언급 추이 확인",
-       "insight": "메이플 직업 변경권 소식 뒤 이용자들이 로아 출시 여부를 두고 다툰다.",
+       "action": "디시인사이드와 함께 여론 확인",
+       "insight": "메이플 직업 변경권 출시 뒤 이용자들이 로스트아크 도입 찬반을 다툰다.",
        "level": "보통",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "외부 게임 소식 계기 · 찬반 엇갈림",
+       "reason": "타 게임 소식 계기 · 찬반 혼재",
        "response": "none",
-       "title": "직업 변경권 출시 찬반 논쟁"
+       "title": "메이플 비교 직업 변경권 논쟁"
       },
       "facts": "0.9%(평시 0.1%) · 107건 · 본문 정독 8건",
       "headline": {
@@ -405655,19 +405659,19 @@
       "den": 11910,
       "diff": null,
       "draft": {
-       "action": "수치 조정 뒤 반응 재확인",
-       "insight": "이용자들이 증명 버그 대처 지연을 비판하고 소스 판매 갈등도 나온다.",
+       "action": "버그 수치 조정 후 반응 확인",
+       "insight": "이용자들이 증명 순위 유지를 묻고, 일부는 버그 대처와 공략 정보 판매를 비판한다.",
        "level": "보통",
        "notice": null,
        "reaction": "불만 일부",
-       "reason": "버그 대처 불만 · 조치 안내 이미 게시",
+       "reason": "버그 대처 비판 · 순위 경쟁 피로",
        "response": "none",
-       "title": "증명 버그 대처 지연 불만"
+       "title": "증명 순위 경쟁"
       },
       "facts": "1.6%(평시 0.3%) · 195건 · 본문 정독 8건",
       "headline": {
        "em": "평시의 5.4배",
-       "lead": "인벤 증명 버그 언급",
+       "lead": "인벤 증명 언급",
        "tail": ""
       },
       "history": [
@@ -405685,8 +405689,8 @@
        false,
        true
       ],
-      "id": "2026-12-07/inven/group:증명 버그",
-      "issue": "증명 버그 언급",
+      "id": "2026-12-07/inven/group:증명",
+      "issue": "증명 언급",
       "judgment": {
        "by": "AI 초안",
        "level": "보통"
@@ -405697,6 +405701,55 @@
       "value": "1.6% · 평시 0.3%"
      },
      {
+      "change": "2.5배",
+      "community": "아카라이브",
+      "community_id": "arca",
+      "count": 35,
+      "den": 4363,
+      "diff": null,
+      "draft": {
+       "action": "입장권 소멸 문의 추이 확인",
+       "insight": "큐브 종료를 앞두고 이용자들이 남은 입장권을 소진하며 소멸 여부를 묻는다.",
+       "level": "관찰",
+       "notice": null,
+       "reaction": "잡담 위주",
+       "reason": "표본 작음 · 입장권 소진 잡담",
+       "response": "none",
+       "title": "큐브 입장권 소진"
+      },
+      "facts": "0.8%(평시 0.3%) · 35건 · 본문 정독 8건",
+      "headline": {
+       "em": "3주 연속",
+       "lead": "아카라이브 큐브 입장권 언급",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "id": "2026-12-07/arca/group:큐브 입장권",
+      "issue": "큐브 입장권 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "관찰"
+      },
+      "kind": "group",
+      "ratio": 2.536,
+      "streak": 3,
+      "value": "0.8% · 평시 0.3%"
+     },
+     {
       "change": "2.9배",
       "community": "아카라이브",
       "community_id": "arca",
@@ -405704,14 +405757,14 @@
       "den": 4363,
       "diff": null,
       "draft": {
-       "action": "이벤트 종료 뒤 비율 재확인",
-       "insight": "이용자들이 닉네임 응모 경쟁률을 공유하고 응모 소실 여부를 문의한다",
+       "action": "응모 내역 소실 문의 확인",
+       "insight": "이용자들이 닉네임 응모 경쟁률을 확인하고, 일부는 응모 내역 소실을 묻는다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "문의 위주",
-       "reason": "응모 이벤트 진행이 원인 · 문의 위주",
+       "reaction": "잡담 위주",
+       "reason": "표본 작음 · 이벤트 잡담 위주",
        "response": "none",
-       "title": "닉네임 응모 경쟁률 · 절차 문의"
+       "title": "닉네임 응모 경쟁률"
       },
       "facts": "1.1%(평시 0.4%) · 47건 · 본문 정독 8건",
       "headline": {
@@ -405746,6 +405799,55 @@
       "value": "1.1% · 평시 0.4%"
      },
      {
+      "change": "2.3배",
+      "community": "디시인사이드",
+      "community_id": "dcinside",
+      "count": 94,
+      "den": 4905,
+      "diff": null,
+      "draft": {
+       "action": "당첨 뒤 변경 일정 반응 확인",
+       "insight": "이용자들이 희귀 닉네임과 경쟁률을 공유하고, 일부는 변경 시점을 불평한다.",
+       "level": "관찰",
+       "notice": null,
+       "reaction": "잡담 위주",
+       "reason": "이벤트 잡담 위주 · 불만 소수",
+       "response": "none",
+       "title": "닉네임 응모 이벤트"
+      },
+      "facts": "1.9%(평시 0.8%) · 94건 · 본문 정독 8건",
+      "headline": {
+       "em": "2주 연속",
+       "lead": "디시인사이드 닉네임 응모 언급",
+       "tail": "평시 초과"
+      },
+      "history": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true
+      ],
+      "id": "2026-12-07/dcinside/group:닉네임 응모",
+      "issue": "닉네임 응모 언급",
+      "judgment": {
+       "by": "AI 초안",
+       "level": "관찰"
+      },
+      "kind": "group",
+      "ratio": 2.262,
+      "streak": 2,
+      "value": "1.9% · 평시 0.8%"
+     },
+     {
       "change": "32.7배",
       "community": "아카라이브",
       "community_id": "arca",
@@ -405753,14 +405855,14 @@
       "den": 4363,
       "diff": null,
       "draft": {
-       "action": "인벤 · 디시인사이드 건과 통합",
-       "insight": "이용자들이 로아온 티켓 예매 요령과 주의점을 공유한다.",
+       "action": "다음 주 비율 재확인",
+       "insight": "이용자들이 로아온 행사 티켓 예매 요령과 기대를 나누고, 일부는 실패를 아쉬워한다.",
        "level": "관찰",
        "notice": null,
-       "reaction": "정보 공유",
-       "reason": "오프라인 행사 예매 일정 · 요령 공유",
+       "reaction": "잡담 위주",
+       "reason": "오프라인 행사 예매 일정 · 일회성",
        "response": "none",
-       "title": "로아온 예매 요령 공유"
+       "title": "로아온 티켓 예매"
       },
       "facts": "1.6%(평시 0.1%) · 71건 · 본문 정독 8건",
       "headline": {
@@ -405795,75 +405897,26 @@
       "value": "1.6% · 평시 0.1%"
      },
      {
-      "change": "8.9배",
+      "change": "22.5배",
       "community": "디시인사이드",
       "community_id": "dcinside",
-      "count": 77,
+      "count": 133,
       "den": 4905,
       "diff": null,
       "draft": {
-       "action": "인벤 건과 통합해 추이 확인",
-       "insight": "타 게임 유료 직업 변경권 소식 뒤 과금 비판을 예상하는 게시글이 나온다.",
-       "level": "관찰",
-       "notice": null,
-       "reaction": "찬반 혼재",
-       "reason": "외부 게임 소식 계기 · 인벤과 중복",
-       "response": "none",
-       "title": "유료 직업 변경권 과금 우려"
-      },
-      "facts": "1.6%(평시 0.2%) · 77건 · 본문 정독 8건",
-      "headline": {
-       "em": "평시의 8.9배",
-       "lead": "디시인사이드 직업 변경권 언급",
-       "tail": ""
-      },
-      "history": [
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       false,
-       true
-      ],
-      "id": "2026-12-07/dcinside/group:직업 변경권",
-      "issue": "직업 변경권 언급",
-      "judgment": {
-       "by": "AI 초안",
-       "level": "관찰"
-      },
-      "kind": "group",
-      "ratio": 8.871,
-      "streak": 1,
-      "value": "1.6% · 평시 0.2%"
-     },
-     {
-      "change": "7.2배",
-      "community": "디시인사이드",
-      "community_id": "dcinside",
-      "count": 117,
-      "den": 4905,
-      "diff": null,
-      "draft": {
-       "action": "인벤 증명 버그 건과 통합",
-       "insight": "이용자들이 증명 랭킹 경쟁과 빌드 공유에 따른 피로를 토로한다.",
+       "action": "인벤 후보와 함께 확인",
+       "insight": "이용자들이 예매 방식을 묻고, 일부는 회차 정보 오류와 즉시 매진을 불평한다.",
        "level": "관찰",
        "notice": null,
        "reaction": "불만 일부",
-       "reason": "버그 언급 적음 · 랭킹 경쟁 게시글 위주",
+       "reason": "인벤과 같은 예매 이슈 · 일회성",
        "response": "none",
-       "title": "증명 랭킹 경쟁 피로 불만"
+       "title": "로아온 티켓 예매"
       },
-      "facts": "2.4%(평시 0.3%) · 117건 · 본문 정독 8건",
+      "facts": "2.7%(평시 0.1%) · 133건 · 본문 정독 8건",
       "headline": {
-       "em": "평시의 7.2배",
-       "lead": "디시인사이드 증명 버그 언급",
+       "em": "평시의 22.5배",
+       "lead": "디시인사이드 로아온 예매 언급",
        "tail": ""
       },
       "history": [
@@ -405881,16 +405934,16 @@
        false,
        true
       ],
-      "id": "2026-12-07/dcinside/group:증명 버그",
-      "issue": "증명 버그 언급",
+      "id": "2026-12-07/dcinside/group:로아온 예매",
+      "issue": "로아온 예매 언급",
       "judgment": {
        "by": "AI 초안",
        "level": "관찰"
       },
       "kind": "group",
-      "ratio": 7.199,
+      "ratio": 22.521,
       "streak": 1,
-      "value": "2.4% · 평시 0.3%"
+      "value": "2.7% · 평시 0.1%"
      }
     ],
     "responses": [
@@ -405910,6 +405963,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405918,6 +405972,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405926,6 +405981,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405934,6 +405990,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405942,6 +405999,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405950,6 +406008,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405958,6 +406017,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405966,6 +406026,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405974,6 +406035,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405982,6 +406044,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405990,6 +406053,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -405998,6 +406062,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406006,6 +406071,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406014,6 +406080,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406022,6 +406089,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406030,6 +406098,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406038,6 +406107,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406046,6 +406116,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406054,6 +406125,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406062,6 +406134,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406070,6 +406143,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406078,6 +406152,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406086,6 +406161,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406094,6 +406170,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406102,6 +406179,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406110,6 +406188,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406118,6 +406197,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406126,6 +406206,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406134,6 +406215,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406142,6 +406224,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406150,6 +406233,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406158,6 +406242,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406166,6 +406251,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406174,6 +406260,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406182,6 +406269,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406192,6 +406280,7 @@
      "2026-08-17/reddit/topic:content"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.5배",
@@ -406240,6 +406329,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406248,6 +406338,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406256,6 +406347,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406264,6 +406356,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406272,6 +406365,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406282,6 +406376,7 @@
      "2026-09-28/reddit/neg"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+16.2%p",
@@ -406344,6 +406439,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -406354,6 +406450,7 @@
      "2026-10-12/reddit/neg"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+12.6%p",
@@ -406414,6 +406511,7 @@
      "2026-10-19/reddit/topic:content"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.0배",
@@ -406476,6 +406574,7 @@
      "2026-10-26/reddit/topic:content"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.0배",
@@ -406536,6 +406635,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -406547,6 +406647,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -406559,6 +406660,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -406571,6 +406673,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -406583,6 +406686,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -406594,6 +406698,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -411195,8 +411300,8 @@
       {
        "community": "로스트아크 공식 자유게시판",
        "count": 2,
-       "ratio": 0.52,
-       "value": 0.03226
+       "ratio": 0.529,
+       "value": 0.03279
       }
      ],
      "ratio": 1.263,
@@ -411280,9 +411385,9 @@
       },
       {
        "community": "로스트아크 공식 자유게시판",
-       "count": 29,
-       "ratio": 1.202,
-       "value": 0.46774
+       "count": 28,
+       "ratio": 1.18,
+       "value": 0.45902
       }
      ],
      "ratio": 1.397,
@@ -411317,9 +411422,9 @@
       },
       {
        "community": "로스트아크 공식 자유게시판",
-       "count": 29,
-       "ratio": 1.202,
-       "value": 0.46774
+       "count": 28,
+       "ratio": 1.18,
+       "value": 0.45902
       },
       {
        "community": "디시인사이드",

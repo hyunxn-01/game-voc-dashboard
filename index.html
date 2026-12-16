@@ -981,6 +981,7 @@ const SENTI_COLOR = {pos: "#15803d", neg: "#c81e3f", neu: "#9aa0a6", unk: "#cfcf
 const SENTI_STACK = ["neg", "unk", "neu", "pos"];  // 아래에서 위로: 부정 · 판단 불가 · 중립 · 긍정(순서 있는 척도)
 const NAVY = "#1e3a5f", TICK = "#475569", GRID = "#eef2f6", BASE_LINE = "#cbd5e1", UPD = "#475569", NOTE_LINE = "#94a3b8", SIGNAL = "#c8372f";
 const BAR = NAVY;   // 커뮤니티와 무관한 한 계열 막대는 남색
+const ACCENT = getComputedStyle(document.documentElement).getPropertyValue("--navy").trim() || "#1f6f54";   // 화면 강조색(CSS 변수 --navy, 2026-11-22부터 진한 초록). 키워드 지형의 고리 · 게시글 일치 선이 쓴다(2026-12-01 사용자 "초록색으로 맞춰줘")
 function hashColor(name) { let h = 0; for (const ch of String(name)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return `hsl(${h % 360} 55% 45%)`; }
 const comColor = id => COM_COLOR[id] || hashColor(id);
 const MODEL_NAME = {"claude-haiku-5-5": "Haiku 5.5", "claude-sonnet-5-5": "Sonnet 5.5", "claude-opus-5-5": "Opus 5.5"};
@@ -1399,12 +1400,12 @@ function respSummary(rs) {
   if (rs.length === 1) return `대응: ${esc(eventShort(rs[0].title, rs[0].date))}`;
   return `대응 ${rs.length}건: ${esc([...new Set(rs.map(r => r.kind))].join(" · "))}${rs.some(r => r.reward) ? " · 보상" : ""}`;
 }
-// 공지 대응 칸에 정한 값(초안의 response)이 없을 때의 줄: 판단 초안이 같은 주 공지 가운데 이 이슈와 관련된 공지 하나를 골랐으면 그 공지, 관련 공지가 없다고 봤으면 '관련 공지 없음'.
+// 공지 대응 칸에 정한 값(초안의 response)이 없을 때의 줄: 판단 초안이 같은 주 공지 가운데 이 이슈와 관련된 공지 하나를 골랐으면 그 공지, 관련 공지를 제목에서 찾지 못했으면 '관련 공지 미확인'(AI는 공지 제목만 보므로 없다고 쓰지 않는다).
 // 초안이 없으면 그 주 공지를 종류별로 센다(완성본 검토 2: 행마다 같은 '대응 2건'이 반복됐다)
 function respLine(it, rs) {
   const d = it.draft;
   if (state.region !== "국내" || !rs.length || !d || !("notice" in d)) return respSummary(rs);
-  if (!d.notice) return "관련 공지 없음";
+  if (!d.notice) return "관련 공지 미확인";
   const r = rs.find(x => x.title === d.notice.title && x.date === d.notice.date);
   return `관련 공지: ${esc(eventShort(d.notice.title, d.notice.date))}${r && r.reward ? " · 보상" : ""}`;
 }
@@ -1536,7 +1537,7 @@ function overallHtml() {
     else if (st && st.max != null) kpi("스팀 동시 접속", bn(fmt(st.max), "명"), st.max, null, "", "", "주 최고 값(주 평균 없음)"); }
   const sum = cells.length ? `<div class="ovn">${cells.join("")}</div>` : `<p class="muted">지역 전체 값 없음</p>`;
   // 현재 유저 동향 요약: 늘어난 주제마다 무슨 이야기가 늘었는지(topic_notes)와 판단이 높음인 이슈(이슈 표와 같은 제목 + 공지 대응 상태. 제목이 없는 주는 항목 이름과 판단 이유, 2026-11-24 사용자 "맞춰줘")
-  const nameOf = x => x.draft.title || x.issue, noteOf = x => x.draft.title ? R === "국내" && {answered: "공지 대응함", trigger: "후속 공지 없음", none: "공지 없음"}[x.draft.response] || "" : x.draft.reason;
+  const nameOf = x => x.draft.title || x.issue, noteOf = x => x.draft.title ? R === "국내" && {answered: "공지 대응함", trigger: "후속 공지 미확인", none: "공지 미확인"}[x.draft.response] || "" : x.draft.reason;
   const seen = new Set(), hi = mergedItems().filter(x => x.judgment && x.judgment.level === "높음" && x.draft && x.draft.reason && !seen.has(nameOf(x)) && seen.add(nameOf(x)));
   const pts = up.filter(x => tn[x.id]).map(x => [x.name, esc(tn[x.id]), x.id]);
   // 우선 대응(판단이 높음인 이슈 전부)은 요약 아래에 같은 제목 · 불릿으로 둔다. 주제 줄이 없는 주는 빈 요약 제목 없이 우선 대응만 둔다
@@ -1574,9 +1575,9 @@ function renderJudge() {
   notes.push(`지속 칸 13주 띠: ${strip([true], true).replace('class="strip"', 'class="strip" style="display:inline;margin:0"')} 이슈 후보였던 주 · ${strip([false], true).replace('class="strip"', 'class="strip" style="display:inline;margin:0"')} 아닌 주 · ${strip([null], true).replace('class="strip"', 'class="strip" style="display:inline;margin:0"')} 비교하지 못한 주(수집 빈 주 · 연휴 · 기록 부족)`);
   if (items.some(it => it.draft && it.draft.title)) {
     notes.push(`이슈${R === "국내" ? " · 반응 · 공지 대응" : " · 반응"}: 본문 정독 요약${R === "국내" ? "과 같은 주 공식 공지를" : "을"} 보고 AI가 쓴 초안 · 키워드: 평시보다 늘어난 항목`);
-    if (R === "국내") notes.push("공지 대응: 대응함은 같은 주 공지가 이 이슈에 답한 것, 후속 없음은 그 공지에 유저가 반응했지만 이후 답한 공지가 없는 것, 공지 없음은 이 이슈를 다룬 같은 주 공지가 없는 것");
+    if (R === "국내") notes.push("공지 대응: 대응함은 같은 주 공지가 이 이슈에 답한 것, 후속 미확인은 유저가 반응한 공지는 있지만 이후 답한 공지를 찾지 못한 것, 공지 미확인은 이 이슈를 다룬 같은 주 공지를 찾지 못한 것. 공지 제목만 확인하므로 본문에 답이 있을 수 있음");
   }
-  if (merged.some(x => x.members.length > 1)) notes.push("커뮤니티 알약이 둘 이상인 이슈: 같은 항목이 여러 커뮤니티에서 평시보다 늘어 한 이슈로 묶은 것. 제목 · 판단 · 반응은 판단이 가장 높은 커뮤니티, 변화는 가장 크게 늘어난 커뮤니티(맨 앞 알약)의 값, 건수는 합계");
+  if (merged.some(x => x.members.length > 1)) notes.push(`커뮤니티 알약이 둘 이상인 이슈: 같은 항목이 여러 커뮤니티에서 평시보다 늘어 한 이슈로 묶은 것. ${WK().issue_titles ? "제목은 묶은 게시글 전체의 제목 표본을 보고 AI가 지은 이름, 판단 · 반응은" : "제목 · 판단 · 반응은"} 판단이 가장 높은 커뮤니티, 변화는 가장 크게 늘어난 커뮤니티(맨 앞 알약)의 값, 건수는 합계`);
   const cn = s ? classifyNote(s) : "";
   if (cn) notes.push(cn);
   const zonly = ((D.z_only || {})[R] || {})[W] || [];
@@ -1608,13 +1609,13 @@ function respCell(it, rs) {
   const d = it.draft, nt = d && d.notice ? eventShort(d.notice.title, d.notice.date) : "";
   if (!d || !d.response) return `<span class="t2">${respLine(it, rs)}</span>`;
   if (d.response === "answered") return `<b class="rs-y">대응함</b><div class="t2">${esc(nt)}</div>`;
-  if (d.response === "trigger") return `<b class="rs-n">후속 없음</b><div class="t2">${esc(nt)} 뒤</div>`;
-  return `<b class="rs-n">공지 없음</b>`;
+  if (d.response === "trigger") return `<b class="rs-n">후속 미확인</b><div class="t2">${esc(nt)} 뒤</div>`;
+  return `<b class="rs-n">공지 미확인</b>`;
 }
 // ---------- 이슈 통합(2026-11-30): 같은 지표가 여러 커뮤니티에서 이슈 후보이면 한 이슈로 묶는다 ----------
 // 사용자 "커뮤니티별 같은 주제는 묶는게 좋을거같아. 너무 이슈가 많아지니까 가독성이 떨어지네 … 이슈는 한개로 통합하고".
 // 묶은 이슈는 판단이 가장 높은 커뮤니티의 제목 · 판단 · 반응을 쓰고, 변화는 가장 큰 커뮤니티의 값, 건수는 합, 지속은 어느 한 곳이라도 후보였던 주,
-// 공지 대응은 가장 나은 상태(대응함 > 후속 없음 > 공지 없음)를 쓴다
+// 공지 대응은 가장 나은 상태(대응함 > 후속 미확인 > 공지 미확인)를 쓴다
 const metricOf = id => String(id).split("/").slice(2).join("/");
 const SIGNAL_TOPIC = {"버그 신호": "bug", "이탈 표현": "churn", "복귀 · 신규 표현": "churn"};
 // 이슈의 주제: 낱말 묶음은 사전의 주제, 주제 비중 · 주제 부정 비율은 그 주제, 신호는 정한 주제, 그 밖(전체 부정 비율)은 기타
@@ -1642,7 +1643,8 @@ function mergedItems(W = state.week) {
     for (let k = history.length - 1; k >= 0 && history[k] === true; k--) streak++;
     const peak = members.reduce((a, m) => chgNum(m) > chgNum(a) ? m : a, members[0]);
     const best = members.filter(m => m.draft && m.draft.response in RESP_RANK).sort((a, b) => RESP_RANK[a.draft.response] - RESP_RANK[b.draft.response])[0];
-    const draft = top.draft && best ? Object.assign({}, top.draft, {response: best.draft.response, notice: best.draft.notice}) : top.draft;
+    const name = (WK(W).issue_titles || {})[metric];   // 합친 게시글 전체를 보고 지은 이름. 없는 주는 판단이 가장 높은 커뮤니티의 이름
+    const draft = top.draft && Object.assign({}, top.draft, best && {response: best.draft.response, notice: best.draft.notice}, name && {title: name});
     return Object.assign({}, top, base, {draft, history, streak: Math.max(streak, ...members.map(m => m.streak || 0)), peak,
       size: members.reduce((a, m) => a + ((m.diff != null ? m.den : m.count) || 0), 0)});
   }).sort((a, b) => rankOf(a) - rankOf(b) || a.n - b.n);
@@ -2565,7 +2567,7 @@ function renderTerrain() {
   const comCtl = coms.length > 1
     ? coms.map(([id, n]) => `<button type="button" class="lg" data-kc="${esc(id)}" aria-pressed="${!state.ktOff.has(id)}"><span class="sw dot" style="--c:${comColor(id)}"></span>${esc(shortCom(n))} <span class="num muted">${kws.filter(k => k.community_id === id).length}</span></button>`).join("")
     : `<span class="kt-static"><span class="cdot" style="--c:${comColor(coms[0][0])};margin-right:0"></span>${esc(shortCom(coms[0][1]))} ${kws.length}개</span>`;
-  const ring = `<svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="${NAVY}" stroke-width="1.6"/><circle cx="8" cy="8" r="3.5" fill="#94a3b8"/></svg>`;
+  const ring = `<svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="${ACCENT}" stroke-width="1.6"/><circle cx="8" cy="8" r="3.5" fill="#94a3b8"/></svg>`;
   const card = `<section class="card" aria-labelledby="h-kt" style="margin-top:16px"><div class="card-h"><h2 id="h-kt">급상승 키워드 지형 · ${kws.length}개</h2></div>
     <p class="kt-lead">${lead}</p>
     <div class="kt-ctrl">${comCtl}<label class="kt-chk"><input type="checkbox" id="ktOnly"${state.ktOnly ? " checked" : ""}${linked.length ? "" : " disabled"}><span class="kp-ring">${ring}이슈 연관 키워드만 <span class="num muted">${linked.length}개</span></span></label></div>
@@ -2663,7 +2665,7 @@ function ktDraw() {
     const k = p.k, on = k.key === sel.key;
     const al = `${k.word}, ${shortCom(k.community)}, 이번 주 ${k.count}건, ${ktRatio(k)}${k.links.length ? `, 연관 이슈 ${k.links.length}건` : ""}`;
     s += `<g class="kp" data-key="${esc(k.key)}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${esc(al)}"><circle class="hit" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="13" fill="transparent" stroke="none"/>`
-      + (k.links.length ? `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="9" fill="none" stroke="${NAVY}" stroke-width="1.6"/>` : "")
+      + (k.links.length ? `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="9" fill="none" stroke="${ACCENT}" stroke-width="1.6"/>` : "")
       + `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${on ? 6.5 : 5}" fill="${comColor(k.community_id)}" stroke="${on ? "#0f172a" : "#fff"}" stroke-width="${on ? 2 : 1.5}"/></g>`;
   }
   s += labels.join("") + `</svg>`;
@@ -2702,9 +2704,9 @@ function ktLinks() {
     const dy = r.ey - sy, q = Math.min(8, Math.abs(dy) / 2), sg = dy < 0 ? -1 : 1;
     const d = Math.abs(dy) < 1 ? `M${f(sx)} ${f(sy)}H${f(r.ex)}`
       : `M${f(sx)} ${f(sy)}H${f(tx - q)}Q${f(tx)} ${f(sy)} ${f(tx)} ${f(sy + sg * q)}V${f(r.ey - sg * q)}Q${f(tx)} ${f(r.ey)} ${f(tx + q)} ${f(r.ey)}H${f(r.ex)}`;
-    s += `<path d="${d}" fill="none" stroke="${NAVY}" stroke-width="1.7"/>`;
+    s += `<path d="${d}" fill="none" stroke="${ACCENT}" stroke-width="1.7"/>`;
   }
-  s += rows.map(r => `<circle cx="${f(r.ex)}" cy="${f(r.ey)}" r="3" fill="${r.same ? NAVY : KT_WEAK}"/>`).join("");
+  s += rows.map(r => `<circle cx="${f(r.ex)}" cy="${f(r.ey)}" r="3" fill="${r.same ? ACCENT : KT_WEAK}"/>`).join("");
   svg.innerHTML = s;
 }
 function ktPick(key, focus) {

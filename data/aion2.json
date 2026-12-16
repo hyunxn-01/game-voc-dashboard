@@ -142,7 +142,7 @@
    1697.4,
    1778.5,
    1683.8,
-   null
+   1383.0
   ]
  },
  "boards": [
@@ -45639,13 +45639,11 @@
    1069,
    1069,
    742,
-   null
+   727
   ]
  },
  "daily": {
   "dates": [
-   "2026-10-19",
-   "2026-10-20",
    "2026-10-21",
    "2026-10-22",
    "2026-10-23",
@@ -45699,7 +45697,9 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15"
   ],
   "holidays": {},
   "posts": {
@@ -45719,22 +45719,20 @@
      null,
      null,
      null,
-     112.5,
-     123.0,
      154.0,
      83.5,
      96.0,
      88.0,
      78.0,
-     114.0,
-     115.3,
+     107.5,
+     105.5,
      138.3,
      78.7,
      93.0,
      96.7,
      295.7,
-     125.0,
-     151.8,
+     124.3,
+     157.3,
      232.0,
      149.2,
      154.2,
@@ -45760,11 +45758,11 @@
      194.2,
      173.2,
      142.0,
-     150.2
+     150.2,
+     138.5,
+     208.0
     ],
     "value": [
-     127,
-     135,
      176,
      81,
      82,
@@ -45818,7 +45816,9 @@
      143,
      148,
      137,
-     64
+     64,
+     97,
+     176
     ]
    },
    "board:dcinside:aion2": {
@@ -45837,22 +45837,20 @@
      null,
      null,
      null,
-     1909.0,
-     2255.0,
      2982.0,
      1609.5,
      1709.0,
      1357.0,
      1507.0,
-     1741.0,
-     2034.3,
+     1628.5,
+     1795.0,
      2495.3,
      1483.0,
      1504.0,
      1338.0,
      3744.3,
-     2086.0,
-     2651.8,
+     2126.0,
+     2698.0,
      4138.8,
      2207.8,
      2403.0,
@@ -45878,11 +45876,11 @@
      2399.5,
      2653.8,
      1986.0,
-     1603.2
+     1603.2,
+     1948.0,
+     2764.8
     ],
     "value": [
-     1966,
-     2513,
      3105,
      1805,
      1820,
@@ -45936,7 +45934,9 @@
      1371,
      1562,
      1551,
-     1180
+     1180,
+     1450,
+     2607
     ]
    },
    "board:inven:6388": {
@@ -45955,22 +45955,20 @@
      null,
      null,
      null,
-     480.0,
-     522.0,
      401.0,
      338.0,
      289.0,
      142.0,
      134.5,
-     411.0,
-     495.7,
+     310.0,
+     470.0,
      384.7,
      342.3,
      278.0,
      151.7,
      434.7,
-     471.5,
-     569.5,
+     424.3,
+     577.0,
      639.0,
      520.0,
      479.2,
@@ -45996,11 +45994,11 @@
      592.0,
      584.0,
      326.0,
-     243.8
+     243.8,
+     519.0,
+     734.0
     ],
     "value": [
-     613,
-     547,
      434,
      271,
      224,
@@ -46054,7 +46052,9 @@
      245,
      303,
      138,
-     107
+     107,
+     245,
+     496
     ]
    },
    "board:inven:6444": {
@@ -46073,22 +46073,20 @@
      null,
      null,
      null,
-     1.0,
-     1.0,
      2.5,
      0.0,
      0.5,
      0.5,
      1.5,
+     1.5,
      1.0,
-     1.3,
      1.7,
      0.0,
      0.3,
      0.3,
      1.3,
-     1.0,
-     1.5,
+     1.3,
+     1.3,
      3.0,
      1.0,
      1.0,
@@ -46114,11 +46112,11 @@
      2.0,
      1.8,
      2.2,
-     0.8
+     0.8,
+     2.0,
+     4.0
     ],
     "value": [
-     0,
-     2,
      3,
      0,
      0,
@@ -46172,7 +46170,9 @@
      3,
      4,
      0,
-     0
+     0,
+     1,
+     3
     ]
    },
    "board:reddit:aion2": {
@@ -46191,22 +46191,20 @@
      null,
      null,
      null,
-     256.5,
-     281.5,
      257.0,
      254.0,
      226.5,
      200.0,
      216.0,
-     222.0,
-     249.3,
+     181.0,
+     202.5,
      236.3,
      229.3,
      205.7,
      180.7,
      201.0,
-     213.0,
-     226.5,
+     182.7,
+     187.7,
      232.8,
      214.2,
      187.5,
@@ -46232,11 +46230,11 @@
      155.2,
      126.2,
      109.5,
-     129.2
+     129.2,
+     108.5,
+     133.2
     ],
     "value": [
-     304,
-     343,
      294,
      286,
      242,
@@ -46289,8 +46287,10 @@
      136,
      82,
      99,
-     null,
-     null
+     111,
+     90,
+     74,
+     103
     ]
    },
    "region:국내": {
@@ -46309,22 +46309,20 @@
      null,
      null,
      null,
-     2502.5,
-     2901.0,
      3539.5,
      2031.0,
      2094.5,
      1587.5,
      1721.0,
-     2267.0,
-     2646.7,
+     2047.5,
+     2371.5,
      3020.0,
      1904.0,
      1875.3,
      1586.7,
      4476.0,
-     2683.5,
-     3374.5,
+     2676.0,
+     3433.7,
      5012.8,
      2878.0,
      3037.5,
@@ -46350,11 +46348,11 @@
      3187.8,
      3412.8,
      2456.2,
-     1998.0
+     1998.0,
+     2607.5,
+     3710.8
     ],
     "value": [
-     2706,
-     3197,
      3718,
      2157,
      2126,
@@ -46408,7 +46406,9 @@
      1762,
      2017,
      1826,
-     1351
+     1351,
+     1793,
+     3282
     ]
    },
    "region:해외": {
@@ -46427,22 +46427,20 @@
      null,
      null,
      null,
-     256.5,
-     281.5,
      257.0,
      254.0,
      226.5,
      200.0,
      216.0,
-     222.0,
-     249.3,
+     181.0,
+     202.5,
      236.3,
      229.3,
      205.7,
      180.7,
      201.0,
-     213.0,
-     226.5,
+     182.7,
+     187.7,
      232.8,
      214.2,
      187.5,
@@ -46468,11 +46466,11 @@
      155.2,
      126.2,
      109.5,
-     129.2
+     129.2,
+     108.5,
+     133.2
     ],
     "value": [
-     304,
-     343,
      294,
      286,
      242,
@@ -46525,8 +46523,10 @@
      136,
      82,
      99,
-     null,
-     null
+     111,
+     90,
+     74,
+     103
     ]
    }
   },
@@ -46548,22 +46548,20 @@
       null,
       null,
       null,
-      6.5,
-      11.5,
       17.5,
       9.5,
       5.5,
       7.5,
       11.0,
-      6.7,
-      10.7,
+      4.5,
+      9.0,
       18.7,
       9.0,
       4.0,
       6.0,
       15.0,
-      8.0,
-      11.5,
+      7.0,
+      10.7,
       47.5,
       27.5,
       15.0,
@@ -46589,11 +46587,11 @@
       33.8,
       23.5,
       15.2,
-      10.2
+      10.2,
+      15.5,
+      17.0
      ],
      "value": [
-      11,
-      14,
       15,
       9,
       7,
@@ -46647,7 +46645,9 @@
       12,
       14,
       11,
-      8
+      8,
+      5,
+      7
      ]
     },
     "복귀 · 신규 표현": {
@@ -46666,22 +46666,20 @@
       null,
       null,
       null,
-      51.0,
-      48.0,
       59.5,
       30.0,
       28.0,
       32.5,
       25.5,
-      44.7,
-      42.0,
+      39.0,
+      38.0,
       56.7,
       30.3,
       25.7,
       28.7,
       71.0,
-      69.2,
-      79.0,
+      73.7,
+      88.7,
       115.2,
       78.2,
       55.0,
@@ -46707,11 +46705,11 @@
       102.2,
       75.8,
       72.8,
-      64.5
+      64.5,
+      69.8,
+      78.2
      ],
      "value": [
-      56,
-      50,
       73,
       29,
       28,
@@ -46765,7 +46763,9 @@
       31,
       31,
       28,
-      28
+      28,
+      25,
+      22
      ]
     },
     "이탈 표현": {
@@ -46784,22 +46784,20 @@
       null,
       null,
       null,
-      17.5,
-      15.5,
       10.5,
       6.0,
       4.5,
       10.0,
       5.5,
-      17.0,
-      15.3,
+      18.5,
+      14.5,
       9.0,
       6.0,
       5.3,
       10.3,
       16.0,
-      18.2,
-      16.2,
+      19.7,
+      16.0,
       20.5,
       16.2,
       15.0,
@@ -46825,11 +46823,11 @@
       16.2,
       17.2,
       16.0,
-      9.2
+      9.2,
+      13.5,
+      17.2
      ],
      "value": [
-      14,
-      17,
       11,
       4,
       5,
@@ -46883,7 +46881,9 @@
       1,
       2,
       10,
-      2
+      2,
+      4,
+      3
      ]
     }
    },
@@ -46904,22 +46904,20 @@
       null,
       null,
       null,
-      4.5,
-      4.0,
       2.0,
       4.5,
       4.0,
       0.5,
       3.0,
-      3.7,
-      3.0,
+      2.5,
+      2.5,
       1.7,
       4.3,
       4.3,
       1.3,
       2.7,
-      3.5,
-      3.8,
+      2.7,
+      3.7,
       2.8,
       3.5,
       3.8,
@@ -46945,11 +46943,11 @@
       4.2,
       1.5,
       1.2,
-      1.5
+      1.5,
+      0.8,
+      1.0
      ],
      "value": [
-      6,
-      4,
       2,
       4,
       4,
@@ -47002,8 +47000,10 @@
       1,
       0,
       2,
-      null,
-      null
+      2,
+      1,
+      0,
+      1
      ]
     },
     "복귀 · 신규 표현": {
@@ -47022,22 +47022,20 @@
       null,
       null,
       null,
-      1.0,
-      0.0,
       1.5,
       1.0,
       2.0,
       0.5,
       0.0,
-      1.7,
-      0.7,
+      2.0,
+      1.0,
       1.3,
       0.7,
       1.3,
       0.3,
       0.0,
-      1.5,
-      0.5,
+      1.7,
+      0.7,
       1.0,
       0.5,
       1.0,
@@ -47063,11 +47061,11 @@
       1.0,
       0.2,
       0.2,
-      2.0
+      2.0,
+      0.5,
+      0.0
      ],
      "value": [
-      1,
-      0,
       0,
       1,
       3,
@@ -47120,8 +47118,10 @@
       0,
       0,
       1,
-      null,
-      null
+      1,
+      1,
+      1,
+      1
      ]
     },
     "이탈 표현": {
@@ -47140,22 +47140,20 @@
       null,
       null,
       null,
-      2.5,
-      1.5,
       2.0,
       1.5,
       0.5,
       1.0,
       0.0,
-      1.7,
-      1.7,
+      1.0,
+      1.5,
       1.3,
       1.0,
       1.0,
       0.7,
       0.7,
-      2.8,
-      1.5,
+      2.7,
+      1.3,
       1.2,
       1.0,
       1.0,
@@ -47181,11 +47179,11 @@
       1.8,
       0.8,
       1.2,
-      0.8
+      0.8,
+      0.8,
+      1.8
      ],
      "value": [
-      3,
-      2,
       2,
       0,
       0,
@@ -47238,8 +47236,10 @@
       0,
       0,
       1,
-      null,
-      null
+      1,
+      0,
+      0,
+      0
      ]
     }
    }
@@ -75659,7 +75659,7 @@
   "steam": [],
   "steam_check": null
  },
- "generated_at": "2026-12-14T03:25:02+09:00",
+ "generated_at": "2026-12-16T22:09:10+09:00",
  "holiday_excluded_weeks": [],
  "holidays": {
   "2026-07-13": [
@@ -76161,11 +76161,11 @@
   "spend": {
    "본문 정독": 11.16,
    "분류": 15.85,
-   "새 이슈 찾기": 0.43,
+   "새 이슈 찾기": 0.44,
    "시범 · 모델 비교": 0.65,
    "주제 설명": 0.55,
    "통합 이슈 요약": 0.41,
-   "판단 초안": 5.01
+   "판단 초안": 5.51
   }
  },
  "metrics": [
@@ -77072,7 +77072,7 @@
    0.63,
    0.601,
    0.441,
-   null
+   0.526
   ]
  },
  "recommend": {},
@@ -103392,18 +103392,18 @@
         "sentiment": "neu",
         "title": "각인키나 서버창고이동 가능하게해라",
         "url": "https://www.inven.co.kr/board/aion2/6388/312515",
-        "views": 2708
+        "views": 3099
        },
        {
         "board": "자유 게시판",
-        "comments": 5,
+        "comments": 11,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "조회",
         "sentiment": "neu",
         "title": "각인 키나 계정 공유로 안되는(안 바뀌는) 이유 알려드림",
         "url": "https://www.inven.co.kr/board/aion2/6388/312705",
-        "views": 1336
+        "views": 2772
        }
       ]
      },
@@ -103441,7 +103441,7 @@
         "sentiment": "neg",
         "title": "초월 비각인 키나 획득 횟수 절라 조금이네",
         "url": "https://arca.live/b/aion2/192021644",
-        "views": 128
+        "views": 136
        }
       ]
      },
@@ -103530,23 +103530,23 @@
         "board": "아이온2 채널",
         "comments": 11,
         "community": "아카라이브",
+        "date": "2026-12-13",
+        "pick": "댓글",
+        "sentiment": "neu",
+        "title": "님들 유일에서 영웅장비로 계승시킬때",
+        "url": "https://arca.live/b/aion2/192063543",
+        "views": 140
+       },
+       {
+        "board": "아이온2 채널",
+        "comments": 11,
+        "community": "아카라이브",
         "date": "2026-12-11",
         "pick": "댓글",
         "sentiment": "neu",
         "title": "상의 투구 장갑 신발 중에 뭐부터 계승함?",
         "url": "https://arca.live/b/aion2/191838827",
         "views": 107
-       },
-       {
-        "board": "아이온2 채널",
-        "comments": 10,
-        "community": "아카라이브",
-        "date": "2026-12-13",
-        "pick": "댓글",
-        "sentiment": "neu",
-        "title": "님들 유일에서 영웅장비로 계승시킬때",
-        "url": "https://arca.live/b/aion2/192063543",
-        "views": 111
        },
        {
         "board": "아이온2 채널",
@@ -103673,7 +103673,7 @@
         "sentiment": "neg",
         "title": "오늘의 글섭- 무과금은 마석작을 못하는데스",
         "url": "https://arca.live/b/aion2/191938697",
-        "views": 101
+        "views": 106
        }
       ]
      },
@@ -103883,7 +103883,7 @@
         "sentiment": "neg",
         "title": "아 브로치 마석옵 바꾼다고 1억썻다",
         "url": "https://arca.live/b/aion2/192013010",
-        "views": 120
+        "views": 126
        },
        {
         "board": "아이온2 채널",
@@ -103905,7 +103905,7 @@
         "sentiment": "neg",
         "title": "오늘의 글섭- 무과금은 마석작을 못하는데스",
         "url": "https://arca.live/b/aion2/191938697",
-        "views": 101
+        "views": 106
        }
       ]
      },
@@ -103958,14 +103958,14 @@
        },
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 2,
+        "comments": 10,
         "community": "디시인사이드",
-        "date": "2026-12-08",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "pos",
-        "title": "피증류 네줄 레전드 마석떳냐 ㅋㅋㅋ",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3183013",
-        "views": 504
+        "sentiment": "neu",
+        "title": "영마석 열심히 모으기",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192808",
+        "views": 520
        }
       ]
      }
@@ -104005,7 +104005,7 @@
         "sentiment": "neu",
         "title": "글섭 마이너스 키나 얘들 제제사항 추가",
         "url": "https://www.inven.co.kr/board/aion2/6388/312487",
-        "views": 2077
+        "views": 2160
        }
       ]
      },
@@ -104153,7 +104153,7 @@
         "sentiment": "pos",
         "title": "9패스 완료했어요 ㄷㄷ",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192187",
-        "views": 363
+        "views": 374
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -104397,7 +104397,7 @@
         "sentiment": "neg",
         "title": "아씨발 지켈좆같네 서버이전 언제열림?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192511",
-        "views": 642
+        "views": 680
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -104419,7 +104419,7 @@
         "sentiment": "neu",
         "title": "와 시발 서버이전 실화임?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191753",
-        "views": 1654
+        "views": 1757
        }
       ]
      }
@@ -104497,7 +104497,7 @@
         "sentiment": "neu",
         "title": "귀찮아서 적당히 휘갈기는 수호 스티그마 공?략",
         "url": "https://arca.live/b/aion2/191934813",
-        "views": 112
+        "views": 125
        }
       ]
      },
@@ -104615,7 +104615,7 @@
         "sentiment": "neg",
         "title": "신규아르카나 기원이거 기간제던데",
         "url": "https://www.inven.co.kr/board/aion2/6388/312586",
-        "views": 799
+        "views": 880
        }
       ]
      },
@@ -104631,7 +104631,7 @@
         "sentiment": "neu",
         "title": "아르카나 열쇠 한스텟에 5번 몰빵으로 붙네",
         "url": "https://arca.live/b/aion2/192048780",
-        "views": 128
+        "views": 142
        },
        {
         "board": "아이온2 채널",
@@ -104653,7 +104653,7 @@
         "sentiment": "neu",
         "title": "귀찮아서 적당히 휘갈기는 수호 아르카나 공?략",
         "url": "https://arca.live/b/aion2/191935261",
-        "views": 104
+        "views": 119
        }
       ]
      },
@@ -104785,14 +104785,14 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 69,
+        "comments": 70,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "진심 오드 에너지양이 너무 적다.",
         "url": "https://www.inven.co.kr/board/aion2/6388/312702",
-        "views": 1026
+        "views": 1328
        },
        {
         "board": "자유 게시판",
@@ -104863,7 +104863,7 @@
         "sentiment": "neg",
         "title": "오드에너지 너무 버겁게 느껴짐...ㅎㅎ",
         "url": "https://arca.live/b/aion2/192030896",
-        "views": 142
+        "views": 156
        }
       ]
      },
@@ -105001,7 +105001,7 @@
         "sentiment": "neu",
         "title": "이제 의상 복각 끝인가",
         "url": "https://arca.live/b/aion2/192038533",
-        "views": 183
+        "views": 219
        }
       ]
      },
@@ -105057,7 +105057,7 @@
         "sentiment": "neg",
         "title": "각인키나 옴기게해달라는건 걍 작업장아님?",
         "url": "https://www.inven.co.kr/board/aion2/6388/312555",
-        "views": 579
+        "views": 618
        },
        {
         "board": "자유 게시판",
@@ -105072,14 +105072,14 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 7,
+        "comments": 5,
         "community": "인벤",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "pick": "조회",
-        "sentiment": "neg",
-        "title": "이게 겜이냐 작업장이냐",
-        "url": "https://www.inven.co.kr/board/aion2/6388/312477",
-        "views": 3207
+        "sentiment": "neu",
+        "title": "게임에 중국인, 작업장 있을순 있어 OK",
+        "url": "https://www.inven.co.kr/board/aion2/6388/312491",
+        "views": 3363
        }
       ]
      },
@@ -105095,7 +105095,7 @@
         "sentiment": "neu",
         "title": "매크로 살면서 한번도 안써봤는데",
         "url": "https://arca.live/b/aion2/191941617",
-        "views": 128
+        "views": 129
        },
        {
         "board": "아이온2 채널",
@@ -105133,7 +105133,7 @@
         "sentiment": "neu",
         "title": "검성은 스킬 매크로(마매x) 어떻게 설정함?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191923",
-        "views": 212
+        "views": 226
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -105271,7 +105271,7 @@
         "sentiment": "neg",
         "title": "제작템 << 가는 순간 개호구 개쳐물림",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191377",
-        "views": 542
+        "views": 563
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -105338,7 +105338,7 @@
         "sentiment": "pos",
         "title": "본캐 드디어 유일 브로치먹어서 5돌햇는데",
         "url": "https://arca.live/b/aion2/192100239",
-        "views": 106
+        "views": 158
        },
        {
         "board": "아이온2 채널",
@@ -105376,29 +105376,29 @@
         "sentiment": "neu",
         "title": "팬던트 1강당 어느정도 오름..?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191161",
-        "views": 491
+        "views": 502
        },
        {
         "board": "아이온2 마이너 갤러리",
         "comments": 17,
         "community": "디시인사이드",
-        "date": "2026-12-11",
-        "pick": "댓글",
-        "sentiment": "neg",
-        "title": "펜던트 20도 아닌데 6돌먼저 한애들은 뭐야??",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3190192",
-        "views": 501
-       },
-       {
-        "board": "아이온2 마이너 갤러리",
-        "comments": 16,
-        "community": "디시인사이드",
         "date": "2026-12-12",
-        "pick": "조회",
+        "pick": "댓글",
         "sentiment": "neu",
         "title": "글섭은 브로치를 원정에서 획득할 수 있네",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191530",
-        "views": 3708
+        "views": 4385
+       },
+       {
+        "board": "아이온2 마이너 갤러리",
+        "comments": 11,
+        "community": "디시인사이드",
+        "date": "2026-12-12",
+        "pick": "조회",
+        "sentiment": "pos",
+        "title": "의외로 팬던트가 효율이좋네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191190",
+        "views": 697
        }
       ]
      }
@@ -105416,7 +105416,7 @@
         "sentiment": "neu",
         "title": "각인키나 서버창고이동 가능하게해라",
         "url": "https://www.inven.co.kr/board/aion2/6388/312515",
-        "views": 2708
+        "views": 3099
        },
        {
         "board": "자유 게시판",
@@ -105454,7 +105454,7 @@
         "sentiment": "neg",
         "title": "키나 왜안벌리지하고.......아무생각없이 계속 돌고있었는데...나 바보임?",
         "url": "https://arca.live/b/aion2/192031232",
-        "views": 294
+        "views": 320
        },
        {
         "board": "아이온2 채널",
@@ -105503,7 +105503,7 @@
         "sentiment": "neg",
         "title": "키나 사기당함...",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3193286",
-        "views": 462
+        "views": 513
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -105532,7 +105532,7 @@
         "sentiment": "neu",
         "title": "이펫들 어디서 구하나유",
         "url": "https://www.inven.co.kr/board/aion2/6388/312568",
-        "views": 1161
+        "views": 1291
        },
        {
         "board": "자유 게시판",
@@ -105581,7 +105581,7 @@
         "sentiment": "neu",
         "title": "펫작 2배이벤트때",
         "url": "https://arca.live/b/aion2/192086797",
-        "views": 82
+        "views": 107
        },
        {
         "board": "아이온2 채널",
@@ -105685,14 +105685,14 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 38,
+        "comments": 68,
         "community": "인벤",
-        "date": "2026-12-07",
+        "date": "2026-12-13",
         "pick": "조회",
         "sentiment": "neg",
-        "title": "840k마도가 960k풀도궁성을따네?",
-        "url": "https://www.inven.co.kr/board/aion2/6388/310745",
-        "views": 4575
+        "title": "우루구구 살성보다 원딜이 좆같은게",
+        "url": "https://www.inven.co.kr/board/aion2/6388/312715",
+        "views": 4633
        }
       ]
      },
@@ -105739,25 +105739,25 @@
       "posts": [
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 106,
+        "comments": 105,
         "community": "디시인사이드",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "나는 솔플할거면 rpg왜 하냐는 사람들이 제일 이해가 안감",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191316",
-        "views": 755
+        "views": 767
        },
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 63,
+        "comments": 86,
         "community": "디시인사이드",
-        "date": "2026-12-11",
+        "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
-        "title": "돈 쓰기 싫어요 시간도 쓰기 싫어요 근데",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3190328",
-        "views": 5849
+        "title": "뉴비입장에서 레기온이 너무 벽느껴지노",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192804",
+        "views": 7098
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -105855,14 +105855,14 @@
       "posts": [
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 106,
+        "comments": 105,
         "community": "디시인사이드",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "나는 솔플할거면 rpg왜 하냐는 사람들이 제일 이해가 안감",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191316",
-        "views": 755
+        "views": 767
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -105957,12 +105957,12 @@
         "board": "아이온2 채널",
         "comments": 2,
         "community": "아카라이브",
-        "date": "2026-12-10",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "pos",
-        "title": "마도 지화 화기 버그 고쳐짐 ?ㅅ?",
-        "url": "https://arca.live/b/aion2/191734415",
-        "views": 70
+        "sentiment": "neg",
+        "title": "우루구구 돌다가 빡쳐서 버그문의 때림",
+        "url": "https://arca.live/b/aion2/192095794",
+        "views": 95
        }
       ]
      },
@@ -106062,7 +106062,7 @@
         "sentiment": "neg",
         "title": "새싹퍼주기를 그만하든가",
         "url": "https://www.inven.co.kr/board/aion2/6388/312486",
-        "views": 3686
+        "views": 4055
        }
       ]
      },
@@ -106109,14 +106109,14 @@
       "posts": [
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 61,
+        "comments": 86,
         "community": "디시인사이드",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "뉴비입장에서 레기온이 너무 벽느껴지노",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192804",
-        "views": 3909
+        "views": 7098
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -106178,7 +106178,7 @@
         "sentiment": "neg",
         "title": "게임 접음 ㅅㄱ",
         "url": "https://www.inven.co.kr/board/aion2/6388/312492",
-        "views": 1606
+        "views": 1633
        }
       ]
      },
@@ -106265,14 +106265,14 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 41,
+        "comments": 68,
         "community": "인벤",
-        "date": "2026-12-08",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "neu",
-        "title": "전후피 통합은 원딜 상향아님?",
-        "url": "https://www.inven.co.kr/board/aion2/6388/311324",
-        "views": 4615
+        "sentiment": "neg",
+        "title": "우루구구 살성보다 원딜이 좆같은게",
+        "url": "https://www.inven.co.kr/board/aion2/6388/312715",
+        "views": 4633
        }
       ]
      },
@@ -106415,7 +106415,7 @@
         "sentiment": "neg",
         "title": "근데 에라쿠스 초월 1단에서 dps 100만+ 이런거 방제 자주 걸던데",
         "url": "https://arca.live/b/aion2/192006300",
-        "views": 99
+        "views": 101
        },
        {
         "board": "아이온2 채널",
@@ -106602,25 +106602,25 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 69,
+        "comments": 70,
         "community": "인벤",
         "date": "2026-12-13",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "진심 오드 에너지양이 너무 적다.",
         "url": "https://www.inven.co.kr/board/aion2/6388/312702",
-        "views": 1026
+        "views": 1328
        },
        {
         "board": "자유 게시판",
-        "comments": 43,
+        "comments": 45,
         "community": "인벤",
         "date": "2026-12-12",
         "pick": "조회",
         "sentiment": "neu",
         "title": "우루구구 쳐모이라고 했다?",
         "url": "https://www.inven.co.kr/board/aion2/6388/312538",
-        "views": 4513
+        "views": 5313
        }
       ]
      },
@@ -106631,23 +106631,23 @@
         "board": "아이온2 채널",
         "comments": 28,
         "community": "아카라이브",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": "neu",
+        "title": "펌)회랑 드디어 삭제한다는데?",
+        "url": "https://arca.live/b/aion2/191949544",
+        "views": 492
+       },
+       {
+        "board": "아이온2 채널",
+        "comments": 28,
+        "community": "아카라이브",
         "date": "2026-12-07",
         "pick": "댓글",
         "sentiment": "neu",
         "title": "오직 '뉴비에게만' 필요한 미세 팁들",
         "url": "https://arca.live/b/aion2/191489278",
         "views": 447
-       },
-       {
-        "board": "아이온2 채널",
-        "comments": 28,
-        "community": "아카라이브",
-        "date": "2026-12-10",
-        "pick": "댓글",
-        "sentiment": "neg",
-        "title": "컨텐츠 안먹는 사람이 많구나....",
-        "url": "https://arca.live/b/aion2/191737096",
-        "views": 250
        },
        {
         "board": "아이온2 채널",
@@ -106729,14 +106729,14 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 7,
+        "comments": 5,
         "community": "인벤",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "pick": "조회",
-        "sentiment": "neg",
-        "title": "이게 겜이냐 작업장이냐",
-        "url": "https://www.inven.co.kr/board/aion2/6388/312477",
-        "views": 3207
+        "sentiment": "neu",
+        "title": "게임에 중국인, 작업장 있을순 있어 OK",
+        "url": "https://www.inven.co.kr/board/aion2/6388/312491",
+        "views": 3363
        }
       ]
      },
@@ -106763,7 +106763,7 @@
         "sentiment": "neg",
         "title": "키나 왜안벌리지하고.......아무생각없이 계속 돌고있었는데...나 바보임?",
         "url": "https://arca.live/b/aion2/192031232",
-        "views": 294
+        "views": 320
        },
        {
         "board": "아이온2 채널",
@@ -106890,7 +106890,7 @@
         "sentiment": "pos",
         "title": "본캐 드디어 유일 브로치먹어서 5돌햇는데",
         "url": "https://arca.live/b/aion2/192100239",
-        "views": 106
+        "views": 158
        },
        {
         "board": "아이온2 채널",
@@ -107021,14 +107021,14 @@
        },
        {
         "board": "아이온2 채널",
-        "comments": 12,
+        "comments": 5,
         "community": "아카라이브",
-        "date": "2026-12-09",
+        "date": "2026-12-13",
         "pick": "조회",
-        "sentiment": "neg",
-        "title": "왜 신규의상이 없는 것",
-        "url": "https://arca.live/b/aion2/191633637",
-        "views": 195
+        "sentiment": "neu",
+        "title": "이제 의상 복각 끝인가",
+        "url": "https://arca.live/b/aion2/192038533",
+        "views": 219
        }
       ]
      },
@@ -107099,14 +107099,14 @@
        },
        {
         "board": "자유 게시판",
-        "comments": 22,
+        "comments": 15,
         "community": "인벤",
-        "date": "2026-12-08",
+        "date": "2026-12-12",
         "pick": "조회",
         "sentiment": "neg",
-        "title": "중첩x 제발 그만좀해주세요 디렉터님",
-        "url": "https://www.inven.co.kr/board/aion2/6388/311421",
-        "views": 4237
+        "title": "진짜 타게임 쇼케 볼때마다",
+        "url": "https://www.inven.co.kr/board/aion2/6388/312570",
+        "views": 4270
        }
       ]
      },
@@ -107171,7 +107171,7 @@
         "sentiment": "neg",
         "title": "아씨발 지켈좆같네 서버이전 언제열림?",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192511",
-        "views": 642
+        "views": 680
        },
        {
         "board": "아이온2 마이너 갤러리",
@@ -107385,36 +107385,36 @@
       "posts": [
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 106,
+        "comments": 105,
         "community": "디시인사이드",
         "date": "2026-12-12",
         "pick": "댓글",
         "sentiment": "neg",
         "title": "나는 솔플할거면 rpg왜 하냐는 사람들이 제일 이해가 안감",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191316",
-        "views": 755
+        "views": 767
        },
        {
         "board": "아이온2 마이너 갤러리",
-        "comments": 68,
-        "community": "디시인사이드",
-        "date": "2026-12-12",
-        "pick": "댓글",
-        "sentiment": "neu",
-        "title": "그니까 지켈 아리엘 요약하면 이거죠?",
-        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192583",
-        "views": 963
-       },
-       {
-        "board": "아이온2 마이너 갤러리",
-        "comments": 61,
+        "comments": 86,
         "community": "디시인사이드",
         "date": "2026-12-13",
-        "pick": "조회",
+        "pick": "댓글",
         "sentiment": "neg",
         "title": "뉴비입장에서 레기온이 너무 벽느껴지노",
         "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192804",
-        "views": 3909
+        "views": 7098
+       },
+       {
+        "board": "아이온2 마이너 갤러리",
+        "comments": 17,
+        "community": "디시인사이드",
+        "date": "2026-12-08",
+        "pick": "조회",
+        "sentiment": "neu",
+        "title": "★현실적인 현재 서버 티어",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3185317",
+        "views": 2505
        }
       ]
      }
@@ -114282,6 +114282,519 @@
         "sentiment": "neg",
         "title": "Corrroded coins change why?",
         "url": "https://www.reddit.com/r/aion2/comments/1yatc2t/",
+        "views": null
+       }
+      ]
+     }
+    ]
+   },
+   "2026-12-07": {
+    "group:강화 · 돌파 · 계승": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 10,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Spiritmaster Chalice. Would you consider using it and trying to get around the missing skill points from accessories? Idk if it's even worth enhancing to +5 to see which skill I get. Is chalice without any enhancements to elemental fusion and/or combustion worth it?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yi80iw/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 7,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "AION 2 Global: New Heroic Gear – Everything You Need to Know | Transfer, Soulbinding & Enchanting",
+        "url": "https://www.reddit.com/r/aion2/comments/1yj2dhd/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:과금 · 큐나": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 42,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Even gigawhales are leaving Aion 2. The problem was never the whales, but the game's design",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygn6en/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 14,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Quna gone?",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygdqk2/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:날개": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 23,
+        "community": "레딧",
+        "date": "2026-12-10",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Are talisra wings staying in season 2?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yh7s0y/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 15,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Talisra Seasonal Wings?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yhygaj/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:멤버십 · 패스": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 150,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Season 1 Progress with 3 Alts and Sub only",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygngzz/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 118,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Counterarguments to literally everything this sub loves to bitch about",
+        "url": "https://www.reddit.com/r/aion2/comments/1yg9dwy/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:버스": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 31,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "4 days until Season 2 (Dec 16): Quick reminder on what NC confirmed resets vs carries over",
+        "url": "https://www.reddit.com/r/aion2/comments/1yj2z2l/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:서버 이전": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 16,
+        "community": "레딧",
+        "date": "2026-12-07",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Suggestion to NCSOFT: Regional Server Transfer for AION 2",
+        "url": "https://www.reddit.com/r/aion2/comments/1yexjwk/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 8,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "When will server transfers be re-activated?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yijwn1/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:스티그마": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 51,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Was it a mistake to buy Daevanion instead of Stigma Points?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yiblqa/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 9,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Maximum levels for the 5 stigmas",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygnc18/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:아르카나": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 5,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "AION 2 Global Season 2: Good & Bad Changes from KR? | Heroic Gear, Wing Enchant, Solo Dungeons, New Arcana System, 5 LVL Pets",
+        "url": "https://www.reddit.com/r/aion2/comments/1yi7a7f/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 5,
+        "community": "레딧",
+        "date": "2026-12-08",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Cant Enhance Leveld up Arcana Cards",
+        "url": "https://www.reddit.com/r/aion2/comments/1yfos7f/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:외형 · 의상": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 17,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "New S2 Abyss Shop - Will there be a new pvp skin set for medals? Pls no...",
+        "url": "https://www.reddit.com/r/aion2/comments/1yj3dnb/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 13,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Outfit loaded: 0%",
+        "url": "https://www.reddit.com/r/aion2/comments/1yiqcu9/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:작업장 · 매크로": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 76,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Macro in Season 2",
+        "url": "https://www.reddit.com/r/aion2/comments/1yiehzt/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 38,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "NCSoft killed R-M-T, and now every regular player is just botting for themselves. Why are we still playing manually?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yj2laf/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:장비 제작": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 99,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "For everyone who still thinks crafted gear makes a massive difference",
+        "url": "https://www.reddit.com/r/aion2/comments/1yfzj8g/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 72,
+        "community": "레딧",
+        "date": "2026-12-13",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "3 days before new season. would you craft?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yjujav/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:장신구": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 10,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Spiritmaster Chalice. Would you consider using it and trying to get around the missing skill points from accessories? Idk if it's even worth enhancing to +5 to see which skill I get. Is chalice without any enhancements to elemental fusion and/or combustion worth it?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yi80iw/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 0,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Will new players who join / alts get fire-temple accessories/fericious gear way easier than we did?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yiwtwj/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:키나 · 거래소": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 52,
+        "community": "레딧",
+        "date": "2026-12-10",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "An unpopular suggestion for S2 from someone who worked in game operations in Asian market",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygvj41/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 43,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Let people sell Odyle Energy on the market instead of selling it for Bound Kina",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygie3p/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "group:펫": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 20,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Worth it to buy ALL pets from black cloud merchant?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yg6uno/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 17,
+        "community": "레딧",
+        "date": "2026-12-09",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "maxed out all the farmable pets(Altgard,Verteron,Abyss)",
+        "url": "https://www.reddit.com/r/aion2/comments/1ygliks/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "posts": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 292,
+        "community": "레딧",
+        "date": "2026-12-07",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Time to Uninstall?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yehqg7/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 256,
+        "community": "레딧",
+        "date": "2026-12-10",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Absolutely the worst community ever.",
+        "url": "https://www.reddit.com/r/aion2/comments/1yhjsy3/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "signal:버그 신호": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 31,
+        "community": "레딧",
+        "date": "2026-12-12",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Game loading error",
+        "url": "https://www.reddit.com/r/aion2/comments/1yixlcx/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 13,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Is it just me or PvP netcode needs a huge overhaul.",
+        "url": "https://www.reddit.com/r/aion2/comments/1yhyjfd/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "signal:복귀 · 신규 표현": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 27,
+        "community": "레딧",
+        "date": "2026-12-11",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Season 2 - New Player Experience \"Sprout\" is coming to Global",
+        "url": "https://www.reddit.com/r/aion2/comments/1yi9k27/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 5,
+        "community": "레딧",
+        "date": "2026-12-13",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "What should he do ? As returning player",
+        "url": "https://www.reddit.com/r/aion2/comments/1yjphkh/",
+        "views": null
+       }
+      ]
+     }
+    ],
+    "signal:이탈 표현": [
+     {
+      "community": "레딧",
+      "posts": [
+       {
+        "board": "r/aion2",
+        "comments": 292,
+        "community": "레딧",
+        "date": "2026-12-07",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Time to Uninstall?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yehqg7/",
+        "views": null
+       },
+       {
+        "board": "r/aion2",
+        "comments": 162,
+        "community": "레딧",
+        "date": "2026-12-08",
+        "pick": "댓글",
+        "sentiment": null,
+        "title": "Vibe Check - If You Do Quit, Why?",
+        "url": "https://www.reddit.com/r/aion2/comments/1yfef8x/",
         "views": null
        }
       ]
@@ -126480,6 +126993,17 @@
      "reps": [
       {
        "board": "아이온2 마이너 갤러리",
+       "comments": 48,
+       "community": "디시인사이드",
+       "date": "2026-12-13",
+       "pick": "댓글",
+       "sentiment": "neg",
+       "title": "코치룽인데 그냥 이새끼들은 뿔2개쳐먹는게 최우선임 ㅋㅋㅋㅋㅋㅋㅋ",
+       "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3193753",
+       "views": 621
+      },
+      {
+       "board": "아이온2 마이너 갤러리",
        "comments": 47,
        "community": "디시인사이드",
        "date": "2026-12-12",
@@ -126487,18 +127011,7 @@
        "sentiment": "neg",
        "title": "코치룽 인원이 이슈타르한테 악랄하게하는 이유",
        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191056",
-       "views": 1057
-      },
-      {
-       "board": "아이온2 마이너 갤러리",
-       "comments": 47,
-       "community": "디시인사이드",
-       "date": "2026-12-13",
-       "pick": "댓글",
-       "sentiment": "neg",
-       "title": "애들은 코치룽 까내리기 바쁜듯.ㅋㅋㅋ",
-       "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192883",
-       "views": 633
+       "views": 1069
       }
      ],
      "word": "코치룽"
@@ -126634,7 +127147,7 @@
        "sentiment": "neg",
        "title": "요즘 트리 서버가 키갈 한테 계속 입터는 이유가",
        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3191043",
-       "views": 521
+       "views": 535
       }
      ],
      "word": "키갈"
@@ -126691,7 +127204,7 @@
        "sentiment": "unk",
        "title": "루챌 타이틀 따면서 느낀점은",
        "url": "https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3192056",
-       "views": 392
+       "views": 421
       },
       {
        "board": "아이온2 마이너 갤러리",
@@ -126752,14 +127265,14 @@
      "reps": [
       {
        "board": "자유 게시판",
-       "comments": 69,
+       "comments": 70,
        "community": "인벤",
        "date": "2026-12-13",
        "pick": "댓글",
        "sentiment": "neg",
        "title": "진심 오드 에너지양이 너무 적다.",
        "url": "https://www.inven.co.kr/board/aion2/6388/312702",
-       "views": 1026
+       "views": 1328
       },
       {
        "board": "자유 게시판",
@@ -131825,6 +132338,348 @@
      ],
      "word": "coins"
     }
+   ],
+   "2026-12-07": [
+    {
+     "base": 14.0,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 63,
+     "groups": [],
+     "new": false,
+     "ratio": 4.5,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 175,
+       "community": "레딧",
+       "date": "2026-12-08",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Livestream canceled, Season 2 Preview article will go live on Dec 11th",
+       "url": "https://www.reddit.com/r/aion2/comments/1yfqm64/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 159,
+       "community": "레딧",
+       "date": "2026-12-11",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Rule Enforcement: Abyss, Arena and Season Rewards Restrictions, Multiple Banwaves",
+       "url": "https://www.reddit.com/r/aion2/comments/1yid8fs/",
+       "views": null
+      }
+     ],
+     "word": "season"
+    },
+    {
+     "base": 1.1,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 9,
+     "groups": [],
+     "new": false,
+     "ratio": 8.0,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 57,
+       "community": "레딧",
+       "date": "2026-12-10",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Triniel EU just Stole Siel EU's Gartua Painting",
+       "url": "https://www.reddit.com/r/aion2/comments/1ygyx9b/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 25,
+       "community": "레딧",
+       "date": "2026-12-13",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Ez 2-1, Merry x-mas Triniel",
+       "url": "https://www.reddit.com/r/aion2/comments/1yjloz6/",
+       "views": null
+      }
+     ],
+     "word": "triniel"
+    },
+    {
+     "base": 1.0,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 8,
+     "groups": [],
+     "new": false,
+     "ratio": 8.0,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 175,
+       "community": "레딧",
+       "date": "2026-12-08",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Livestream canceled, Season 2 Preview article will go live on Dec 11th",
+       "url": "https://www.reddit.com/r/aion2/comments/1yfqm64/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 102,
+       "community": "레딧",
+       "date": "2026-12-09",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Patch Notes Dec 8",
+       "url": "https://www.reddit.com/r/aion2/comments/1ygl48a/",
+       "views": null
+      }
+     ],
+     "word": "dec"
+    },
+    {
+     "base": 1.2,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 8,
+     "groups": [],
+     "new": false,
+     "ratio": 6.4,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 191,
+       "community": "레딧",
+       "date": "2026-12-09",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "This is my guess to why they cancelled the livestream.",
+       "url": "https://www.reddit.com/r/aion2/comments/1ygivwg/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 175,
+       "community": "레딧",
+       "date": "2026-12-08",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Livestream canceled, Season 2 Preview article will go live on Dec 11th",
+       "url": "https://www.reddit.com/r/aion2/comments/1yfqm64/",
+       "views": null
+      }
+     ],
+     "word": "livestream"
+    },
+    {
+     "base": 0.4,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 7,
+     "groups": [],
+     "new": false,
+     "ratio": 18.7,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 104,
+       "community": "레딧",
+       "date": "2026-12-13",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "[Season 1] [Abyss] Europe Regional Standings",
+       "url": "https://www.reddit.com/r/aion2/comments/1yjg6hz/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 40,
+       "community": "레딧",
+       "date": "2026-12-13",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "[Season 1] [Abyss] North America - East Regional Standings",
+       "url": "https://www.reddit.com/r/aion2/comments/1yjo16n/",
+       "views": null
+      }
+     ],
+     "word": "regional"
+    },
+    {
+     "base": 0.0,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 5,
+     "groups": [],
+     "new": true,
+     "ratio": null,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 104,
+       "community": "레딧",
+       "date": "2026-12-13",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "[Season 1] [Abyss] Europe Regional Standings",
+       "url": "https://www.reddit.com/r/aion2/comments/1yjg6hz/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 40,
+       "community": "레딧",
+       "date": "2026-12-13",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "[Season 1] [Abyss] North America - East Regional Standings",
+       "url": "https://www.reddit.com/r/aion2/comments/1yjo16n/",
+       "views": null
+      }
+     ],
+     "word": "standings"
+    },
+    {
+     "base": 0.0,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 5,
+     "groups": [],
+     "new": true,
+     "ratio": null,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 175,
+       "community": "레딧",
+       "date": "2026-12-08",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Livestream canceled, Season 2 Preview article will go live on Dec 11th",
+       "url": "https://www.reddit.com/r/aion2/comments/1yfqm64/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 125,
+       "community": "레딧",
+       "date": "2026-12-11",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Season 2 Preview Article is live",
+       "url": "https://www.reddit.com/r/aion2/comments/1yicy9s/",
+       "views": null
+      }
+     ],
+     "word": "preview"
+    },
+    {
+     "base": 0.0,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 5,
+     "groups": [],
+     "new": true,
+     "ratio": null,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 175,
+       "community": "레딧",
+       "date": "2026-12-08",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Livestream canceled, Season 2 Preview article will go live on Dec 11th",
+       "url": "https://www.reddit.com/r/aion2/comments/1yfqm64/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 135,
+       "community": "레딧",
+       "date": "2026-12-10",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "[Announcement] “AION2 Special Live Broadcast” will be streamed on Friday, December 11th at 8:00 PM (JST)",
+       "url": "https://www.reddit.com/r/aion2/comments/1yhijwg/",
+       "views": null
+      }
+     ],
+     "word": "11th"
+    },
+    {
+     "base": 0.0,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 5,
+     "groups": [],
+     "new": true,
+     "ratio": null,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 175,
+       "community": "레딧",
+       "date": "2026-12-08",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Livestream canceled, Season 2 Preview article will go live on Dec 11th",
+       "url": "https://www.reddit.com/r/aion2/comments/1yfqm64/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 125,
+       "community": "레딧",
+       "date": "2026-12-11",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Season 2 Preview Article is live",
+       "url": "https://www.reddit.com/r/aion2/comments/1yicy9s/",
+       "views": null
+      }
+     ],
+     "word": "article"
+    },
+    {
+     "base": 1.5,
+     "community": "레딧",
+     "community_id": "reddit",
+     "count": 6,
+     "groups": [],
+     "new": false,
+     "ratio": 4.0,
+     "reps": [
+      {
+       "board": "r/aion2",
+       "comments": 108,
+       "community": "레딧",
+       "date": "2026-12-07",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "not much things to do in the game once u finish ur odye energy on ur main",
+       "url": "https://www.reddit.com/r/aion2/comments/1yf08f3/",
+       "views": null
+      },
+      {
+       "board": "r/aion2",
+       "comments": 43,
+       "community": "레딧",
+       "date": "2026-12-12",
+       "pick": "댓글",
+       "sentiment": null,
+       "title": "Once everyone's kitted in s2 how hard will hm ludra be?",
+       "url": "https://www.reddit.com/r/aion2/comments/1yj4bb6/",
+       "views": null
+      }
+     ],
+     "word": "once"
+    }
    ]
   }
  },
@@ -131833,7 +132688,7 @@
   "daily_days": 56,
   "fired": {
    "fixed": 267,
-   "tested": 2637,
+   "tested": 2656,
    "z": 333
   },
   "low_confidence_as_unk": false,
@@ -173200,7 +174055,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -173228,7 +174083,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -173256,7 +174111,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -173284,7 +174139,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -173340,7 +174195,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -173398,7 +174253,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -173426,7 +174281,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -173454,7 +174309,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -173482,7 +174337,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -173538,7 +174393,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -173596,7 +174451,7 @@
      0.00277,
      0.00288,
      0.00293,
-     null
+     0.00295
     ],
     "count": [
      null,
@@ -173624,7 +174479,7 @@
      1,
      1,
      2,
-     null
+     4
     ],
     "den": [
      null,
@@ -173652,7 +174507,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -173680,7 +174535,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -173708,7 +174563,7 @@
      0.338,
      0.324,
      0.919,
-     null
+     1.863
     ],
     "value": [
      null,
@@ -173736,7 +174591,7 @@
      0.00094,
      0.00094,
      0.0027,
-     null
+     0.0055
     ],
     "z": [
      null,
@@ -173764,7 +174619,7 @@
      -0.86,
      -0.99,
      -0.13,
-     null
+     1.34
     ]
    },
    "group:과금 · 큐나": {
@@ -173794,7 +174649,7 @@
      0.01738,
      0.01409,
      0.01486,
-     null
+     0.01561
     ],
     "count": [
      null,
@@ -173822,7 +174677,7 @@
      10,
      23,
      16,
-     null
+     2
     ],
     "den": [
      null,
@@ -173850,7 +174705,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -173878,7 +174733,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -173906,7 +174761,7 @@
      0.538,
      1.527,
      1.451,
-     null
+     0.176
     ],
     "value": [
      null,
@@ -173934,7 +174789,7 @@
      0.00935,
      0.02152,
      0.02156,
-     null
+     0.00275
     ],
     "z": [
      null,
@@ -173962,7 +174817,7 @@
      -1.05,
      2.8,
      1.79,
-     null
+     -2.9
     ]
    },
    "group:날개": {
@@ -173992,7 +174847,7 @@
      0.00676,
      0.00716,
      0.00725,
-     null
+     0.00794
     ],
     "count": [
      null,
@@ -174020,7 +174875,7 @@
      6,
      6,
      10,
-     null
+     6
     ],
     "den": [
      null,
@@ -174048,7 +174903,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -174076,7 +174931,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -174104,7 +174959,7 @@
      0.831,
      0.784,
      1.86,
-     null
+     1.04
     ],
     "value": [
      null,
@@ -174132,7 +174987,7 @@
      0.00561,
      0.00561,
      0.01348,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -174160,7 +175015,7 @@
      -0.5,
      -1.0,
      4.39,
-     null
+     0.12
     ]
    },
    "group:마석 · 영석 · 신석": {
@@ -174190,7 +175045,7 @@
      0.00055,
      0.00055,
      0.00078,
-     null
+     0.0007
     ],
     "count": [
      null,
@@ -174218,7 +175073,7 @@
      0,
      2,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -174246,7 +175101,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -174274,7 +175129,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -174302,7 +175157,7 @@
      0.0,
      3.409,
      0.0,
-     null
+     0.0
     ],
     "value": [
      null,
@@ -174330,7 +175185,7 @@
      0.0,
      0.00187,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -174358,7 +175213,7 @@
      -0.64,
      1.55,
      -0.84,
-     null
+     -0.72
     ]
    },
    "group:마이너스 키나": {
@@ -174388,7 +175243,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -174416,7 +175271,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -174444,7 +175299,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -174472,7 +175327,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -174528,7 +175383,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -174586,7 +175441,7 @@
      0.01652,
      0.01525,
      0.01314,
-     null
+     0.01217
     ],
     "count": [
      null,
@@ -174614,7 +175469,7 @@
      12,
      20,
      7,
-     null
+     16
     ],
     "den": [
      null,
@@ -174642,7 +175497,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -174670,7 +175525,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -174698,7 +175553,7 @@
      0.679,
      1.227,
      0.718,
-     null
+     1.808
     ],
     "value": [
      null,
@@ -174726,7 +175581,7 @@
      0.01123,
      0.01871,
      0.00943,
-     null
+     0.02201
     ],
     "z": [
      null,
@@ -174754,7 +175609,7 @@
      -0.58,
      0.38,
      -0.83,
-     null
+     2.29
     ]
    },
    "group:무스펠 쉬움 난이도": {
@@ -174784,7 +175639,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -174812,7 +175667,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -174840,7 +175695,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -174868,7 +175723,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -174924,7 +175779,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -174982,7 +175837,7 @@
      0.00079,
      0.00091,
      0.00084,
-     null
+     0.00081
     ],
     "count": [
      null,
@@ -175010,7 +175865,7 @@
      1,
      0,
      1,
-     null
+     1
     ],
     "den": [
      null,
@@ -175038,7 +175893,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -175066,7 +175921,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -175094,7 +175949,7 @@
      1.18,
      0.0,
      1.602,
-     null
+     1.696
     ],
     "value": [
      null,
@@ -175122,7 +175977,7 @@
      0.00094,
      0.0,
      0.00135,
-     null
+     0.00138
     ],
     "z": [
      null,
@@ -175150,7 +176005,7 @@
      0.23,
      -1.69,
      0.82,
-     null
+     0.97
     ]
    },
    "group:서버 이전": {
@@ -175180,7 +176035,7 @@
      0.00902,
      0.00895,
      0.00899,
-     null
+     0.00844
     ],
     "count": [
      null,
@@ -175208,7 +176063,7 @@
      2,
      5,
      1,
-     null
+     6
     ],
     "den": [
      null,
@@ -175236,7 +176091,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -175264,7 +176119,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -175292,7 +176147,7 @@
      0.207,
      0.522,
      0.15,
-     null
+     0.977
     ],
     "value": [
      null,
@@ -175320,7 +176175,7 @@
      0.00187,
      0.00468,
      0.00135,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -175348,7 +176203,7 @@
      -0.72,
      -0.43,
      -0.77,
-     null
+     -0.02
     ]
    },
    "group:스티그마": {
@@ -175378,7 +176233,7 @@
      0.0047,
      0.0044,
      0.00654,
-     null
+     0.00636
     ],
     "count": [
      null,
@@ -175406,7 +176261,7 @@
      0,
      20,
      2,
-     null
+     3
     ],
     "den": [
      null,
@@ -175434,7 +176289,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -175462,7 +176317,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -175490,7 +176345,7 @@
      0.0,
      4.25,
      0.412,
-     null
+     0.649
     ],
     "value": [
      null,
@@ -175518,7 +176373,7 @@
      0.0,
      0.01871,
      0.0027,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -175546,7 +176401,7 @@
      -2.19,
      5.44,
      -0.7,
-     null
+     -0.4
     ]
    },
    "group:신뢰도 시스템": {
@@ -175576,7 +176431,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -175604,7 +176459,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -175632,7 +176487,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -175660,7 +176515,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -175716,7 +176571,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -175774,7 +176629,7 @@
      0.00325,
      0.00407,
      0.00424,
-     null
+     0.00462
     ],
     "count": [
      null,
@@ -175802,7 +176657,7 @@
      7,
      2,
      3,
-     null
+     3
     ],
     "den": [
      null,
@@ -175830,7 +176685,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -175858,7 +176713,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -175886,7 +176741,7 @@
      2.014,
      0.46,
      0.955,
-     null
+     0.893
     ],
     "value": [
      null,
@@ -175914,7 +176769,7 @@
      0.00655,
      0.00187,
      0.00404,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -175942,7 +176797,7 @@
      1.24,
      -0.87,
      -0.08,
-     null
+     -0.26
     ]
    },
    "group:어비스 서버 매칭": {
@@ -175972,7 +176827,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -176000,7 +176855,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -176028,7 +176883,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -176056,7 +176911,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -176112,7 +176967,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -176170,7 +177025,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -176198,7 +177053,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -176226,7 +177081,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -176254,7 +177109,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -176310,7 +177165,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -176368,7 +177223,7 @@
      0.02413,
      0.01888,
      0.01758,
-     null
+     0.01496
     ],
     "count": [
      null,
@@ -176396,7 +177251,7 @@
      6,
      14,
      5,
-     null
+     7
     ],
     "den": [
      null,
@@ -176424,7 +177279,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -176452,7 +177307,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -176480,7 +177335,7 @@
      0.233,
      0.694,
      0.383,
-     null
+     0.644
     ],
     "value": [
      null,
@@ -176508,7 +177363,7 @@
      0.00561,
      0.0131,
      0.00674,
-     null
+     0.00963
     ],
     "z": [
      null,
@@ -176536,7 +177391,7 @@
      -1.43,
      -0.56,
      -1.05,
-     null
+     -0.53
     ]
    },
    "group:작업장 · 매크로": {
@@ -176566,7 +177421,7 @@
      0.04056,
      0.04705,
      0.0484,
-     null
+     0.04711
     ],
     "count": [
      null,
@@ -176594,7 +177449,7 @@
      86,
      32,
      23,
-     null
+     13
     ],
     "den": [
      null,
@@ -176622,7 +177477,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -176650,7 +177505,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -176678,7 +177533,7 @@
      1.983,
      0.636,
      0.641,
-     null
+     0.38
     ],
     "value": [
      null,
@@ -176706,7 +177561,7 @@
      0.08045,
      0.02993,
      0.031,
-     null
+     0.01788
     ],
     "z": [
      null,
@@ -176734,7 +177589,7 @@
      2.03,
      -0.73,
      -0.8,
-     null
+     -1.3
     ]
    },
    "group:장비 제작": {
@@ -176764,7 +177619,7 @@
      0.02321,
      0.02636,
      0.02897,
-     null
+     0.03045
     ],
     "count": [
      null,
@@ -176792,7 +177647,7 @@
      27,
      27,
      21,
-     null
+     11
     ],
     "den": [
      null,
@@ -176820,7 +177675,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -176848,7 +177703,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -176876,7 +177731,7 @@
      1.088,
      0.958,
      0.977,
-     null
+     0.497
     ],
     "value": [
      null,
@@ -176904,7 +177759,7 @@
      0.02526,
      0.02526,
      0.0283,
-     null
+     0.01513
     ],
     "z": [
      null,
@@ -176932,7 +177787,7 @@
      0.13,
      -0.08,
      -0.07,
-     null
+     -1.79
     ]
    },
    "group:장신구": {
@@ -176962,7 +177817,7 @@
      0.00106,
      0.00118,
      0.00104,
-     null
+     0.00088
     ],
     "count": [
      null,
@@ -176990,7 +177845,7 @@
      1,
      0,
      0,
-     null
+     2
     ],
     "den": [
      null,
@@ -177018,7 +177873,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -177046,7 +177901,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -177074,7 +177929,7 @@
      0.881,
      0.0,
      0.0,
-     null
+     3.117
     ],
     "value": [
      null,
@@ -177102,7 +177957,7 @@
      0.00094,
      0.0,
      0.0,
-     null
+     0.00275
     ],
     "z": [
      null,
@@ -177130,7 +177985,7 @@
      -0.1,
      -1.03,
      -0.85,
-     null
+     1.47
     ]
    },
    "group:키나 · 거래소": {
@@ -177160,7 +178015,7 @@
      0.01562,
      0.01858,
      0.02404,
-     null
+     0.0271
     ],
     "count": [
      null,
@@ -177188,7 +178043,7 @@
      33,
      56,
      30,
-     null
+     5
     ],
     "den": [
      null,
@@ -177216,7 +178071,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -177244,7 +178099,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -177272,7 +178127,7 @@
      1.977,
      2.819,
      1.682,
-     null
+     0.254
     ],
     "value": [
      null,
@@ -177300,7 +178155,7 @@
      0.03087,
      0.05239,
      0.04043,
-     null
+     0.00688
     ],
     "z": [
      null,
@@ -177328,7 +178183,7 @@
      2.88,
      5.28,
      1.31,
-     null
+     -1.53
     ]
    },
    "group:펫": {
@@ -177358,7 +178213,7 @@
      0.00959,
      0.0097,
      0.00946,
-     null
+     0.00898
     ],
     "count": [
      null,
@@ -177386,7 +178241,7 @@
      6,
      5,
      3,
-     null
+     3
     ],
     "den": [
      null,
@@ -177414,7 +178269,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -177442,7 +178297,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -177470,7 +178325,7 @@
      0.585,
      0.482,
      0.427,
-     null
+     0.46
     ],
     "value": [
      null,
@@ -177498,7 +178353,7 @@
      0.00561,
      0.00468,
      0.00404,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -177526,7 +178381,7 @@
      -0.9,
      -1.17,
      -1.2,
-     null
+     -0.99
     ]
    },
    "neg": {
@@ -178942,7 +179797,7 @@
      1697.4,
      1778.5,
      1683.8,
-     null
+     1383.0
     ],
     "count": [
      null,
@@ -178970,7 +179825,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "den": [
      null,
@@ -179026,7 +179881,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -179054,7 +179909,7 @@
      0.63,
      0.601,
      0.441,
-     null
+     0.526
     ],
     "value": [
      null,
@@ -179082,7 +179937,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "z": [
      null,
@@ -179110,7 +179965,7 @@
      -0.75,
      -0.98,
      -1.23,
-     null
+     -1.2
     ]
    },
    "signal:버그 신호": {
@@ -179140,7 +179995,7 @@
      0.01555,
      0.0183,
      0.01719,
-     null
+     0.01531
     ],
     "count": [
      null,
@@ -179168,7 +180023,7 @@
      26,
      11,
      7,
-     null
+     6
     ],
     "den": [
      null,
@@ -179196,7 +180051,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -179224,7 +180079,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -179252,7 +180107,7 @@
      1.564,
      0.562,
      0.549,
-     null
+     0.539
     ],
     "value": [
      null,
@@ -179280,7 +180135,7 @@
      0.02432,
      0.01029,
      0.00943,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -179308,7 +180163,7 @@
      1.35,
      -1.8,
      -1.48,
-     null
+     -1.43
     ]
    },
    "signal:복귀 · 신규 표현": {
@@ -179338,7 +180193,7 @@
      0.00416,
      0.00451,
      0.00482,
-     null
+     0.00443
     ],
     "count": [
      null,
@@ -179366,7 +180221,7 @@
      3,
      5,
      5,
-     null
+     3
     ],
     "den": [
      null,
@@ -179394,7 +180249,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -179422,7 +180277,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -179450,7 +180305,7 @@
      0.675,
      1.037,
      1.398,
-     null
+     0.931
     ],
     "value": [
      null,
@@ -179478,7 +180333,7 @@
      0.00281,
      0.00468,
      0.00674,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -179506,7 +180361,7 @@
      -0.47,
      0.07,
      0.86,
-     null
+     -0.23
     ]
    },
    "signal:이탈 표현": {
@@ -179536,7 +180391,7 @@
      0.00365,
      0.00575,
      0.00669,
-     null
+     0.00713
     ],
     "count": [
      null,
@@ -179564,7 +180419,7 @@
      18,
      8,
      4,
-     null
+     4
     ],
     "den": [
      null,
@@ -179592,7 +180447,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -179620,7 +180475,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -179648,7 +180503,7 @@
      4.613,
      1.3,
      0.806,
-     null
+     0.772
     ],
     "value": [
      null,
@@ -179676,7 +180531,7 @@
      0.01684,
      0.00748,
      0.00539,
-     null
+     0.0055
     ],
     "z": [
      null,
@@ -179704,7 +180559,7 @@
      4.38,
      0.33,
      -0.28,
-     null
+     -0.38
     ]
    },
    "topic:balance": {
@@ -214392,7 +215247,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -214420,7 +215275,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -214448,7 +215303,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -214476,7 +215331,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -214532,7 +215387,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -214590,7 +215445,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -214618,7 +215473,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -214646,7 +215501,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -214674,7 +215529,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -214730,7 +215585,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -214788,7 +215643,7 @@
      0.00277,
      0.00288,
      0.00293,
-     null
+     0.00295
     ],
     "count": [
      null,
@@ -214816,7 +215671,7 @@
      1,
      1,
      2,
-     null
+     4
     ],
     "den": [
      null,
@@ -214844,7 +215699,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -214872,7 +215727,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -214900,7 +215755,7 @@
      0.338,
      0.324,
      0.919,
-     null
+     1.863
     ],
     "value": [
      null,
@@ -214928,7 +215783,7 @@
      0.00094,
      0.00094,
      0.0027,
-     null
+     0.0055
     ],
     "z": [
      null,
@@ -214956,7 +215811,7 @@
      -0.86,
      -0.99,
      -0.13,
-     null
+     1.34
     ]
    },
    "group:과금 · 큐나": {
@@ -214986,7 +215841,7 @@
      0.01738,
      0.01409,
      0.01486,
-     null
+     0.01561
     ],
     "count": [
      null,
@@ -215014,7 +215869,7 @@
      10,
      23,
      16,
-     null
+     2
     ],
     "den": [
      null,
@@ -215042,7 +215897,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -215070,7 +215925,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -215098,7 +215953,7 @@
      0.538,
      1.527,
      1.451,
-     null
+     0.176
     ],
     "value": [
      null,
@@ -215126,7 +215981,7 @@
      0.00935,
      0.02152,
      0.02156,
-     null
+     0.00275
     ],
     "z": [
      null,
@@ -215154,7 +216009,7 @@
      -1.05,
      2.8,
      1.79,
-     null
+     -2.9
     ]
    },
    "group:날개": {
@@ -215184,7 +216039,7 @@
      0.00676,
      0.00716,
      0.00725,
-     null
+     0.00794
     ],
     "count": [
      null,
@@ -215212,7 +216067,7 @@
      6,
      6,
      10,
-     null
+     6
     ],
     "den": [
      null,
@@ -215240,7 +216095,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -215268,7 +216123,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -215296,7 +216151,7 @@
      0.831,
      0.784,
      1.86,
-     null
+     1.04
     ],
     "value": [
      null,
@@ -215324,7 +216179,7 @@
      0.00561,
      0.00561,
      0.01348,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -215352,7 +216207,7 @@
      -0.5,
      -1.0,
      4.39,
-     null
+     0.12
     ]
    },
    "group:마석 · 영석 · 신석": {
@@ -215382,7 +216237,7 @@
      0.00055,
      0.00055,
      0.00078,
-     null
+     0.0007
     ],
     "count": [
      null,
@@ -215410,7 +216265,7 @@
      0,
      2,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -215438,7 +216293,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -215466,7 +216321,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -215494,7 +216349,7 @@
      0.0,
      3.409,
      0.0,
-     null
+     0.0
     ],
     "value": [
      null,
@@ -215522,7 +216377,7 @@
      0.0,
      0.00187,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -215550,7 +216405,7 @@
      -0.64,
      1.55,
      -0.84,
-     null
+     -0.72
     ]
    },
    "group:마이너스 키나": {
@@ -215580,7 +216435,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -215608,7 +216463,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -215636,7 +216491,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -215664,7 +216519,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -215720,7 +216575,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -215778,7 +216633,7 @@
      0.01652,
      0.01525,
      0.01314,
-     null
+     0.01217
     ],
     "count": [
      null,
@@ -215806,7 +216661,7 @@
      12,
      20,
      7,
-     null
+     16
     ],
     "den": [
      null,
@@ -215834,7 +216689,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -215862,7 +216717,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -215890,7 +216745,7 @@
      0.679,
      1.227,
      0.718,
-     null
+     1.808
     ],
     "value": [
      null,
@@ -215918,7 +216773,7 @@
      0.01123,
      0.01871,
      0.00943,
-     null
+     0.02201
     ],
     "z": [
      null,
@@ -215946,7 +216801,7 @@
      -0.58,
      0.38,
      -0.83,
-     null
+     2.29
     ]
    },
    "group:무스펠 쉬움 난이도": {
@@ -215976,7 +216831,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -216004,7 +216859,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -216032,7 +216887,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -216060,7 +216915,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -216116,7 +216971,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -216174,7 +217029,7 @@
      0.00079,
      0.00091,
      0.00084,
-     null
+     0.00081
     ],
     "count": [
      null,
@@ -216202,7 +217057,7 @@
      1,
      0,
      1,
-     null
+     1
     ],
     "den": [
      null,
@@ -216230,7 +217085,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -216258,7 +217113,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -216286,7 +217141,7 @@
      1.18,
      0.0,
      1.602,
-     null
+     1.696
     ],
     "value": [
      null,
@@ -216314,7 +217169,7 @@
      0.00094,
      0.0,
      0.00135,
-     null
+     0.00138
     ],
     "z": [
      null,
@@ -216342,7 +217197,7 @@
      0.23,
      -1.69,
      0.82,
-     null
+     0.97
     ]
    },
    "group:서버 이전": {
@@ -216372,7 +217227,7 @@
      0.00902,
      0.00895,
      0.00899,
-     null
+     0.00844
     ],
     "count": [
      null,
@@ -216400,7 +217255,7 @@
      2,
      5,
      1,
-     null
+     6
     ],
     "den": [
      null,
@@ -216428,7 +217283,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -216456,7 +217311,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -216484,7 +217339,7 @@
      0.207,
      0.522,
      0.15,
-     null
+     0.977
     ],
     "value": [
      null,
@@ -216512,7 +217367,7 @@
      0.00187,
      0.00468,
      0.00135,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -216540,7 +217395,7 @@
      -0.72,
      -0.43,
      -0.77,
-     null
+     -0.02
     ]
    },
    "group:스티그마": {
@@ -216570,7 +217425,7 @@
      0.0047,
      0.0044,
      0.00654,
-     null
+     0.00636
     ],
     "count": [
      null,
@@ -216598,7 +217453,7 @@
      0,
      20,
      2,
-     null
+     3
     ],
     "den": [
      null,
@@ -216626,7 +217481,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -216654,7 +217509,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -216682,7 +217537,7 @@
      0.0,
      4.25,
      0.412,
-     null
+     0.649
     ],
     "value": [
      null,
@@ -216710,7 +217565,7 @@
      0.0,
      0.01871,
      0.0027,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -216738,7 +217593,7 @@
      -2.19,
      5.44,
      -0.7,
-     null
+     -0.4
     ]
    },
    "group:신뢰도 시스템": {
@@ -216768,7 +217623,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -216796,7 +217651,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -216824,7 +217679,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -216852,7 +217707,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -216908,7 +217763,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -216966,7 +217821,7 @@
      0.00325,
      0.00407,
      0.00424,
-     null
+     0.00462
     ],
     "count": [
      null,
@@ -216994,7 +217849,7 @@
      7,
      2,
      3,
-     null
+     3
     ],
     "den": [
      null,
@@ -217022,7 +217877,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -217050,7 +217905,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -217078,7 +217933,7 @@
      2.014,
      0.46,
      0.955,
-     null
+     0.893
     ],
     "value": [
      null,
@@ -217106,7 +217961,7 @@
      0.00655,
      0.00187,
      0.00404,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -217134,7 +217989,7 @@
      1.24,
      -0.87,
      -0.08,
-     null
+     -0.26
     ]
    },
    "group:어비스 서버 매칭": {
@@ -217164,7 +218019,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -217192,7 +218047,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -217220,7 +218075,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -217248,7 +218103,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -217304,7 +218159,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -217362,7 +218217,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -217390,7 +218245,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -217418,7 +218273,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -217446,7 +218301,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -217502,7 +218357,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -217560,7 +218415,7 @@
      0.02413,
      0.01888,
      0.01758,
-     null
+     0.01496
     ],
     "count": [
      null,
@@ -217588,7 +218443,7 @@
      6,
      14,
      5,
-     null
+     7
     ],
     "den": [
      null,
@@ -217616,7 +218471,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -217644,7 +218499,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -217672,7 +218527,7 @@
      0.233,
      0.694,
      0.383,
-     null
+     0.644
     ],
     "value": [
      null,
@@ -217700,7 +218555,7 @@
      0.00561,
      0.0131,
      0.00674,
-     null
+     0.00963
     ],
     "z": [
      null,
@@ -217728,7 +218583,7 @@
      -1.43,
      -0.56,
      -1.05,
-     null
+     -0.53
     ]
    },
    "group:작업장 · 매크로": {
@@ -217758,7 +218613,7 @@
      0.04056,
      0.04705,
      0.0484,
-     null
+     0.04711
     ],
     "count": [
      null,
@@ -217786,7 +218641,7 @@
      86,
      32,
      23,
-     null
+     13
     ],
     "den": [
      null,
@@ -217814,7 +218669,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -217842,7 +218697,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -217870,7 +218725,7 @@
      1.983,
      0.636,
      0.641,
-     null
+     0.38
     ],
     "value": [
      null,
@@ -217898,7 +218753,7 @@
      0.08045,
      0.02993,
      0.031,
-     null
+     0.01788
     ],
     "z": [
      null,
@@ -217926,7 +218781,7 @@
      2.03,
      -0.73,
      -0.8,
-     null
+     -1.3
     ]
    },
    "group:장비 제작": {
@@ -217956,7 +218811,7 @@
      0.02321,
      0.02636,
      0.02897,
-     null
+     0.03045
     ],
     "count": [
      null,
@@ -217984,7 +218839,7 @@
      27,
      27,
      21,
-     null
+     11
     ],
     "den": [
      null,
@@ -218012,7 +218867,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -218040,7 +218895,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -218068,7 +218923,7 @@
      1.088,
      0.958,
      0.977,
-     null
+     0.497
     ],
     "value": [
      null,
@@ -218096,7 +218951,7 @@
      0.02526,
      0.02526,
      0.0283,
-     null
+     0.01513
     ],
     "z": [
      null,
@@ -218124,7 +218979,7 @@
      0.13,
      -0.08,
      -0.07,
-     null
+     -1.79
     ]
    },
    "group:장신구": {
@@ -218154,7 +219009,7 @@
      0.00106,
      0.00118,
      0.00104,
-     null
+     0.00088
     ],
     "count": [
      null,
@@ -218182,7 +219037,7 @@
      1,
      0,
      0,
-     null
+     2
     ],
     "den": [
      null,
@@ -218210,7 +219065,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -218238,7 +219093,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -218266,7 +219121,7 @@
      0.881,
      0.0,
      0.0,
-     null
+     3.117
     ],
     "value": [
      null,
@@ -218294,7 +219149,7 @@
      0.00094,
      0.0,
      0.0,
-     null
+     0.00275
     ],
     "z": [
      null,
@@ -218322,7 +219177,7 @@
      -0.1,
      -1.03,
      -0.85,
-     null
+     1.47
     ]
    },
    "group:키나 · 거래소": {
@@ -218352,7 +219207,7 @@
      0.01562,
      0.01858,
      0.02404,
-     null
+     0.0271
     ],
     "count": [
      null,
@@ -218380,7 +219235,7 @@
      33,
      56,
      30,
-     null
+     5
     ],
     "den": [
      null,
@@ -218408,7 +219263,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -218436,7 +219291,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -218464,7 +219319,7 @@
      1.977,
      2.819,
      1.682,
-     null
+     0.254
     ],
     "value": [
      null,
@@ -218492,7 +219347,7 @@
      0.03087,
      0.05239,
      0.04043,
-     null
+     0.00688
     ],
     "z": [
      null,
@@ -218520,7 +219375,7 @@
      2.88,
      5.28,
      1.31,
-     null
+     -1.53
     ]
    },
    "group:펫": {
@@ -218550,7 +219405,7 @@
      0.00959,
      0.0097,
      0.00946,
-     null
+     0.00898
     ],
     "count": [
      null,
@@ -218578,7 +219433,7 @@
      6,
      5,
      3,
-     null
+     3
     ],
     "den": [
      null,
@@ -218606,7 +219461,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -218634,7 +219489,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -218662,7 +219517,7 @@
      0.585,
      0.482,
      0.427,
-     null
+     0.46
     ],
     "value": [
      null,
@@ -218690,7 +219545,7 @@
      0.00561,
      0.00468,
      0.00404,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -218718,7 +219573,7 @@
      -0.9,
      -1.17,
      -1.2,
-     null
+     -0.99
     ]
    },
    "neg": {
@@ -220134,7 +220989,7 @@
      1697.4,
      1778.5,
      1683.8,
-     null
+     1383.0
     ],
     "count": [
      null,
@@ -220162,7 +221017,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "den": [
      null,
@@ -220218,7 +221073,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -220246,7 +221101,7 @@
      0.63,
      0.601,
      0.441,
-     null
+     0.526
     ],
     "value": [
      null,
@@ -220274,7 +221129,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "z": [
      null,
@@ -220302,7 +221157,7 @@
      -0.75,
      -0.98,
      -1.23,
-     null
+     -1.2
     ]
    },
    "signal:버그 신호": {
@@ -220332,7 +221187,7 @@
      0.01555,
      0.0183,
      0.01719,
-     null
+     0.01531
     ],
     "count": [
      null,
@@ -220360,7 +221215,7 @@
      26,
      11,
      7,
-     null
+     6
     ],
     "den": [
      null,
@@ -220388,7 +221243,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -220416,7 +221271,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -220444,7 +221299,7 @@
      1.564,
      0.562,
      0.549,
-     null
+     0.539
     ],
     "value": [
      null,
@@ -220472,7 +221327,7 @@
      0.02432,
      0.01029,
      0.00943,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -220500,7 +221355,7 @@
      1.35,
      -1.8,
      -1.48,
-     null
+     -1.43
     ]
    },
    "signal:복귀 · 신규 표현": {
@@ -220530,7 +221385,7 @@
      0.00416,
      0.00451,
      0.00482,
-     null
+     0.00443
     ],
     "count": [
      null,
@@ -220558,7 +221413,7 @@
      3,
      5,
      5,
-     null
+     3
     ],
     "den": [
      null,
@@ -220586,7 +221441,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -220614,7 +221469,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -220642,7 +221497,7 @@
      0.675,
      1.037,
      1.398,
-     null
+     0.931
     ],
     "value": [
      null,
@@ -220670,7 +221525,7 @@
      0.00281,
      0.00468,
      0.00674,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -220698,7 +221553,7 @@
      -0.47,
      0.07,
      0.86,
-     null
+     -0.23
     ]
    },
    "signal:이탈 표현": {
@@ -220728,7 +221583,7 @@
      0.00365,
      0.00575,
      0.00669,
-     null
+     0.00713
     ],
     "count": [
      null,
@@ -220756,7 +221611,7 @@
      18,
      8,
      4,
-     null
+     4
     ],
     "den": [
      null,
@@ -220784,7 +221639,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -220812,7 +221667,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -220840,7 +221695,7 @@
      4.613,
      1.3,
      0.806,
-     null
+     0.772
     ],
     "value": [
      null,
@@ -220868,7 +221723,7 @@
      0.01684,
      0.00748,
      0.00539,
-     null
+     0.0055
     ],
     "z": [
      null,
@@ -220896,7 +221751,7 @@
      4.38,
      0.33,
      -0.28,
-     null
+     -0.38
     ]
    },
    "topic:balance": {
@@ -234988,7 +235843,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -235016,7 +235871,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -235044,7 +235899,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -235072,7 +235927,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -235128,7 +235983,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -235186,7 +236041,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -235214,7 +236069,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -235242,7 +236097,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -235270,7 +236125,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -235326,7 +236181,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -235384,7 +236239,7 @@
      0.00277,
      0.00288,
      0.00293,
-     null
+     0.00295
     ],
     "count": [
      null,
@@ -235412,7 +236267,7 @@
      1,
      1,
      2,
-     null
+     4
     ],
     "den": [
      null,
@@ -235440,7 +236295,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -235468,7 +236323,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -235496,7 +236351,7 @@
      0.338,
      0.324,
      0.919,
-     null
+     1.863
     ],
     "value": [
      null,
@@ -235524,7 +236379,7 @@
      0.00094,
      0.00094,
      0.0027,
-     null
+     0.0055
     ],
     "z": [
      null,
@@ -235552,7 +236407,7 @@
      -0.86,
      -0.99,
      -0.13,
-     null
+     1.34
     ]
    },
    "group:과금 · 큐나": {
@@ -235582,7 +236437,7 @@
      0.01738,
      0.01409,
      0.01486,
-     null
+     0.01561
     ],
     "count": [
      null,
@@ -235610,7 +236465,7 @@
      10,
      23,
      16,
-     null
+     2
     ],
     "den": [
      null,
@@ -235638,7 +236493,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -235666,7 +236521,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -235694,7 +236549,7 @@
      0.538,
      1.527,
      1.451,
-     null
+     0.176
     ],
     "value": [
      null,
@@ -235722,7 +236577,7 @@
      0.00935,
      0.02152,
      0.02156,
-     null
+     0.00275
     ],
     "z": [
      null,
@@ -235750,7 +236605,7 @@
      -1.05,
      2.8,
      1.79,
-     null
+     -2.9
     ]
    },
    "group:날개": {
@@ -235780,7 +236635,7 @@
      0.00676,
      0.00716,
      0.00725,
-     null
+     0.00794
     ],
     "count": [
      null,
@@ -235808,7 +236663,7 @@
      6,
      6,
      10,
-     null
+     6
     ],
     "den": [
      null,
@@ -235836,7 +236691,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -235864,7 +236719,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -235892,7 +236747,7 @@
      0.831,
      0.784,
      1.86,
-     null
+     1.04
     ],
     "value": [
      null,
@@ -235920,7 +236775,7 @@
      0.00561,
      0.00561,
      0.01348,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -235948,7 +236803,7 @@
      -0.5,
      -1.0,
      4.39,
-     null
+     0.12
     ]
    },
    "group:마석 · 영석 · 신석": {
@@ -235978,7 +236833,7 @@
      0.00055,
      0.00055,
      0.00078,
-     null
+     0.0007
     ],
     "count": [
      null,
@@ -236006,7 +236861,7 @@
      0,
      2,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -236034,7 +236889,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -236062,7 +236917,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -236090,7 +236945,7 @@
      0.0,
      3.409,
      0.0,
-     null
+     0.0
     ],
     "value": [
      null,
@@ -236118,7 +236973,7 @@
      0.0,
      0.00187,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -236146,7 +237001,7 @@
      -0.64,
      1.55,
      -0.84,
-     null
+     -0.72
     ]
    },
    "group:마이너스 키나": {
@@ -236176,7 +237031,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -236204,7 +237059,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -236232,7 +237087,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -236260,7 +237115,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -236316,7 +237171,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -236374,7 +237229,7 @@
      0.01652,
      0.01525,
      0.01314,
-     null
+     0.01217
     ],
     "count": [
      null,
@@ -236402,7 +237257,7 @@
      12,
      20,
      7,
-     null
+     16
     ],
     "den": [
      null,
@@ -236430,7 +237285,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -236458,7 +237313,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -236486,7 +237341,7 @@
      0.679,
      1.227,
      0.718,
-     null
+     1.808
     ],
     "value": [
      null,
@@ -236514,7 +237369,7 @@
      0.01123,
      0.01871,
      0.00943,
-     null
+     0.02201
     ],
     "z": [
      null,
@@ -236542,7 +237397,7 @@
      -0.58,
      0.38,
      -0.83,
-     null
+     2.29
     ]
    },
    "group:무스펠 쉬움 난이도": {
@@ -236572,7 +237427,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -236600,7 +237455,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -236628,7 +237483,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -236656,7 +237511,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -236712,7 +237567,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -236770,7 +237625,7 @@
      0.00079,
      0.00091,
      0.00084,
-     null
+     0.00081
     ],
     "count": [
      null,
@@ -236798,7 +237653,7 @@
      1,
      0,
      1,
-     null
+     1
     ],
     "den": [
      null,
@@ -236826,7 +237681,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -236854,7 +237709,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -236882,7 +237737,7 @@
      1.18,
      0.0,
      1.602,
-     null
+     1.696
     ],
     "value": [
      null,
@@ -236910,7 +237765,7 @@
      0.00094,
      0.0,
      0.00135,
-     null
+     0.00138
     ],
     "z": [
      null,
@@ -236938,7 +237793,7 @@
      0.23,
      -1.69,
      0.82,
-     null
+     0.97
     ]
    },
    "group:서버 이전": {
@@ -236968,7 +237823,7 @@
      0.00902,
      0.00895,
      0.00899,
-     null
+     0.00844
     ],
     "count": [
      null,
@@ -236996,7 +237851,7 @@
      2,
      5,
      1,
-     null
+     6
     ],
     "den": [
      null,
@@ -237024,7 +237879,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -237052,7 +237907,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -237080,7 +237935,7 @@
      0.207,
      0.522,
      0.15,
-     null
+     0.977
     ],
     "value": [
      null,
@@ -237108,7 +237963,7 @@
      0.00187,
      0.00468,
      0.00135,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -237136,7 +237991,7 @@
      -0.72,
      -0.43,
      -0.77,
-     null
+     -0.02
     ]
    },
    "group:스티그마": {
@@ -237166,7 +238021,7 @@
      0.0047,
      0.0044,
      0.00654,
-     null
+     0.00636
     ],
     "count": [
      null,
@@ -237194,7 +238049,7 @@
      0,
      20,
      2,
-     null
+     3
     ],
     "den": [
      null,
@@ -237222,7 +238077,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -237250,7 +238105,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -237278,7 +238133,7 @@
      0.0,
      4.25,
      0.412,
-     null
+     0.649
     ],
     "value": [
      null,
@@ -237306,7 +238161,7 @@
      0.0,
      0.01871,
      0.0027,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -237334,7 +238189,7 @@
      -2.19,
      5.44,
      -0.7,
-     null
+     -0.4
     ]
    },
    "group:신뢰도 시스템": {
@@ -237364,7 +238219,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -237392,7 +238247,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -237420,7 +238275,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -237448,7 +238303,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -237504,7 +238359,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -237562,7 +238417,7 @@
      0.00325,
      0.00407,
      0.00424,
-     null
+     0.00462
     ],
     "count": [
      null,
@@ -237590,7 +238445,7 @@
      7,
      2,
      3,
-     null
+     3
     ],
     "den": [
      null,
@@ -237618,7 +238473,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -237646,7 +238501,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -237674,7 +238529,7 @@
      2.014,
      0.46,
      0.955,
-     null
+     0.893
     ],
     "value": [
      null,
@@ -237702,7 +238557,7 @@
      0.00655,
      0.00187,
      0.00404,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -237730,7 +238585,7 @@
      1.24,
      -0.87,
      -0.08,
-     null
+     -0.26
     ]
    },
    "group:어비스 서버 매칭": {
@@ -237760,7 +238615,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -237788,7 +238643,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -237816,7 +238671,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -237844,7 +238699,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -237900,7 +238755,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -237958,7 +238813,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "count": [
      null,
@@ -237986,7 +238841,7 @@
      0,
      0,
      0,
-     null
+     0
     ],
     "den": [
      null,
@@ -238014,7 +238869,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -238042,7 +238897,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -238098,7 +238953,7 @@
      0.0,
      0.0,
      0.0,
-     null
+     0.0
     ],
     "z": [
      null,
@@ -238156,7 +239011,7 @@
      0.02413,
      0.01888,
      0.01758,
-     null
+     0.01496
     ],
     "count": [
      null,
@@ -238184,7 +239039,7 @@
      6,
      14,
      5,
-     null
+     7
     ],
     "den": [
      null,
@@ -238212,7 +239067,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -238240,7 +239095,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -238268,7 +239123,7 @@
      0.233,
      0.694,
      0.383,
-     null
+     0.644
     ],
     "value": [
      null,
@@ -238296,7 +239151,7 @@
      0.00561,
      0.0131,
      0.00674,
-     null
+     0.00963
     ],
     "z": [
      null,
@@ -238324,7 +239179,7 @@
      -1.43,
      -0.56,
      -1.05,
-     null
+     -0.53
     ]
    },
    "group:작업장 · 매크로": {
@@ -238354,7 +239209,7 @@
      0.04056,
      0.04705,
      0.0484,
-     null
+     0.04711
     ],
     "count": [
      null,
@@ -238382,7 +239237,7 @@
      86,
      32,
      23,
-     null
+     13
     ],
     "den": [
      null,
@@ -238410,7 +239265,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -238438,7 +239293,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -238466,7 +239321,7 @@
      1.983,
      0.636,
      0.641,
-     null
+     0.38
     ],
     "value": [
      null,
@@ -238494,7 +239349,7 @@
      0.08045,
      0.02993,
      0.031,
-     null
+     0.01788
     ],
     "z": [
      null,
@@ -238522,7 +239377,7 @@
      2.03,
      -0.73,
      -0.8,
-     null
+     -1.3
     ]
    },
    "group:장비 제작": {
@@ -238552,7 +239407,7 @@
      0.02321,
      0.02636,
      0.02897,
-     null
+     0.03045
     ],
     "count": [
      null,
@@ -238580,7 +239435,7 @@
      27,
      27,
      21,
-     null
+     11
     ],
     "den": [
      null,
@@ -238608,7 +239463,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -238636,7 +239491,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -238664,7 +239519,7 @@
      1.088,
      0.958,
      0.977,
-     null
+     0.497
     ],
     "value": [
      null,
@@ -238692,7 +239547,7 @@
      0.02526,
      0.02526,
      0.0283,
-     null
+     0.01513
     ],
     "z": [
      null,
@@ -238720,7 +239575,7 @@
      0.13,
      -0.08,
      -0.07,
-     null
+     -1.79
     ]
    },
    "group:장신구": {
@@ -238750,7 +239605,7 @@
      0.00106,
      0.00118,
      0.00104,
-     null
+     0.00088
     ],
     "count": [
      null,
@@ -238778,7 +239633,7 @@
      1,
      0,
      0,
-     null
+     2
     ],
     "den": [
      null,
@@ -238806,7 +239661,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -238834,7 +239689,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -238862,7 +239717,7 @@
      0.881,
      0.0,
      0.0,
-     null
+     3.117
     ],
     "value": [
      null,
@@ -238890,7 +239745,7 @@
      0.00094,
      0.0,
      0.0,
-     null
+     0.00275
     ],
     "z": [
      null,
@@ -238918,7 +239773,7 @@
      -0.1,
      -1.03,
      -0.85,
-     null
+     1.47
     ]
    },
    "group:키나 · 거래소": {
@@ -238948,7 +239803,7 @@
      0.01562,
      0.01858,
      0.02404,
-     null
+     0.0271
     ],
     "count": [
      null,
@@ -238976,7 +239831,7 @@
      33,
      56,
      30,
-     null
+     5
     ],
     "den": [
      null,
@@ -239004,7 +239859,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -239032,7 +239887,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -239060,7 +239915,7 @@
      1.977,
      2.819,
      1.682,
-     null
+     0.254
     ],
     "value": [
      null,
@@ -239088,7 +239943,7 @@
      0.03087,
      0.05239,
      0.04043,
-     null
+     0.00688
     ],
     "z": [
      null,
@@ -239116,7 +239971,7 @@
      2.88,
      5.28,
      1.31,
-     null
+     -1.53
     ]
    },
    "group:펫": {
@@ -239146,7 +240001,7 @@
      0.00959,
      0.0097,
      0.00946,
-     null
+     0.00898
     ],
     "count": [
      null,
@@ -239174,7 +240029,7 @@
      6,
      5,
      3,
-     null
+     3
     ],
     "den": [
      null,
@@ -239202,7 +240057,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -239230,7 +240085,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -239258,7 +240113,7 @@
      0.585,
      0.482,
      0.427,
-     null
+     0.46
     ],
     "value": [
      null,
@@ -239286,7 +240141,7 @@
      0.00561,
      0.00468,
      0.00404,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -239314,7 +240169,7 @@
      -0.9,
      -1.17,
      -1.2,
-     null
+     -0.99
     ]
    },
    "neg": {
@@ -240730,7 +241585,7 @@
      1697.4,
      1778.5,
      1683.8,
-     null
+     1383.0
     ],
     "count": [
      null,
@@ -240758,7 +241613,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "den": [
      null,
@@ -240814,7 +241669,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -240842,7 +241697,7 @@
      0.63,
      0.601,
      0.441,
-     null
+     0.526
     ],
     "value": [
      null,
@@ -240870,7 +241725,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "z": [
      null,
@@ -240898,7 +241753,7 @@
      -0.75,
      -0.98,
      -1.23,
-     null
+     -1.2
     ]
    },
    "signal:버그 신호": {
@@ -240928,7 +241783,7 @@
      0.01555,
      0.0183,
      0.01719,
-     null
+     0.01531
     ],
     "count": [
      null,
@@ -240956,7 +241811,7 @@
      26,
      11,
      7,
-     null
+     6
     ],
     "den": [
      null,
@@ -240984,7 +241839,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -241012,7 +241867,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -241040,7 +241895,7 @@
      1.564,
      0.562,
      0.549,
-     null
+     0.539
     ],
     "value": [
      null,
@@ -241068,7 +241923,7 @@
      0.02432,
      0.01029,
      0.00943,
-     null
+     0.00825
     ],
     "z": [
      null,
@@ -241096,7 +241951,7 @@
      1.35,
      -1.8,
      -1.48,
-     null
+     -1.43
     ]
    },
    "signal:복귀 · 신규 표현": {
@@ -241126,7 +241981,7 @@
      0.00416,
      0.00451,
      0.00482,
-     null
+     0.00443
     ],
     "count": [
      null,
@@ -241154,7 +242009,7 @@
      3,
      5,
      5,
-     null
+     3
     ],
     "den": [
      null,
@@ -241182,7 +242037,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -241210,7 +242065,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -241238,7 +242093,7 @@
      0.675,
      1.037,
      1.398,
-     null
+     0.931
     ],
     "value": [
      null,
@@ -241266,7 +242121,7 @@
      0.00281,
      0.00468,
      0.00674,
-     null
+     0.00413
     ],
     "z": [
      null,
@@ -241294,7 +242149,7 @@
      -0.47,
      0.07,
      0.86,
-     null
+     -0.23
     ]
    },
    "signal:이탈 표현": {
@@ -241324,7 +242179,7 @@
      0.00365,
      0.00575,
      0.00669,
-     null
+     0.00713
     ],
     "count": [
      null,
@@ -241352,7 +242207,7 @@
      18,
      8,
      4,
-     null
+     4
     ],
     "den": [
      null,
@@ -241380,7 +242235,7 @@
      1069,
      1069,
      742,
-     null
+     727
     ],
     "n_base": [
      0,
@@ -241408,7 +242263,7 @@
      8,
      8,
      8,
-     0
+     8
     ],
     "ratio": [
      null,
@@ -241436,7 +242291,7 @@
      4.613,
      1.3,
      0.806,
-     null
+     0.772
     ],
     "value": [
      null,
@@ -241464,7 +242319,7 @@
      0.01684,
      0.00748,
      0.00539,
-     null
+     0.0055
     ],
     "z": [
      null,
@@ -241492,7 +242347,7 @@
      4.38,
      0.33,
      -0.28,
-     null
+     -0.38
     ]
    },
    "topic:balance": {
@@ -245370,7 +246225,7 @@
    4,
    8,
    2,
-   3
+   5
   ]
  },
  "summary": {
@@ -249056,6 +249911,64 @@
       {
        "community": "레딧",
        "word": "rework"
+      }
+     ]
+    },
+    "why_then": {
+     "classify_change": [],
+     "events": [],
+     "holiday": null,
+     "updates": []
+    }
+   },
+   "2026-12-07": {
+    "actions": [],
+    "holiday_week": false,
+    "how_much": {
+     "base": 1383.0,
+     "by_board": [
+      {
+       "count": 727,
+       "key": "reddit:aion2",
+       "name": "레딧 r/aion2",
+       "ratio": 0.526
+      }
+     ],
+     "posts": 727,
+     "ratio": 0.526,
+     "surge": false,
+     "z": -1.2
+    },
+    "urgency": {
+     "high": [],
+     "judged": 0,
+     "total": 0
+    },
+    "what": {
+     "candidates": [],
+     "compared": [
+      "레딧"
+     ],
+     "rising": [
+      {
+       "community": "레딧",
+       "word": "season"
+      },
+      {
+       "community": "레딧",
+       "word": "triniel"
+      },
+      {
+       "community": "레딧",
+       "word": "dec"
+      },
+      {
+       "community": "레딧",
+       "word": "livestream"
+      },
+      {
+       "community": "레딧",
+       "word": "regional"
       }
      ]
     },
@@ -254172,6 +255085,249 @@
     "2026-12-02",
     "2026-12-08"
    ]
+  },
+  {
+   "changes": [
+    {
+     "base": 0.01396,
+     "count": 37,
+     "label": "버그 · 서버 주제",
+     "metric": "topic:bug",
+     "prev": 0.01038,
+     "ratio_base": 2.158,
+     "ratio_prev": 2.903,
+     "zero": 0.03013
+    },
+    {
+     "base": 0.077,
+     "count": 191,
+     "label": "성장 · 강화 주제",
+     "metric": "topic:growth",
+     "prev": 0.11289,
+     "ratio_base": 2.02,
+     "ratio_prev": 1.378,
+     "zero": 0.15554
+    },
+    {
+     "base": 0.16281,
+     "count": 268,
+     "label": "밸런스 · 직업 주제",
+     "metric": "topic:balance",
+     "prev": 0.13884,
+     "ratio_base": 1.34,
+     "ratio_prev": 1.572,
+     "zero": 0.21824
+    },
+    {
+     "base": 0.12387,
+     "count": 153,
+     "label": "파티 · 커뮤니티 주제",
+     "metric": "topic:social",
+     "prev": 0.12846,
+     "ratio_base": 1.006,
+     "ratio_prev": 0.97,
+     "zero": 0.12459
+    },
+    {
+     "base": 0.01635,
+     "count": 31,
+     "label": "복귀 · 신규 표현",
+     "metric": "signal:복귀 · 신규 표현",
+     "prev": 0.01557,
+     "ratio_base": 0.961,
+     "ratio_prev": 1.009,
+     "zero": 0.01571
+    }
+   ],
+   "community": "인벤",
+   "date": "2026-12-09",
+   "holiday": null,
+   "major": false,
+   "names": [
+    "[안내] 12/9(수) 업데이트 노트"
+   ],
+   "neg": {
+    "base": 0.46451,
+    "diff": -0.0398,
+    "prev": 0.46483,
+    "zero": 0.42471
+   },
+   "note": "정기 업데이트(거의 매주 진행): 이 주의 변화와의 인과를 판단할 수 없다",
+   "posts": {
+    "base": 3244.0,
+    "prev": 2312,
+    "ratio_base": 0.608,
+    "ratio_prev": 0.853,
+    "zero": 1973
+   },
+   "region": "국내",
+   "week": "2026-12-07",
+   "window": [
+    "2026-12-09",
+    "2026-12-15"
+   ]
+  },
+  {
+   "changes": [
+    {
+     "base": 0.21331,
+     "count": 221,
+     "label": "컨텐츠 · 업데이트 주제",
+     "metric": "topic:content",
+     "prev": 0.27324,
+     "ratio_base": 1.556,
+     "ratio_prev": 1.214,
+     "zero": 0.33183
+    },
+    {
+     "base": 0.08746,
+     "count": 67,
+     "label": "파티 · 커뮤니티 주제",
+     "metric": "topic:social",
+     "prev": 0.10423,
+     "ratio_base": 1.15,
+     "ratio_prev": 0.965,
+     "zero": 0.1006
+    },
+    {
+     "base": 0.13018,
+     "count": 97,
+     "label": "성장 · 강화 주제",
+     "metric": "topic:growth",
+     "prev": 0.15305,
+     "ratio_base": 1.119,
+     "ratio_prev": 0.952,
+     "zero": 0.14565
+    },
+    {
+     "base": 0.24395,
+     "count": 149,
+     "label": "기타 주제",
+     "metric": "topic:other",
+     "prev": 0.25164,
+     "ratio_base": 0.917,
+     "ratio_prev": 0.889,
+     "zero": 0.22372
+    },
+    {
+     "base": 0.07204,
+     "count": 31,
+     "label": "밸런스 · 직업 주제",
+     "metric": "topic:balance",
+     "prev": 0.07887,
+     "ratio_base": 0.646,
+     "ratio_prev": 0.59,
+     "zero": 0.04655
+    }
+   ],
+   "community": "아카라이브",
+   "date": "2026-12-09",
+   "holiday": null,
+   "major": false,
+   "names": [
+    "[안내] 12/9(수) 업데이트 노트"
+   ],
+   "neg": {
+    "base": 0.3364,
+    "diff": -0.06948,
+    "prev": 0.35383,
+    "zero": 0.26692
+   },
+   "note": "정기 업데이트(거의 매주 진행): 이 주의 변화와의 인과를 판단할 수 없다",
+   "posts": {
+    "base": 1134.2,
+    "prev": 1065,
+    "ratio_base": 0.828,
+    "ratio_prev": 0.882,
+    "zero": 939
+   },
+   "region": "국내",
+   "week": "2026-12-07",
+   "window": [
+    "2026-12-09",
+    "2026-12-15"
+   ]
+  },
+  {
+   "changes": [
+    {
+     "base": 0.00182,
+     "count": 42,
+     "label": "오드에너지 언급",
+     "metric": "group:오드에너지",
+     "prev": 0.00713,
+     "ratio_base": 1.917,
+     "ratio_prev": 0.488,
+     "zero": 0.00348
+    },
+    {
+     "base": 0.0027,
+     "count": 60,
+     "label": "스티그마 언급",
+     "metric": "group:스티그마",
+     "prev": 0.00287,
+     "ratio_base": 1.844,
+     "ratio_prev": 1.735,
+     "zero": 0.00498
+    },
+    {
+     "base": 0.00605,
+     "count": 125,
+     "label": "펫 언급",
+     "metric": "group:펫",
+     "prev": 0.01074,
+     "ratio_base": 1.713,
+     "ratio_prev": 0.965,
+     "zero": 0.01036
+    },
+    {
+     "base": 0.00551,
+     "count": 91,
+     "label": "버그 신호",
+     "metric": "signal:버그 신호",
+     "prev": 0.00583,
+     "ratio_base": 1.37,
+     "ratio_prev": 1.295,
+     "zero": 0.00755
+    },
+    {
+     "base": 0.01478,
+     "count": 158,
+     "label": "버그 · 서버 주제",
+     "metric": "topic:bug",
+     "prev": 0.01305,
+     "ratio_base": 1.336,
+     "ratio_prev": 1.513,
+     "zero": 0.01974
+    }
+   ],
+   "community": "디시인사이드",
+   "date": "2026-12-09",
+   "holiday": null,
+   "major": false,
+   "names": [
+    "[안내] 12/9(수) 업데이트 노트"
+   ],
+   "neg": {
+    "base": 0.41501,
+    "diff": -0.05711,
+    "prev": 0.40294,
+    "zero": 0.3579
+   },
+   "note": "정기 업데이트(거의 매주 진행): 이 주의 변화와의 인과를 판단할 수 없다",
+   "posts": {
+    "base": 16654.2,
+    "prev": 10801,
+    "ratio_base": 0.724,
+    "ratio_prev": 1.117,
+    "zero": 12060
+   },
+   "region": "국내",
+   "week": "2026-12-07",
+   "window": [
+    "2026-12-09",
+    "2026-12-15"
+   ]
   }
  ],
  "updates": [
@@ -254432,6 +255588,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -254463,6 +255620,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -254487,6 +255645,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -254567,6 +255726,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -254594,6 +255754,7 @@
      "2026-07-13/dcinside/group:버스"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "3.8배",
@@ -254777,6 +255938,7 @@
      "2026-07-20/dcinside/group:서버 이전"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "5.5배",
@@ -255032,6 +256194,7 @@
      "2026-07-27/dcinside/group:작업장 · 매크로"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "3.9배",
@@ -255284,6 +256447,7 @@
     "issue_summaries": {
      "group:버스": "버스 기사 신뢰 문제 집중 · 먹튀 박제와 허위 박제 반박 분쟁 게시글 연쇄\n딜버스 중 기믹 유기 · 부활 미사용 저격과 기사 매크로 · 투계정 운전 의혹 제기\n키나 부족 · 인플레로 인한 버스 의존 구조 비판 및 버스 규제 · 오드에너지 계정통합 제안\n참여형 버스 불신으로 일반 버스 선호 의견 · 직업별 기사 역할 수행 난이도 언급\n데려움 · 회랑 버스 모집과 가격 문의 등 일상 이용 게시글 병행"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.3배",
@@ -255534,6 +256698,7 @@
      "2026-08-10/dcinside/group:작업장 · 매크로"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -255731,6 +256896,7 @@
      "2026-08-17/dcinside/group:날개"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.8배",
@@ -255916,6 +257082,7 @@
     "issue_summaries": {
      "topic:balance": "직업별 성능 · 상향 언급 게시글 증가(마도성 · 치유성 · 검성 · 권성 · 정령성)\n마도성 성능 불만 · 자조, 치유성 버프 요구 등 직업 불만 게시글\n업데이트 전후 검성 상향 · 권성 패치 호평 등 패치 관련 언급\n치유성 소재 커뮤니티 이모티콘 제작 · 공유 게시글\n정령성 패시브(정령강림) 선택 효율 · 허수아비 DPS 기준 문의"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+14.2%p",
@@ -256214,6 +257381,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [
      {
@@ -256264,6 +257432,7 @@
     "issue_summaries": {
      "group:장신구": "인장(장신구) 제작 · 재료 · 착용 부위 등 신규 장신구 문의 게시글 증가\n물질변환(물변) 활용 제작 권장 및 광석 구매 비용 부담 · 바가지 지적\n영웅 인장 성능 의문 제기 및 돌파 주의 정보 공유\n인장 획득 · 제작 인증과 투력 · 템렙 상승 기대 반응\n9/9 업데이트 인장 관련 변경 추정, 신규 요소 추가 가능성 언급"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "3.1배",
@@ -256470,6 +257639,7 @@
     "issue_summaries": {
      "group:장신구": "9/16 업데이트 이후 신규 유일 · 영웅 인장 관련 게시글 증가\n인장 드롭 편중 · 반복 미획득 불만, 무스펠 브로치 미획득 불만 게시\n신규 인장 강화 · 돌파 비용 정리 및 키나 소모 부담, 무과금 파산 우려\n비탄 인장 획득 확률 정리 게시글 및 미보유에 따른 딜 손실 언급\n유일 인장 착용 후 투력 상승 체감 게시글 게시"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "3.0배",
@@ -256631,6 +257801,7 @@
      "2026-09-21/dcinside/topic_neg:bug"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.7배",
@@ -256821,6 +257992,7 @@
     "issue_summaries": {
      "topic:churn": "한섭 이탈 선언 및 운영 불신 게시글 중심, 한섭 방치 · 테스트 서버 취급 비판\n글로벌 서버 출시 계기 글섭 이동 언급 증가 · 기존 과금 지출 박탈감 표출\n업데이트 지연 · 라방 감소 · 추석 무업데이트 불만 및 잦은 밸런스 변경 피로 제기\n원정 · 초월 · 성역 반복 숙제 불만, 성역 파티 구인난 및 중층 · 어비스 이용자 감소 체감\n신규 이용자의 시작 시점 문의 병존 · 한섭 선택 이유 부재 및 글섭 이동 회의론 공존"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+14.6%p",
@@ -257083,6 +258255,7 @@
     "issue_summaries": {
      "topic:churn": "글섭 출시 언급 속 한섭 이탈 예고 및 글섭 이동 평가 게시글 집중\nNC · 개발진 약속 불신 표출 및 타 게임(와우포에버) 이동 권유\n키나 시세 하락으로 쌀먹 수익성 감소, 계정 판매 후 이탈 게시글\n뉴비 대상 유저 문화 비판 및 유료 버스 · 미터기 · 투력컷 진입 장벽 지적\n'비탄' 이후 근딜(살성 · 권성) 이탈 원인 논쟁 및 동접 감소 논쟁"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+15.3%p",
@@ -257371,6 +258544,7 @@
      "topic:monetization": "10/14 신규 외형 상품(의상 · 펫 · 무기 · 날개) 구매 인증 · 정보 공유 게시글 증가\n신규 의상 염색 할인 · 무료 염색권 미제공, 글로벌 서버 대비 불만\n라이브 방송의 의상 판매 위주 구성 및 업데이트 내용 부족 지적\n신규 의상 수용 · 구매와 디자인 불만 · 불매 분위기로 평가 엇갈림\n한국 서버 매출 감소 주장, 하우징 BM 예상, 멤버십 가격 의견 혼재",
      "topic:operation": "10/13 퍼플 라이브 방송 이후 운영진 태도 · 진정성 비판 집중\n발표 내용 부재 및 결과물 없는 '열심히 했다' 호소에 대한 반발\n글섭 우선 개선 · 한섭 테스트 서버 취급 반발 및 내부 테스트 부족 지적\n직변권 미지급, 외형 상품 판매, 오프라인 행사 운영 불만\n하우징 개발 지연 · 과거 발언 번복 나열 등 운영 신뢰 붕괴 주장"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "1.7배",
@@ -257795,6 +258969,7 @@
     "issue_summaries": {
      "topic_neg:content": "10/21 업데이트 전후 콘텐츠 부족 · 구조 전반에 대한 부정 반응 증가\n업데이트 공백에 따른 암흑기 인식 및 하우징 등 신규 콘텐츠 출시 지연 불만\n시간 고정 콘텐츠 증가와 반복 숙제 · 파티 플레이 노동화 등 피로 비판\n아티공명전 · 어비스 보스 변수 부족 및 강한 서버 일방 승리 구조 지적\n재미 · 도파민 부족 단문 불만과 PvP · PvE 분리 요구 혼재"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "+13.0%p",
@@ -257936,6 +259111,7 @@
      "2026-10-26/arca/topic:economy"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.9배",
@@ -258178,6 +259354,7 @@
      "topic:operation": "1주년 라이브 방송 · 오프라인 행사 발표 내용 정리 및 후기 게시글 다수\n7돌파 · 기존 던전 재탕 등 신규 콘텐츠 부족 및 발표 내용 실망 평가\n재감 삭제 · 마매 구조 변경 등 전투 개편 방향 비판, 쇼케이스 QnA 부재 불만\n11/4 업데이트 후 소통 부재 · 운영사 신뢰 저하 비판, 쇼케 발언과 다른 각인키나 · 유일 장비 드랍 변경 지적\n현장 입장 대기 · 부스 운영 · 관람객 비매너 불만, 행사 운영은 양호 평가로 의견 갈림",
      "topic_neg:balance": "11/4 업데이트 전후 직업 밸런스 관련 부정 게시글 증가\n전투속도 · 재감 하향 예고에 따른 반복 사냥 효율 저하 우려\n수호성 PvE 딜량 과다 및 PvE 밸런스 붕괴 비판, 반박 · 재반박 논쟁\n치유성 방전 확률 초기화로 인한 딜 편차 · 그로기 불리 지적 및 PvP 패치 반복 비판\n성장 완화(완자) · 리셋 언급 반발 및 신규 원정 템렙 상향에 따른 배럭 딜버스 효율 우려"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.2배",
@@ -258752,6 +259929,7 @@
      "signal:복귀 · 신규 표현": "성장서포트 쿠폰 · 새싹 뱃지 적용 절차 · 조건 질문 및 가이드 게시글 증가\n뉴비 · 복귀 대상 성장 부스팅 공략 · 직업 추천(권성) 게시글 게시\n성장서포트 쿠폰의 작업장 악용 및 발급 구조 비판\n복귀 이용자의 점핑권 사용 대상 · 영웅 방어구 변환 재료 부족 문의\n수동 조작 재미에 따른 복귀 유입 체감과 반복 던전 피로감 재발 사례 공존",
      "topic:balance": "11/11 업데이트 후 수동 조작 중심 전투 구조 개편 · 스킬 너프 비판 집중\n스택 · 쿨타임 관리 피로도와 딜사이클 강제 불만, 전투구조 롤백 요구 게시\n패치 후 딜량 감소로 기존 보스(비탄 · 무스펠) 처치 불가 지적\n실력차 발생 · 딜 인플레 해소 이유의 현 구조 지지 의견도 있어 의견 갈림\n11/14 패치 후 살성 운용 변화, 치유성 개편 요구 등 직업별 논의 지속"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.2배",
@@ -259470,6 +260648,7 @@
      "signal:복귀 · 신규 표현": "복귀 · 신규 이용자의 서버 선택 · 장비 계승 · 초반 진행 문의 증가\n뉴비 성장 구조 및 장비 계승 · 조율 부담 비판, 초반 막힘에 따른 이탈 언급\n복귀 · 신규 대상 서버 홍보 및 뉴비 환영 트라이팟 모집 게시\n공팟 내 욕설 등 뉴비 대상 분위기 악화 비판\n복귀자 성장 시스템 개선 요구(데바니온 · 시뮬레이터) 및 1인 콘텐츠 관심",
      "topic:balance": "11/18 업데이트 전 직업 밸런스 패치 이후 직업별 체감 · 성능 비교 증가\n검성 평가는 엇갈림, 너프 후 파티 선호도 열세 불만과 PvP 우위 비판 공존\n궁성 난사 활성화 조건 · 쿨 정렬 문제 및 저조한 딜 지적, 궁성 · 권성 상향 요구\n수호 · 치유 딜 상향에 따른 딜 인플레 우려 및 직업 간 갈등 심화\n권성 스킬 · 아르카나 세팅 공략 및 초월1단 기준 딜량 논의 게시"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "9.0배",
@@ -260309,6 +261488,7 @@
      "group:키나 · 거래소": "불법 구매 키나 회수 · 마이너스 키나 표시 및 거래 제한 체감 게시글 증가\n블프 패키지의 키나 직접 판매에 따른 재화 가치 하락 우려\n작업장 방치 · 새싹 지원이 키나 가치 하락 원인이라는 비판\n현금패스 비판자를 쌀먹으로 보는 시각을 둘러싼 이용자 간 대립\n개인 소량 현금거래 제재 범위 논쟁 및 성장 재료 키나 비용 문의",
      "topic:monetization": "블랙 프라이데이 상품의 현금 전용 패스(2.5만 원) 출시 비판 집중\n가격보다 '현금으로 파워 판매 안 함' 약속 위반이 비판의 중심\n라방 발언 불이행 · 매칭 문제와 겹친 출시 시점에 대한 불만\n패스 다변화 · 주기 단축 예상 및 월 과금 부담 증가 우려\n과금 비판자 반박 등 옹호 게시글과 외형 적용 범위 불만 혼재"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "2.1배",
@@ -261332,6 +262512,7 @@
      "group:마이너스 키나": "12/2 전후 작업장 키나 구매자 대상 마이너스 키나(마통) 제재 언급 급증\n마통 제재 적용 인증 · 후회 게시글과 실제 사례 진위 의문 혼재\n마통 적용 200명 주장 및 미적발 작업장 키나 다수 추정\n키나 현금 거래량 급감, 서버 단위 제재 · 배럭 키나 회수 정보 공유\n구매 키나 제재 적정성 의견 분분 · 이탈 · 과금 중단 의사 및 작업장 단속 부족 비판",
      "topic:balance": "12/2 업데이트 이후 치유성 딜 변화 검증 및 상향 부족 · 고점 하락 불만\n검성 · 수호성 탱커 역할 불균형 논쟁 및 검성 파티 dps 상향 요구\n수호성 딜 과다 너프 요구와 구원(무적) 요구를 둘러싼 치유 유저 비난 갈등\n루드라 챌린지 근딜 난이도 · 살성 쏠림 및 고난도 파티 검성 배제 언급\n챕터 2 직업 가이드(수호성 · 궁성) 공유와 조율 패시브 확률 하향 의혹"
     },
+    "issue_titles": null,
     "items": [
      {
       "change": "1.6배",
@@ -262402,13 +263583,16 @@
     }
    },
    "2026-12-07": {
-    "conclusion": "업데이트 뒤 오드 · 마석 변경 논의가 늘었으나 공식 후속 설명은 없다",
+    "conclusion": "성장 시스템 변경 문의가 많고 버그 · 서버 지연 비판이 가장 많다",
     "insights": [
      "2026-12-07/dcinside/group:펫",
      "2026-12-07/inven/group:오드에너지"
     ],
     "issue_summaries": {
      "group:오드에너지": "성역 오드 소모 제거 소식 관련 논의 집중 · 환영과 숙제 증가 우려 · 의도 의심으로 의견 분분\n오드에너지 부족에 따른 원정 진행 제약 불만 및 충전 속도 · 충전 시간 개선 요구\n오드에너지 시스템 삭제 주장과 부캐 육성 이용자 소외 우려로 찬반 의견 분분\n기존 소모분 환급 요구와 새싹 보상 처리 질문 및 성역 횟수 · 오드충전 계정단위 통합 요구\n12/9 업데이트 · 라이브 방송 전후 시점 논의 집중 · 운영진 비판과 개선 기대 공존"
+    },
+    "issue_titles": {
+     "group:오드에너지": "성역 오드에너지 소모 삭제"
     },
     "items": [
      {
@@ -262419,14 +263603,14 @@
       "den": 11792,
       "diff": null,
       "draft": {
-       "action": "펫 숨기기 기능 요청 전달 검토",
-       "insight": "이용자들이 루드라펫의 큰 덩치를 불편해하고 펫 옵션 재설정 보상을 요구한다.",
+       "action": "펫 숨기기 요구 전달 검토",
+       "insight": "펫 이해도 작업 문의가 많고 일부 이용자는 루드라펫 크기로 인한 불편을 호소한다",
        "level": "보통",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "2주 연속 상승 · 루드라펫 불편 반복",
+       "reaction": "문의 위주",
+       "reason": "2주 연속 상승 · 문의와 불만 혼재",
        "response": "none",
-       "title": "루드라펫 크기 · 시야 가림 불만"
+       "title": "펫 이해도 작업 · 루드라펫"
       },
       "facts": "1.1%(평시 0.5%) · 134건 · 본문 정독 8건",
       "headline": {
@@ -262468,14 +263652,14 @@
       "den": 2190,
       "diff": null,
       "draft": {
-       "action": "라이브 방송 답변 여부 확인",
-       "insight": "이용자들이 성역 오드 소모 제거를 두고 환급 요구와 삭제 찬반을 논쟁한다",
+       "action": "충전 속도 요구 추이 확인",
+       "insight": "성역 오드 소모 제거에 찬반이 갈리고 일부 이용자는 충전 속도 개선을 요구한다",
        "level": "보통",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "3개 커뮤니티 동반 상승 · 표본 작음",
+       "reason": "성역 오드 변경 찬반 · 표본 작음",
        "response": "none",
-       "title": "오드에너지 삭제 찬반 · 환급 요구"
+       "title": "성역 오드에너지 소모 제거"
       },
       "facts": "2.0%(평시 0.1%) · 44건 · 본문 정독 8건",
       "headline": {
@@ -262517,14 +263701,14 @@
       "den": 11792,
       "diff": null,
       "draft": {
-       "action": "인벤 건과 묶어 보고",
-       "insight": "이용자들이 성역 오드 소모 삭제를 환영하면서도 숙제 증가를 우려한다",
+       "action": "라이브 방송 오드 언급 확인",
+       "insight": "성역 오드 제거에 환영과 우려가 갈리고 일부는 충전 속도 상향을 요구한다",
        "level": "보통",
        "notice": null,
        "reaction": "찬반 혼재",
-       "reason": "삭제 환영 · 우려 공존 · 동반 상승",
+       "reason": "제거 환영 · 우려 공존 · 표본 작음",
        "response": "none",
-       "title": "오드 소모 삭제 · 부족 불만"
+       "title": "성역 오드에너지 소모 제거"
       },
       "facts": "0.8%(평시 0.1%) · 94건 · 본문 정독 8건",
       "headline": {
@@ -262566,14 +263750,14 @@
       "den": 11792,
       "diff": null,
       "draft": {
-       "action": "옵션 통합 적용 범위 안내 확인",
-       "insight": "이용자들이 옵션 통합 발표 전에 재설정한 비용이 손해라고 비판한다.",
+       "action": "통합 적용 범위 안내 검토",
+       "insight": "마석 · 영석 통합 범위 문의가 많고 일부는 이미 쓴 재료 손해를 호소한다",
        "level": "보통",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "재설정 손해 불만 · 적용 범위 문의",
+       "reaction": "문의 위주",
+       "reason": "적용 범위 문의 · 기존 투자 불만",
        "response": "none",
-       "title": "옵션 통합 전 재설정 손해 불만"
+       "title": "마석 · 영석 피해 옵션 통합"
       },
       "facts": "1.0%(평시 0.4%) · 117건 · 본문 정독 8건",
       "headline": {
@@ -262615,14 +263799,14 @@
       "den": 2190,
       "diff": null,
       "draft": {
-       "action": "다음 주 비율 재확인",
-       "insight": "업데이트 뒤 이용자들이 성장 구조를 비판하고 세팅 방법을 묻는다.",
+       "action": "피해 옵션 통합 반응 추적",
+       "insight": "이용자들이 강화 · 세팅 방법을 주로 묻고 일부는 피해 옵션 통합 범위를 비판한다",
        "level": "보통",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "업데이트 뒤 성장 논의 · 게시글 성격 혼재",
+       "reaction": "문의 위주",
+       "reason": "강화 문의 위주 · 불만 일부",
        "response": "none",
-       "title": "업데이트 뒤 능력치 강화 강요 비판"
+       "title": "장비 강화 · 능력치 세팅"
       },
       "facts": "13.6%(평시 7.3%) · 298건 · 본문 정독 8건",
       "headline": {
@@ -262664,18 +263848,18 @@
       "den": 11792,
       "diff": null,
       "draft": {
-       "action": "알려진 이슈 목록 포함 여부 확인",
-       "insight": "업데이트 뒤 이용자들이 마도성 버프 버그와 서버 렉을 제보한다.",
+       "action": "알려진 이슈 반영 범위 확인",
+       "insight": "이용자들이 업데이트 뒤 마도성 등 직업 버그와 서버 지연 방치를 비판한다",
        "level": "보통",
        "notice": {
         "date": "2026-12-09",
         "kind": "문제 안내",
         "title": "[안내] 12월 2주차 알려진 이슈 및 조치 안내 (수정 12/11 18:22)"
        },
-       "reaction": "불만 일부",
-       "reason": "업데이트 뒤 버그 제보 · 표본 작음",
+       "reaction": "불만 집중",
+       "reason": "버그 불만 집중 · 표본 작음",
        "response": "answered",
-       "title": "마도성 버프 버그 · 렉 제보"
+       "title": "직업 버그 · 서버 지연 불만"
       },
       "facts": "0.8%(평시 0.5%) · 98건 · 본문 정독 8건",
       "headline": {
@@ -262718,13 +263902,13 @@
       "diff": null,
       "draft": {
        "action": "다음 주 비율 재확인",
-       "insight": "이용자들이 제작 방어구의 비용 대비 효율이 낮다고 지적한다.",
+       "insight": "제작 방법 문의가 많고 일부 이용자는 제작 방어구 가성비와 비용 부담을 지적한다",
        "level": "관찰",
        "notice": null,
-       "reaction": "불만 일부",
-       "reason": "상승 폭 작음 · 다른 커뮤니티 평이",
+       "reaction": "문의 위주",
+       "reason": "상승 폭 작음 · 문의 위주",
        "response": "none",
-       "title": "제작 방어구 효율 불만"
+       "title": "장비 제작 효율 · 비용"
       },
       "facts": "0.7%(평시 0.5%) · 84건 · 본문 정독 8건",
       "headline": {
@@ -262809,6 +263993,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262817,6 +264002,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262825,6 +264011,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262833,6 +264020,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262841,6 +264029,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262849,6 +264038,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262857,6 +264047,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262865,6 +264056,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262873,6 +264065,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262881,6 +264074,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262889,6 +264083,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262897,6 +264092,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262905,6 +264101,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
@@ -262916,6 +264113,7 @@
      "2026-09-14/reddit/neg"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+15.3%p",
@@ -263112,6 +264310,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": {
@@ -263125,6 +264324,7 @@
      "2026-09-28/reddit/topic_neg:operation"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+36.6%p",
@@ -263398,6 +264598,7 @@
      "2026-10-05/reddit/neg"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+35.7%p",
@@ -264080,6 +265281,7 @@
      "2026-10-12/reddit/topic_neg:social"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+27.7%p",
@@ -264688,6 +265890,7 @@
      "2026-10-19/reddit/topic_neg:bug"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+25.2%p",
@@ -265109,6 +266312,7 @@
      "2026-10-26/reddit/topic_neg:operation"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+28.6%p",
@@ -265717,6 +266921,7 @@
      "2026-11-02/reddit/topic_neg:operation"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+27.0%p",
@@ -266223,6 +267428,7 @@
      "2026-11-09/reddit/topic:economy"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+28.2%p",
@@ -266680,6 +267886,7 @@
      "2026-11-16/reddit/neg"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "1.8배",
@@ -267239,6 +268446,7 @@
      "2026-11-23/reddit/group:키나 · 거래소"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "2.1배",
@@ -267402,6 +268610,7 @@
      "2026-11-30/reddit/group:키나 · 거래소"
     ],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [
      {
       "change": "+12.8%p",
@@ -267512,6 +268721,7 @@
     "conclusion": null,
     "insights": [],
     "issue_summaries": null,
+    "issue_titles": null,
     "items": [],
     "responses": [],
     "topic_notes": null
