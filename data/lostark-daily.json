@@ -4070,6 +4070,1313 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0433,
+      "count": 2464,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 72,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 143,
+        "title": "나 열씸히 만들었다 진짜",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4384567"
+       },
+       {
+        "body": "있음",
+        "comments": 66,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 125,
+        "title": "자 이제 여기 폐쇄하자",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386321"
+       },
+       {
+        "body": "있음",
+        "comments": 161,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 108,
+        "title": "ㅇㅂ) 산악회 요약해줌 광고랑 별개로 쭉 하나봄",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386236"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 98,
+        "title": "로스트아크 현재 상황 .jpg",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386639"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "아몬드브리즈 제로 존나 노맛이었는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4385477"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "내일 킨텍스는 너희만 있는게 아님",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4385055"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "킨텍스 신발 벗고 들어가는 거 알지?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4385023"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "곧 세베크아툰 오빵이랑 900일 되는 날♥",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4384573"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글에 언급된 다음 날 킨텍스 오프라인 행사·쇼케이스에 대한 기대감이 게시량을 소폭 증가시켰을 가능성이 있다"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 복귀와 행사 준비를 다루고, 무작위 게시글은 킨텍스 현장 농담과 잡담을 다룬다.",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "다음 날 킨텍스 현장 행사 기대감이 게시된다",
+         "posts": [
+          6,
+          7
+         ],
+         "quote": "내일 킨텍스는 너희만 있는게 아님",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "산악회의 로스트아크 복귀와 쇼케이스 시청 계획이 게시된다",
+         "posts": [
+          3
+         ],
+         "quote": "내일 쇼케시청 시작으로 산악회 로아 다시 시작한다",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "이용자가 직접 만든 모코코 키링을 현장에서 나누려는 계획이 게시된다",
+         "posts": [
+          1
+         ],
+         "quote": "왕큰 모코코씨앗 키링으로 달고 다니면서",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "게임을 오래 하고 싶다는 바람과 현재 상황 공유 게시글이 게시된다",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "나 게임 오래 하고싶어",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "게임과 무관한 잡담이 게시된다",
+         "posts": [
+          5,
+          8
+         ],
+         "quote": "커피에 타마시니까 살짝 단맛 느껴지면서 맛있다",
+         "quote_post": 5
+        }
+       ],
+       "summary": "증가 폭은 1.05배로 평소 수준과 큰 차이가 없다.\n추천 상위 게시글은 다음 날 쇼케이스 시청과 산악회 복귀 소식을 다룬다.\n무작위 게시글 다수가 다음 날 킨텍스 현장 행사 기대감을 표현한다.\n오프라인 행사 전날 기대감이 게시량을 소폭 증가시킨 것으로 보인다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0373,
+      "count": 183,
+      "label": "'산악회'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 161,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 108,
+        "title": "ㅇㅂ) 산악회 요약해줌 광고랑 별개로 쭉 하나봄",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386236"
+       },
+       {
+        "body": "있음",
+        "comments": 22,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 49,
+        "title": "확실한건 산악회 광고준다는 생각한사람은 이거임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386960"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 36,
+        "title": "멜젓 진짜 대단하네 자기 얘기 묻으려고 산악회도 부르고",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386605"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 34,
+        "title": "산악회 복귀 했으니깐 남은건 딱 하나네",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386288"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "벌써 인벤 더러워지네 산악회 체급이 크긴해",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386540"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "근데 산악회 복귀면 삼식이는",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386777"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "산악회 복귀는 좀 기대되네 ㅋㅋㅋㅋ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4387044"
+       },
+       {
+        "body": "받지 못함",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 6,
+        "title": "ㅇㅂ) 나는 근데 솔직하게 산악회가 돌아와줘서 너무 기뻐...",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386652"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "산악회의 로스트아크 복귀 발표 및 쇼케이스 시청 예고에 따른 언급 증가"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "광고 연계 여부 논쟁 확산에 따른 관련 게시글 증가"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 복귀 요약과 광고 의혹 중심, 무작위 게시글은 기대감과 단순 반응 중심",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "산악회 로스트아크 복귀 및 장기 플레이 예고",
+         "posts": [
+          1,
+          4,
+          7,
+          8
+         ],
+         "quote": "결과적으로 로아 복귀해서 쭉 하기로했다",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "광고 연계 여부에 대한 의심 및 추측",
+         "posts": [
+          1,
+          2,
+          3
+         ],
+         "quote": "확실한건 산악회 광고준다는 생각한사람은 이거임",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "복귀에 대한 기대감 표출",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "솔직히 로아온 보다 더 기대되는거같음",
+         "quote_post": 7
+        },
+        {
+         "count": 2,
+         "name": "커뮤니티 분위기 악화 및 특정 커뮤니티 비판",
+         "posts": [
+          4,
+          5
+         ],
+         "quote": "벌써 인벤 더러워지네 산악회 체급이 크긴해",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "특정 인물 관련 언급(멜젓·삼식이, 의미 불분명)",
+         "posts": [
+          3,
+          6
+         ],
+         "quote": "자기 얘기 묻으려고 산악회도 부르고",
+         "quote_post": 3
+        }
+       ],
+       "summary": "산악회의 로스트아크 복귀 소식 공유 게시글 게시\n광고와 별개로 장기 플레이 예정이라는 요약 게시글 다수 추천\n복귀 기대와 광고 의혹·음모론성 반응 혼재\n공지·업데이트 없이 외부 소식으로 언급량 급증 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0414,
+      "count": 58,
+      "label": "'복귀'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 34,
+        "title": "산악회 복귀 했으니깐 남은건 딱 하나네",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386288"
+       },
+       {
+        "body": "있음",
+        "comments": 12,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 31,
+        "title": "로아 복귀, 뉴비 쿠폰써 기간 12/23까지 전압",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4387092"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 2,
+        "title": "오늘 부로 산악회 복귀 기원을 철회한다 .",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4387055"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "산악회 8인전원 복귀 ㄷㄷ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386359"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "로아온에 산악회 복귀까지 역대급 호재라서 15억골드 사놈 ㅋㅋ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4387166"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "복귀 생각보다 많겠는데?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386148"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "산악회 복귀도 좋긴한데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386326"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "새시즌 뉴비 복귀한테 더 좋나",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4387435"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "산악회 복귀 소식의 커뮤니티 확산 (의미 불분명)"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "12/23 업데이트 및 신규 시즌 앞 복귀 관심 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 산악회 복귀 환영과 쿠폰 정보 중심, 무작위 게시글은 복귀 이용자 증가 기대와 진입 부담 문의 중심",
+       "subissues": [
+        {
+         "count": 5,
+         "name": "산악회 복귀 소식 화제 (산악회 의미 불분명)",
+         "posts": [
+          1,
+          3,
+          4,
+          5,
+          7
+         ],
+         "quote": "산악회 8인전원 복귀 ㄷㄷ",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "12/23 업데이트 전 뉴비 쿠폰 전설아바타 수령 정보",
+         "posts": [
+          2
+         ],
+         "quote": "12/23 업뎃전 까지라 미리해야해",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "복귀 이용자 증가 기대",
+         "posts": [
+          5,
+          6
+         ],
+         "quote": "복귀 생각보다 많겠는데?",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "신규 시즌 복귀·뉴비 진입 부담 문의",
+         "posts": [
+          8
+         ],
+         "quote": "부담없이 무일푼으로 복귀 쌉가능임?",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "광고 유입 이용자 이탈 방지 요청",
+         "posts": [
+          7
+         ],
+         "quote": "광고로 유입된 유저들 안떠나게",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "커뮤니티 내 음해·불링 비판 (로벤 의미 불분명)",
+         "posts": [
+          1
+         ],
+         "quote": "온갖 음해와 구설수 불링",
+         "quote_post": 1
+        }
+       ],
+       "summary": "'산악회 복귀' 소식 언급 게시글 다수 게시\n신규 시즌 앞 복귀·뉴비 쿠폰 활용 정보 공유\n복귀 이용자 증가 기대와 유입 유지 요청 혼재\n공지 없음, 커뮤니티 화제가 증가 원인으로 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0404,
+      "count": 41,
+      "label": "'광고'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 161,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 108,
+        "title": "ㅇㅂ) 산악회 요약해줌 광고랑 별개로 쭉 하나봄",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386236"
+       },
+       {
+        "body": "있음",
+        "comments": 35,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 55,
+        "title": "어 언제는 스머 광고 안준다고 하더니..",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386847"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 25,
+        "title": "스마게 관계자 여러분!! 광고를 뿌리신다고 들었습니다!!",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386811"
+       },
+       {
+        "body": "있음",
+        "comments": 39,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 7,
+        "title": "ㅇㅂ) 개인적으로는 광고를 준다면",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386251"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "근데 원래 광고는 안하는 외부인 주는거지",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386796"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "병탁이형 스머한테 광고까지 주는거보니 운영방식이 기대될지도?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386270"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "ㅇㅂ) 산악회 로어게인 ( 광고 )",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386224"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "근데 진짜 얼마나 급햇으면 산악회8명 광고를 준거지",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4386530"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "방송인 단체 광고 계약 소식 확산에 따른 관련 게시 증가 추정, 목록상 연관 공지 미확인"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "익일 쇼케이스 및 겨울 업데이트 기대감과 결합한 화제성 증가 추정"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 복귀 요약·비판·풍자 중심, 무작위 게시글은 광고 배경 의문과 업데이트 기대 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "산악회 광고 계약 및 장기 복귀 예고",
+         "posts": [
+          1,
+          7,
+          8
+         ],
+         "quote": "광고랑 별개로 쭉 하나봄",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "과거 광고 미지급 발언과의 차이에 대한 비판",
+         "posts": [
+          2
+         ],
+         "quote": "이젠 주니깐 준다고",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "기존 방송인 미선정에 대한 아쉬움",
+         "posts": [
+          4,
+          5
+         ],
+         "quote": "꾸준히 한사람들에 대한 보답도 있으면 좋겠는데",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "광고 집행을 통한 운영 방식 변화 기대",
+         "posts": [
+          5,
+          6,
+          8
+         ],
+         "quote": "ㅈㄴ 기대되네 이번 겨울 업데이트",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "광고 집행에 대한 풍자성 반응",
+         "posts": [
+          3
+         ],
+         "quote": "여론알바도 한번 써보시겠습니까?",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "'스머' 용어 의미 불분명",
+         "posts": [
+          2,
+          6
+         ],
+         "quote": "스머 광고 안준다고 하더니",
+         "quote_post": 2
+        }
+       ],
+       "summary": "스마일게이트의 인터넷 방송인 단체 '산악회' 광고 계약 소식 확산\n산악회 8명의 로스트아크 복귀 및 장기 플레이 예고\n광고 대상 선정과 운영 의도에 대한 기대·비판 혼재\n익일 쇼케이스·겨울 업데이트 기대와 맞물린 게시 증가"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 135건(평소 15.5건의 8.71배)"
+    ],
+    "sentiment": {
+     "base_classified": 9363,
+     "classified": 2441,
+     "neg": 0.2579,
+     "neg_base": 0.3519,
+     "of": 2464,
+     "topics": [
+      {
+       "base": 0.4195,
+       "name": "기타",
+       "share": 0.406,
+       "topic": "other"
+      },
+      {
+       "base": 0.0929,
+       "name": "파티 · 커뮤니티",
+       "share": 0.204,
+       "topic": "social"
+      },
+      {
+       "base": 0.12,
+       "name": "운영 · 이벤트",
+       "share": 0.1184,
+       "topic": "operation"
+      },
+      {
+       "base": 0.0812,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1057,
+       "topic": "content"
+      },
+      {
+       "base": 0.0245,
+       "name": "복귀 · 이탈",
+       "share": 0.0651,
+       "topic": "churn"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0368,
+      "count": 1100,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 23,
+        "title": "와 근데 존나 역하긴하다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908945"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 22,
+        "title": "개추가 달리는 한 단어",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2907929"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 21,
+        "title": "로스트아크식 재투자가 이런 뜻이였나?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908587"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 21,
+        "title": "최악의 디렉터",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908500"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "진짜 스마게 자존심도 없냐",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908750"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 2,
+        "title": "망겜충들 역시나 존나 몰려왔구나 ㅋㅋㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908053"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "이겜 인방에 광고준적있음?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908361"
+       },
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "냥이카페 미쳤음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2907848"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 수 평소 대비 감소로 급증 자체 불성립, 연관 업데이트·공지 미확인"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 방송인 광고비·디렉터 비판 강조, 무작위 게시글은 같은 주제 의문 제기와 무관 잡담 혼재",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "인터넷 방송인 광고비 지급 비판",
+         "posts": [
+          1,
+          3,
+          5,
+          7
+         ],
+         "quote": "인방 광고주는게 ㅋㅋ",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "과거 비판 후 이탈한 방송인 복귀 반감",
+         "posts": [
+          1,
+          5
+         ],
+         "quote": "누구보다도 앞장서서 락카칠 했던 새끼들아닌가?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "패키지 수익 사용 방식 불만",
+         "posts": [
+          3
+         ],
+         "quote": "유저들 패키지로 야금야금 뜯은 쌈짓돈",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "디렉터 비판",
+         "posts": [
+          4
+         ],
+         "quote": "최악의 디렉터",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "'학어게인' 언급(의미 불분명)",
+         "posts": [
+          2
+         ],
+         "quote": "학어게인",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "외부 유입 이용자 비난",
+         "posts": [
+          6
+         ],
+         "quote": "망겜충들 역시나 존나 몰려왔구나",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "게임 무관 잡담",
+         "posts": [
+          8
+         ],
+         "quote": "냥이카페 미쳤음",
+         "quote_post": 8
+        }
+       ],
+       "summary": "전체 게시글 1100건으로 평소(1227.8건) 대비 0.9배, 실제 증가 아님\n개발사의 인터넷 방송인 광고비 지급 비판 다수\n과거 게임 비판 후 이탈한 방송인 복귀에 대한 반감\n디렉터 비판 및 의미 불분명한 '학어게인' 언급"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0373,
+      "count": 65,
+      "label": "'로아온'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "사실 이번 로아온은 기대나 걱정 안해도됨",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2907920"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "사우나 대관 로아온..",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908138"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "저는 로아온 안가는게 아니고 못가요",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908019"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "로아온 막상 가려니 ㅈㄴ귀찮은데 걍 취소하고 y열에서 볼래",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2907910"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "금강선 뒤에서 막후실세 할거면 로아온 나와라",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908396"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "기대컨 로아온 하루전날에 제대로네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908657"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "로아온 요약본",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908214"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "왜 로아온 추가합격 문자안오지?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2907841"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "목록 내 해당 업데이트·공지 부재, 로아온 행사 전날 시점에 따른 기대·참석 관련 언급 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 낙관론·참석 불가 농담 중심, 무작위 게시글은 기대 콘텐츠 나열·추가합격 문의 중심이나 추천 수 1 이하로 차이 미미",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "로아온 발표 내용 기대감",
+         "posts": [
+          1,
+          6,
+          7
+         ],
+         "quote": "진짜 이러면 2배 더 기대를 해버려요?",
+         "quote_post": 6
+        },
+        {
+         "count": 2,
+         "name": "현장 참석 부담 및 취소 고민",
+         "posts": [
+          3,
+          4
+         ],
+         "quote": "왕복 3시간반은 ㅅㅂ",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "추가합격 문자 미수신 문의",
+         "posts": [
+          8
+         ],
+         "quote": "왜 로아온 추가합격 문자안오지?",
+         "quote_post": 8
+        },
+        {
+         "count": 2,
+         "name": "운영진·MC 관련 언급",
+         "posts": [
+          1,
+          5
+         ],
+         "quote": "MC는 정소림보다 나음",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "행사 장소 관련 농담(의미 불분명)",
+         "posts": [
+          2
+         ],
+         "quote": "사우나 대관 로아온..",
+         "quote_post": 2
+        }
+       ],
+       "summary": "로아온 행사 전날 기대감 및 발표 예상 내용 언급 게시 증가\n현장 참석 관련 이동 부담·추가합격 문자 미수신 언급\n운영진·MC 관련 잡담 및 단문 농담성 게시글 다수\n공지 없이 행사 직전 시점 효과로 언급량 증가 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.042,
+      "count": 31,
+      "label": "'광고'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 17,
+        "title": "이분 광고 주는건 어떰??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908900"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 4,
+        "title": "✋스마게님들 광고 어떤새끼가 집행했는지 알려주세요✋",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908939"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 3,
+        "title": "근데 로아 하면서 락카칠만 하던 애들 광고 안준건 좋은듯",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908902"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "나는 일숙 휴게도 안 쌓고 로아 열심히 하는데 왜 광고 안 줌",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908928"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "지금 이게 무슨 떡밥임? 인방 광고??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908425"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "근데 뭐 말랑한 르트크 유지하면 광고가 나쁘지않을듯",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908542"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "갑자기 먼 인방? 광고? 떡밥이우?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908470"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "그 공대 복귀는 로다주 복귀급이다 + 광고는 탁디가 준거지 금벨스랑 학디는 안줬을것",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908943"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게임 외부의 방송인 광고 집행 소식 확산에 따른 언급 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 결정권자 비판·대상 평가·농담 중심, 무작위 게시글은 소식 출처 문의 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "광고 소식 출처 및 내용 문의",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "광고를 주는건 좋다 그건데 왜 하필...??",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "광고 집행 결정권자 비판",
+         "posts": [
+          2,
+          8
+         ],
+         "quote": "전디렉터? 현디렉터? 마케팅실장??",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "광고 대상 방송인 선정 평가",
+         "posts": [
+          3,
+          6
+         ],
+         "quote": "락카칠만 하던 애들 광고 안준건 좋은듯",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "광고·콜라보 대상 추천 및 자기 추천 농담",
+         "posts": [
+          1,
+          4
+         ],
+         "quote": "더본의 프랜차이즈들과 콜라보를 하면 좋을것 같아용!!",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "디렉터별 광고 책임 추정 (탁디 등 의미 불분명)",
+         "posts": [
+          8
+         ],
+         "quote": "광고는 탁디가 준거지",
+         "quote_post": 8
+        }
+       ],
+       "summary": "스마게의 인터넷 방송인 광고 집행 소식 관련 게시글 집중 게시\n소식 출처를 묻는 게시글 다수, 공식 공지 부재\n광고 집행 결정권자 비판 및 대상 선정 평가 증가\n광고 대상 추천·자기 추천 등 장난성 게시글 동반"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0357,
+      "count": 16,
+      "label": "'인방'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 13,
+        "title": "참고 기다리면서 게임에 현질한 결과 = 인방 최소 5억+ 도네이션",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908434"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 8,
+        "title": "인방 언급하지 말아주세요",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908320"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 7,
+        "title": "근데 인방 아가리 닫게 하려면 저게 맞긴 함",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908936"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "밥똥던도 인방한테 광고주고 나온거 아니었나",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908485"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "진짜 개 줫같은짓 하는 건데 인방에 돈 퍼주는 거는",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908482"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "지금 이게 무슨 떡밥임? 인방 광고??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908425"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "갑자기 인방 언급 ㅈㄴ많네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908295"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "근데 로아 인방 뭔재미로봄",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2908584"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게임사의 인방 광고 지원 소식 확산 추정, 목록상 관련 공지 미확인"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 과금·광고 구조 분석 중심, 무작위 게시글은 디렉터 비판 및 출처 질문·피로감 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "인방 광고 지원에 대한 비판",
+         "posts": [
+          4,
+          5,
+          6
+         ],
+         "quote": "진짜 개 줫같은짓 하는 건데 인방에 돈 퍼주는 거는",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "광고 지원을 통한 여론 관리 해석",
+         "posts": [
+          3
+         ],
+         "quote": "넥슨에서 광고 계속 꽂아주는 물주 되니깐 아가리 자연스레 닫는거",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "과금 무용론 및 인방 도네이션 비교",
+         "posts": [
+          1
+         ],
+         "quote": "무소과금으로도 엔드컨텐츠 잘만 즐길 수 있는데",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "신임 디렉터 운영 방향 불신",
+         "posts": [
+          5
+         ],
+         "quote": "디렉터 시작부터 무슨짓이냐?",
+         "quote_post": 5
+        },
+        {
+         "count": 3,
+         "name": "소식 출처 불명확 및 언급 피로감",
+         "posts": [
+          2,
+          6,
+          7
+         ],
+         "quote": "갑자기 인방 언급 ㅈㄴ많네",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "로아 방송 콘텐츠 재미 의문",
+         "posts": [
+          8
+         ],
+         "quote": "근데 로아 인방 뭔재미로봄",
+         "quote_post": 8
+        }
+       ],
+       "summary": "게임사의 인터넷 방송인 광고 지원 소식 관련 게시글 집중 게시\n신임 디렉터의 인방 광고 비용 지출 비판 다수\n과금 무용론 및 인방 도네이션 비교 게시글 추천 상위 차지\n소식 출처 질문 및 인방 언급 피로감 표출 병행"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 25건(평소 11.2건의 2.23배)"
+    ],
+    "sentiment": {
+     "base_classified": 4911,
+     "classified": 1098,
+     "neg": 0.4027,
+     "neg_base": 0.3762,
+     "of": 1100,
+     "topics": [
+      {
+       "base": 0.2,
+       "name": "기타",
+       "share": 0.2559,
+       "topic": "other"
+      },
+      {
+       "base": 0.1619,
+       "name": "운영 · 이벤트",
+       "share": 0.2286,
+       "topic": "operation"
+      },
+      {
+       "base": 0.091,
+       "name": "파티 · 커뮤니티",
+       "share": 0.1976,
+       "topic": "social"
+      },
+      {
+       "base": 0.125,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1403,
+       "topic": "content"
+      },
+      {
+       "base": 0.0291,
+       "name": "복귀 · 이탈",
+       "share": 0.0492,
+       "topic": "churn"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.3142,
+  "date": "2026-12-18",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-19T03:09:25+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
