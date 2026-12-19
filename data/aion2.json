@@ -45498,6 +45498,14 @@
    "name": "레딧",
    "region": "해외",
    "server": "global"
+  },
+  {
+   "access": "수집. Valve 공식 문서가 키 없이 쓰도록 안내하는 평가 API로 수집한다(해당 주소의 robots.txt는 전체 차단). 평가 글은 게재하지 않는다.",
+   "enabled": true,
+   "id": "steam",
+   "name": "스팀 평가",
+   "region": "해외",
+   "server": "global"
   }
  ],
  "counts": {
@@ -75659,7 +75667,7 @@
   "steam": [],
   "steam_check": null
  },
- "generated_at": "2026-12-16T23:29:23+09:00",
+ "generated_at": "2026-12-20T07:39:27+09:00",
  "holiday_excluded_weeks": [],
  "holidays": {
   "2026-07-13": [
@@ -77075,7 +77083,80 @@
    0.526
   ]
  },
- "recommend": {},
+ "recommend": {
+  "steam:3393110": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "n": 5882,
+    "rate": 0.7054,
+    "up": 4149
+   },
+   {
+    "n": 18498,
+    "rate": 0.5268,
+    "up": 9744
+   },
+   {
+    "n": 9450,
+    "rate": 0.5562,
+    "up": 5256
+   },
+   {
+    "n": 5498,
+    "rate": 0.4925,
+    "up": 2708
+   },
+   {
+    "n": 3509,
+    "rate": 0.458,
+    "up": 1607
+   },
+   {
+    "n": 2572,
+    "rate": 0.4537,
+    "up": 1167
+   },
+   {
+    "n": 2166,
+    "rate": 0.4765,
+    "up": 1032
+   },
+   {
+    "n": 2568,
+    "rate": 0.2975,
+    "up": 764
+   },
+   {
+    "n": 4169,
+    "rate": 0.7357,
+    "up": 3067
+   },
+   {
+    "n": 1071,
+    "rate": 0.5285,
+    "up": 566
+   },
+   {
+    "n": 856,
+    "rate": 0.4603,
+    "up": 394
+   }
+  ]
+ },
  "representatives": {
   "국내": {
    "2026-06-15": {
