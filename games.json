@@ -2,9 +2,9 @@
  "games": [
   {
    "file": "data/lostark.json",
-   "generated_at": "2026-12-20T07:39:25+09:00",
+   "generated_at": "2026-12-21T04:11:59+09:00",
    "id": "lostark",
-   "latest_week": "2026-12-07",
+   "latest_week": "2026-12-14",
    "name": "로스트아크"
   },
   {
