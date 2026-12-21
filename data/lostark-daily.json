@@ -4167,6 +4167,1945 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0413,
+      "count": 3137,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 194,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 187,
+        "title": "싱글때문에 없어질 파티플레이라면 없어져야지",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398284"
+       },
+       {
+        "body": "있음",
+        "comments": 91,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 127,
+        "title": "24년 누군가의 로생.manhwa",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397629"
+       },
+       {
+        "body": "있음",
+        "comments": 50,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 110,
+        "title": "다 치우고 병탁이가 지금 당장 해야하는 패치..real",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399064"
+       },
+       {
+        "body": "있음",
+        "comments": 41,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 92,
+        "title": "지금 이런 애들이 ㅈㄴ 많음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4400190"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "마스터랑 나메 기믹 동일하면 인정함",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398535"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "로아 이제 귀찮은겜 탈출한거임?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4400019"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "내가 롤 접은이유중에 큐안잡히는거도있었는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397221"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "궁니르차징하는데 보스사라지면....",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399496"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "싱글 모드 도입 관련 논쟁 확대에 따른 게시글 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "신규·복귀 이용자 유입 증가에 따른 문의 및 이벤트 관련 게시글 증가 추정"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 싱글 모드 논쟁·뉴비 이벤트·커뮤니티 갈등 중심, 무작위 게시글은 난이도 기믹·큐 매칭·복귀 문의 등 개별 관심사 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "싱글 모드와 파티플레이 인구 감소 우려",
+         "posts": [
+          1,
+          7
+         ],
+         "quote": "싱글때문에 파티가 없어지는걸 걱정하는거임?",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "유입 뉴비 대상 이벤트 기간 연장 요청",
+         "posts": [
+          3
+         ],
+         "quote": "유입뉴비들 대다수가 못먹고 주그께 할거같다",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "메이플 유저 비하 및 커뮤니티 간 갈등",
+         "posts": [
+          4
+         ],
+         "quote": "결국 로아 이미지만 나빠지는거지",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "마스터·나이트메어 난이도 간 기믹 차이에 대한 불만",
+         "posts": [
+          5
+         ],
+         "quote": "기믹 달라서 또 트라이 하고 이지랄이면",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "복귀 고려 이용자의 게임 피로도 개선 여부 문의",
+         "posts": [
+          6
+         ],
+         "quote": "로아 이제 귀찮은겜 탈출한거임?",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "공식 홈페이지 공모전 게시판 폐지",
+         "posts": [
+          2
+         ],
+         "quote": "공홈 공모전 게시판이 사라진다고 해서",
+         "quote_post": 2
+        }
+       ],
+       "summary": "싱글 모드 도입에 따른 파티플레이 존폐 논쟁 게시\n유입 뉴비 대상 이벤트 기간 연장 요청 게시\n메이플 비교·비하 관련 커뮤니티 갈등 언급\n당일 업데이트·공지 부재로 급증 원인 불명확"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0618,
+      "count": 182,
+      "label": "'싱글'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 179,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 81,
+        "title": "싱글에서 제일 우려되는거",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397303"
+       },
+       {
+        "body": "있음",
+        "comments": 23,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 57,
+        "title": "난 싱글이랑 동료 덕분에 빠른 복귀 생각중임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398956"
+       },
+       {
+        "body": "있음",
+        "comments": 67,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 54,
+        "title": "싱글 태우는건 이해를 못하겠네",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398694"
+       },
+       {
+        "body": "있음",
+        "comments": 31,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 53,
+        "title": "싱글이 강세가 되면 예상 되는거 하나는 있어",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398409"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "지금까지의 싱글,매칭이 너무 쉬워서 이런 갑론을박이 생긴다고봄",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399109"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "로아 싱글 상위호환겜 어떤거??? 제발 알려줘",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398058"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "최소한 싱글 피통이랑 광폭시간은 늘려야할듯",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398401"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "방금까지 나도 싱글 잘못 생각하고 있긴한듯",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399016"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "공지 목록에 없는 싱글·동료 레이드 개편 발표가 당일 논쟁을 촉발한 것으로 추정된다"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 싱글 확대의 커뮤니티 영향과 환영 여부에 집중했고, 무작위 게시글은 난이도·소요 시간·보상 비율 같은 구체적 조정안에 집중했다.",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "싱글 이용자 증가 이후 귀속재화 조정 요구 가능성을 우려했다",
+         "posts": [
+          1
+         ],
+         "quote": "싱글하는 사람들의 목소리가 커지는 순간이 온다는 문제임",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "복귀 유저와 라이트 유저가 싱글 콘텐츠를 환영했다",
+         "posts": [
+          2,
+          3
+         ],
+         "quote": "언제든 편하게 접근할 수 있는 싱글컨텐츠는 구원임..",
+         "quote_post": 2
+        },
+        {
+         "count": 3,
+         "name": "이용자들이 싱글 난이도와 소요 시간의 상향을 요구했다",
+         "posts": [
+          5,
+          7,
+          8
+         ],
+         "quote": "그냥 싱글을 어렵고 오래걸리게 하면 됨",
+         "quote_post": 8
+        },
+        {
+         "count": 2,
+         "name": "이용자들이 싱글 보상과 파티 보상의 귀속골드 비율 차이를 비교했다",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "귀골 비율 있어봤자 사실상 쓰는 입장이면 동급에 가까운 보상이고",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "이용자가 파티 구인창 감소와 외부 조롱 가능성을 우려했다",
+         "posts": [
+          4
+         ],
+         "quote": "로스트아크 파티 구인창 근황",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "이용자가 싱글 지향 비판에 반발하며 대체 게임을 조롱조로 질문했다",
+         "posts": [
+          6
+         ],
+         "quote": "로아 싱글 상위호환겜 어떤거???",
+         "quote_post": 6
+        }
+       ],
+       "summary": "추천 상위 게시글과 무작위 게시글 모두 싱글·동료 레이드 개편을 두고 찬반 논쟁을 게시했다.\n육아 등으로 파티플이 어려운 이용자는 싱글 콘텐츠를 환영했다.\n다른 이용자는 귀속골드 비율 조정 요구와 파티 구인 감소를 우려했다.\n당일 공지 목록에는 없으나 싱글 개편 발표가 언급량 증가를 이끈 것으로 보인다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0403,
+      "count": 78,
+      "label": "'트레이서'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 34,
+        "title": "트레이서 가 있으면",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4400256"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 2,
+        "title": "트레이서 티저 보는데 이상한거 발견함",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399848"
+       },
+       {
+        "body": "있음",
+        "comments": 24,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "니네 트레이서 캐릭명 뭐할꺼야?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399470"
+       },
+       {
+        "body": "있음",
+        "comments": 21,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "트레이서는 앞으로 트서 라고 불러주시면 감사하겠습니다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399677"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "영상 트레이서 더보기누르면 차원술사라고 되어있음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4399416"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "아 얼른 트레이서 하고 싶다 ㅅㅂ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398962"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "트레이서 조혜련 커마좀 만들어주실분",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398827"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "나만 트레이서 보면서",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398711"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 직업 트레이서 티저 영상 공개에 따른 언급 증가 가능성(목록 외 사안)"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 말장난·캐릭터명·약칭 등 잡담 위주, 무작위 게시글은 기대감·커마·직업 비교 위주로 동일한 신규 직업 관심 표출",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "티저 영상 연출 및 설명 문구 지적",
+         "posts": [
+          2,
+          5
+         ],
+         "quote": "트레이서 더보기누르면 차원술사라고 되어있음",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "캐릭터명 및 직업 약칭 논의",
+         "posts": [
+          3,
+          4
+         ],
+         "quote": "트레이서는 앞으로 트서 라고 불러주시면 감사하겠습니다",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "출시 기대감 및 커스터마이징 준비",
+         "posts": [
+          6,
+          7
+         ],
+         "quote": "아 얼른 트레이서 하고 싶다",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "기존 직업과의 유사성 비교",
+         "posts": [
+          8
+         ],
+         "quote": "권왕 수라 생각났음?",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "말장난성 게시글(트레이앉아, 의미 불분명)",
+         "posts": [
+          1
+         ],
+         "quote": "트레이앉아도 있어야지",
+         "quote_post": 1
+        }
+       ],
+       "summary": "신규 직업 트레이서 티저 공개 이후 관련 게시글 증가 추정\n티저 연출, 캐릭터명, 약칭 관련 잡담 위주\n출시 기대감 및 커스터마이징 관심 표출\n공지 목록에 관련 일정 없음, 티저 공개 시점 미확인"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.052,
+      "count": 74,
+      "label": "'동료'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 23,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 57,
+        "title": "난 싱글이랑 동료 덕분에 빠른 복귀 생각중임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398956"
+       },
+       {
+        "body": "있음",
+        "comments": 39,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "그러고보니 이미 죽은 애들은 동료 어케되는거지?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398617"
+       },
+       {
+        "body": "있음",
+        "comments": 34,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "난 전설 동료 저게 걱정임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397877"
+       },
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "레이드 난이도 신설도 그렇고 마스터까지 동료는 좀...",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397119"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 1,
+        "title": "로아 이번 방향성이 맞았음 동료 시스템 더 발전시켜야함",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397852"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "동료 픽업 가챠",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4398486"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "동료와 싱글이 성공해야 파티도 성공해. 둘은 경쟁관계가 아님. (제발 현명하게 생각하자)",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397269"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "마스터는 동료를 투사로 설정하면 어떨까 싶음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4397328"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "로아온 행사에서 동료·싱글 콘텐츠 및 마스터 난이도 발표 추정(게시글 내 로아온 언급 근거, 목록상 업데이트 부재)"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 복귀 기대와 BM·난이도 우려 혼재, 무작위 게시글은 동료 시스템 발전 제안과 가챠 BM 짧은 언급 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "싱글·동료 콘텐츠 기대 및 복귀 의향",
+         "posts": [
+          1,
+          5,
+          7
+         ],
+         "quote": "싱글컨텐츠는 구원임",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "전설 동료의 신규 BM·가챠화 우려",
+         "posts": [
+          3,
+          6
+         ],
+         "quote": "카드 시스템 빠지고 나오는 새로운 BM일거같음",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "마스터 난이도 신설 및 동료 적용 비판",
+         "posts": [
+          4,
+          8
+         ],
+         "quote": "마스터를 내면 그게 난이도 조절이 되는건가..?",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "싱글·파티 간 보상 배분 및 게임 경제 영향 논의",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "보상으로 나누면 결국 어느한쪽으로 몰릴수 밖에 없다고 생각함",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "세계관 내 사망 NPC의 동료 영입 가능 여부 문의",
+         "posts": [
+          2
+         ],
+         "quote": "이미 죽은 친구들은 동료 불가능하겠지?",
+         "quote_post": 2
+        }
+       ],
+       "summary": "로아온 발표로 추정되는 동료·싱글 콘텐츠 관련 게시글 집중 게시\n복귀 동기 및 솔로 플레이 접근성 기대 의견 다수\n전설 동료의 신규 BM·가챠화 우려 동시 제기\n마스터 난이도 동료 적용 및 파티 보상 구조 논쟁"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 164건(평소 23.8건의 6.89배)"
+    ],
+    "sentiment": {
+     "base_classified": 7497,
+     "classified": 3137,
+     "neg": 0.2492,
+     "neg_base": 0.3379,
+     "of": 3137,
+     "topics": [
+      {
+       "base": 0.102,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.2429,
+       "topic": "content"
+      },
+      {
+       "base": 0.5374,
+       "name": "기타",
+       "share": 0.2222,
+       "topic": "other"
+      },
+      {
+       "base": 0.0963,
+       "name": "파티 · 커뮤니티",
+       "share": 0.1234,
+       "topic": "social"
+      },
+      {
+       "base": 0.0779,
+       "name": "성장 · 강화",
+       "share": 0.1106,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0759,
+       "name": "운영 · 이벤트",
+       "share": 0.0822,
+       "topic": "operation"
+      }
+     ]
+    }
+   },
+   {
+    "community": "아카라이브",
+    "community_id": "arca",
+    "reads": [
+     {
+      "cost_usd": 0.0401,
+      "count": 1075,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "비어 있음",
+        "comments": 37,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 25,
+        "title": "요즘엔 로챈망해서 이것도 과거의 유산임?",
+        "url": "https://arca.live/b/lostark/192897074"
+       },
+       {
+        "body": "있음",
+        "comments": 28,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 20,
+        "title": "직업추천 함 눌러보거라",
+        "url": "https://arca.live/b/lostark/192911266"
+       },
+       {
+        "body": "있음",
+        "comments": 26,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 20,
+        "title": "아 ㅋㅋㅋ 명조챈가서 로아 장기백 친거 스샷 올렷네...",
+        "url": "https://arca.live/b/lostark/192912942"
+       },
+       {
+        "body": "있음",
+        "comments": 12,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 18,
+        "title": "오늘의 그림",
+        "url": "https://arca.live/b/lostark/192880638"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "엌ㅋㅋㅋㅋ 버스기사 산타할배 코스프레 하고있노 ㅋㅋㅋㅋㅋ",
+        "url": "https://arca.live/b/lostark/192897683"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "벨하3 벨나1 세나지삼1 남았다",
+        "url": "https://arca.live/b/lostark/192954151"
+       },
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "장문)로아온 현장후기",
+        "url": "https://arca.live/b/lostark/192897332"
+       },
+       {
+        "body": "있음",
+        "comments": 25,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "와일즈의 극악무도한 참치잡이",
+        "url": "https://arca.live/b/lostark/192864922"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "로아온 오프라인 행사 개최에 따른 후기·잡담 게시 증가 가능성(공지 목록 미포함)"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "연말·크리스마스 시기 잡담성 게시 증가 가능성"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 커뮤니티 밈·재련 실패·도구 공유 중심, 무작위 게시글은 로아온 후기·숙제·타 게임 잡담 중심으로 주제 상이",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "로아온 오프라인 행사 현장 참여 후기",
+         "posts": [
+          7
+         ],
+         "quote": "로아온은 예매못해서 실내는 못가보고",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "재련 장기백 등 강화 실패 경험 공유",
+         "posts": [
+          3
+         ],
+         "quote": "그래도 안되길래 재료 구매하면서 누름",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "이용자 제작 직업 추천 도구 공유",
+         "posts": [
+          2
+         ],
+         "quote": "직업추천 함 눌러보거라",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "커뮤니티 활동 감소에 대한 자조",
+         "posts": [
+          1
+         ],
+         "quote": "요즘엔 로챈망해서 이것도 과거의 유산임?",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "레이드 숙제 진행 현황",
+         "posts": [
+          6
+         ],
+         "quote": "벨하3 벨나1 세나지삼1 남았다",
+         "quote_post": 6
+        },
+        {
+         "count": 3,
+         "name": "팬아트 및 타 게임·일상 잡담",
+         "posts": [
+          4,
+          5,
+          8
+         ],
+         "quote": "안개의 기사 예쁘던데요!",
+         "quote_post": 4
+        }
+       ],
+       "summary": "게시글 전체 수 평소 대비 1.79배 증가, 당일 업데이트·공지 없음\n로아온 현장후기 게시, 오프라인 행사 당일 가능성\n재련 장기백 사례, 직업 추천 도구 등 주제 분산\n급증 원인을 직접 설명하는 게시글 부족"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.043,
+      "count": 22,
+      "label": "'여호크'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 0,
+        "title": "여호크 여건슬이랑 갱장히 비슷한 캐릭터가 될거같은데...",
+        "url": "https://arca.live/b/lostark/192882657"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "내가 솔직히 여호크에 빡칠일은 거의 없을거 같긴한데",
+        "url": "https://arca.live/b/lostark/192873735"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "여호크 뭐 드로우 시스템 있다던데 첨 나오는 거 아님?",
+        "url": "https://arca.live/b/lostark/192913026"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "여호크는 민국이 같은 거 있음?",
+        "url": "https://arca.live/b/lostark/192913486"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "근데 점핑권이랑 부스트 여호크 준다치면",
+        "url": "https://arca.live/b/lostark/192916523"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "여호크 표절이더라",
+        "url": "https://arca.live/b/lostark/192893846"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "혹시 여호크 지금 커마만해두는거 가능한가?",
+        "url": "https://arca.live/b/lostark/192875514"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "딱 요 두개 해보고 안맞음 여호크 해야겠다",
+        "url": "https://arca.live/b/lostark/192916725"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 캐릭터 '여호크' 출시 임박(23일 생성 언급)에 따른 기대·문의 증가 추정, 목록 내 해당 공지 부재"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 성능·시스템·꾸미기 추측 중심, 무작위 게시글은 커마 시점·점핑권·직업 선택 등 실사용 문의 중심",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "딜 지분 및 성능 밸런스 추측(여건슬 비교)",
+         "posts": [
+          1
+         ],
+         "quote": "쌔면 쌔다고 난리 약하면 약하다고 난리일",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "신규 꾸미기 요소(페이스·춤 표정) 독점 우려",
+         "posts": [
+          2
+         ],
+         "quote": "춤 표정이 트레이서한테만 있으면",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "드로우 시스템 등 전투 메커니즘 의문",
+         "posts": [
+          3
+         ],
+         "quote": "운빨로 싸움?",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "'민국이' 유사 요소 존재 여부 문의(의미 불분명)",
+         "posts": [
+          4
+         ],
+         "quote": "여호크는 민국이 같은 거 있음?",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "점핑권·부스트 지급 범위 및 기존 직업 육성 완화 문의",
+         "posts": [
+          5
+         ],
+         "quote": "1700까지 완화해주려나?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "커마 사전 생성 및 생성 가능 시점 문의",
+         "posts": [
+          7
+         ],
+         "quote": "23일되야 만들어지나?",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "본캐·신규 직업 선택 고민",
+         "posts": [
+          8
+         ],
+         "quote": "안맞음 여호크 해야겠다",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "외형 관련 농담성 게시글",
+         "posts": [
+          6
+         ],
+         "quote": "여호크 표절이더라",
+         "quote_post": 6
+        }
+       ],
+       "summary": "신규 캐릭터 '여호크' 출시 전 기대·추측 게시글 증가\n딜 지분·드로우 시스템 등 전투 성능 추측 중심\n커마 사전 생성 가능 여부, 23일 생성 시점 문의\n점핑권·부스트 지급 대상 및 직업 선택 고민 게시"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0361,
+      "count": 21,
+      "label": "'큐브'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 24,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "큐브 빼다가 죽을거같다",
+        "url": "https://arca.live/b/lostark/192869788"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "이런 누나가 같이 큐브 817수 하자하면어캄",
+        "url": "https://arca.live/b/lostark/192863294"
+       },
+       {
+        "body": "있음",
+        "comments": 26,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "큐브 티켓을 안고 익사해",
+        "url": "https://arca.live/b/lostark/192940273"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "큐브에서 제일 좆같은 씨발새끼들",
+        "url": "https://arca.live/b/lostark/192936555"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "이제 2케릭 큐브 끝냇다",
+        "url": "https://arca.live/b/lostark/192926638"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "큐브 4스테이지 세헤라데 마리우",
+        "url": "https://arca.live/b/lostark/192906547"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "오늘 큐브 매칭 잘 되는 거 보니까",
+        "url": "https://arca.live/b/lostark/192944743"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "그래 큐브 몇장 안되는데",
+        "url": "https://arca.live/b/lostark/192879715"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "누적된 큐브 티켓의 이용자 일괄 소진에 따른 언급 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 티켓 과다·피로·파티원 불만 강조, 무작위 게시글은 진행 현황·매칭·레이드 우선순위 언급으로 동일 맥락 내 강조점 차이",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "큐브 티켓 누적 및 소진 피로",
+         "posts": [
+          1,
+          3,
+          5,
+          8
+         ],
+         "quote": "큐브 빼다가 죽을거같다",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "보유 티켓 수량 과다",
+         "posts": [
+          2,
+          3
+         ],
+         "quote": "대충 세어보니 한 100 조금 넘겠는데",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "파티원 행동 불만(점프·텔레포트 회피)",
+         "posts": [
+          4
+         ],
+         "quote": "점프해서 슈퍼노바 피하는새끼랑",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "4스테이지 보스 패턴 불만(세헤라데·마리우, 명칭 의미 불분명)",
+         "posts": [
+          6
+         ],
+         "quote": "앞뒤로 왓다갓다 이 시발련놈들",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "큐브 매칭 원활 및 동시 소진 정황",
+         "posts": [
+          7
+         ],
+         "quote": "지금 큐브 다들 존나게 빼고 있구나",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "큐브 포기 후 레이드 우선 선택",
+         "posts": [
+          8
+         ],
+         "quote": "큐브 버리고 레이드라도 해야지",
+         "quote_post": 8
+        }
+       ],
+       "summary": "큐브 티켓 대량 소진 중 피로 호소 게시글 다수 게시\n보유 티켓 100장 이상 언급 및 캐릭터별 소진 진행 공유\n4스테이지 보스 패턴·파티원 행동 불만 제기\n큐브 매칭 원활, 이용자 동시 소진 정황 확인"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0434,
+      "count": 19,
+      "label": "'트레이서'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "트레이서 사",
+        "url": "https://arca.live/b/lostark/192912119"
+       },
+       {
+        "body": "있음",
+        "comments": 29,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "제발 트레이서 슈차 ㅋㅋㅋ",
+        "url": "https://arca.live/b/lostark/192937515"
+       },
+       {
+        "body": "있음",
+        "comments": 21,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "트레이서 레즈임?",
+        "url": "https://arca.live/b/lostark/192894213"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "이번에도 트레이서 전용 슈모익 있겠지?",
+        "url": "https://arca.live/b/lostark/192880393"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "와 트레이서 개미쳤다 ㅆㅂ 똥쌌음",
+        "url": "https://arca.live/b/lostark/192912596"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "트레이서 기본커마 그대로 나오려나",
+        "url": "https://arca.live/b/lostark/192912761"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "트레이서 왤캐 중국틱1톡녀 같이 생겼지",
+        "url": "https://arca.live/b/lostark/192872819"
+       },
+       {
+        "body": "있음",
+        "comments": 12,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "트레이서 줄임말 머ㅣㅇㅁ?",
+        "url": "https://arca.live/b/lostark/192895128"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 직업 트레이서 공개 또는 정보 노출에 따른 관심 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 빌드·보상 등 육성 질문 중심, 무작위 게시글은 외형 감상·줄임말 등 가벼운 잡담 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "트레이서 외형·기본 커스터마이징 반응",
+         "posts": [
+          5,
+          6,
+          7
+         ],
+         "quote": "얼굴 처음보는 외형인거같은데",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "전용 보상 이벤트 및 직변 활용 가능성 문의",
+         "posts": [
+          4
+         ],
+         "quote": "혹시 직변해서 트레이서 보상 다 먹고",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "빌드·각인 선택 관련 언급('슈차', '속속' 의미 불분명)",
+         "posts": [
+          2
+         ],
+         "quote": "나 슈차만 읽었어!!! 속속안읽었어!!!",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "직업 줄임말 논의",
+         "posts": [
+          8
+         ],
+         "quote": "트레 트이 트서 레이 레서 이서",
+         "quote_post": 8
+        },
+        {
+         "count": 2,
+         "name": "육성 직업 선택 의향(차원술사 언급, 의미 불분명)",
+         "posts": [
+          1,
+          3
+         ],
+         "quote": "실 차원술사",
+         "quote_post": 1
+        }
+       ],
+       "summary": "신규 직업으로 보이는 '트레이서' 관련 잡담성 게시글 집중 게시\n외형·기본 커스터마이징 반응 및 줄임말 논의 다수\n전용 보상 이벤트·직변 활용 가능성 질문 게시\n해당일 공지·업데이트 부재, 급증 원인 게시글만으로 불분명"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 47건(평소 3.8건의 12.37배)"
+    ],
+    "sentiment": {
+     "base_classified": 2407,
+     "classified": 1075,
+     "neg": 0.2331,
+     "neg_base": 0.3253,
+     "of": 1075,
+     "topics": [
+      {
+       "base": 0.6386,
+       "name": "기타",
+       "share": 0.3535,
+       "topic": "other"
+      },
+      {
+       "base": 0.1197,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1907,
+       "topic": "content"
+      },
+      {
+       "base": 0.0582,
+       "name": "성장 · 강화",
+       "share": 0.1042,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0141,
+       "name": "밸런스 · 직업",
+       "share": 0.093,
+       "topic": "balance"
+      },
+      {
+       "base": 0.0303,
+       "name": "운영 · 이벤트",
+       "share": 0.0744,
+       "topic": "operation"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0437,
+      "count": 2090,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 28,
+        "title": "로벤에도 현자가 있네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916759"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 27,
+        "title": "갈망섬마 완1자 ㄱㄱ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916779"
+       },
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 25,
+        "title": "수직견들 겜 씹창낸지 얼마나 됐다고 또 지랄 시동거냐 ㅋㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2915929"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 22,
+        "title": "동료 욕하는 것들 = 모코코한테 꼽주던 것들",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916553"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "아 닉변권은 따로 사야해?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916458"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "뒤늦게 봤는데 겜 좋게 바뀐듯하네...",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916340"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "생각해보니 전태 존나 날먹이네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916152"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "솔직히 파티플 재미는 구아브가 제일 고점이였는데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916894"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "레이드 싱글 모드 관련 변경 발표가 있었을 가능성이 있으나 목록에서 확인되지 않는다."
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 싱글 모드와 파티플을 둘러싼 이용자 간 대립을 다루고, 무작위 게시글은 개별 문의와 변화 평가를 다룬다.",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "싱글 모드 제한 주장과 수직 성장 이용자 비판",
+         "posts": [
+          1,
+          3
+         ],
+         "quote": "수직충들 싱글을 제한해야 한다 ㅇㅈㄹㅋㅋ",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "파티플 내 모코코 차별과 동료 비난",
+         "posts": [
+          4,
+          8
+         ],
+         "quote": "니들 때문에 모코코들 파티플 줬같다고 접는거야",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "게임 변화 긍정 평가와 복귀 부담",
+         "posts": [
+          6
+         ],
+         "quote": "뒤늦게 봤는데 겜 좋게 바뀐듯하네...",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "닉변권 별도 구매 불만",
+         "posts": [
+          5
+         ],
+         "quote": "아 닉변권은 따로 사야해?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "전태 딜사이클 난이도 평가(전태 의미 불분명)",
+         "posts": [
+          7
+         ],
+         "quote": "어떻게 딜사이클에 쓰는 스킬이 5개밖에 없냐",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "갈망섬마 관련 요구(의미 불분명)",
+         "posts": [
+          2
+         ],
+         "quote": "갈망섬마 완1자 ㄱㄱ",
+         "quote_post": 2
+        }
+       ],
+       "summary": "추천 상위 게시글은 싱글 모드 제한 주장과 고난도 레이드 선호 이용자를 비판한다.\n파티플 내 모코코 차별과 동료 비난 문제를 제기하는 게시글이 게시됐다.\n무작위 게시글에는 게임 변화 긍정 평가와 닉변권 구매 문의가 섞여 있다.\n변경 사항 발표 후 반응이 증가한 것으로 보이나 목록에 해당 공지는 없다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0459,
+      "count": 63,
+      "label": "'트레이서'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "트레이서 나만 짜침?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917813"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "트레이서 미리보기",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917318"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "트레이서 제대로 키우고 싶음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917847"
+       },
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "트레이서 추천닉넴받아요",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917452"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "트레이서가 브커 인구수 따잇가능 ?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917853"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "트레이서 피면 최소 4개 아니면 안 키움",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916408"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "근데 트레이서도 데런 몸뚱이 쓰는거임?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916774"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "트레이서 슈차 쓰는건가 새로운 조작이라고 하긴 했는데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916599"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 직업 트레이서 공개 또는 미리보기 자료 배포에 따른 관심 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 컨셉 불호·육성 계획 중심, 무작위 게시글은 인구수·모델링·조작 방식 질문 중심",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "기계활 컨셉·이펙트·사운드 불호 및 정통 궁수 직업 요구",
+         "posts": [
+          1
+         ],
+         "quote": "아 기계활 너무 싫다 진짜로",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "트레이서 미리보기 자료 공유",
+         "posts": [
+          2
+         ],
+         "quote": "",
+         "quote_post": null
+        },
+        {
+         "count": 2,
+         "name": "트레이서 육성 계획 및 닉네임 고민",
+         "posts": [
+          3,
+          4
+         ],
+         "quote": "몰빵이 맞겠지?",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "타 직업 대비 인구수 전망(브커 의미 불분명)",
+         "posts": [
+          5
+         ],
+         "quote": "트레이서가 브커 인구수 따잇가능 ?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "피면 수치 기준 육성 여부 판단(피면 의미 불분명)",
+         "posts": [
+          6
+         ],
+         "quote": "이 게임은 피면이 전부다",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "데런 모델링 재사용 여부 의문",
+         "posts": [
+          7
+         ],
+         "quote": "근데 트레이서도 데런 몸뚱이 쓰는거임?",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "슈차 사용 여부 및 신규 조작·UI 관련 의문",
+         "posts": [
+          8
+         ],
+         "quote": "새로운 조작이라고 하긴 했는데",
+         "quote_post": 8
+        }
+       ],
+       "summary": "신규 직업 트레이서 관련 게시글 63건으로 평소 대비 10.4배 증가\n기계활 컨셉·이펙트·사운드에 대한 불호 의견 게시\n육성 계획·닉네임·조작 방식·모델링 관련 질문 다수\n공지 목록에 관련 업데이트 부재, 직업 공개 시점 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0411,
+      "count": 50,
+      "label": "'싱글'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 25,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "싱글 레이드는 메인이되어선 안됨",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916664"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "나도 본캐빼면 싱글 다닐듯ㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916754"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "좆우가 싱글 낼때 말 많았다는 말은 헛소리임.",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916973"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "싱글 땜에 싱글 유저 목소리가 커진다 어쩐다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916788"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "오히려 싱글이 고역이고 나메가 쾌적할수도 있음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916686"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "싱글은 인류의 거대한 흐름인데 왜자꾸 거부해",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916804"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "싱글 잘만든거같아서 다시 하려고 기대중인데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917206"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "싱글 욕하는애들=버스기사 라는데 진짜인가요?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916803"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "싱글 레이드 관련 발표 또는 소식 확산 가능성, 목록 내 해당 이벤트 부재"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 싱글 위상 제한 주장과 반대 여론 비판 중심, 무작위 게시글은 싱글 기대와 파티 유도 장치 예상 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "싱글 레이드의 메인 성장 경로화 반대 및 파티 유도 장치 요구",
+         "posts": [
+          1,
+          5
+         ],
+         "quote": "싱글 레이드는 메인이되어선 안됨",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "타 유저와의 파티 플레이 피로로 인한 싱글 선호",
+         "posts": [
+          2,
+          6,
+          7
+         ],
+         "quote": "로아유저랑 안엮여도 되는거만 해도 얼마나 장점인데",
+         "quote_post": 7
+        },
+        {
+         "count": 3,
+         "name": "싱글 반대 여론에 대한 반박 및 유저 간 갈등",
+         "posts": [
+          3,
+          4,
+          7
+         ],
+         "quote": "지들이 해온 락카칠은 기억 못하나",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "싱글 도입 시 버스 수익 감소 우려 제기",
+         "posts": [
+          8
+         ],
+         "quote": "그럼 버스기사는 뭐해서 돈벌어야함?",
+         "quote_post": 8
+        }
+       ],
+       "summary": "싱글 레이드 도입을 둘러싼 찬반 논쟁 집중\n파티 플레이 피로로 인한 싱글 선호 의견 다수\n싱글의 메인 성장 경로화 반대 의견 공존\n공지 부재, 촉발 계기는 게시글로 확인 불가"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0479,
+      "count": 41,
+      "label": "'뉴비'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 7,
+        "title": "뉴비 및 복귀 필독 2번째!",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2915914"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "이 뉴비에게 어울리는 캐릭 추천하도록",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917387"
+       },
+       {
+        "body": "있음",
+        "comments": 21,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "뉴비인데 지금 입문 ㄱㄱ?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916150"
+       },
+       {
+        "body": "있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "뇌군 따고 접은 뉴비 복귀함",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2916392"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "뉴비 겜 지금 깔았는데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2915897"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "뉴비는 남캐라는 사실만 괜찮다면 광기해라",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917108"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "로아 뉴비 익스프레스 안받아도 게임 진행가능함?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917114"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "뉴비 23일까지 뭐하냐..",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2917176"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "23일 시작 예정의 신규 이용자 대상 이벤트 또는 사전등록 진행에 따른 입문 문의 증가 추정, 해당 공지는 목록에 없음"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "로아온 방송 시청 후 신규 유입 증가 추정, 관련 일정은 목록에 없음"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 입문 질문 중심, 추천 상위 게시글은 사전등록 안내와 직업 추천 비중, 무작위 게시글은 23일 시작 대기 비중",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "23일 시작 시점 및 대기 기간 문의",
+         "posts": [
+          4,
+          5,
+          8
+         ],
+         "quote": "23일에 시작해야 함? 지금 바로 하면 손해야?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "사전등록 보상 안내",
+         "posts": [
+          1
+         ],
+         "quote": "사전등록하면 펫이랑 아제나 체험권 성장패키지 주니까 꼭 하기!",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "입문용 직업 추천 요청",
+         "posts": [
+          2,
+          6
+         ],
+         "quote": "라인업 쭉 말해다오",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "캐릭터 1개 위주 플레이 가능 여부 및 플레이 시간 문의",
+         "posts": [
+          3
+         ],
+         "quote": "캐릭 하나 키우면서 숙제랑 레이드만 도는 식으로",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "익스프레스 이벤트 미사용 시 진행 가능 여부 문의",
+         "posts": [
+          7
+         ],
+         "quote": "이번에 로아온보고 헝그리로아 해보고싶어서 그러는데 진행은 가능함?",
+         "quote_post": 7
+        }
+       ],
+       "summary": "신규·복귀 이용자의 입문 질문 게시글 집중 게시\n23일 시작 시점 및 지금 시작 시 손해 여부 질문 다수\n사전등록 보상(펫·아제나 체험권·성장패키지) 안내 게시글 게시\n로아온 시청 후 입문 언급 존재, 관련 공지는 목록에 없음"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 2,090건(평소 770건의 2.72배)",
+     "복귀 · 신규 표현 143건(평소 8건의 17.88배)"
+    ],
+    "sentiment": {
+     "base_classified": 3068,
+     "classified": 2090,
+     "neg": 0.271,
+     "neg_base": 0.3632,
+     "of": 2090,
+     "topics": [
+      {
+       "base": 0.178,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.2679,
+       "topic": "content"
+      },
+      {
+       "base": 0.057,
+       "name": "밸런스 · 직업",
+       "share": 0.1392,
+       "topic": "balance"
+      },
+      {
+       "base": 0.2568,
+       "name": "기타",
+       "share": 0.1383,
+       "topic": "other"
+      },
+      {
+       "base": 0.1213,
+       "name": "성장 · 강화",
+       "share": 0.1086,
+       "topic": "growth"
+      },
+      {
+       "base": 0.119,
+       "name": "운영 · 이벤트",
+       "share": 0.1057,
+       "topic": "operation"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.5366,
+  "date": "2026-12-21",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-22T03:46:51+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
