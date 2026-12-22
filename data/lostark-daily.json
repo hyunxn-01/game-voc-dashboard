@@ -4129,6 +4129,1936 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0581,
+      "count": 2896,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 78,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 126,
+        "title": "너무 힘들어서 와봤다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4400558"
+       },
+       {
+        "body": "있음",
+        "comments": 43,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 107,
+        "title": "병탁아 이번만은 패치노트를 점검중에라도 미리 올려야한다..",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401944"
+       },
+       {
+        "body": "있음",
+        "comments": 77,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 102,
+        "title": "병탁아 리샤의 편지 좀 빨리 내놔라",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401283"
+       },
+       {
+        "body": "있음",
+        "comments": 60,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 90,
+        "title": "로아온 이슬비 노란 기상술사로 다녀온 후기",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4400576"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "23일부터 사용가능하다는 상자들 다 고대젬 고대코어인거죠?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402890"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 1,
+        "title": "접었다 왔는데 이거 뭐냐",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403735"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "근데 각인중에 가장 문제는",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402769"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "보스 재료 다 교환 해야됨 ?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401573"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "로아온 쇼케이스 직후 다음 주 대규모 업데이트 대비 문의·요구 게시글 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "23일 사용 가능 상자 등 보상 처리 관련 문의 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 패치노트·리샤의 편지 공개 요구와 로아온 후기 중심, 무작위 게시글은 상자·재료·각인 관련 단순 문의 중심",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "대격변 패치노트 사전 공개 요구",
+         "posts": [
+          2
+         ],
+         "quote": "대격변 패치노트를 미리 알려줘야한다고 생각한다",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "리샤의 편지 조기 공개 및 신규·복귀 유저 안내 요구",
+         "posts": [
+          3
+         ],
+         "quote": "리샤의 편지라도 빨리 띄워서",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "로아온 현장 참가 후기 및 업데이트 기대",
+         "posts": [
+          4
+         ],
+         "quote": "서폿들을 위한 개선업뎃도 너무 마음에 들었습니다.",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "보상 상자·보스 재료 처리 방법 문의",
+         "posts": [
+          5,
+          6,
+          8
+         ],
+         "quote": "천상티켓 지옥열쇠 가을맞이상자 왜 그대로 있냐",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "각인 밸런스 불만",
+         "posts": [
+          7
+         ],
+         "quote": "달인의저력 아닌가",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "게임 무관 개인 사연",
+         "posts": [
+          1
+         ],
+         "quote": "그냥 글써보고 싶어서 와봤어",
+         "quote_post": 1
+        }
+       ],
+       "summary": "로아온 이후 대규모 패치 관련 요구·문의 게시글 다수 게시\n다음 주 대격변 패치노트 사전 공개 요구 게시글 추천 상위 진입\n리샤의 편지 조기 공개 및 유입 유저 안내 요구 제기\n상자·재료 처리 문의 증가, 공지 목록상 직접 계기 미확인"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0385,
+      "count": 159,
+      "label": "'보석'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 17,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "보석은 지금 사는게 최저일거임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402968"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 2,
+        "title": "보석 추매할 생각도 없이 그냥 잇는 사람",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402241"
+       },
+       {
+        "body": "있음",
+        "comments": 37,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "23일 시작전 보석,골드 결과물",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402214"
+       },
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "10렙 보석은 어케 만들어요?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401126"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "보석 모아둔거 다 팔았는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403552"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "보석 한곳에 모아둬야겠지?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403164"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "보석 싹싹 긁었는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403309"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "보석 11성휘 3개 스타트인데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403595"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "23일 시작 예정인 보석 관련 변경을 앞둔 보석 정리·매매 논의 증가 가능성"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "보석 공급량 감소 발언에 따른 가격 상승 기대와 선매수 논의 가능성"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 공급량 감소 전망과 매수 판단 중심, 무작위 게시글은 개인 보유량·매도 결과 공유 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "보석 공급량 감소 예상 및 매수 시점 판단",
+         "posts": [
+          1,
+          2
+         ],
+         "quote": "보석은 지금 사는게 최저일거임",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "23일 시작 전 보석·골드 보유 현황 공유",
+         "posts": [
+          3,
+          7,
+          8
+         ],
+         "quote": "23일 시작전 보석,골드 결과물",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "보석 매도 후 판단 후회",
+         "posts": [
+          5
+         ],
+         "quote": "잘못판거같은데..;; 뭐이리 빨리팔림",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "10레벨 보석 합성 방법 문의",
+         "posts": [
+          4
+         ],
+         "quote": "인벤토리 보석합성은 9렙까지밖에 없던데",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "보석 보관·인벤토리 정리 방식 우려",
+         "posts": [
+          6
+         ],
+         "quote": "보석 인벤 따로 만들어서 원대로 묶어줄일 없겠지?",
+         "quote_post": 6
+        }
+       ],
+       "summary": "23일 시작 전 보석 정리·매도·추가 매수 관련 게시글 집중\n보석 공급량 감소 예상과 현재 가격 최저 전망 게시\n보석 합성·보관 방식 등 시스템 변경 관련 질문 증가\n공지 목록에 해당 일정 미확인, 23일 변화 앞둔 반응 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.046,
+      "count": 80,
+      "label": "'리샤'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 77,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 102,
+        "title": "병탁아 리샤의 편지 좀 빨리 내놔라",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401283"
+       },
+       {
+        "body": "있음",
+        "comments": 102,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 60,
+        "title": "리샤 레이드전에 준다는데 왜 ㅈㄹ임?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401752"
+       },
+       {
+        "body": "있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 38,
+        "title": "ㅎㅂ) 리샤의 편지가 늦게 올라오는 이유",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402349"
+       },
+       {
+        "body": "있음",
+        "comments": 32,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 12,
+        "title": "리샤 손가락 뿌러졌냐?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402322"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "리샤 12시단은 든든하다 ㅋㅋ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401621"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "리샤를 ㅅㅂ 패치 2시간전에 내놓을 생각인가",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402380"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 1,
+        "title": "로아온처럼 리샤도 시간 미리 알려주면 안됨?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401587"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "오늘 리샤 편지 나오는거 맞지?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401070"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "목록에 해당 업데이트나 공지가 없어 원인 이벤트는 확인되지 않는다. 게시글 내용상 로아온 이후 패치 전 리샤의 편지 공개 대기가 언급 증가의 원인으로 보인다"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 유입 환경과 학습 부담을 근거로 지연을 비판했고, 무작위 게시글은 공개 시점 확인과 시각 공지 요구에 집중했다.",
+       "subissues": [
+        {
+         "count": 5,
+         "name": "리샤의 편지 공개 지연에 대한 불만이 제기됐다",
+         "posts": [
+          1,
+          3,
+          4,
+          6,
+          8
+         ],
+         "quote": "리샤를 ㅅㅂ 패치 2시간전에 내놓을 생각인가",
+         "quote_post": 6
+        },
+        {
+         "count": 2,
+         "name": "편지 공개 시각을 사전에 공지하라는 요구가 제기됐다",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "그냥 리샤도 시간 정해주면 안대?????",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "유입·복귀 이용자를 위한 사전 안내가 부족하다는 지적이 제기됐다",
+         "posts": [
+          1
+         ],
+         "quote": "유입하기 편한 환경은 좀 조성해야지",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "패치 직전 공개 시 변경 내용 학습 부담이 크다는 불만이 제기됐다",
+         "posts": [
+          2
+         ],
+         "quote": "이걸 다 공부하라고?",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "로아온 발표 내용이 있으니 편지 지연은 문제가 아니라는 반론이 제기됐다",
+         "posts": [
+          4
+         ],
+         "quote": "알면 로생이 끝나냐?",
+         "quote_post": 4
+        }
+       ],
+       "summary": "리샤의 편지 공개 지연에 대한 불만 게시글이 집중 게시됐다.\n패치 전 방향성 확인을 위해 편지의 조기 공개를 요구했다.\n편지 공개 시각을 미리 공지하라는 요구도 게시됐다.\n로아온 이후 패치를 앞둔 시점에 편지 언급이 증가했다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0378,
+      "count": 42,
+      "label": "'트레이서'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 125,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 50,
+        "title": "트레이서 여호크 커마 고민이신분들 +내용추가) 니나브, 다르시, 애쉬",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4401866"
+       },
+       {
+        "body": "있음",
+        "comments": 57,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 24,
+        "title": "(트레이서 커마) 뭘 좋아할지 몰라서 다 준비해봤어",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403007"
+       },
+       {
+        "body": "있음",
+        "comments": 17,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "트레이서 이거 머임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403040"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "뉴비 질문 트레이서는 왜 고코선 못씀?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4402573"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "농농단인데 트레이서가 키우고싶어요",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4400551"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "트레이서 준비끝..",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403709"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "솔직히 트레이서는",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403129"
+       },
+       {
+        "body": "받지 못함",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "트레이서 강화비용 미리 구비해둘까...",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4403465"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 직업 트레이서 출시 임박에 따른 사전 관심 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "커마 프리셋 공유 게시글 다수 게시 및 댓글 증가에 따른 언급량 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 커마 공유·시스템 질문 중심, 무작위 게시글은 출시 대기 기대감·짧은 감상 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "트레이서 커스터마이징 프리셋 공유",
+         "posts": [
+          1,
+          2
+         ],
+         "quote": "뭘 좋아할지 몰라서 다 준비해봤어",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "출시 대비 휴가 및 재화 준비",
+         "posts": [
+          6,
+          8
+         ],
+         "quote": "연차썼으니 4대명검은안된다",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "고대코어 사용 제한 및 직업변경 관련 질문",
+         "posts": [
+          4
+         ],
+         "quote": "트레이서는 왜 고코선 못씀?",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "이펙트·모션 연출 평가",
+         "posts": [
+          3,
+          7
+         ],
+         "quote": "이펙트가 원탑아니냐",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "트레이서 육성 희망 및 직업 비교",
+         "posts": [
+          5
+         ],
+         "quote": "농농단인데 트레이서가 키우고싶어요",
+         "quote_post": 5
+        }
+       ],
+       "summary": "신규 직업 트레이서 출시 직전 기대감 관련 게시글 집중 게시\n추천 상위 게시글은 트레이서 커스터마이징 프리셋 공유 위주\n고대코어 사용 제한, 직업변경 등 육성 준비 질문 게시\n공지 목록에 관련 일정 부재로 출시 시점 확인 불가"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 123건(평소 15건의 8.2배)"
+    ],
+    "sentiment": {
+     "base_classified": 7227,
+     "classified": 2896,
+     "neg": 0.2213,
+     "neg_base": 0.3462,
+     "of": 2896,
+     "topics": [
+      {
+       "base": 0.5467,
+       "name": "기타",
+       "share": 0.2728,
+       "topic": "other"
+      },
+      {
+       "base": 0.1088,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1823,
+       "topic": "content"
+      },
+      {
+       "base": 0.0588,
+       "name": "성장 · 강화",
+       "share": 0.1685,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0686,
+       "name": "운영 · 이벤트",
+       "share": 0.1053,
+       "topic": "operation"
+      },
+      {
+       "base": 0.1196,
+       "name": "파티 · 커뮤니티",
+       "share": 0.0725,
+       "topic": "social"
+      }
+     ]
+    }
+   },
+   {
+    "community": "아카라이브",
+    "community_id": "arca",
+    "reads": [
+     {
+      "cost_usd": 0.0418,
+      "count": 1121,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 40,
+        "title": "시즌2 시즌3 통틀어 에스더기운 하나도 못먹었으면 개추",
+        "url": "https://arca.live/b/lostark/192955836"
+       },
+       {
+        "body": "있음",
+        "comments": 41,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 34,
+        "title": "[공지 ] 크리스마스 퍼지데이 안내!!",
+        "url": "https://arca.live/b/lostark/193017550"
+       },
+       {
+        "body": "있음",
+        "comments": 27,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 30,
+        "title": "내일 점검 전 확인해야하는 것들(존나김&중요)",
+        "url": "https://arca.live/b/lostark/192996225"
+       },
+       {
+        "body": "있음",
+        "comments": 17,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 26,
+        "title": "다들 행복한 하루 보내",
+        "url": "https://arca.live/b/lostark/192975677"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "근데 ㄹㅇ 에기 4년넘게 하면서 한번도 못먹어봄",
+        "url": "https://arca.live/b/lostark/192960631"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "둠스데이 따거 일침",
+        "url": "https://arca.live/b/lostark/192959275"
+       },
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "안녕하세요 로아 복귀해도 되나용",
+        "url": "https://arca.live/b/lostark/193016835"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "로아 축제기간이라며 근데 왜 사람도 컨탠츠도없음?",
+        "url": "https://arca.live/b/lostark/192959599"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "다음 날 대규모 2부 콘텐츠 업데이트 점검 예고에 따른 준비·기대 게시글 증가 추정(공지 목록 미포함)"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "시즌 전환 직전 에스더 기운 미획득 회고 게시글 확산 가능성"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 업데이트 준비·에스더 기운 불만 중심, 무작위 게시글은 동일 불만과 잡담 혼재",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "업데이트 점검 전 준비 사항 정리",
+         "posts": [
+          3
+         ],
+         "quote": "내일은 보안점검이 아닌 순수 컨텐츠 업뎃으로",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "에스더 기운 미획득 불만",
+         "posts": [
+          1,
+          5
+         ],
+         "quote": "에기 4년넘게 하면서 한번도 못먹어봄",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "업데이트 전 콘텐츠 부족 불만",
+         "posts": [
+          8
+         ],
+         "quote": "근데 왜 사람도 컨탠츠도없음?",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "채널 관리 휴식 공지",
+         "posts": [
+          2
+         ],
+         "quote": "채널 관리는 어쩔 수 없이 쉬어가야 할 것 같아",
+         "quote_post": 2
+        },
+        {
+         "count": 3,
+         "name": "잡담 및 농담성 게시글",
+         "posts": [
+          4,
+          6,
+          7
+         ],
+         "quote": "최근 로아했던게 2시간전인데 복귀해도 되나용",
+         "quote_post": 7
+        }
+       ],
+       "summary": "다음 날 대규모 2부 업데이트 점검 전 준비 사항 정리 게시글 게시\n에스더 기운 미획득 불만 게시글 다수 게시\n채널 관리자 크리스마스 휴식 공지 게시\n업데이트 직전 기대감에 따른 전체 게시량 증가 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0369,
+      "count": 43,
+      "label": "'보석'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 24,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 0,
+        "title": "근데 생각해보니깐 로트크 복귀해도 보석이 업서",
+        "url": "https://arca.live/b/lostark/193023518"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "시즌3 내내 보석 열심히 모았다..",
+        "url": "https://arca.live/b/lostark/193023253"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "내 보석은 비교도 안될정도로 낮네",
+        "url": "https://arca.live/b/lostark/193013980"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "부계정도 나름 보석 많이쓰긴했네",
+        "url": "https://arca.live/b/lostark/193010155"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "님들이 가지고있는 보석 다 내놓으셈",
+        "url": "https://arca.live/b/lostark/193034443"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "내 기준 보석 계산 해봤는데",
+        "url": "https://arca.live/b/lostark/193042506"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "오늘 보석 다 합쳐두면 되는거 맞지?",
+        "url": "https://arca.live/b/lostark/192986824"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "난 보석 그렇게 많이 안 나오던데",
+        "url": "https://arca.live/b/lostark/193018808"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "시즌 전환 관련 보석 변환('성휘') 예고에 따른 합성 준비 게시글 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 보유량 인증 중심, 무작위 게시글은 획득량 계산·합성 시점 문의 중심",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "시즌3 누적 보석 보유량 인증",
+         "posts": [
+          2,
+          3,
+          4,
+          8
+         ],
+         "quote": "시즌3 내내 보석 열심히 모았다..",
+         "quote_post": 2
+        },
+        {
+         "count": 3,
+         "name": "'성휘' 기준 보석 합성 계획(성휘 의미 불분명)",
+         "posts": [
+          2,
+          5,
+          8
+         ],
+         "quote": "1성휘 1개 10겁작 11개로 출발이네",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "보석 합성 시점 혼선",
+         "posts": [
+          7
+         ],
+         "quote": "오늘 보석 다 합쳐두면 되는거 맞지?",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "주간 보석 획득량 계산",
+         "posts": [
+          6
+         ],
+         "quote": "일주일동안 3렙 151개 벌림",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "복귀 이용자 보석 부족 우려",
+         "posts": [
+          1
+         ],
+         "quote": "로트크 복귀해도 보석이 업서",
+         "quote_post": 1
+        }
+       ],
+       "summary": "시즌3 동안 모은 보석 보유량 인증 게시글 다수 게시\n'성휘' 수치 기준 보석 합성 계획 공유 증가\n보석 합성 시점 문의 게시\n목록상 업데이트·공지 부재로 직접 원인 불명"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0374,
+      "count": 15,
+      "label": "'쿠폰'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 10,
+        "title": "깡계가 비버락스 쿠폰 나누러옴",
+        "url": "https://arca.live/b/lostark/192962074"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "쿠폰 연장됐넹",
+        "url": "https://arca.live/b/lostark/193013949"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "오늘 아침에 20만원 쿠폰으로 어그로 끌었는데",
+        "url": "https://arca.live/b/lostark/193044181"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "아 쿠폰 잘못 받았네 명의당1개구나 ㅅㅂ",
+        "url": "https://arca.live/b/lostark/193055336"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "오늘까지인 쿠폰 있댔나?",
+        "url": "https://arca.live/b/lostark/193017362"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "뉴비 쿠폰 하나 안받았었네",
+        "url": "https://arca.live/b/lostark/193008689"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "로아 쿠폰 이게 전부 맞지?",
+        "url": "https://arca.live/b/lostark/193038833"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "안 까먹고 쿠폰 다 넣었다!!!!!",
+        "url": "https://arca.live/b/lostark/193034135"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "쿠폰 등록 기한 연장에 따른 재확인·공유 게시글 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "신규·복귀 이용자 대상 쿠폰 배포에 따른 수령 문의 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 쿠폰 공유·기한 연장·계정 실수 중심, 무작위 게시글은 쿠폰 목록·수령 방법 확인 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "쿠폰 등록 기한 연장 및 기한 혼선",
+         "posts": [
+          2,
+          3,
+          5
+         ],
+         "quote": "왜 기한 늘어남?",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "비버락스 쿠폰 공유(비버락스 의미 불분명)",
+         "posts": [
+          1
+         ],
+         "quote": "깡계가 비버락스 쿠폰 나누러옴",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "명의당 1개 제한에 따른 계정 선택 실수",
+         "posts": [
+          4
+         ],
+         "quote": "명의당1개구나",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "뉴비·사전등록 쿠폰 수령 방법 확인",
+         "posts": [
+          6,
+          7,
+          8
+         ],
+         "quote": "사전등록 쿠폰 따로 신청해서 받는거였구만",
+         "quote_post": 6
+        }
+       ],
+       "summary": "쿠폰 등록 기한 연장 관련 게시글 다수 게시\n신규·복귀 이용자 대상 쿠폰 수령 방법 문의 증가\n비버락스 쿠폰 공유 게시글이 추천 최상위 기록\n명의당 1개 제한으로 인한 계정 선택 실수 사례 게시"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0458,
+      "count": 18,
+      "label": "'트레이서'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "하루만 기다리면 트레이서가 나와요!!!!!!!!!!!!!!!!!!!!!!!",
+        "url": "https://arca.live/b/lostark/193035826"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "트레이서 이 씨빨련 이쁘긴 디지게 이쁘네",
+        "url": "https://arca.live/b/lostark/193011737"
+       },
+       {
+        "body": "있음",
+        "comments": 17,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "트레이서 점핑권은 일단 1개가 정배임",
+        "url": "https://arca.live/b/lostark/192974471"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "공명비약 아껴서 내일 트레이서한테 주기",
+        "url": "https://arca.live/b/lostark/193015462"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "내일 트레이서 존나기대된다 ㅅㅂㅋㅋ",
+        "url": "https://arca.live/b/lostark/192977495"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "하루만기다리면 트레이서가 나와요",
+        "url": "https://arca.live/b/lostark/192976142"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "하루만 기다리면 트레이서가 나와요!!!!!!!!!!!!!!!!!!!!!!!",
+        "url": "https://arca.live/b/lostark/192956411"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 8,
+        "recommends": -5,
+        "title": "신규유저 복귀유저분들은 트레이서 키우세요.",
+        "url": "https://arca.live/b/lostark/192985449"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 기준 익일 트레이서 출시 예정에 따른 기대감 및 준비 논의 집중"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "챌린지 익스프레스·점핑권 동시 진행 관련 지급 수량 논의 증가"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글과 무작위 게시글 모두 출시 기대감 중심, 추천 상위 게시글은 점핑권·재화 준비 등 실무 논의 비중 우위",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "트레이서 출시 기대감 표출",
+         "posts": [
+          1,
+          5,
+          6,
+          7
+         ],
+         "quote": "내일 트레이서 존나기대된다",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "점핑권 지급 수량 예측",
+         "posts": [
+          3
+         ],
+         "quote": "트레이서 점핑권은 일단 1개가 정배임",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "출시 대비 성장 재화 보관",
+         "posts": [
+          4
+         ],
+         "quote": "공명비약 아껴서 내일 트레이서한테 주기",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "외형·아바타·커마 프리셋 관심",
+         "posts": [
+          2,
+          6
+         ],
+         "quote": "신규커마프리셋 기대된다에요",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "스킬 UI 호평 및 신규·복귀 유저 추천",
+         "posts": [
+          8
+         ],
+         "quote": "이번 신캐는 스킬 ui부터 너무 최신식 느낌남",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "여성 원거리 직업 출시에 대한 운영 호평",
+         "posts": [
+          5
+         ],
+         "quote": "감다살 스마게로 개같이부활ㅋㅋ",
+         "quote_post": 5
+        }
+       ],
+       "summary": "신규 직업 트레이서 출시 하루 전 기대감 표출 게시글 다수 게시\n점핑권 지급 수량 예측, 공명비약 보관 등 출시 준비 논의\n외형·커마·스킬 UI 호평 및 신규·복귀 유저 추천 게시글 게시\n출시 전날 기대감 집중이 언급량 증가 원인으로 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 47건(평소 4건의 11.75배)"
+    ],
+    "sentiment": {
+     "base_classified": 2461,
+     "classified": 1121,
+     "neg": 0.2206,
+     "neg_base": 0.3404,
+     "of": 1121,
+     "topics": [
+      {
+       "base": 0.5965,
+       "name": "기타",
+       "share": 0.3327,
+       "topic": "other"
+      },
+      {
+       "base": 0.0695,
+       "name": "성장 · 강화",
+       "share": 0.1847,
+       "topic": "growth"
+      },
+      {
+       "base": 0.1365,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1677,
+       "topic": "content"
+      },
+      {
+       "base": 0.0451,
+       "name": "운영 · 이벤트",
+       "share": 0.1142,
+       "topic": "operation"
+      },
+      {
+       "base": 0.0187,
+       "name": "복귀 · 이탈",
+       "share": 0.0517,
+       "topic": "churn"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0413,
+      "count": 2017,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 25,
+        "title": "오늘도 불러봅니다 그 이름",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919196"
+       },
+       {
+        "body": "있음",
+        "comments": 27,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 22,
+        "title": "직업 추천 사이트 만들어 왔음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919825"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 22,
+        "title": "벌써부터 그리우면 개추 ㅋㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918688"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 20,
+        "title": "[BJ스커 크리스마스 방송 일정 안내]",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918561"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "3년만에 복귀해보려는데 아직도 서폿이 가성비 쌀먹 일짱임?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919902"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "운파주머니는 왜 안비싸지지?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919844"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "돈쓰고 회수하는것도 겜사에 주는것도 아니고",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918745"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "흠5080인데로아같은게임에투자를..",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919194"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "12월 23일 신들의 전쟁 오픈 직전 기대감에 따른 직업 선택 논의 증가 가능성, 의미와 공식 일정 여부 불분명"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "과거 시즌 회고 게시글 확산에 따른 잡담 게시 증가 가능성"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 회고·직업 추천·방송 안내 중심, 무작위 게시글은 쌀먹·시세·복귀 문의 등 개별 잡담 중심으로 주제 상이",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "과거 운영·시즌에 대한 회고 및 그리움",
+         "posts": [
+          1,
+          3
+         ],
+         "quote": "그립습니다 \"로스트아크 시즌3",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "직업 추천 사이트 공유 및 신규 오픈 일정 언급",
+         "posts": [
+          2
+         ],
+         "quote": "12월 23일 신들의 전쟁 오픈 오후 12시!!!",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "쌀먹 이용자에 대한 비호감 및 서포터 쌀먹 문의",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "쌀숭이 수명만 늘리니깐 개씹 비호감이지",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "재료 주머니 시세 문의",
+         "posts": [
+          6
+         ],
+         "quote": "운파주머니는 왜 안비싸지지?",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "스트리머 방송 일정 안내",
+         "posts": [
+          4
+         ],
+         "quote": "24일 23:00 방송 시작",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "게임 부담감 언급",
+         "posts": [
+          8
+         ],
+         "quote": "게임이헤비하네~",
+         "quote_post": 8
+        }
+       ],
+       "summary": "전 디렉터 언급·시즌3 그리움 등 회고성 게시글 추천 상위 차지\n직업 추천 사이트 공유 게시글에서 12월 23일 신들의 전쟁 오픈 언급\n무작위 게시글은 복귀 문의·쌀먹·재료 시세 등 일상 잡담 위주\n특정 쟁점 부재, 등록된 업데이트·공지 없음으로 증가 원인 불명확"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0371,
+      "count": 77,
+      "label": "'보석'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "보석 진짜 왜 비싸지는 거지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919403"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "계정에 보석 싹긁어모았다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919741"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "보석 원정대 공유면 나이스단은 또 승리하네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919133"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "보석은 떡락할수없음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919382"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "뭔가 보석 엄청 비싸질거같음...",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919794"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "신뢰도 보석이 어캐되는거?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919603"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "보석 660만원임?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918681"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "8캐릭 7렙 귀속 보석 아재인데 보석값 오른다 꺼억~~",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919292"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "보석 원정대 공유 및 신규 레이드 관련 정보가 공개되어 가격 상승 기대 게시글이 증가했을 가능성이 있다."
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 원정대 공유와 가격 유지 근거를 다루고, 무작위 게시글은 폭등 예상과 신뢰도 거래 규칙을 더 많이 다룬다.",
+       "subissues": [
+        {
+         "count": 5,
+         "name": "보석 가격 상승 예상",
+         "posts": [
+          1,
+          4,
+          5,
+          7,
+          8
+         ],
+         "quote": "2배 넘게 폭등하는거 아냐?",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "보석 원정대 공유",
+         "posts": [
+          2,
+          3
+         ],
+         "quote": "보석 원정대 공유면 나이스단은 또 승리하네",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "신규 레이드 수요에 따른 보석 매수",
+         "posts": [
+          4
+         ],
+         "quote": "신레이드 가고싶은얘들이 보석풀매수할거라",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "보석 거래 신뢰도 소모 여부",
+         "posts": [
+          6,
+          7
+         ],
+         "quote": "비 정상적인 거래만 신뢰도 소모하는거 아닌가",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "보유자의 시세 차익 기대",
+         "posts": [
+          8
+         ],
+         "quote": "저점 매수 개지렸쥬?",
+         "quote_post": 8
+        }
+       ],
+       "summary": "보석 원정대 공유 소식이 언급되며 보석 가격 상승 예상 게시글이 증가했다.\n신규 레이드와 정복전 수요로 보석 가격이 하락하지 않는다는 주장이 게시되었다.\n보석 거래 시 신뢰도 소모 여부를 묻는 게시글이 게시되었다.\n그날과 전날의 공지가 없어 상승 계기는 게시글 내용으로만 확인된다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0519,
+      "count": 36,
+      "label": "'직업'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 27,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 22,
+        "title": "직업 추천 사이트 만들어 왔음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919825"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 14,
+        "title": "뭐? 져지메이드가 딴 직업도 어울린다고?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918364"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 3,
+        "title": "직업 추천 사이트가 나왔구뫵",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919992"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "나도 직업 추천해줘",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919192"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "이거 근데 직업 추천 석유랑 모코코랑 먼차이임??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2920050"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "직업추천사이트 내가 원하는 직업은 없네요 접음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919848"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "직업 추천양식 가져왓어요",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919523"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "개로빙 직업 추천 태그 점 피드백 부탁함",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919833"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "이용자 한 명이 직업 추천 사이트를 공개해 관련 게시글과 추천 요청이 같은 날 집중된 것으로 추정한다."
+        },
+        {
+         "event": "없음",
+         "hypothesis": "게시글 1이 언급한 12월 23일 '신들의 전쟁' 오픈을 앞두고 신규·복귀 이용자가 직업 선택 게시글을 게시했을 가능성이 있으나, 이 일정은 제공된 업데이트 목록에서 확인되지 않는다."
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 사이트 공개와 추천 요청을 다루고, 무작위 게시글은 사이트 항목 문의·결과 불만·태그 피드백을 다룬다는 점에서 같은 화제의 다른 측면을 강조한다.",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "이용자 제작 직업 추천 사이트 공개 및 반응",
+         "posts": [
+          1,
+          3,
+          6
+         ],
+         "quote": "1~5등까지 추천리스트가 표시됨",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "직업 추천 태그 분류에 대한 피드백 요청",
+         "posts": [
+          1,
+          8
+         ],
+         "quote": "인파 정도면 명예 남캐인데 남캐로 변경 ㄱㄱ",
+         "quote_post": 8
+        },
+        {
+         "count": 2,
+         "name": "개인 플레이 성향 기반 직업 추천 요청",
+         "posts": [
+          4,
+          7
+         ],
+         "quote": "기상술사 얘가 맘에들던데 체크한거랑 잘맞나요",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "추천 결과에 원하는 직업이 없다는 불만(남성 캐릭터 선호)",
+         "posts": [
+          6
+         ],
+         "quote": "남캐 거거익선 달라고",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "추천 항목 '석유'·'모코코' 구분 문의(두 용어의 의미 불분명)",
+         "posts": [
+          5
+         ],
+         "quote": "조작난이도는 따로있는거보면 겜이해도 같은건가",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "특정 아바타의 다른 직업 어울림 화제(이미지 게시글, 내용 확인 불가)",
+         "posts": [
+          2
+         ],
+         "quote": "",
+         "quote_post": null
+        }
+       ],
+       "summary": "이용자가 제작한 직업 추천 사이트(loapick) 공개 게시글이 추천 상위에 게시됐다.\n같은 날 직업 추천 양식·태그 피드백·추천 요청 게시글이 연이어 게시됐다.\n게시글 1의 링크에 12월 23일 '신들의 전쟁' 오픈 문구가 있다.\n복귀·신규 이용자의 직업 선택 수요가 '직업' 언급을 늘린 것으로 보인다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0427,
+      "count": 37,
+      "label": "'뉴비'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "뉴비, 복귀 필독 추천하는펫",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919948"
+       },
+       {
+        "body": "있음",
+        "comments": 22,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "뉴비 ㅈ댔다 ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2920058"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "지금 뉴비 복귀들은 유각을 절대 사면 안 됨",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918767"
+       },
+       {
+        "body": "있음",
+        "comments": 15,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "뉴비가 물어보는데 이겜왜함 이런사람들 넘 싫음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919154"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "로아온 보고 온 뉴비 질문있습니다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2919717"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "로아에서 중요한것 (뉴비 필수)",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918268"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "뉴비 필독",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2918861"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "뉴비 직업 정햇음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2920022"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "로아온 발표 내용(다음 날 신규 서버 오픈, 전각 삭제·유각 기본 드랍)에 따른 뉴비·복귀 유입 및 조언 게시글 증가 추정, 단 목록 내 해당 공지 부재"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "당일 마감 전설아바타 쿠폰 수령 수요에 따른 관련 게시글 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 다음 날 변경 대비 조언·쿠폰 마감 중심, 무작위 게시글은 신규 유입 질문·직업 상담·무관 게시글 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "다음 날 변경 대비 구매·시세 조언(유각 폭락 예상, 골드 선구매)",
+         "posts": [
+          1,
+          3,
+          7
+         ],
+         "quote": "지금은 명백한 거품이니 구매하면 안 됨",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "전설아바타 쿠폰 등 기간 한정 보상 수령",
+         "posts": [
+          2,
+          5
+         ],
+         "quote": "로아 전압 쿠폰 받아야하는데",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "로아온 시청 후 신규 유입 이용자의 서버·아바타 이동 질문",
+         "posts": [
+          5
+         ],
+         "quote": "로아온 보고 온 뉴비 질문있습니다",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "뉴비 직업 선택 상담",
+         "posts": [
+          8
+         ],
+         "quote": "곰수사 어떰 이거 재밋고 쉽고 귀여워보임",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "뉴비 대상 커뮤니티 태도 비판",
+         "posts": [
+          4
+         ],
+         "quote": "뉴비가 물어보는데 이겜왜함 이런사람들 넘 싫음",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "뉴비 제목을 단 게임 무관·부적절 게시글",
+         "posts": [
+          6
+         ],
+         "quote": "",
+         "quote_post": null
+        }
+       ],
+       "summary": "로아온 시청 후 유입된 뉴비·복귀 이용자 질문 게시글 게시\n다음 날 신규 서버 오픈·전각 삭제 예고 기반 구매 조언 다수\n당일 마감 전설아바타 쿠폰 수령 관련 게시글 게시\n'뉴비' 제목을 단 조언·잡담·무관 게시글 혼재"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 2,017건(평소 753건의 2.68배)",
+     "이탈 표현 14건(평소 3.5건의 4.0배)",
+     "복귀 · 신규 표현 100건(평소 7.2건의 13.89배)"
+    ],
+    "sentiment": {
+     "base_classified": 3011,
+     "classified": 2017,
+     "neg": 0.2605,
+     "neg_base": 0.3481,
+     "of": 2017,
+     "topics": [
+      {
+       "base": 0.1973,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.1934,
+       "topic": "content"
+      },
+      {
+       "base": 0.2634,
+       "name": "기타",
+       "share": 0.177,
+       "topic": "other"
+      },
+      {
+       "base": 0.1119,
+       "name": "성장 · 강화",
+       "share": 0.1606,
+       "topic": "growth"
+      },
+      {
+       "base": 0.1252,
+       "name": "운영 · 이벤트",
+       "share": 0.1215,
+       "topic": "operation"
+      },
+      {
+       "base": 0.1242,
+       "name": "파티 · 커뮤니티",
+       "share": 0.1091,
+       "topic": "social"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.5154,
+  "date": "2026-12-22",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-23T04:09:11+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
