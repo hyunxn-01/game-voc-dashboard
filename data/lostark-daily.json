@@ -4141,6 +4141,2209 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0461,
+      "count": 4420,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 55,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 398,
+        "title": "실시간 민심테스트",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4423058"
+       },
+       {
+        "body": "있음",
+        "comments": 88,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 185,
+        "title": "다들 한 번만 관심을 가져주세요 모코코 MVP 배경",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425747"
+       },
+       {
+        "body": "있음",
+        "comments": 85,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 155,
+        "title": "디렉터 인게임 공지 캡쳐본 / 디렉터의 선물 위치 & 내용물",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4423069"
+       },
+       {
+        "body": "있음",
+        "comments": 81,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 155,
+        "title": "서폿유저 동료 컨텐츠 열심히 해보려고 했어요..",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4423817"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "이제 2부 스토리 보기 시작했는데요",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425967"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "폿 지원금 입갤 ㄷㄷ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4426193"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "이제 대충 바뀐거 이해한 고인물놈들 들어와봐라",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4424370"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 1,
+        "title": "근데 경제가 잡히고 있는거임?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427288"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 내용상 대규모 패치·신규 지역 개방 직후 반응 집중 추정, 목록 내 해당 공지 부재"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "크리스마스 디렉터 선물 공지에 따른 정보 공유 및 민심 표출 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 보상 품질·서포터 불만 등 비판 중심, 무작위 게시글은 신규 유입·패치 이해·경제 질문 중심",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "모코코 1500개 수집 보상(MVP 배경) 품질 및 AI 제작 의혹 비판",
+         "posts": [
+          2
+         ],
+         "quote": "병탁씨 지랄 마시고 제대로 다시 만들어주세요",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "디렉터 인게임 공지 및 크리스마스 선물 위치·보상 공유",
+         "posts": [
+          3
+         ],
+         "quote": "디렉터의 선물 위치 & 내용물",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "서포터 스펙 요소의 동료 콘텐츠 미적용 불만",
+         "posts": [
+          4,
+          6
+         ],
+         "quote": "해당 효과는 동료에게 적용되지 않습니다.\" 라는 문구가 써있어요",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "신규 유입 이용자 증가 및 질문 응대 인력 부족",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "생각보다 유입 많이 된건지 모코코들 진짜 많아",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "귀속 골드 확대 패치의 경제 효과 논의",
+         "posts": [
+          8
+         ],
+         "quote": "경제 활성화보다는 경제 통제에 치중한 패치",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "디렉터 대상 민심 표현(대병탁, 의미 불분명)",
+         "posts": [
+          1
+         ],
+         "quote": "대병탁",
+         "quote_post": 1
+        }
+       ],
+       "summary": "대규모 패치 및 신규 지역 개방 관련 게시글 다수 게시\n모코코 1500개 수집 보상 배경의 품질 비판 확산\n크리스마스 디렉터 선물 공지 및 보상 정보 공유\n신규 유입 증가, 서포터 동료 콘텐츠, 귀속 골드 논의 병행"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0379,
+      "count": 74,
+      "label": "'월보'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "와 월보 레전드네ㅋㅋㅋㅋ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425588"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "월보 1등팀은 주간 50만골드씩퍼준다는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427450"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "월보 8단계 1등 57만골 준다고함 ㅇㅇ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427009"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "아니 ㅅㅂ 월보 긴급점검 안하나??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425393"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "나 폿인데 월보 어케 함?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4424802"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "님들 일요일 오후9시 월보는 가지마삼",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427066"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "지식전수 하면은 월보가 안들어가진다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425408"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "월보 운빨임?실력임?니선매임?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425161"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "목록 외 월드 보스 콘텐츠 신규 오픈 추정에 따른 언급 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 보상 규모와 점검 요구 중심, 무작위 게시글은 입장 오류·참여 방법·경쟁 시간대 등 실사용 문의 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "월드 보스 1등 보상 규모 및 귀속 여부",
+         "posts": [
+          2,
+          3
+         ],
+         "quote": "월보 8단계 1등 57만골 준다고함",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "지식전수 캐릭터 입장 불가 및 긴급점검 요구",
+         "posts": [
+          4,
+          7
+         ],
+         "quote": "본캐 월드 보스 입장이 안됩니당",
+         "quote_post": 7
+        },
+        {
+         "count": 3,
+         "name": "대형 길드·용병 집단과의 순위 경쟁 부담",
+         "posts": [
+          2,
+          6,
+          8
+         ],
+         "quote": "고래 싸움에 등 터지기싫으면 일욜9시는 ㅌㅌ",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "참여 방식 및 파티 구성 문의",
+         "posts": [
+          5
+         ],
+         "quote": "파티 짜서 들어가야함?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "월드 보스 콘텐츠 자체에 대한 호평",
+         "posts": [
+          1
+         ],
+         "quote": "와 월보 레전드네ㅋㅋㅋㅋ",
+         "quote_post": 1
+        }
+       ],
+       "summary": "'월보'는 월드 보스를 지칭하며 12월 25일 관련 게시글 집중 게시\n1등 팀 보상(주간 50만~57만 골드 상당) 정보 공유 증가\n입장 불가 사례 및 긴급점검 요구 게시\n대형 길드 경쟁, 참여 방법 문의 동반 증가"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0471,
+      "count": 72,
+      "label": "'프론티어'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "가디언 프론티어 13단계깼다 ㅅㅂㅂㅂㅂㅂ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4426889"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "프론티어 진짜 ㅈ노잼이네",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425918"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "가디언 프론티어는 전적으로 ai 성능테스트임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4424318"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "가디언 프론티어 개선했는데도 진짜 순수 노잼이다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425995"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "프론티어 1개만 잡으면 됨??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425687"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "근데 가디언 프론티어 정비소는 왜 아직도 안됨??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4423846"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "프론티어에서 카드효과 적용안됨??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427110"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "기다인 프론티어 캐릭마다 1개씩만 잡으면 되는거지?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4423568"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "해당일 연관 업데이트·공지 미확인, 콘텐츠 주간 진행에 따른 언급 증가 가능성"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 재미 부족·반복 부담 비판 중심, 무작위 게시글은 공략 수·카드·정비소 등 규칙 문의 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "콘텐츠 재미 부족 및 기피 패턴 불만",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "하루종일 백스텝 공중 점프 쳐하고 있고",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "캐릭터별 반복 및 단계 진입 방식에 따른 시간 부담",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "가디언 한 종류만 해도 2시간이 넘게 걸렸다.",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "AI 동료 위치 자동 지정 등 동료 기능 개선 요구",
+         "posts": [
+          4
+         ],
+         "quote": "동료애들은 헤드나 백에 자동으로 가게 해주는 설정",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "AI 동료 성능 테스트 목적 추정 및 시즌 평가",
+         "posts": [
+          3
+         ],
+         "quote": "이번시즌은 테섭시즌임",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "고단계 클리어 후기",
+         "posts": [
+          1
+         ],
+         "quote": "가디언 프론티어 13단계깼다",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "주간 공략 대상 수 및 보상 규칙 문의",
+         "posts": [
+          5,
+          8
+         ],
+         "quote": "이번주는 3개 다해야해?",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "정비소 미개방 불만",
+         "posts": [
+          6
+         ],
+         "quote": "정비소 좀 열어줘ㅓㅓㅓㅓ",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "카드 효과 미적용 의심",
+         "posts": [
+          7
+         ],
+         "quote": "프론티어에서 카드효과 적용안됨??",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "정비소 의미 불분명",
+         "posts": [
+          6
+         ],
+         "quote": "",
+         "quote_post": null
+        }
+       ],
+       "summary": "가디언 프론티어 관련 게시글 하루 72건, 평소 대비 4.7배 증가\n반복 플레이 부담·백스텝·공중 패턴 등 재미 부족 불만 다수\n주간 공략 대상 수·카드 효과·정비소 등 규칙 문의 동반\n당일 업데이트·공지 부재로 증가 배경 확인 불가"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.05,
+      "count": 73,
+      "label": "'뉴비'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 97,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 64,
+        "title": "뉴비도 유통 골드 필요하다 << 개씹소리",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427637"
+       },
+       {
+        "body": "있음",
+        "comments": 268,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 63,
+        "title": "뉴비가 유통골드가 왜 필요하냐 그러는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4426861"
+       },
+       {
+        "body": "있음",
+        "comments": 45,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 49,
+        "title": "뉴비!!! 크리스마스에 로아 너무 사랑한 청년",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4425505"
+       },
+       {
+        "body": "있음",
+        "comments": 35,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 25,
+        "title": "시즌 바뀐지 3일 된거 아님? 무슨 뉴비가 3일만에 유통골드 타령이냐?;;",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427496"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 16,
+        "title": "현실적인 뉴비들 유통골드 수급법",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427688"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 1,
+        "title": "뉴비 유통골드?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427652"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "어제 숙제한 뉴비들 일주일 도태됬노",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4423066"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "영지 귀속 제작에는 귀속 골드 들게하면 뉴비도 유통골드 필요없음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427311"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 시즌 초기 뉴비 유통골드 수급 구조 논쟁 확산 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "크리스마스 기간 뉴비·복귀 이용자 활동 증가 추정"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 유통골드 필요성 찬반 장문 논쟁 중심, 무작위 게시글은 동일 주제의 짧은 의견과 불필요 주장 중심",
+       "subissues": [
+        {
+         "count": 6,
+         "name": "뉴비 유통골드 필요성 논쟁",
+         "posts": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8
+         ],
+         "quote": "뉴비도 유통 골드 필요하다 << 개씹소리",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "뉴비 성장 경로와 소요 기간 예측 불가",
+         "posts": [
+          1,
+          2
+         ],
+         "quote": "얼마나 걸리는지 감을 못잡겠으니까",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "귀속골드 스펙업의 전투력 상승 미미",
+         "posts": [
+          2
+         ],
+         "quote": "귀속골드 있는걸로 이것저것 해봤는데 전투력 변화가 거의 없음",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "유통골드 요구를 쌀먹 목적으로 보는 비판",
+         "posts": [
+          1,
+          8
+         ],
+         "quote": "걍 다 쌀팔이라고 보면됨",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "영지 귀속 제작의 귀속골드 사용 제안",
+         "posts": [
+          8
+         ],
+         "quote": "영지 귀속 제작에는 귀속 골드 들게하면",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "템렙 삭제·드랍율 관련 언급(의미 불분명)",
+         "posts": [
+          7
+         ],
+         "quote": "템렙 삭제 낮은등급 드랍율 상승",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "뉴비 크리스마스 인증",
+         "posts": [
+          3
+         ],
+         "quote": "크리스마스에 로아 너무 사랑한 청년",
+         "quote_post": 3
+        }
+       ],
+       "summary": "뉴비의 유통골드 필요 여부 논쟁 집중\n시즌 변경 3일차 뉴비 성장 경로 불확실성 제기\n귀속골드 성장 시 전투력 상승 미미 지적\n관련 공지 없음, 커뮤니티 내 논쟁 확산이 증가 원인 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 4,420건(평소 1,983건의 2.23배)",
+     "버그 신호 69건(평소 5.1건의 13.53배)",
+     "이탈 표현 17건(평소 7건의 2.43배)",
+     "복귀 · 신규 표현 191건(평소 49.2건의 3.88배)"
+    ],
+    "sentiment": {
+     "base_classified": 7963,
+     "classified": 4420,
+     "neg": 0.2846,
+     "neg_base": 0.2887,
+     "of": 4420,
+     "topics": [
+      {
+       "base": 0.0826,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.2964,
+       "topic": "content"
+      },
+      {
+       "base": 0.052,
+       "name": "성장 · 강화",
+       "share": 0.1769,
+       "topic": "growth"
+      },
+      {
+       "base": 0.5112,
+       "name": "기타",
+       "share": 0.1308,
+       "topic": "other"
+      },
+      {
+       "base": 0.1155,
+       "name": "운영 · 이벤트",
+       "share": 0.1027,
+       "topic": "operation"
+      },
+      {
+       "base": 0.1344,
+       "name": "파티 · 커뮤니티",
+       "share": 0.0692,
+       "topic": "social"
+      }
+     ]
+    }
+   },
+   {
+    "community": "아카라이브",
+    "community_id": "arca",
+    "reads": [
+     {
+      "cost_usd": 0.0386,
+      "count": 2233,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 51,
+        "title": "에스더 이새끼들",
+        "url": "https://arca.live/b/lostark/193274976"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 44,
+        "title": "민심테스트",
+        "url": "https://arca.live/b/lostark/193276137"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 28,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 42,
+        "title": "공지 전문",
+        "url": "https://arca.live/b/lostark/193276719"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 41,
+        "title": "전재학 안그리우면 개추ㅋㅋㅋㅋㅋ",
+        "url": "https://arca.live/b/lostark/193275997"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "이게 가능한거구나",
+        "url": "https://arca.live/b/lostark/193276396"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "지금 배율 계산하는 건 의미가 없는 거지?",
+        "url": "https://arca.live/b/lostark/193341130"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "배신해야지",
+        "url": "https://arca.live/b/lostark/193345764"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "역시 트레이서도 돈까스 피해지구나",
+        "url": "https://arca.live/b/lostark/193299973"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "공지 또는 방송 형태의 발표 공개에 따른 반응 게시글 증가 추정(목록상 해당 공지 부재)"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "성탄절 휴일에 따른 커뮤니티 이용 증가 가능성"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 공지·전재학·에스더 스토리 반응 중심, 무작위 게시글은 계산 방식 문의와 타 게임 잡담 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "공지 공개 및 반응 확인 게시글 증가",
+         "posts": [
+          2,
+          3
+         ],
+         "quote": "",
+         "quote_post": null
+        },
+        {
+         "count": 1,
+         "name": "전재학 관련 호의적 반응 게시글",
+         "posts": [
+          4
+         ],
+         "quote": "전재학 안그리우면 개추ㅋㅋㅋㅋㅋ",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "에스더 스토리 전개 불만",
+         "posts": [
+          1
+         ],
+         "quote": "존나 그럴듯하게 이어지게 떠들지 말라고",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "배율 계산 방식 변경 및 트리시온 제한 문의",
+         "posts": [
+          6
+         ],
+         "quote": "계산 방식도 바뀌고 뭐 지금 트리시온에서 안 되는 것도 많다고",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "명예 수치 제한 관련 언급(의미 불분명)",
+         "posts": [
+          5
+         ],
+         "quote": "명예 10000 넘으면 못줌",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "타 게임 관련 잡담",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "친구랑 헬다 슛",
+         "quote_post": 7
+        }
+       ],
+       "summary": "전체 게시글 2233건, 평소 대비 2.38배 증가\n'공지 전문' 이미지 게시글과 전재학 관련 게시글의 추천 상위 진입\n에스더 스토리 전개에 대한 불만 게시글 게시\n공지 본문 미확인으로 증가 원인 특정 곤란"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0409,
+      "count": 65,
+      "label": "'동료'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 27,
+        "title": "2부 가이드 페이지 업데이트했어오 (뉴비 가이드, 동료 가이드, 질문과 팁)",
+        "url": "https://arca.live/b/lostark/193278470"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "나만 자꾸 동료 버튼 누르나",
+        "url": "https://arca.live/b/lostark/193280260"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "동료 따라하면 된다며",
+        "url": "https://arca.live/b/lostark/193319473"
+       },
+       {
+        "body": "있음",
+        "comments": 33,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "헐 이거 '동료 연구' 동시에 진행 가능했었어???",
+        "url": "https://arca.live/b/lostark/193300517"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "동료 베른셋 균등하게 가는데 우선 순위가 어떻게되나여?",
+        "url": "https://arca.live/b/lostark/193301976"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "동료 존나 센데",
+        "url": "https://arca.live/b/lostark/193333834"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "다들 동료 어케 키우는 중임?",
+        "url": "https://arca.live/b/lostark/193291082"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "진짜 동료 패키지 사?",
+        "url": "https://arca.live/b/lostark/193319725"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 내용상 2부 신규 동료 시스템 도입 직후 질문이 증가한 것으로 추정되나 목록에 해당 업데이트가 없다"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 가이드 공유와 UI 혼선을 다루고, 무작위 게시글은 육성 순서와 패키지 구매 질문을 다룬다.",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "동료 육성 우선순위와 전설 동료 선택 고민이 증가했다",
+         "posts": [
+          1,
+          5,
+          7
+         ],
+         "quote": "다들 동료 어케 키우는 중임?",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "이용자가 동료 연구 동시 진행 가능 여부를 뒤늦게 확인했다",
+         "posts": [
+          4
+         ],
+         "quote": "한번에 한번만 되는 줄 알고 지금까지 1개씩만 했어",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "ESC 메뉴의 동료 버튼과 종료 버튼 위치로 오조작이 발생했다",
+         "posts": [
+          2
+         ],
+         "quote": "동료 있던 위치에 종료 버튼 있었어 가지고 자꾸 저거 누름",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "동료 전투 성능에 대한 평가가 엇갈린다",
+         "posts": [
+          3,
+          6
+         ],
+         "quote": "3명다 상태이상 걸려서 뒤질려고 하는데?",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "이용자가 동료 패키지 구매 여부를 고민한다",
+         "posts": [
+          8
+         ],
+         "quote": "진짜 동료 패키지 사?",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "신규 이용자의 재료 수급 어려움이 언급됐다",
+         "posts": [
+          1
+         ],
+         "quote": "뉴비들 유통골드 없어서 거래소에서 재료도 못사는데",
+         "quote_post": 1
+        }
+       ],
+       "summary": "동료 시스템 관련 질문과 육성 고민 게시글이 다수 게시됐다.\n동료 가이드 페이지 공유 게시글이 추천 상위에 위치했다.\n동료 연구 동시 진행, ESC 메뉴 버튼 위치 등 UI 혼선이 확인된다.\n동료 패키지 구매 여부를 묻는 과금 관련 게시글도 게시됐다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0383,
+      "count": 39,
+      "label": "'월보'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "비어 있음",
+        "comments": 16,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 0,
+        "title": "어 ㅅㅂ 월보 스토리 안밀면 못가네??",
+        "url": "https://arca.live/b/lostark/193302802"
+       },
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "뭐야 월보 입장이 안돼",
+        "url": "https://arca.live/b/lostark/193329798"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "월보 사전퀘 어디서 받음?",
+        "url": "https://arca.live/b/lostark/193323337"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "벤펌)월보 보상 1등기준",
+        "url": "https://arca.live/b/lostark/193308329"
+       },
+       {
+        "body": "받지 못함",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "월보 그것 2 내용",
+        "url": "https://arca.live/b/lostark/193331576"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "월보 와이어 재밌네",
+        "url": "https://arca.live/b/lostark/193326309"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "월보는 걍 뭐 딱히 스트레스 받을 건 없는거 같긴 하네",
+        "url": "https://arca.live/b/lostark/193324891"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "월보 저거 10분지나야 입장되는거임?",
+        "url": "https://arca.live/b/lostark/193302977"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "'월보'(의미 불분명, 순위 보상형 신규 콘텐츠로 보인다)가 이날 처음 열려 언급이 증가했을 가능성이 있다"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 입장 조건 문의와 보상표를 다루고, 무작위 게시글은 콘텐츠 체감과 팀 운을 다룬다.",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "입장 조건(스토리·사전 퀘스트) 미충족으로 입장이 차단된다",
+         "posts": [
+          1,
+          3
+         ],
+         "quote": "사전퀘안해서 입구컷당했는데 가이드퀘에 찾아봐도 없네",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "매칭·입장 시간 등 입장 방식에 대한 혼란이 있다",
+         "posts": [
+          2,
+          8
+         ],
+         "quote": "다들 파티로 들어가서 혼자매칭하면 입장안되나",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "순위 기준 보상 구조를 공유한다",
+         "posts": [
+          4,
+          7
+         ],
+         "quote": "1등은 보상 x5배",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "팀 배정 운에 따른 보상 차이를 언급한다",
+         "posts": [
+          7
+         ],
+         "quote": "나랑 1등이랑 같은 그룹이길 바라는게 나은듯",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "이동 요소(와이어)에 긍정 반응을 보인다",
+         "posts": [
+          6
+         ],
+         "quote": "슝슝 타고다니는거 은근 재밌는듯",
+         "quote_post": 6
+        }
+       ],
+       "summary": "'월보' 관련 입장 조건과 입장 실패 문의 게시글이 다수 게시되었다.\n사전 퀘스트·스토리 미진행으로 입장이 막혔다는 게시글이 확인된다.\n순위별 보상표와 팀 간 딜 차이를 다룬 게시글도 게시되었다.\n신규 콘텐츠 첫날 반응으로 보이나 관련 공지는 목록에 없다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0421,
+      "count": 40,
+      "label": "'스토리'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "받지 못함",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "스토리 보니까 오리진 클래스",
+        "url": "https://arca.live/b/lostark/193292532"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 16,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "어 ㅅㅂ 월보 스토리 안밀면 못가네??",
+        "url": "https://arca.live/b/lostark/193302802"
+       },
+       {
+        "body": "있음",
+        "comments": 12,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "다캐릭인 사람들은 스토리 어캐함?",
+        "url": "https://arca.live/b/lostark/193362186"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "일퀘 하려면 순순히 스토리 다 밀어야 한단 말이가",
+        "url": "https://arca.live/b/lostark/193313245"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "스토리 노스킵으로 몇분걸려",
+        "url": "https://arca.live/b/lostark/193328612"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "스토리 노스킵하면 얼마나 걸리지",
+        "url": "https://arca.live/b/lostark/193305360"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "빨리 세이크리아 스토리 밀고 대도시 옮겨야지",
+        "url": "https://arca.live/b/lostark/193327552"
+       },
+       {
+        "body": "받지 못함",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "나 방금 카제로스 스토리 밀었는데 궁금한거 있음",
+        "url": "https://arca.live/b/lostark/193315330"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "신규 지역·레이드 관련 스토리 진행 조건 적용에 따른 문의 증가 추정(목록상 해당 업데이트 미확인)"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 스토리 진행 강제 부담 중심, 무작위 게시글은 소요 시간 문의·신규 스토리 기대 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "콘텐츠 입장 조건으로서의 스토리 진행 강제",
+         "posts": [
+          2,
+          3,
+          4
+         ],
+         "quote": "월보 스토리 안밀면 못가네??",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "다캐릭터 이용자의 스토리 반복 부담 및 지식전수 변경('귀골' 의미 불분명)",
+         "posts": [
+          3
+         ],
+         "quote": "설마 스토리 다 밀어야되는건가",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "복귀 이용자의 일일 퀘스트 해금용 스토리 진행 부담",
+         "posts": [
+          4
+         ],
+         "quote": "일퀘 하려면 스토리를 잔뜩 밀어야하네",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "스토리 노스킵 진행 소요 시간 문의",
+         "posts": [
+          5,
+          6
+         ],
+         "quote": "1번은 봐야지 그래도",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "세이크리아 신규 지역·스토리 기대",
+         "posts": [
+          7
+         ],
+         "quote": "대도시 분위기 좀 밝은데로 갈때가 됐어",
+         "quote_post": 7
+        },
+        {
+         "count": 2,
+         "name": "스토리 기반 오리진 클래스 추측 및 카제로스 스토리 질문(본문 없음)",
+         "posts": [
+          1,
+          8
+         ],
+         "quote": "스토리 보니까 오리진 클래스",
+         "quote_post": 1
+        }
+       ],
+       "summary": "콘텐츠 입장·일일 퀘스트 전제 조건인 스토리 진행 부담 언급 집중\n다캐릭터·복귀 이용자의 스토리 반복 진행 우려 다수\n노스킵 소요 시간 문의, 세이크리아 스토리 기대 공존\n당일 업데이트·공지 부재로 증가 원인 직접 확인 불가"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 2,233건(평소 940건의 2.38배)",
+     "버그 신호 16건(평소 1.9건의 8.42배)",
+     "복귀 · 신규 표현 54건(평소 14.1건의 3.83배)"
+    ],
+    "sentiment": {
+     "base_classified": 2561,
+     "classified": 2233,
+     "neg": 0.2763,
+     "neg_base": 0.333,
+     "of": 2233,
+     "topics": [
+      {
+       "base": 0.1332,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.3309,
+       "topic": "content"
+      },
+      {
+       "base": 0.5978,
+       "name": "기타",
+       "share": 0.1832,
+       "topic": "other"
+      },
+      {
+       "base": 0.0551,
+       "name": "성장 · 강화",
+       "share": 0.1563,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0746,
+       "name": "운영 · 이벤트",
+       "share": 0.116,
+       "topic": "operation"
+      },
+      {
+       "base": 0.0605,
+       "name": "파티 · 커뮤니티",
+       "share": 0.0542,
+       "topic": "social"
+      }
+     ]
+    }
+   },
+   {
+    "community": "로스트아크 공식 자유게시판",
+    "community_id": "lostark_free",
+    "reads": [
+     {
+      "cost_usd": 0.0491,
+      "count": 62,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 4,
+        "title": "8년을함께햇거늘~",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14694809"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 3,
+        "title": "영자는 길드 일괄 기능의 문제점을 알고 있나? 이틀 전에 말했는데.",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695461"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 3,
+        "title": "왜 또 같은 실수를 반복하는지 모르겠네 ㅋㅋㅋㅋ",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695476"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 3,
+        "title": "나는 이제 이게임 그만할랍니다.",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695408"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "편의성 어디갔냐 ㅋㅋㅋ",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695071"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "버그 발견함 !",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695198"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 2,
+        "title": "세르카 나메 랏폿난 에 게임을 못하고있어요",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695293"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 2,
+        "title": "여러분 즐겜하세요",
+        "url": "https://lostark.game.onstove.com/Community/Free/Views/14695055"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "수요일 업데이트 이후 AI 동료·이벤트 등 변경 사항에 대한 누적 불만 표출 가능성"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "성탄절 휴일로 인한 접속 및 게시 활동 전반 증가 가능성"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 이탈 선언과 운영·시스템 비판 중심, 무작위 게시글은 레이드 파티 모집·버그·무관 잡담 등 개별 불편 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "게임 이탈 의사 표명",
+         "posts": [
+          1,
+          4,
+          8
+         ],
+         "quote": "이젠 떠나야하나보당",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "골드 수급 구조와 현금 결제 압박 비판",
+         "posts": [
+          4
+         ],
+         "quote": "상위 전투력 일정 이상 안되면 무조건 현질을 하던가",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "AI 동료 시스템과 자유도 부족 비판",
+         "posts": [
+          4
+         ],
+         "quote": "지금은 그냥 ai동료라 이게 뭔지 뭔가 없내",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "길드 일괄 기능의 연구 지원 미적용",
+         "posts": [
+          2
+         ],
+         "quote": "연구 지원 은 일괄 적용 안 해 주면",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "운 의존 이벤트(토이페 관련) 불만",
+         "posts": [
+          3
+         ],
+         "quote": "개 조작느낌나는 15회 운빨 맞추기",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "세르카 나이트메어 서포터 부족",
+         "posts": [
+          7
+         ],
+         "quote": "서폿이 너무 귀함.. 게임을 못하고있어요",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "클래스 변경 후 카제로스 총회 기록 소실 의심 버그",
+         "posts": [
+          6
+         ],
+         "quote": "클래스 바꿨는데 카제로스 총회나갔노..?",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "아크패시브 배분 불만(앜부 의미 일부 불분명)",
+         "posts": [
+          8
+         ],
+         "quote": "오픈 첫날에 앜부 이상한데 줘서 못하겠네요",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "게임 외 은행 점검 불만(주제 무관)",
+         "posts": [
+          5
+         ],
+         "quote": "",
+         "quote_post": null
+        }
+       ],
+       "summary": "추천 상위 게시글 중심으로 게임 이탈·접속 중단 의사 게시 증가\n길드 일괄 기능, 운 의존 이벤트, 세르카 나메 서포터 부족 불만 게시\n수요일 이후 변경 사항에 대한 불만 혼재, 단일 원인 미확인\n당일·전날 공지 부재, 성탄절 휴일 접속 증가 가능성 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 62건(평소 12.9건의 4.81배)"
+    ],
+    "sentiment": {
+     "base_classified": 40,
+     "classified": 62,
+     "neg": 0.463,
+     "neg_base": 0.4286,
+     "of": 62,
+     "topics": [
+      {
+       "base": 0.1,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.2903,
+       "topic": "content"
+      },
+      {
+       "base": 0.125,
+       "name": "운영 · 이벤트",
+       "share": 0.2258,
+       "topic": "operation"
+      },
+      {
+       "base": 0.3,
+       "name": "기타",
+       "share": 0.129,
+       "topic": "other"
+      },
+      {
+       "base": 0.075,
+       "name": "성장 · 강화",
+       "share": 0.0968,
+       "topic": "growth"
+      },
+      {
+       "base": 0.025,
+       "name": "복귀 · 이탈",
+       "share": 0.0806,
+       "topic": "churn"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0355,
+      "count": 3753,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "비어 있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 48,
+        "title": "민심테스트",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2932695"
+       },
+       {
+        "body": "있음",
+        "comments": 31,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 36,
+        "title": "그냥 이 부분이 뒤지게 웃김 ㅋㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2932818"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 36,
+        "title": "그래 그거면 된거야..",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2932782"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 32,
+        "title": "에스더들도 병탁이햄 인정했노",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2933162"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "신캐전용이랑 그냥 아크부스터 따로 주지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936053"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "동료 25레벨씩 균등성장함?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935722"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "아크부스터 프리미엄 살만하냐?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934959"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "아.. 바다낚시도 결국 다했네..",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935889"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "크리스마스 휴일 접속·커뮤니티 활동 증가 가능성"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "아크부스터·신캐 관련 신규 상품 또는 발언 반응 가능성, 목록상 확인 불가"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 이미지 밈·민심 반응 중심, 무작위 게시글은 아크부스터 과금·동료 성장 등 실사용 질문 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "아크부스터 상품 구성 불만 및 구매 고민",
+         "posts": [
+          5,
+          7
+         ],
+         "quote": "안줘서 5만원쓰게 만드네 ㅉ",
+         "quote_post": 5
+        },
+        {
+         "count": 4,
+         "name": "운영·민심 관련 밈 및 반응",
+         "posts": [
+          1,
+          2,
+          3,
+          4
+         ],
+         "quote": "해줘도 지랄할거잖아\" ㅋㅋㅋㅋ",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "동료 성장 방식 문의",
+         "posts": [
+          6
+         ],
+         "quote": "25 50 70 이렇게 균등성장하면됨?",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "콘텐츠 소진 및 잡담",
+         "posts": [
+          8
+         ],
+         "quote": "바다낚시도 결국 다했네..",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "'병탁이햄' 등 의미 불분명 표현",
+         "posts": [
+          4
+         ],
+         "quote": "에스더들도 병탁이햄 인정했노",
+         "quote_post": 4
+        }
+       ],
+       "summary": "크리스마스 당일 전체 게시글 약 2.87배 증가\n추천 상위 게시글 대부분 이미지 위주 밈·민심 관련 게시글\n아크부스터 프리미엄 구매 고민·불만 게시글 일부 게시\n동료 성장, 바다낚시·토이피아 등 콘텐츠 잡담 혼재"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0432,
+      "count": 92,
+      "label": "'월보'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 0,
+        "title": "월보 파티 별로 안 중요하다며",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934514"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "걍 월보 파티없이 가도 보상 타먹을만 한가...",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934422"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "월보 유각 확정드랍이냐",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936114"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "월보 씨이발 퀘 안깨면 못하네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935306"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "월보 지금 입장된사람?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934078"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "월보 한번에 자 드가자하는건가?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934104"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "월보 종이쪼가리 어따 쓰는거임?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936049"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "월보 잡아본사람",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935192"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "목록 내 해당 업데이트·이벤트 부재"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 파티·퀘스트 조건 불만 중심, 무작위 게시글은 입장·아이템 사용법 단순 문의 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "파티 구성 필요 여부 및 파티 모집 방법 혼란",
+         "posts": [
+          1,
+          2,
+          6
+         ],
+         "quote": "갤에 물어봐도 아무도 파티 어디서 하라는 말이 없으니",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "선행 퀘스트 미완료 시 입장 불가에 대한 불만",
+         "posts": [
+          4
+         ],
+         "quote": "퀘 안깨면 못하네",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "입장 무한 대기 현상",
+         "posts": [
+          5
+         ],
+         "quote": "무한대기중인데",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "보상 드랍 여부 문의('유각' 의미 불분명)",
+         "posts": [
+          3
+         ],
+         "quote": "혼자갔다가 하루종일 뒤지면서 했는데 각성 나오네",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "관련 아이템 사용처 불명확",
+         "posts": [
+          7
+         ],
+         "quote": "눌러도 안없어짐",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "콘텐츠 재미 여부 문의",
+         "posts": [
+          8
+         ],
+         "quote": "어떰? 재밌음?",
+         "quote_post": 8
+        }
+       ],
+       "summary": "'월보' 관련 첫날 문의·불만 게시글 집중 게시\n'월보' 의미 미확인, 문맥상 신규 보스 콘텐츠로 추정\n파티 필요 여부·입장 대기·퀘스트 선행 조건 문의 다수\n등록된 업데이트·공지 부재로 증가 원인 미확인"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0415,
+      "count": 56,
+      "label": "'투력'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "투력 4200따리 배럭 세르카부터 가버렸네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935212"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "마력주입 투력 ㄹㅇ 정신나가게 오르는구나",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934993"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "투력 안되면 벨가 마스터 동료모드 다니면서 성장해야함?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935838"
+       },
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "걍 마력주입 투력 오르는거 보니 모코코들 유각이고 보석이고 의미없음",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2935003"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "뉴비) 500만골드정도 들고 하면 투력 몇정도까지 올릴수있나여",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934324"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "근데 동료는 캐릭 투력 낮으면 약해지냐?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2933153"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "동료 수집하기만 해도 투력 오름?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2933941"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "투력 140 점 빌려주실분 급구",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936017"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "마력주입·동료 등 투력 상승 수단에 대한 관심 집중 추정, 관련 공지 미확인"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "휴일 레이드 진행 시 투력 입장 기준 관련 질문 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 마력주입 효과·레이드 진입 전략 중심, 무작위 게시글은 동료·투력 구조 단순 문의 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "마력주입에 따른 투력 상승 및 성장 우선순위 논의",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "귀속재화 재련 누르고 마력주입 박는게 맞아",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "레이드 입장 투력 기준 미달 고민(벨가 나메·세르카)",
+         "posts": [
+          1,
+          3,
+          8
+         ],
+         "quote": "성장할거면 마스터 다니면서 어떻게든 나메 가야할거같은데",
+         "quote_post": 3
+        },
+        {
+         "count": 3,
+         "name": "동료 시스템의 투력 반영 방식 문의",
+         "posts": [
+          3,
+          6,
+          7
+         ],
+         "quote": "동료 수집하기만 해도 투력 오름?",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "신규 이용자의 골드 투자 대비 투력 상승폭 문의",
+         "posts": [
+          5
+         ],
+         "quote": "500만골드정도 들고 하면 투력 몇정도까지 올릴수있나여",
+         "quote_post": 5
+        }
+       ],
+       "summary": "마력주입에 따른 투력 급상승 체감 게시글 다수 게시\n벨가 나메·세르카 등 레이드 입장 투력 기준 고민 증가\n동료 시스템과 투력 관계 문의 증가\n당일 업데이트·공지 없음, 상승 직접 원인 불명확"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0394,
+      "count": 59,
+      "label": "'아크부스터'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "뉴비들 47500원짜리 아크부스터의 가치를 잘모르는데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936091"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "아크부스터 새로사서 하나더하고있는데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2932939"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "아크부스터 쓰면 아크그리드 17포는 다 켜져있는거 아님??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936251"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "아크부스터 얼마나걸림??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2933837"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "아크부스터<--이거 추가로 사는거 1개까지임?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934877"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "아크부스터 사본 사람있음?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2934761"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "아크부스터랑 플러스 따로받아도됨?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2933918"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "이번 유입인데 아크부스터",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936030"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "아크부스터 상점 유료 판매 시작에 따른 구매 문의 증가 가능성(게시글 1 언급 기준)"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "연말 신규·복귀 이용자 유입에 따른 육성 문의 증가 가능성"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 유료 판매 가치 평가와 사용 후기 중심, 무작위 게시글은 구매 조건·한도 등 단순 문의 중심",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "아크부스터 유료 판매 가치와 육성 구조 의견",
+         "posts": [
+          1
+         ],
+         "quote": "원래는 2번 선택지도 없었는데 이번에 처음 상점에서 팔기 시작한거",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "추가 구매 한도 문의",
+         "posts": [
+          5
+         ],
+         "quote": "이거 추가로 사는거 1개까지임?",
+         "quote_post": 5
+        },
+        {
+         "count": 3,
+         "name": "추가 구매 시 구성품·귀속골드·미션 조건 문의",
+         "posts": [
+          6,
+          7,
+          8
+         ],
+         "quote": "한캐릭 더 사면 구성품이랑 귀속골드는 동일하게 받나요 ??",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "아크부스터 적용 후 아크그리드 젬 비활성 문의",
+         "posts": [
+          3
+         ],
+         "quote": "젬 하나 불꺼져있는데 의지력 -6으로 나와있음",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "아크부스터 진행 소요 시간·반복 육성 부담",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "1시간30분 지났는데 끝날 생각을 안하넹",
+         "quote_post": 4
+        }
+       ],
+       "summary": "아크부스터 상점 유료 판매(47,500원) 첫 시작 언급 게시\n구매 한도·구성품·미션 조건 등 구매 전 문의 게시글 다수\n아크부스터 적용 후 진행 시간·아크그리드 상태 문의 게시\n신규·복귀 유입과 추가 캐릭터 육성 수요로 언급 증가 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 3,753건(평소 1,307건의 2.87배)",
+     "버그 신호 24건(평소 4건의 6.0배)",
+     "복귀 · 신규 표현 134건(평소 28.8건의 4.65배)"
+    ],
+    "sentiment": {
+     "base_classified": 3426,
+     "classified": 3753,
+     "neg": 0.2788,
+     "neg_base": 0.3915,
+     "of": 3753,
+     "topics": [
+      {
+       "base": 0.1357,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.3435,
+       "topic": "content"
+      },
+      {
+       "base": 0.0879,
+       "name": "성장 · 강화",
+       "share": 0.2052,
+       "topic": "growth"
+      },
+      {
+       "base": 0.1903,
+       "name": "운영 · 이벤트",
+       "share": 0.1013,
+       "topic": "operation"
+      },
+      {
+       "base": 0.2828,
+       "name": "기타",
+       "share": 0.0877,
+       "topic": "other"
+      },
+      {
+       "base": 0.0377,
+       "name": "밸런스 · 직업",
+       "share": 0.0781,
+       "topic": "balance"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.5499,
+  "date": "2026-12-25",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-26T04:43:07+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
