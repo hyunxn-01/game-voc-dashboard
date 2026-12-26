@@ -4100,6 +4100,1831 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0559,
+      "count": 4536,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 114,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 181,
+        "title": "프레스티지 만찬 불타야합니다!!",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4429240"
+       },
+       {
+        "body": "있음",
+        "comments": 227,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 163,
+        "title": "폿 본캐 한걸 여태 후회한적이 없었는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430266"
+       },
+       {
+        "body": "있음",
+        "comments": 197,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 143,
+        "title": "천리안 유저가 말합니다 유통골드 지랄하지마세요",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428231"
+       },
+       {
+        "body": "있음",
+        "comments": 42,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 139,
+        "title": "햄버거 뿌린다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4429772"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "형들 칼엘레고스 잡을 때 옆에 나오는 황금 슬라임 뭐야?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430279"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "서폿도 에아달린 먼저 누르라고 하는거 어디서 나왔지?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4429385"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "걍 폿이 캐리할 수 있게 해주면 됨",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431822"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 1,
+        "title": "쌀먹이 진짜많나봥",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4429411"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "며칠 전 동료 시스템 업데이트 이후 동료레이드 보상·밸런스 논쟁 확산에 따른 게시글 증가"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "플래티넘 멤버십 프레스티지 만찬 제작 제한 확인 이후 불만 게시 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 동료 시스템·만찬 제한에 대한 장문 비판 중심, 무작위 게시글은 서포터 동료·쌀먹 관련 단문 질문과 의견 중심으로 주제 동일·강도 차이",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "동료에 대한 본캐 스펙업 미적용 불만(서포터)",
+         "posts": [
+          2,
+          6
+         ],
+         "quote": "내가 여태 스펙업 꾸역꾸역 해놓은게 동료한테 적용이 안되는건 무슨경우임",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "동료레이드 난이도 과소 및 유통골드 보상 요구 반대",
+         "posts": [
+          3,
+          8
+         ],
+         "quote": "딜량을 지금 20~30%는 깎아야 된다고 생각함 진지하게.",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "프레스티지 만찬 주간 제작 횟수 제한 불만",
+         "posts": [
+          1
+         ],
+         "quote": "주간 2회 제작 가능은 너무 적다고 생각해요",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "서포터 시너지 구조 변경 제안",
+         "posts": [
+          7
+         ],
+         "quote": "걍 폿이 캐리할 수 있게 해주면 됨",
+         "quote_post": 7
+        },
+        {
+         "count": 2,
+         "name": "신규·복귀 이용자 도움 요청(슈모익, 의미 불분명)",
+         "posts": [
+          4,
+          5
+         ],
+         "quote": "뉴비의 마음으로 하나부터 열까지 친절하게 알려주실 분 환영합니다",
+         "quote_post": 4
+        }
+       ],
+       "summary": "동료 시스템 도입 이후 동료레이드 난이도·보상 관련 논쟁 집중\n서포터 스펙업 미적용에 대한 불만 게시글 추천 상위 기록\n프레스티지 만찬 주간 2회 제작 제한 완화 요청 게시\n당일 업데이트 공지 부재, 며칠 전 업데이트 여파로 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0448,
+      "count": 228,
+      "label": "'동료'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 32,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 81,
+        "title": "동료 유통 골드 ㅋㅋㅋㅋㅋ",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4427883"
+       },
+       {
+        "body": "있음",
+        "comments": 106,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 55,
+        "title": "중위권 서폿 유저 동료가 싫어서 -완- 칩니다...",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430097"
+       },
+       {
+        "body": "있음",
+        "comments": 46,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 32,
+        "title": "근데 폿 전투력에따라 동료가 세진거면 이미 본인이 올린스펙이 적용되고있는거아닌가?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430745"
+       },
+       {
+        "body": "있음",
+        "comments": 15,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 32,
+        "title": "서폿의 동료 시스템, 이해는 가는데 역시 아쉬운 이유",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431010"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "서폿 스펙업 한거 진짜 동료에 적용 안됨?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431225"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "동료 무구 관리에서 하나만 몰빵하는게 효율 제일 좋음?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4429550"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "동료 개숙코련들",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4432363"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "동료 키우면 동료가 모코코도 주우러 다니나요?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431436"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "동료 시스템 도입 또는 변경 관련 이벤트로 추정되나 목록상 해당 항목 부재"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 서포터 스펙 반영 비판·불만 중심, 무작위 게시글은 무구 관리·행동 등 단순 문의 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "서포터 스펙업(아공강·아피강·낙인력)의 동료 미반영 논란",
+         "posts": [
+          3,
+          4,
+          5
+         ],
+         "quote": "아공강 아피강 낙인력이 적용이 안된거지",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "전투력 경유 반영 구조에 대한 납득과 성장 체감 부족",
+         "posts": [
+          4
+         ],
+         "quote": "정작 내가 서포터로서 성장했다는 느낌은 들지 않음",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "동료 시스템 거부감과 파티 부족에 따른 서포터 이탈 의사",
+         "posts": [
+          2
+         ],
+         "quote": "동료는 싫고 파티는 없고",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "동료 관련 골드 유통 방안 조롱 및 밸런스 비판",
+         "posts": [
+          1
+         ],
+         "quote": "걍 밸런스를 불태워라",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "동료 무구 강화 효율 문의",
+         "posts": [
+          6
+         ],
+         "quote": "하나만 몰빵하는게 효율 제일 좋음?",
+         "quote_post": 6
+        },
+        {
+         "count": 2,
+         "name": "동료 기믹 처리 능력 및 편의 기능 문의",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "벨가2관 차원문 무력하는거 바로무력해서 터트림",
+         "quote_post": 7
+        }
+       ],
+       "summary": "서포터 스펙업의 동료 반영 방식 관련 논쟁 집중\n동료에 전투력만 반영되고 버프 스펙 미반영이라는 불만 제기\n동료 무구 관리·행동 패턴 등 시스템 문의 게시 증가\n공지 목록에 관련 업데이트 부재, 급증 원인 직접 확인 불가"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0486,
+      "count": 156,
+      "label": "'서폿'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 121,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 75,
+        "title": "서폿 가프 제대로 안쳐본 애들이 ai타령하는거 같은데?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431463"
+       },
+       {
+        "body": "있음",
+        "comments": 46,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 70,
+        "title": "서폿이 지금 불편하다, 불쾌하다 -> 백번천번 맞는말임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430960"
+       },
+       {
+        "body": "있음",
+        "comments": 29,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 65,
+        "title": "아직도 서폿 개소리에 일일히 대답해주는구나",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430813"
+       },
+       {
+        "body": "있음",
+        "comments": 46,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 64,
+        "title": "서폿이 지금 불타는게 이해가 안감",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430634"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "서폿 죽어욧은 유구한 전통을 자랑하는 초식이라는 거임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4429408"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "가디언프론티어 서폿도 딜러처럼 깎을게 있어야됨",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431937"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "난 서폿들 불만인거 공감함",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430806"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "서폿 패치 결국 해줄꺼같긴함",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4431175"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "가디언 프론티어 동료 시스템의 서폿 지원효과 미적용에 대한 불만 확산 추정, 목록 내 해당 업데이트 미확인"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "개발진의 서폿 관련 해명·개선 언급에 대한 반응 게시글 증가 가능성, 관련 공지 미확인"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 서폿 불만 공감과 비난의 대립 중심, 무작위 게시글은 개선 제안·패치 예상 등 가벼운 의견 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "싱글 콘텐츠 동료 대상 서폿 지원효과 미적용 불만",
+         "posts": [
+          2,
+          4,
+          8
+         ],
+         "quote": "지원효과 적용 안되는거 그냥 3분만 짱구 굴려봐도",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "서폿 빌드·플레이 감성 롤백 및 성장체감 저하",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "빌드부터 플레이 감성까지 다 박은거같은데",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "가디언 프론티어 서폿 플레이의 재미·투자처 옹호",
+         "posts": [
+          1
+         ],
+         "quote": "오히려 딜러보다 동료랑 인터렉션 할게 더 많고 더 재밌음",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "서폿 유저 불만 표현 방식에 대한 비난",
+         "posts": [
+          2,
+          3
+         ],
+         "quote": "서폿 새끼들 징징거리는거도 하루이틀이지",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "서폿 플레이 숙련도 차이 반영 요구",
+         "posts": [
+          6
+         ],
+         "quote": "플레이에 따라 고저점 나뉘게 해야됨",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "지원효과 일부 적용 패치 예상",
+         "posts": [
+          8
+         ],
+         "quote": "%깎아서라도 좀 넣어줄꺼같긴함",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "서폿 부족 논란의 반복성 주장",
+         "posts": [
+          5
+         ],
+         "quote": "서폿 죽어욧은 유구한 전통을 자랑하는 초식",
+         "quote_post": 5
+        }
+       ],
+       "summary": "서폿 관련 불만과 반박 게시글의 동시 게시 증가\n가디언 프론티어 동료 시스템의 서폿 지원효과 미적용 논란\n서폿 불만 공감 게시글과 서폿 비난 게시글의 대립 확인\n당일·전날 업데이트 및 공지 기록 없음"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.058,
+      "count": 113,
+      "label": "'유통골드'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 197,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 143,
+        "title": "천리안 유저가 말합니다 유통골드 지랄하지마세요",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428231"
+       },
+       {
+        "body": "있음",
+        "comments": 23,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 46,
+        "title": "뉴비 + 유통골드 / 이건 욕이 나올수 밖에 없음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428249"
+       },
+       {
+        "body": "있음",
+        "comments": 59,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 35,
+        "title": "뉴비?유통골드 공감이 안되는게",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4430011"
+       },
+       {
+        "body": "있음",
+        "comments": 23,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 4,
+        "title": "동료에선 몰라도 유통골드 부족하긴한데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428422"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "근데 뉴비 생각해서 동료 레이드에 유통골드 넣는게 좋다 싶다가도",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428389"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "유통골드 안해줄거면",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428941"
+       },
+       {
+        "body": "있음",
+        "comments": 12,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "뉴비가 유통골드 필요하다는데 쌀숭이임?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428157"
+       },
+       {
+        "body": "있음",
+        "comments": 27,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "나 뉴빈데 유통골드는 어디서 필요함?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4428486"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "최근 동료레이드 업데이트 이후 귀속골드 전용 보상에 대한 유통골드 지급 논쟁 확산 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "유통골드 반대 게시글(추천 143, 댓글 197)의 반응에 따른 반박·동조 게시글 연쇄 게시 추정"
+        }
+       ],
+       "confidence": "high",
+       "endorsed_vs_common": "추천 상위 게시글은 유통골드 지급 반대 및 뉴비 명분 불신 중심, 무작위 게시글은 뉴비 유통골드 부족과 귀속골드 사용처 확대 요구 비중 상대적 증가",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "동료레이드 유통골드 지급 반대 및 쌀먹 골드 양산 우려",
+         "posts": [
+          1,
+          2,
+          5
+         ],
+         "quote": "쌀먹들 동료로 개꿀 빨면서 골드 양산할거 생각하면 안넣는게 맞는거 같음",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "동료레이드 난이도 과소 및 보상 과다, 동료 딜 하향 요구",
+         "posts": [
+          1
+         ],
+         "quote": "딜량을 지금 20~30%는 깎아야 된다고 생각함 진지하게.",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "뉴비·복귀 유저의 유각·보석 구매용 유통골드 부족",
+         "posts": [
+          4,
+          7,
+          8
+         ],
+         "quote": "다른건 다 그렇다쳐도 유각은 좀 풀어야되지않나",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "뉴비와 쌀먹 구분 필요성 및 뉴비 명분에 대한 거부감",
+         "posts": [
+          2,
+          3,
+          7
+         ],
+         "quote": "뉴비, 복귀랑 쌀숭이는 구분할줄 알아야지",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "귀속골드 사용처 확대 요구",
+         "posts": [
+          6
+         ],
+         "quote": "적어도 펫효과랑 지식전수는 귀골로 하게해다오...",
+         "quote_post": 6
+        }
+       ],
+       "summary": "동료레이드 보상의 유통골드 지급 여부를 둘러싼 논쟁 집중\n추천 상위 게시글은 쌀먹 우려로 유통골드 지급 반대 우세\n뉴비 유각·보석 구매용 유통골드 부족 지적 병존\n당일 공지 부재, 최근 동료레이드 업데이트 이후 논쟁 확산 추정"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "버그 신호 57건(평소 4.2건의 13.57배)",
+     "이탈 표현 25건(평소 7.5건의 3.33배)",
+     "복귀 · 신규 표현 231건(평소 57건의 4.05배)"
+    ],
+    "sentiment": {
+     "base_classified": 9591,
+     "classified": 4536,
+     "neg": 0.3491,
+     "neg_base": 0.2922,
+     "of": 4536,
+     "topics": [
+      {
+       "base": 0.2067,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.2795,
+       "topic": "content"
+      },
+      {
+       "base": 0.0542,
+       "name": "성장 · 강화",
+       "share": 0.1616,
+       "topic": "growth"
+      },
+      {
+       "base": 0.3276,
+       "name": "기타",
+       "share": 0.121,
+       "topic": "other"
+      },
+      {
+       "base": 0.0375,
+       "name": "밸런스 · 직업",
+       "share": 0.0906,
+       "topic": "balance"
+      },
+      {
+       "base": 0.1163,
+       "name": "파티 · 커뮤니티",
+       "share": 0.0827,
+       "topic": "social"
+      }
+     ]
+    }
+   },
+   {
+    "community": "아카라이브",
+    "community_id": "arca",
+    "reads": [
+     {
+      "cost_usd": 0.0609,
+      "count": 1717,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 30,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 27,
+        "title": "오늘은",
+        "url": "https://arca.live/b/lostark/193405389"
+       },
+       {
+        "body": "있음",
+        "comments": 15,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 27,
+        "title": "트레이서와 민국",
+        "url": "https://arca.live/b/lostark/193386783"
+       },
+       {
+        "body": "있음",
+        "comments": 30,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 19,
+        "title": "간략하게 적어보는 이관 후 효율적인 로생 사는 법",
+        "url": "https://arca.live/b/lostark/193432420"
+       },
+       {
+        "body": "있음",
+        "comments": 23,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 17,
+        "title": "알데바란 바다 황금어장 포인트 연구",
+        "url": "https://arca.live/b/lostark/193376384"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "최종 의뢰 바로해도됨?",
+        "url": "https://arca.live/b/lostark/193374104"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "오늘 섬마 하나를 더 먹을 수 있을까...",
+        "url": "https://arca.live/b/lostark/193387090"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "이번주 로아 야무지게 했다",
+        "url": "https://arca.live/b/lostark/193427088"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "니나브 이년 패시브가 웃기네",
+        "url": "https://arca.live/b/lostark/193392337"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "이관 1주차 신규 시스템(모험가 의뢰·동료·알데바란 바다) 탐색 수요 증가"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "연말 주말 접속 증가에 따른 잡담·소감 게시글 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 장문 공략·탐색 정보 공유 중심, 무작위 게시글은 의뢰 보상·니나브 패시브 단문 질문과 잡담 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "이관 후 성장 효율 정리(모험가 의뢰·조율석·동료 강화)",
+         "posts": [
+          3,
+          5
+         ],
+         "quote": "이관 1주차 기준 각종 정보 찾아보면서 취합한거라",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "알데바란 바다 황금어장 위치 탐색",
+         "posts": [
+          4
+         ],
+         "quote": "제발 내 3시간의 노력이 헛되지 않았다고 해줘",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "동료 니나브 패시브 효과 문의",
+         "posts": [
+          3,
+          8
+         ],
+         "quote": "35%환급이 몹당으로 적용되는건가",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "섬마·휘장·칭호 파밍 기대",
+         "posts": [
+          6
+         ],
+         "quote": "제발 나도 휘장이랑 칭호 먹게 잘 떠줘",
+         "quote_post": 6
+        },
+        {
+         "count": 3,
+         "name": "생일·주간 플레이 소감 등 잡담(트레이서·민국 의미 불분명)",
+         "posts": [
+          1,
+          2,
+          7
+         ],
+         "quote": "이제 스토리 10캐릭 밀러간다",
+         "quote_post": 7
+        }
+       ],
+       "summary": "이관 1주차 신규 시스템 공략·정보 공유 게시글 게시\n알데바란 바다 황금어장, 동료·모험가 의뢰 관련 질문 증가\n생일·주간 진행 소감 등 잡담 게시글 혼재\n특정 공지 없이 신규 콘텐츠 탐색 수요로 전체 게시글 1.4배 증가 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0453,
+      "count": 31,
+      "label": "'퀘이사'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 4,
+        "title": "퀘이사 222 고정 사이클 빌드 공유",
+        "url": "https://arca.live/b/lostark/193431647"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 2,
+        "title": "내가 조금이나마 편하게 쓰려고 잡은 퀘이사 222 세팅",
+        "url": "https://arca.live/b/lostark/193428523"
+       },
+       {
+        "body": "있음",
+        "comments": 15,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "슬슬 222 퀘이사도 좋은 공략 올라오네",
+        "url": "https://arca.live/b/lostark/193407009"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "퀘이사는 방향이 신속0 기량16으로 잡혔네",
+        "url": "https://arca.live/b/lostark/193409891"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "퀘이사는 성능보다는 다른게 문제같음",
+        "url": "https://arca.live/b/lostark/193386271"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "222 퀘이사 스킬트리 많네",
+        "url": "https://arca.live/b/lostark/193398942"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "퀘이사 해야겠당",
+        "url": "https://arca.live/b/lostark/193407700"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "222 퀘이사 사이클 정리 끝났다",
+        "url": "https://arca.live/b/lostark/193456142"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "퀘이사 222 세팅 연구 확산에 따른 공략 게시 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 상세 빌드 공략 중심, 무작위 게시글은 사이클 편의 평가와 모션·타격감 불만 등 짧은 소감 중심",
+       "subissues": [
+        {
+         "count": 5,
+         "name": "퀘이사 222 빌드·스킬트리 공유",
+         "posts": [
+          1,
+          2,
+          3,
+          6,
+          8
+         ],
+         "quote": "퀘이사 222 만지작 거리다가 개인적으로 깔끔하다고 느껴서 공유해봄",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "전투 특성 배분(신속·기량) 방향",
+         "posts": [
+          1,
+          2,
+          4
+         ],
+         "quote": "퀘이사는 방향이 신속0 기량16으로 잡혔네",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "딜 사이클 편의성 및 조작감",
+         "posts": [
+          1,
+          2,
+          7
+         ],
+         "quote": "궁니르보다 퀘이사 사이클 돌리는 게 더 편해",
+         "quote_post": 7
+        },
+        {
+         "count": 3,
+         "name": "롤링 스파이럴 채용 여부",
+         "posts": [
+          1,
+          4,
+          6
+         ],
+         "quote": "나처럼 롤링을 순수 이동기로만 쓰는 사람은 없네",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "모션·사운드·타격감 불만",
+         "posts": [
+          5
+         ],
+         "quote": "소리도 타격감도 뭔가 좀.... 스읍",
+         "quote_post": 5
+        }
+       ],
+       "summary": "퀘이사 222 코어 기반 스킬트리·사이클 공략 게시 집중\n스킬 코드, 각인, 보석, 전투 특성 배분 공유 다수\n신속 축소·기량 중심 세팅 방향 정리 언급\n당일 공지 없음, 빌드 연구 확산에 따른 증가 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0506,
+      "count": 20,
+      "label": "'가프'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 4,
+        "title": "근데 앞으로도 가프 계속 이렇게 갈거고 동료 이렇게 갈거면",
+        "url": "https://arca.live/b/lostark/193421019"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "가프 존나 튼튼하네",
+        "url": "https://arca.live/b/lostark/193382187"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "가프는 칼엘이 버프있어서 쉽다고?",
+        "url": "https://arca.live/b/lostark/193438462"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "이번주 가프는 일단 끝냈다",
+        "url": "https://arca.live/b/lostark/193433802"
+       },
+       {
+        "body": "비어 있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "가프 슬라임잡고 가디언 때려야됨?",
+        "url": "https://arca.live/b/lostark/193418916"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "가프 11단계까지밖에 못하겠다",
+        "url": "https://arca.live/b/lostark/193396942"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "가프 씨발 무적패턴 다 없애라고 좀",
+        "url": "https://arca.live/b/lostark/193403136"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "가프 1.0으로도 11단계뚤리네",
+        "url": "https://arca.live/b/lostark/193420620"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "주간 초기화 이후 '가프' 고단계 도전 및 클리어 게시글 집중 게시 가능성"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "당일·전날 업데이트 공지 부재로 특정 패치와의 직접 연관 미확인"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 서포터 동료 문제·보상 구조 불만 중심, 무작위 게시글은 단계별 난이도·공략 정보 공유 중심이며 고단계 난이도 부담이라는 주장은 동일",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "11·12단계 보스 내구도 과다 및 클리어 난이도 불만",
+         "posts": [
+          2,
+          3,
+          6,
+          8
+         ],
+         "quote": "존나 딴딴해",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "서포터 동료 버프·특화 미적용 및 서포터 플레이 불만",
+         "posts": [
+          1
+         ],
+         "quote": "동료한테 서폿 버프도 제대로 안들어가고",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "직업 간 체감 난이도 격차(칼엘 대 빙레기)",
+         "posts": [
+          2,
+          3,
+          7
+         ],
+         "quote": "칼엘이 10단계 무난하게 되는데 빙레기가 아슬하게 실패하는게 말이 되나",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "10단계 고속 클리어 시 11단계 보상 미지급 의문",
+         "posts": [
+          2
+         ],
+         "quote": "왜 11단계 보상 안주고 바로 12단계로 보내는거임 ??",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "무적 패턴 삭제 요구",
+         "posts": [
+          7
+         ],
+         "quote": "",
+         "quote_post": null
+        },
+        {
+         "count": 2,
+         "name": "주간 클리어 현황 및 보상 정보 공유",
+         "posts": [
+          4,
+          8
+         ],
+         "quote": "11단계부터는 고대준다",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "공략 질문(본문 없음)",
+         "posts": [
+          5
+         ],
+         "quote": "",
+         "quote_post": null
+        }
+       ],
+       "summary": "'가프' 단계형 콘텐츠의 고단계(11·12단계) 난이도 관련 게시글 증가\n보스 내구도 과다, 무적 패턴, 직업 간 체감 격차 불만 집중\n서포터 동료 버프·특화 미적용 문제 제기\n'가프'·칼엘·빙레기 등 용어의 정확한 의미 불분명"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "복귀 · 신규 표현 34건(평소 15건의 2.27배)"
+    ],
+    "sentiment": {
+     "base_classified": 4896,
+     "classified": 1717,
+     "neg": 0.303,
+     "neg_base": 0.242,
+     "of": 1717,
+     "topics": [
+      {
+       "base": 0.2915,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.3267,
+       "topic": "content"
+      },
+      {
+       "base": 0.3358,
+       "name": "기타",
+       "share": 0.2003,
+       "topic": "other"
+      },
+      {
+       "base": 0.0562,
+       "name": "성장 · 강화",
+       "share": 0.1706,
+       "topic": "growth"
+      },
+      {
+       "base": 0.1134,
+       "name": "운영 · 이벤트",
+       "share": 0.0664,
+       "topic": "operation"
+      },
+      {
+       "base": 0.0394,
+       "name": "밸런스 · 직업",
+       "share": 0.0553,
+       "topic": "balance"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0524,
+      "count": 3307,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 32,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 23,
+        "title": "아니 ㅅㅂ 병탁이형 병신이야?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938158"
+       },
+       {
+        "body": "있음",
+        "comments": 32,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 20,
+        "title": "[내부고발] 업적방에서 \"버그 악용\"하는 역겨운 사건, 병탁D 필독!!!!!!!!!!!!!",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936758"
+       },
+       {
+        "body": "있음",
+        "comments": 32,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 20,
+        "title": "인간적으로 모코코 mvp 화면 고쳐라 씨발",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936428"
+       },
+       {
+        "body": "있음",
+        "comments": 116,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 18,
+        "title": "이병탁 시즌 다캐릭단 무한 골드 수급 가이드",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2937942"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "진짜 쌀먹새끼들 대단하네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2937409"
+       },
+       {
+        "body": "있음",
+        "comments": 15,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "가프 이거 직업빨 ㅈ되네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938477"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "실리안 호감도퀘 하는중",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938514"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "폿 좀 없으면 어때",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2939166"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 내 '이번 패치' 언급 기반 신규 패치·시즌 반응 증가 가능성(공지 목록 미포함)"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "연말 시기 이용자 활동 및 게시 증가 가능성"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 버그·보상·골드 수급 등 패치 쟁점 중심, 무작위 게시글은 직업 격차 언급 외 단문 잡담 위주",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "트리시온 업적 버그 악용 및 정보 통제 비판",
+         "posts": [
+          2
+         ],
+         "quote": "이번 패치로 다시 트리시온 찐빠가 터져서 이 버그가 생겼는데",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "보상 구성 불만(사탕 대신 골드 요구)",
+         "posts": [
+          1
+         ],
+         "quote": "골드 로 했으면 대박쳤을건데",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "모코코 수집 보상 MVP 화면 연출 불만",
+         "posts": [
+          3
+         ],
+         "quote": "땅바닥에 떨어진 모코코씨앗 시점의 화면을 원하냐",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "다캐릭터 골드 수급 방법 공유 및 쌀먹 우려",
+         "posts": [
+          4,
+          5
+         ],
+         "quote": "꿀 빨꺼면 빨리 빨아라",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "가프 콘텐츠 직업 간 격차(가프 의미 불분명)",
+         "posts": [
+          4,
+          6
+         ],
+         "quote": "알카는 9단계 뚫고 환수사는 8단계도 못뚫어서 빌빌거리는중",
+         "quote_post": 6
+        },
+        {
+         "count": 2,
+         "name": "내용 불분명한 단문 잡담",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "",
+         "quote_post": null
+        }
+       ],
+       "summary": "신규 패치 이후 콘텐츠·보상 관련 불만 및 공략 게시 증가\n트리시온 이용 업적 버그 악용 내부고발 게시글 추천 상위 선정\n다캐릭터 골드 수급 가이드 및 쌀먹 증가 우려 게시\n공지 목록에 해당 업데이트 부재로 원인 확정 불가"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0448,
+      "count": 76,
+      "label": "'가프'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 15,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 0,
+        "title": "가프 이거 직업빨 ㅈ되네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938477"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "1700 깡통으로 가프 몇 단계까지 밀림?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2939196"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "가프 개선점",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936981"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "가프 재미업우",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2939126"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "서폿은 가프 밀기 힘드냐?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2939011"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "가프 딜키리 10500 폿키리 9900인데 폿으로 해?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2939057"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "가프 1770 이하는 보석대신 귀골로 지급",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2939113"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "가프 주간횟수 3회 다 채울필욘 없지?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936404"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "목록 외 신규 단계형 콘텐츠 '가프' 진행에 따른 논의 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 직업 편차·난이도·개선 요구 불만 중심, 무작위 게시글은 서포터 난이도·보상·주간 횟수 문의 중심 (추천 수 전부 0)",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "직업·역할별 단계 돌파 편차",
+         "posts": [
+          1,
+          5,
+          6
+         ],
+         "quote": "알카는 9단계 뚫고 환수사는 8단계도 못뚫어서",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "저스펙 캐릭터 진행 난이도",
+         "posts": [
+          2
+         ],
+         "quote": "1단계도 개 똥꼬쇼 해야 밀리는데",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "기믹·편의 개선 요구",
+         "posts": [
+          3
+         ],
+         "quote": "정비소 아덴 충전, 가토 백스텝 삭제, 슬라임 위치 등",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "소요 시간 과다·피로감",
+         "posts": [
+          4
+         ],
+         "quote": "넘 오래걸류 해야할것두 많우",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "보상 기준·주간 횟수 규칙 문의",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "가프 주간횟수 2/3 남았다고 돼있는게 좀 불편하네",
+         "quote_post": 8
+        }
+       ],
+       "summary": "'가프' 관련 단계 돌파 난이도·직업 편차 논의 집중\n저스펙 진행 어려움, 소요 시간 과다 불만 게시\n보상 지급 기준·주간 횟수 규칙 문의 동반\n'가프' 의미 불분명, 해당일 공지·업데이트 기록 없음"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0462,
+      "count": 77,
+      "label": "'서폿'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 6,
+        "title": "그래도 레이드에서 서폿은 이분이랑 갈거면 개추 ㅋㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938170"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 2,
+        "title": "서폿 씨발련들 백날지랄하는거 귓등으로 안들어오는게",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938396"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 2,
+        "title": "서폿 0관문 갑질은 모든 rpg의 숙명이지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938344"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "본캐 서폿들 이거 해주면 좋겠네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938086"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "서폿 안락사시키면 안대는 이유",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938074"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "아니 서폿 이 새끼들 동료 버프 징징 병신들이냐?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938593"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 1,
+        "title": "서폿 <<< 솔직히 나가 뒤졌으명",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938407"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "서폿인데 동료 아델, 라하르트 다음에 뭐 25찍어야함??",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938300"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "서폿 이용자와 딜러 이용자 간 감정적 대립 확산에 따른 게시 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "동료(AI 서폿) 시스템 관련 버프·육성 논의 증가 추정, 목록상 해당 업데이트 미확인"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 서폿 갑질 비판과 ai폿 대체 주장 중심, 무작위 게시글은 비판 외 동료 버프 논쟁·육성 문의까지 포함",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "서폿 이용자 갑질·태도 비판",
+         "posts": [
+          2,
+          3,
+          7
+         ],
+         "quote": "1년 내내 365일 하루 30시간씩 패악질 부리고 다니니깐",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "AI 서폿(동료)의 서폿 대체 거론",
+         "posts": [
+          2
+         ],
+         "quote": "딜러들은 결국 본인들과 같이 가주는게 ai폿임",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "동료 버프 성능 논쟁",
+         "posts": [
+          6
+         ],
+         "quote": "동료 버프가 안들가느니 뭐니 더 느리다느니",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "서폿 캐릭터의 동료 육성 순서 문의",
+         "posts": [
+          8
+         ],
+         "quote": "어차피 토벌때문에 다 25렙 찍어야함???",
+         "quote_post": 8
+        },
+        {
+         "count": 3,
+         "name": "서폿 옹호·선호 의견",
+         "posts": [
+          1,
+          4,
+          5
+         ],
+         "quote": "제가 키우기 때문",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "의미 불분명한 짧은 게시글",
+         "posts": [
+          4
+         ],
+         "quote": "죄지은자 반드시 죽도록",
+         "quote_post": 4
+        }
+       ],
+       "summary": "서폿 이용자의 0관문 갑질·패악질 비판 게시글 다수 게시\n딜러와 동행하는 'ai폿'을 서폿 대체 수단으로 거론\n동료 버프 성능 논쟁, 서폿 동료 육성 문의 병행 게시\n관련 공지 부재, 서폿 대상 감정적 대립 확산 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0461,
+      "count": 42,
+      "label": "'배럭'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 13,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "복귀뉴비든 뉴비든 배럭 늘릴거면 필독",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936413"
+       },
+       {
+        "body": "있음",
+        "comments": 17,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "배럭의 새 메타 = 7캐릭단임",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2937000"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "님들 1700 배럭 키우면 본캐에 넘겨줄수있는게 뭐뭐에요",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2938615"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "배럭 8800 어케 찍어야하지 진짜 막막하다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936998"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "이제 배럭은 걍 키우고싶은캐릭있으면 돌리는 느낌이네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936566"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "배럭들 스펙업 되는거 존나 재밌네 ㅋㅋㅋㅋ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936549"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "나메딱컷 배럭들 걍 스트레스 받지말고 마스터하냐",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2936465"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "배럭 일숙 보상에 조율석은 왜있는거임?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2937104"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "당일·전일 업데이트 및 공지 부재로 특정 이벤트 연관성 확인 불가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 육성 공략·메타 제안 중심, 무작위 게시글은 유통골드 부담 감소와 성장 재미 등 체감 위주 언급",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "아크부스터 활용 배럭 육성 권장",
+         "posts": [
+          1
+         ],
+         "quote": "무조건 아크부스터 사셈",
+         "quote_post": 1
+        },
+        {
+         "count": 3,
+         "name": "귀속골드 순환 중심 배럭 운용 메타",
+         "posts": [
+          2,
+          5,
+          7
+         ],
+         "quote": "1캐릭씩 번갈아가면서 귀골을 받음",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "배럭 목표 레벨 달성 부담 (8800의 의미 불분명)",
+         "posts": [
+          4
+         ],
+         "quote": "나머지 애들 고대 다 먹어야 어케어케 할듯",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "배럭에서 본캐로 이전 가능한 자원 문의",
+         "posts": [
+          3
+         ],
+         "quote": "전부 귀속 아닌가여?",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "배럭 스펙업 재미 긍정 반응",
+         "posts": [
+          6
+         ],
+         "quote": "로아에서 성장하는맛 오랜만이긴하네",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "배럭 일일 숙제 보상 조율석 사용 불가 의문",
+         "posts": [
+          8
+         ],
+         "quote": "못쓰는데?",
+         "quote_post": 8
+        }
+       ],
+       "summary": "배럭 육성 방식과 귀속골드 활용 논의 집중\n아크부스터 구매 권장, 귀골 순환 '7캐릭단' 메타 제안 게시\n유통골드 감소로 배럭 운용 목적 변화 언급 다수\n당일 업데이트·공지 없음, 증가 원인 직접 확인 불가"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "버그 신호 29건(평소 3.5건의 8.29배)",
+     "복귀 · 신규 표현 150건(평소 25.2건의 5.95배)"
+    ],
+    "sentiment": {
+     "base_classified": 6836,
+     "classified": 3307,
+     "neg": 0.3284,
+     "neg_base": 0.3342,
+     "of": 3307,
+     "topics": [
+      {
+       "base": 0.2822,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.3003,
+       "topic": "content"
+      },
+      {
+       "base": 0.069,
+       "name": "성장 · 강화",
+       "share": 0.2232,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0609,
+       "name": "밸런스 · 직업",
+       "share": 0.104,
+       "topic": "balance"
+      },
+      {
+       "base": 0.1884,
+       "name": "기타",
+       "share": 0.0768,
+       "topic": "other"
+      },
+      {
+       "base": 0.1103,
+       "name": "파티 · 커뮤니티",
+       "share": 0.0711,
+       "topic": "social"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.5536,
+  "date": "2026-12-26",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-27T04:30:13+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
