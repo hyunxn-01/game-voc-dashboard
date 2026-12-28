@@ -4080,6 +4080,1496 @@
    }
   }
  },
+ "surge_memo": {
+  "classify": "분류 요청함",
+  "communities": [
+   {
+    "community": "인벤",
+    "community_id": "inven",
+    "reads": [
+     {
+      "cost_usd": 0.0557,
+      "count": 4015,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 165,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 156,
+        "title": "가디언 프론티어 불쾌한 사람??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4437545"
+       },
+       {
+        "body": "있음",
+        "comments": 56,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 152,
+        "title": "'딸깍' 개인 맞춤 스펙업 도우미 출시",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4437764"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 143,
+        "title": "병탁이형 아크패시브 이것도 해주면 좋을 듯함. (예시 사진 O)",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4437529"
+       },
+       {
+        "body": "있음",
+        "comments": 71,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 132,
+        "title": "천리안 유저가 말합니다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4437997"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "동료 무구 올 희귀 찍어서 능력치 부여 해봤는데",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4440534"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "비프칸 이렇게 쓰니까 딱 좋은듯",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4441545"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "사과 이거 너무 짜증난다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4438458"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "통합보관함 골드 실버 보석등등 다 본캐로 받아도됨?",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4438650"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "게시글 내 언급된 대규모 패치(2부 스펙업·가디언 프론티어·동료 무구·통합보관함) 적용에 따른 게시 증가 가능성, 목록상 해당 공지 없음"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 프론티어 비판·스펙업 도구·UI 개선 제안 중심, 무작위 게시글은 신규 시스템 체감 후기와 단순 문의 중심",
+       "subissues": [
+        {
+         "count": 1,
+         "name": "가디언 프론티어 숙제 증가 및 패턴 불만",
+         "posts": [
+          1
+         ],
+         "quote": "재미있는지도 모르겠고 숙제만 늘고",
+         "quote_post": 1
+        },
+        {
+         "count": 2,
+         "name": "2부 스펙업 효율 및 시뮬레이터 공유",
+         "posts": [
+          2,
+          5
+         ],
+         "quote": "로스트아크 2부 스펙업... 많이 어려우셨죠?",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "동료 무구 능력치 부여 효율 낮음 평가",
+         "posts": [
+          5
+         ],
+         "quote": "그냥 영웅등급으로 승급시키는게 더 투력 이득같아용",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "아크 패시브 전투 특성 표시 개선 요청",
+         "posts": [
+          3
+         ],
+         "quote": "상세정보에 적힌 내용들 확인할 수 있게 갖다 붙여주면 어떨까",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "천리안 업적 달성 후기",
+         "posts": [
+          4
+         ],
+         "quote": "너무 힘들었어요 칭찬해주세요",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "비프로스트 편의성 개선 호평",
+         "posts": [
+          6
+         ],
+         "quote": "강화NPC 찾을 필요도 없고",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "통합보관함 재화 수령 방식 문의",
+         "posts": [
+          8
+         ],
+         "quote": "다 본캐로 받아도됨?",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "'사과' 관련 불만, 의미 불분명",
+         "posts": [
+          7
+         ],
+         "quote": "사과 이거 너무 짜증난다",
+         "quote_post": 7
+        }
+       ],
+       "summary": "대규모 패치 직후 신규 콘텐츠·시스템 관련 게시글 증가\n가디언 프론티어 숙제 부담·불쾌한 패턴 비판 집중\n2부 스펙업 시뮬레이터 공유 및 효율 논의 확대\n비프칸·통합보관함 등 편의 기능 호평과 문의 병행"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0552,
+      "count": 172,
+      "label": "'가프'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 2,
+        "title": "현재 가프는 진짜 병신 컨탠츠가 맞는데 왜 쉴드치냐",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4437882"
+       },
+       {
+        "body": "있음",
+        "comments": 36,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "<분석>가프 무한배럭,유각뻥튀기 논란",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4438347"
+       },
+       {
+        "body": "있음",
+        "comments": 20,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "가프 슬라임 타수+무력 인거같음",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4440912"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 1,
+        "title": "가프는 아덴캐들이 지옥임",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4438354"
+       },
+       {
+        "body": "있음",
+        "comments": 16,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "전투력 3200에 가프 9단이 가능해??",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4440210"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "가프 귀찮았는데 보상보니까 나쁘지 않을지도..",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4439214"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 1,
+        "title": "병탁이햄 가프 제발 슬라임 삭제좀요",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4438288"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "가프 너무재밌다",
+        "url": "https://www.inven.co.kr/board/lostark/6271/4438334"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "가프 콘텐츠 이용 확대에 따른 기믹·보상 논의 증가 추정"
+        },
+        {
+         "event": "없음",
+         "hypothesis": "잠수 배럭·유각 뻥튀기 악용 논란 확산에 따른 관련 게시글 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 기믹 불만·악용 논란 분석 중심, 무작위 게시글은 보상 긍정·단계 문의 등 평가 혼재",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "슬라임 기믹 불만 및 삭제·너프 요구",
+         "posts": [
+          1,
+          3,
+          4,
+          7
+         ],
+         "quote": "피통 소폭 너프하고 슬라임 없애줘요 제발...",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "사멸·가디언 패턴 및 이동기 유무에 따른 직업 격차",
+         "posts": [
+          1
+         ],
+         "quote": "좀만 손 봐주면 나름 할만한 컨텐츠는 맞는데",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "아덴 게이지 직업 불리",
+         "posts": [
+          4
+         ],
+         "quote": "슬라임 게이지 계산 잘못하면 빨간색일때 아덴만 채우다 끝남",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "잠수 배럭·유각 뻥튀기 악용 논란 검증",
+         "posts": [
+          2
+         ],
+         "quote": "결론 : 둘다 아무런 쓸모없는 근들갑이다..",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "단계별 보상 차이 및 뉴비 단계 도전 문의",
+         "posts": [
+          1,
+          5
+         ],
+         "quote": "7단계는 전설 장비 주고",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "보상 기반 동기부여 긍정 평가",
+         "posts": [
+          6,
+          8
+         ],
+         "quote": "동기부여가 되니까 또 할맛이 나는거 같기도...ㅋㅋㅋ",
+         "quote_post": 6
+        }
+       ],
+       "summary": "신규 콘텐츠 가프의 슬라임·가디언 패턴 불만 다수 게시\n직업별 유불리(이동기·아덴·타수 기믹) 지적 집중\n잠수 배럭·유각 뻥튀기 악용 논란 검증 게시글 게시\n보상 동기 긍정 및 단계 도전 질문 병존, 당일 공지 없음"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "버그 신호 27건(평소 8.5건의 3.18배)",
+     "복귀 · 신규 표현 164건(평소 55.2건의 2.97배)"
+    ],
+    "sentiment": {
+     "base_classified": 8324,
+     "classified": 3997,
+     "neg": 0.2963,
+     "neg_base": 0.2966,
+     "of": 4015,
+     "topics": [
+      {
+       "base": 0.1659,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.2875,
+       "topic": "content"
+      },
+      {
+       "base": 0.0774,
+       "name": "성장 · 강화",
+       "share": 0.1921,
+       "topic": "growth"
+      },
+      {
+       "base": 0.414,
+       "name": "기타",
+       "share": 0.1574,
+       "topic": "other"
+      },
+      {
+       "base": 0.1049,
+       "name": "파티 · 커뮤니티",
+       "share": 0.0798,
+       "topic": "social"
+      },
+      {
+       "base": 0.0281,
+       "name": "거래 · 경제",
+       "share": 0.0756,
+       "topic": "economy"
+      }
+     ]
+    }
+   },
+   {
+    "community": "아카라이브",
+    "community_id": "arca",
+    "reads": [
+     {
+      "cost_usd": 0.0546,
+      "count": 1454,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 24,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 29,
+        "title": "회사 면접 보러 갔다온 로부이임...",
+        "url": "https://arca.live/b/lostark/193601487"
+       },
+       {
+        "body": "있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 29,
+        "title": "뷰포인트 잼밌다",
+        "url": "https://arca.live/b/lostark/193566686"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 29,
+        "title": "모험가 의뢰 전설 없다고 평판 아무나 받지 마라",
+        "url": "https://arca.live/b/lostark/193563942"
+       },
+       {
+        "body": "있음",
+        "comments": 32,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 22,
+        "title": "반갑습니노, 미스터 노입니다.",
+        "url": "https://arca.live/b/lostark/193621394"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "아델 / 에아 / 라하 75렙 누구먼저 해주지",
+        "url": "https://arca.live/b/lostark/193589124"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "로딩 빠른거는 확실히 좋네",
+        "url": "https://arca.live/b/lostark/193591883"
+       },
+       {
+        "body": "받지 못함",
+        "comments": 3,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "온천도섬 보주 없으면 ㅈㄴ 오래걸리겠는데?",
+        "url": "https://arca.live/b/lostark/193600248"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "빙레기만 조졌다",
+        "url": "https://arca.live/b/lostark/193585216"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "공지 목록에 없는 대규모 개편(동료 시스템, 마력 주입, 로딩 개선) 적용에 따른 전체 게시글 증가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 정보글·규정·근황 중심, 무작위 게시글은 동료 육성 질문과 콘텐츠 진행 소감 중심이며 모두 개편 이후 플레이 화제 공유",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "동료 육성 및 평판 대상 선택 고민",
+         "posts": [
+          3,
+          5,
+          8
+         ],
+         "quote": "걍 아델 몰빵하면 되나",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "마력 주입·위상 결과 자랑 관련 커뮤니티 규정 추가",
+         "posts": [
+          4
+         ],
+         "quote": "마력 주입이 추가됐지요?",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "로딩 속도 개선 호평",
+         "posts": [
+          6
+         ],
+         "quote": "전에 그 로딩속도면 화딱지났을듯",
+         "quote_post": 6
+        },
+        {
+         "count": 2,
+         "name": "신규 콘텐츠 진행 시간·기믹 불편(온천도섬 보주, '빙레기'는 의미 불분명)",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "기믹중에 동료가 자꾸슬라임치러가서",
+         "quote_post": 8
+        },
+        {
+         "count": 3,
+         "name": "개편 후 게임 만족 및 개인 근황 잡담",
+         "posts": [
+          1,
+          2,
+          3
+         ],
+         "quote": "이번에 바뀐 로아 엄청 재밌게 하고 있는데",
+         "quote_post": 3
+        }
+       ],
+       "summary": "전날·당일 공지 없음에도 게시글 수 평소 대비 2.06배 증가\n동료 시스템, 마력 주입, 위상 등 신규 요소 언급 다수\n로딩 속도 개선 호평 및 신규 콘텐츠 공략 게시글 게시\n공지 목록 외 대규모 개편 적용에 따른 전체 게시글 증가 추정"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0449,
+      "count": 71,
+      "label": "'가프'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 4,
+        "title": "뉴비복귀 가프 3시간깎아서 9단계 깼어",
+        "url": "https://arca.live/b/lostark/193563485"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 2,
+        "title": "???: 아 가프 좇같다",
+        "url": "https://arca.live/b/lostark/193640664"
+       },
+       {
+        "body": "있음",
+        "comments": 19,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "일단 아침 먹고 그래서 가프 주간 보석 깡통 얘긴없나",
+        "url": "https://arca.live/b/lostark/193574513"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "생각해보면 걍 가프 직업빨 존나타는거아님?",
+        "url": "https://arca.live/b/lostark/193581756"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "트레이서 가프 8단계가 안밀리네",
+        "url": "https://arca.live/b/lostark/193565661"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "시이이발 가프 끝",
+        "url": "https://arca.live/b/lostark/193643413"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "일단 가프에 슬라임 넣자고 한새낀 누구임?",
+        "url": "https://arca.live/b/lostark/193575803"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "하 시발 왜 가프 재밌냐...",
+        "url": "https://arca.live/b/lostark/193608755"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "공지·업데이트 부재로 특정 원인 미확인, 가프 고단계 도전 집중에 따른 자연 증가 가능성"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 클리어 후기·직업 밸런스·보상 문의 중심, 무작위 게시글은 단계 정체와 기믹 불만 등 개인 플레이 감정 표출 중심",
+       "subissues": [
+        {
+         "count": 4,
+         "name": "고단계(8~9단계) 진행 난이도 및 공략 후기",
+         "posts": [
+          1,
+          5,
+          6,
+          8
+         ],
+         "quote": "트레이서 가프 8단계가 안밀리네",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "직업별 성능 차이 및 밸런스 패치 요구",
+         "posts": [
+          4
+         ],
+         "quote": "생각해보면 걍 가프 직업빨 존나타는거아님?",
+         "quote_post": 4
+        },
+        {
+         "count": 2,
+         "name": "슬라임 기믹·NPC 컨트롤 등 콘텐츠 설계 불만",
+         "posts": [
+          7,
+          8
+         ],
+         "quote": "NPC 컨트롤 좆같은데 이게 왜 재밌냐고",
+         "quote_post": 8
+        },
+        {
+         "count": 2,
+         "name": "주간 보석 보상 관련 문의 및 기대",
+         "posts": [
+          3,
+          6
+         ],
+         "quote": "다음주 보석 낭낭하게 먹긴 하겠는데 다신 하기 싫다",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "동료 패키지 구매 유혹(과금 연계)",
+         "posts": [
+          1
+         ],
+         "quote": "솔직히 동료패키지 살까 9012839012번 정도 고민했는데 결국 이겼다",
+         "quote_post": 1
+        },
+        {
+         "count": 1,
+         "name": "타 게임 비교 언급('캬루', 의미 불분명)",
+         "posts": [
+          2
+         ],
+         "quote": "그래 그래 캬루가 낫다...",
+         "quote_post": 2
+        }
+       ],
+       "summary": "가디언 프론티어(가프) 단계 공략 후기 및 불만 게시글 다수 게시\n8~9단계 난이도, 직업 간 성능 차이 지적 증가\n슬라임 기믹·NPC 컨트롤 불만과 재미 평가 혼재\n주간 보석 보상 관련 문의 존재, 업데이트 공지는 미확인"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0388,
+      "count": 15,
+      "label": "'칼엘'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "칼엘 이새끼 ㅈㄴ신기함",
+        "url": "https://arca.live/b/lostark/193629485"
+       },
+       {
+        "body": "있음",
+        "comments": 11,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "가프 기갱은 무조건 ㄴ칼엘인가",
+        "url": "https://arca.live/b/lostark/193601834"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "칼엘 패턴 시발 ㅋㅋ",
+        "url": "https://arca.live/b/lostark/193575584"
+       },
+       {
+        "body": "있음",
+        "comments": 9,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "투지폭발+칼엘 뇌룡의힘 5스택+케이크+찐무 겹치니까 딜미쳤네",
+        "url": "https://arca.live/b/lostark/193586426"
+       },
+       {
+        "body": "있음",
+        "comments": 8,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "가프 칼엘 12단계 컷!!",
+        "url": "https://arca.live/b/lostark/193609097"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "칼엘로 좀만 더쳐볼까",
+        "url": "https://arca.live/b/lostark/193583353"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "칼엘 9단계에 만족해야지",
+        "url": "https://arca.live/b/lostark/193583285"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "ㅋㅋ 칼엘 씹새끼",
+        "url": "https://arca.live/b/lostark/193649539"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "가프에서 칼엘 단계 도전이 집중되어 언급이 증가한 것으로 보인다(목록에 해당 이벤트는 확인되지 않는다)."
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 패턴 불만과 직업 편차를 다루고, 무작위 게시글은 단계 클리어 인증과 목표 단계를 주로 다룬다.",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "칼엘 패턴·기믹 불만",
+         "posts": [
+          3,
+          8
+         ],
+         "quote": "스킬 다 쿨 일떄마다만 딱 기믹 나와서",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "공중 체공 패턴에 대한 개발진 비판",
+         "posts": [
+          8
+         ],
+         "quote": "공중에서 갑자기 5초동안 붕붕거리네",
+         "quote_post": 8
+        },
+        {
+         "count": 2,
+         "name": "버프 중첩과 직업 편차 우려",
+         "posts": [
+          2,
+          4
+         ],
+         "quote": "그냥 직업편차 ㅈ되겠다 라는 생각밖에 안듬",
+         "quote_post": 4
+        },
+        {
+         "count": 3,
+         "name": "가프 단계 클리어 인증·목표 단계",
+         "posts": [
+          5,
+          6,
+          7
+         ],
+         "quote": "11단계가야 고대라는데 절대안될듯;",
+         "quote_post": 7
+        },
+        {
+         "count": 1,
+         "name": "칼엘 등장 콘텐츠에 대한 반복적 불만",
+         "posts": [
+          1
+         ],
+         "quote": "나올때마다 어떻게든 로아를 망하게해서",
+         "quote_post": 1
+        }
+       ],
+       "summary": "가디언 프론티어(가프)의 가디언 칼엘 관련 게시글이 하루 15건 게시되었다.\n칼엘 단계 클리어 인증과 목표 단계 언급이 다수 게시되었다.\n기믹 타이밍과 공중 체공 패턴에 대한 불만이 제기되었다.\n버프 중첩에 따른 직업 편차 우려도 제기되었다."
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 1,454건(평소 707건의 2.06배)",
+     "복귀 · 신규 표현 48건(평소 13.8건의 3.48배)"
+    ],
+    "sentiment": {
+     "base_classified": 2828,
+     "classified": 1447,
+     "neg": 0.3274,
+     "neg_base": 0.2852,
+     "of": 1454,
+     "topics": [
+      {
+       "base": 0.1503,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.322,
+       "topic": "content"
+      },
+      {
+       "base": 0.535,
+       "name": "기타",
+       "share": 0.2253,
+       "topic": "other"
+      },
+      {
+       "base": 0.064,
+       "name": "성장 · 강화",
+       "share": 0.1631,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0463,
+       "name": "밸런스 · 직업",
+       "share": 0.0663,
+       "topic": "balance"
+      },
+      {
+       "base": 0.0279,
+       "name": "과금 · 상품",
+       "share": 0.0525,
+       "topic": "monetization"
+      }
+     ]
+    }
+   },
+   {
+    "community": "디시인사이드",
+    "community_id": "dcinside",
+    "reads": [
+     {
+      "cost_usd": 0.0377,
+      "count": 2948,
+      "label": "그날 게시글 전체",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 34,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 31,
+        "title": "민심 테스트",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944622"
+       },
+       {
+        "body": "있음",
+        "comments": 37,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 20,
+        "title": "가디언 프론티어를 삭제해야함",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944339"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 19,
+        "title": "비수기 쌀다팜 복귀 쌀숭이년이",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943462"
+       },
+       {
+        "body": "있음",
+        "comments": 33,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 15,
+        "title": "사실 라하르트가 실리안 바훈보다 더 에스더급이긴 함",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2945405"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "하 업적 핫햇을떄 업적방가서 어비스레이드라도좀할걸",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2942891"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "피방전용 모험가 갱신도 있네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944367"
+       },
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "보석 아직도 비싸다",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2945068"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "직업 추천 문진표 하면 결과까지 나오는 사이트 념글에 있지않았냐",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944961"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "당일·전날 업데이트 및 공지 부재로 특정 이벤트 연계 불가"
+        }
+       ],
+       "confidence": "low",
+       "endorsed_vs_common": "추천 상위 게시글은 라하르트 화제와 가프 비판 중심, 무작위 게시글은 보석 시세·업적·PC방 등 개별 잡담 중심",
+       "subissues": [
+        {
+         "count": 2,
+         "name": "라하르트 캐릭터·세계관 화제",
+         "posts": [
+          1,
+          4
+         ],
+         "quote": "사실 라하르트가 실리안 바훈보다 더 에스더급이긴 함",
+         "quote_post": 4
+        },
+        {
+         "count": 1,
+         "name": "가디언 프론티어 삭제 및 태초의 섬 재도입 요구",
+         "posts": [
+          2
+         ],
+         "quote": "가프 자리에 태초의 섬을 넣어야함",
+         "quote_post": 2
+        },
+        {
+         "count": 1,
+         "name": "복귀 이용자의 뉴비 사칭 비판",
+         "posts": [
+          3
+         ],
+         "quote": "뉴비인척 글싸는거",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "업적 콘텐츠 참여 미흡에 대한 아쉬움",
+         "posts": [
+          5
+         ],
+         "quote": "업적방가서 어비스레이드라도좀할걸",
+         "quote_post": 5
+        },
+        {
+         "count": 1,
+         "name": "보석 시세 부담",
+         "posts": [
+          7
+         ],
+         "quote": "10렙 30만골이 적정가.",
+         "quote_post": 7
+        },
+        {
+         "count": 2,
+         "name": "PC방 전용 모험가 갱신 및 직업 추천 사이트 문의",
+         "posts": [
+          6,
+          8
+         ],
+         "quote": "피방전용 모험가 갱신도 있네",
+         "quote_post": 6
+        }
+       ],
+       "summary": "라하르트 관련 세계관·캐릭터 화제 게시 집중\n가디언 프론티어 삭제 요구 및 태초의 섬 재도입 주장 게시\n비수기 복귀 이용자의 뉴비 사칭 비판 게시\n전체 게시글 2.71배 증가 원인 직접 설명 게시글 부재"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0421,
+      "count": 164,
+      "label": "'가프'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "가프 이번주 계획 딱 정했다 ㅇㅇ",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2942785"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "가프 슬라임 잡기 귀찮으면 코르부스 써라",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944056"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 1,
+        "title": "가프 13단 동료패키지 안샀으면 못깬다봐야하나",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943165"
+       },
+       {
+        "body": "있음",
+        "comments": 18,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "니나브 이거만 아니었어도 가프+1층은 더 감 ?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2945340"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "뭔 가프 ai 개선이여",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944344"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "가프 난이도를 너무 보수적으로 잡은듯",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2945567"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "가프 슬라임 타수냐 딜이냐?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2942749"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "가프 AI한테도 뇌룡의 힘 먹여야 됨?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944850"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "가디언 프론티어 첫 주차 진행에 따른 공략·문의 게시 증가 추정"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 진행 계획·동료 패키지 영향 중심, 무작위 게시글은 슬라임·동료 AI 불만과 난이도 체감 중심",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "단계별 진행 계획 및 난이도 체감",
+         "posts": [
+          1,
+          3,
+          6
+         ],
+         "quote": "가프 난이도를 너무 보수적으로 잡은듯",
+         "quote_post": 6
+        },
+        {
+         "count": 3,
+         "name": "슬라임 기믹 처리 방법",
+         "posts": [
+          2,
+          5,
+          7
+         ],
+         "quote": "가프 슬라임 타수냐 딜이냐?",
+         "quote_post": 7
+        },
+        {
+         "count": 2,
+         "name": "동료 AI 조작 및 버프 적용 불편",
+         "posts": [
+          5,
+          8
+         ],
+         "quote": "뭔 가프 ai 개선이여",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "동료 패키지·동료 선택의 돌파 영향",
+         "posts": [
+          3,
+          4
+         ],
+         "quote": "가프 13단 동료패키지 안샀으면 못깬다봐야하나",
+         "quote_post": 3
+        },
+        {
+         "count": 1,
+         "name": "아크그리드 세팅 이전 부담",
+         "posts": [
+          1
+         ],
+         "quote": "하나하나 찍어주기 너무 귀찮으니가",
+         "quote_post": 1
+        }
+       ],
+       "summary": "가디언 프론티어(가프) 첫 주차 공략·진행 논의 집중\n슬라임 기믹 처리와 동료 AI 조작 문의 다수\n동료 패키지·동료 선택에 따른 단계 돌파 가능성 논의\n공지 목록에 관련 업데이트 부재, 게시글 내 '첫주차' 언급 확인"
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.0384,
+      "count": 34,
+      "label": "'슬라임'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "가프 슬라임 잡기 귀찮으면 코르부스 써라",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944056"
+       },
+       {
+        "body": "있음",
+        "comments": 7,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 0,
+        "title": "슬라임 어캐 개선해야 한다고 보냐?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944918"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "가토할때 슬라임 패러가는게 낫냐 걍 계속 몹이나 치는게낫냐",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944331"
+       },
+       {
+        "body": "있음",
+        "comments": 6,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "가프 슬라임이 뭐임",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943386"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "슬라임 서폿은 쿨감말고 메리트 없지?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2945058"
+       },
+       {
+        "body": "있음",
+        "comments": 4,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "슬라임 제발 제대로 테스트 해본놈만 말해라",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944326"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "슬라임 그냥 평타 두싸이클 돌리니까 잡던데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944372"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "가프 슬라임 좆같은게",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2944250"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "가디언 프론티어 슬라임 기믹 관련 변경이나 신규 적용이 있었을 가능성이 있으나 목록에서 확인되지 않는다"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 공략 팁과 개선안 질문을 다루고, 무작위 게시글은 AI 동료에 대한 불만과 처치 방법 논쟁을 더 강하게 제기한다.",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "AI 동료의 슬라임 임의 공격 불만",
+         "posts": [
+          2,
+          7,
+          8
+         ],
+         "quote": "강제공격버튼 안넣어주나",
+         "quote_post": 8
+        },
+        {
+         "count": 1,
+         "name": "슬라임 기믹 개선 요구",
+         "posts": [
+          2
+         ],
+         "quote": "슬라임을 없애고 버프 게이지 올라가는 방식을 다르게 수정",
+         "quote_post": 2
+        },
+        {
+         "count": 3,
+         "name": "슬라임 처치 방법 논쟁(타수·무력)",
+         "posts": [
+          1,
+          6,
+          7
+         ],
+         "quote": "타수 무력 둘다 종합해서 까이는거 아니면 설명이 안됨",
+         "quote_post": 6
+        },
+        {
+         "count": 3,
+         "name": "슬라임 공략 및 효용 질문",
+         "posts": [
+          3,
+          4,
+          5
+         ],
+         "quote": "슬라임 서폿은 쿨감말고 메리트 없지?",
+         "quote_post": 5
+        }
+       ],
+       "summary": "가디언 프론티어(가프)의 슬라임 기믹 관련 게시글이 하루 동안 집중 게시되었다.\nAI 동료가 슬라임을 임의로 공격해 버프 타이밍을 망친다는 불만이 다수 확인된다.\n슬라임 처치 방법(타수·무력)과 공략 질문 게시글이 함께 증가했다.\n목록에 관련 업데이트가 없어 증가 원인은 확인되지 않는다."
+      },
+      "status": "ok"
+     },
+     {
+      "cost_usd": 0.038,
+      "count": 31,
+      "label": "'동료패키지'이(가) 든 게시글",
+      "read": [
+       {
+        "body": "있음",
+        "comments": 5,
+        "group": "추천 상위",
+        "n": 1,
+        "recommends": 1,
+        "title": "동료패키지 바이럴 ㅈ대네",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943398"
+       },
+       {
+        "body": "있음",
+        "comments": 0,
+        "group": "추천 상위",
+        "n": 2,
+        "recommends": 1,
+        "title": "가프 13단 동료패키지 안샀으면 못깬다봐야하나",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943165"
+       },
+       {
+        "body": "있음",
+        "comments": 14,
+        "group": "추천 상위",
+        "n": 3,
+        "recommends": 0,
+        "title": "뉴비 오늘 동료패키지 지를건데",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943784"
+       },
+       {
+        "body": "있음",
+        "comments": 10,
+        "group": "추천 상위",
+        "n": 4,
+        "recommends": 0,
+        "title": "동료패키지 산사람은 평판 < 보상아님?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943366"
+       },
+       {
+        "body": "있음",
+        "comments": 3,
+        "group": "무작위",
+        "n": 5,
+        "recommends": 0,
+        "title": "동료패키지는 그냥 이번 시즌만 버리면",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2945519"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 6,
+        "recommends": 0,
+        "title": "동료패키지 구매하지말고 스마게에 저항해",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943563"
+       },
+       {
+        "body": "있음",
+        "comments": 1,
+        "group": "무작위",
+        "n": 7,
+        "recommends": 0,
+        "title": "뉴비는 동료패키지 빨리사야지",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943825"
+       },
+       {
+        "body": "있음",
+        "comments": 2,
+        "group": "무작위",
+        "n": 8,
+        "recommends": 0,
+        "title": "동료패키지 지금 사는건 좀 늦었지?",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2943434"
+       }
+      ],
+      "result": {
+       "causes": [
+        {
+         "event": "없음",
+         "hypothesis": "목록상 해당 업데이트·공지 부재로 특정 이벤트 연결 불가"
+        }
+       ],
+       "confidence": "medium",
+       "endorsed_vs_common": "추천 상위 게시글은 가프 진행·평판 관련 질문 중심, 무작위 게시글은 구매 찬반 의견 중심으로 강조점 차이",
+       "subissues": [
+        {
+         "count": 3,
+         "name": "가프 고단계 진행을 위한 동료패키지 필요성 문의",
+         "posts": [
+          2,
+          3,
+          7
+         ],
+         "quote": "가프 13단 동료패키지 안샀으면 못깬다봐야하나",
+         "quote_post": 2
+        },
+        {
+         "count": 2,
+         "name": "동료 평판 육성 기준 및 구매 시점 문의",
+         "posts": [
+          3,
+          8
+         ],
+         "quote": "라하25 아델50 에아50 맞추면 되나?",
+         "quote_post": 3
+        },
+        {
+         "count": 2,
+         "name": "동료패키지 보상 대비 효용 의문",
+         "posts": [
+          4,
+          5
+         ],
+         "quote": "보상도 막 안커보이는거 같은데",
+         "quote_post": 5
+        },
+        {
+         "count": 2,
+         "name": "구매 반대 및 대체 상품 추천",
+         "posts": [
+          1,
+          6
+         ],
+         "quote": "절대 동료패키지를 사지마",
+         "quote_post": 6
+        },
+        {
+         "count": 1,
+         "name": "뉴비 대상 구매 권장 의견",
+         "posts": [
+          7
+         ],
+         "quote": "매주 받으면 스펙업 지림",
+         "quote_post": 7
+        }
+       ],
+       "summary": "동료패키지 구매 여부 문의 및 효용 논쟁 게시글 다수 게시\n가프 단계 진행과 동료 레벨·평판 연관성 질문 집중\n구매 반대 및 바이럴 의심 게시글 병존\n당일 공지·업데이트 부재로 증가 원인 불분명"
+      },
+      "status": "ok"
+     }
+    ],
+    "reasons": [
+     "글 수 2,948건(평소 1,088건의 2.71배)",
+     "버그 신호 18건(평소 1.8건의 10.0배)",
+     "복귀 · 신규 표현 163건(평소 40.5건의 4.02배)"
+    ],
+    "sentiment": {
+     "base_classified": 4354,
+     "classified": 2947,
+     "neg": 0.3493,
+     "neg_base": 0.3241,
+     "of": 2948,
+     "topics": [
+      {
+       "base": 0.2196,
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.3227,
+       "topic": "content"
+      },
+      {
+       "base": 0.1004,
+       "name": "성장 · 강화",
+       "share": 0.2273,
+       "topic": "growth"
+      },
+      {
+       "base": 0.0498,
+       "name": "거래 · 경제",
+       "share": 0.0872,
+       "topic": "economy"
+      },
+      {
+       "base": 0.2049,
+       "name": "기타",
+       "share": 0.0862,
+       "topic": "other"
+      },
+      {
+       "base": 0.0916,
+       "name": "밸런스 · 직업",
+       "share": 0.077,
+       "topic": "balance"
+      }
+     ]
+    }
+   }
+  ],
+  "cost_usd": 0.4055,
+  "date": "2026-12-28",
+  "events": [],
+  "game": "lostark",
+  "generated_at": "2026-12-29T04:22:29+09:00",
+  "model": "claude-opus-5-5",
+  "note": "AI 요약(본문 정독)은 무엇이 이야기되는지까지만 쓴다. 대응이 필요한지는 사람이 판단한다."
+ },
  "surges": [
   {
    "community": "인벤",
