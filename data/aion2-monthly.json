@@ -1,154 +1,16 @@
 {
  "game": "aion2",
- "generated_at": "2026-12-01T21:15:07+09:00",
+ "generated_at": "2027-01-01T03:51:05+09:00",
  "months": [
-  "2026-06",
   "2026-07",
   "2026-08",
   "2026-09",
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "name": "아이온2",
  "reports": {
-  "2026-06": {
-   "communities": [
-    {
-     "classified": 0,
-     "classified_share": 0.0,
-     "community": "디시인사이드",
-     "community_id": "dcinside",
-     "posts": 125327,
-     "posts_change": null,
-     "posts_per_day": 4177.6,
-     "posts_prev": null,
-     "region": "국내",
-     "rising": [],
-     "sentiment": null,
-     "sentiment_prev": null
-    }
-   ],
-   "first": "2026-06-01",
-   "issues": [
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/signal:버그 신호",
-     "label": "버그 신호",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:스티그마",
-     "label": "스티그마 언급",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/signal:복귀 · 신규 표현",
-     "label": "복귀 · 신규 표현",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:키나 · 거래소",
-     "label": "키나 · 거래소 언급",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:장비 제작",
-     "label": "장비 제작 언급",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:각인 · 조율",
-     "label": "각인 · 조율 언급",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:강화 · 돌파 · 계승",
-     "label": "강화 · 돌파 · 계승 언급",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:버스",
-     "label": "버스 언급",
-     "level": null,
-     "week": "2026-06-29"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-06-29/dcinside/group:과금 · 큐나",
-     "label": "과금 · 큐나 언급",
-     "level": null,
-     "week": "2026-06-29"
-    }
-   ],
-   "last": "2026-06-30",
-   "month": "2026-06",
-   "update_effects": [
-    {
-     "community": "디시인사이드",
-     "date": "2026-06-04",
-     "major": false,
-     "neg_diff": null,
-     "posts_ratio": null
-    },
-    {
-     "community": "디시인사이드",
-     "date": "2026-06-10",
-     "major": false,
-     "neg_diff": null,
-     "posts_ratio": null
-    },
-    {
-     "community": "디시인사이드",
-     "date": "2026-06-17",
-     "major": false,
-     "neg_diff": null,
-     "posts_ratio": null
-    },
-    {
-     "community": "디시인사이드",
-     "date": "2026-06-24",
-     "major": false,
-     "neg_diff": null,
-     "posts_ratio": 0.771
-    }
-   ],
-   "updates": [
-    {
-     "date": "2026-06-04",
-     "major": false,
-     "name": "[안내] 6/4(목) 업데이트 노트"
-    },
-    {
-     "date": "2026-06-10",
-     "major": false,
-     "name": "[안내] 6/10(수) 업데이트 노트"
-    },
-    {
-     "date": "2026-06-17",
-     "major": false,
-     "name": "[안내] 6/17(수) 업데이트 노트 (수정 6/25 14:26)"
-    },
-    {
-     "date": "2026-06-24",
-     "major": false,
-     "name": "[안내] 6/24(수) 업데이트 노트 (수정 6/24 10:07)"
-    }
-   ]
-  },
   "2026-07": {
    "communities": [
     {
@@ -171,72 +33,11 @@
      "community": "디시인사이드",
      "community_id": "dcinside",
      "posts": 131557,
-     "posts_change": 0.0497,
+     "posts_change": null,
      "posts_per_day": 4243.8,
-     "posts_prev": 125327,
+     "posts_prev": null,
      "region": "국내",
-     "rising": [
-      {
-       "count": 4005,
-       "new": false,
-       "ratio": 3.7,
-       "word": "권성"
-      },
-      {
-       "count": 2538,
-       "new": false,
-       "ratio": 3.0,
-       "word": "뉴비"
-      },
-      {
-       "count": 2207,
-       "new": false,
-       "ratio": 3.1,
-       "word": "시엘"
-      },
-      {
-       "count": 2087,
-       "new": false,
-       "ratio": 5.4,
-       "word": "버스"
-      },
-      {
-       "count": 1970,
-       "new": false,
-       "ratio": 15.1,
-       "word": "새싹"
-      },
-      {
-       "count": 1941,
-       "new": false,
-       "ratio": 3.5,
-       "word": "지켈"
-      },
-      {
-       "count": 1223,
-       "new": true,
-       "ratio": null,
-       "word": "데려움"
-      },
-      {
-       "count": 1175,
-       "new": false,
-       "ratio": 4.7,
-       "word": "서버이전"
-      },
-      {
-       "count": 814,
-       "new": false,
-       "ratio": 27.7,
-       "word": "표층"
-      },
-      {
-       "count": 631,
-       "new": false,
-       "ratio": 3.8,
-       "word": "방어구"
-      }
-     ],
+     "rising": [],
      "sentiment": null,
      "sentiment_prev": null
     },
@@ -259,120 +60,8 @@
    "issues": [
     {
      "community": "디시인사이드",
-     "id": "2026-07-06/dcinside/group:강화 · 돌파 · 계승",
-     "label": "강화 · 돌파 · 계승 언급",
-     "level": null,
-     "week": "2026-07-06"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-06/dcinside/group:장비 제작",
-     "label": "장비 제작 언급",
-     "level": null,
-     "week": "2026-07-06"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-06/dcinside/group:버스",
-     "label": "버스 언급",
-     "level": null,
-     "week": "2026-07-06"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-06/dcinside/group:각인 · 조율",
-     "label": "각인 · 조율 언급",
-     "level": null,
-     "week": "2026-07-06"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-06/dcinside/signal:복귀 · 신규 표현",
-     "label": "복귀 · 신규 표현",
-     "level": null,
-     "week": "2026-07-06"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-13/dcinside/group:서버 이전",
-     "label": "서버 이전 언급",
-     "level": null,
-     "week": "2026-07-13"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-13/dcinside/group:버스",
-     "label": "버스 언급",
-     "level": null,
-     "week": "2026-07-13"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-13/dcinside/group:외형 · 의상",
-     "label": "외형 · 의상 언급",
-     "level": null,
-     "week": "2026-07-13"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-13/dcinside/group:마석 · 영석 · 신석",
-     "label": "마석 · 영석 · 신석 언급",
-     "level": null,
-     "week": "2026-07-13"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-20/dcinside/group:버스",
-     "label": "버스 언급",
-     "level": null,
-     "week": "2026-07-20"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-20/dcinside/group:서버 이전",
-     "label": "서버 이전 언급",
-     "level": null,
-     "week": "2026-07-20"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-20/dcinside/group:과금 · 큐나",
-     "label": "과금 · 큐나 언급",
-     "level": null,
-     "week": "2026-07-20"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-20/dcinside/group:키나 · 거래소",
-     "label": "키나 · 거래소 언급",
-     "level": null,
-     "week": "2026-07-20"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-20/dcinside/group:작업장 · 매크로",
-     "label": "작업장 · 매크로 언급",
-     "level": null,
-     "week": "2026-07-20"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-20/dcinside/group:마석 · 영석 · 신석",
-     "label": "마석 · 영석 · 신석 언급",
-     "level": null,
-     "week": "2026-07-20"
-    },
-    {
-     "community": "디시인사이드",
      "id": "2026-07-27/dcinside/group:작업장 · 매크로",
      "label": "작업장 · 매크로 언급",
-     "level": null,
-     "week": "2026-07-27"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-07-27/dcinside/group:버스",
-     "label": "버스 언급",
      "level": null,
      "week": "2026-07-27"
     },
@@ -385,22 +74,22 @@
     },
     {
      "community": "디시인사이드",
-     "id": "2026-07-27/dcinside/group:키나 · 거래소",
-     "label": "키나 · 거래소 언급",
+     "id": "2026-07-27/dcinside/group:아르카나",
+     "label": "아르카나 언급",
      "level": null,
      "week": "2026-07-27"
     },
     {
      "community": "디시인사이드",
-     "id": "2026-07-27/dcinside/group:과금 · 큐나",
-     "label": "과금 · 큐나 언급",
+     "id": "2026-07-27/dcinside/group:버스",
+     "label": "버스 언급",
      "level": null,
      "week": "2026-07-27"
     },
     {
      "community": "디시인사이드",
-     "id": "2026-07-27/dcinside/group:마석 · 영석 · 신석",
-     "label": "마석 · 영석 · 신석 언급",
+     "id": "2026-07-27/dcinside/group:멤버십 · 패스",
+     "label": "멤버십 · 패스 언급",
      "level": null,
      "week": "2026-07-27"
     }
@@ -420,7 +109,7 @@
      "date": "2026-07-01",
      "major": true,
      "neg_diff": null,
-     "posts_ratio": 1.246
+     "posts_ratio": null
     },
     {
      "community": "아카라이브",
@@ -434,7 +123,7 @@
      "date": "2026-07-08",
      "major": false,
      "neg_diff": null,
-     "posts_ratio": 0.868
+     "posts_ratio": null
     },
     {
      "community": "아카라이브",
@@ -448,7 +137,7 @@
      "date": "2026-07-15",
      "major": false,
      "neg_diff": null,
-     "posts_ratio": 0.984
+     "posts_ratio": null
     },
     {
      "community": "아카라이브",
@@ -462,7 +151,7 @@
      "date": "2026-07-22",
      "major": false,
      "neg_diff": null,
-     "posts_ratio": 0.972
+     "posts_ratio": 0.995
     },
     {
      "community": "아카라이브",
@@ -476,7 +165,7 @@
      "date": "2026-07-29",
      "major": false,
      "neg_diff": null,
-     "posts_ratio": 0.799
+     "posts_ratio": 0.819
     }
    ],
    "updates": [
@@ -703,62 +392,62 @@
       {
        "count": 1431,
        "new": false,
-       "ratio": 8.1,
+       "ratio": 4.6,
        "word": "기여"
       },
       {
        "count": 1426,
        "new": false,
-       "ratio": 10.9,
+       "ratio": 5.6,
        "word": "전피증"
       },
       {
        "count": 1366,
        "new": false,
-       "ratio": 4.5,
+       "ratio": 3.6,
        "word": "작업장"
       },
       {
        "count": 1000,
        "new": false,
-       "ratio": 31.1,
+       "ratio": 34.1,
        "word": "데우스"
-      },
-      {
-       "count": 977,
-       "new": false,
-       "ratio": 3.7,
-       "word": "이슈타르"
-      },
-      {
-       "count": 791,
-       "new": false,
-       "ratio": 4.8,
-       "word": "낫터기"
       },
       {
        "count": 743,
        "new": false,
-       "ratio": 4.4,
+       "ratio": 3.4,
        "word": "아그로"
       },
       {
        "count": 358,
        "new": false,
-       "ratio": 6.4,
+       "ratio": 4.2,
        "word": "후피증"
       },
       {
        "count": 326,
        "new": false,
-       "ratio": 5.3,
+       "ratio": 3.4,
        "word": "카이라"
       },
       {
        "count": 324,
        "new": false,
-       "ratio": 9.9,
+       "ratio": 4.9,
        "word": "딜버스"
+      },
+      {
+       "count": 311,
+       "new": false,
+       "ratio": 8.2,
+       "word": "할겐"
+      },
+      {
+       "count": 309,
+       "new": false,
+       "ratio": 4.0,
+       "word": "이슈"
       }
      ],
      "sentiment": {
@@ -1045,8 +734,8 @@
     },
     {
      "community": "디시인사이드",
-     "id": "2026-08-03/dcinside/group:키나 · 거래소",
-     "label": "키나 · 거래소 언급",
+     "id": "2026-08-03/dcinside/signal:이탈 표현",
+     "label": "이탈 표현",
      "level": null,
      "week": "2026-08-03"
     },
@@ -1075,20 +764,6 @@
      "community": "디시인사이드",
      "id": "2026-08-10/dcinside/group:작업장 · 매크로",
      "label": "작업장 · 매크로 언급",
-     "level": null,
-     "week": "2026-08-10"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-08-10/dcinside/group:각인 · 조율",
-     "label": "각인 · 조율 언급",
-     "level": null,
-     "week": "2026-08-10"
-    },
-    {
-     "community": "디시인사이드",
-     "id": "2026-08-10/dcinside/group:버스",
-     "label": "버스 언급",
      "level": null,
      "week": "2026-08-10"
     },
@@ -1185,7 +860,7 @@
      "date": "2026-08-05",
      "major": false,
      "neg_diff": null,
-     "posts_ratio": 0.826
+     "posts_ratio": 0.86
     },
     {
      "community": "아카라이브",
@@ -1199,7 +874,7 @@
      "date": "2026-08-12",
      "major": false,
      "neg_diff": null,
-     "posts_ratio": 0.878
+     "posts_ratio": 0.892
     },
     {
      "community": "아카라이브",
@@ -1598,61 +1273,61 @@
       {
        "count": 3058,
        "new": false,
-       "ratio": 1152.7,
+       "ratio": 956.5,
        "word": "비탄"
       },
       {
        "count": 2695,
        "new": false,
-       "ratio": 3.6,
+       "ratio": 5.1,
        "word": "성역"
       },
       {
        "count": 1041,
        "new": false,
-       "ratio": 52.1,
+       "ratio": 42.5,
        "word": "인장"
       },
       {
        "count": 983,
        "new": false,
-       "ratio": 7.0,
+       "ratio": 5.0,
        "word": "카이라"
+      },
+      {
+       "count": 977,
+       "new": false,
+       "ratio": 3.2,
+       "word": "직변권"
       },
       {
        "count": 924,
        "new": false,
-       "ratio": 11.5,
+       "ratio": 9.1,
        "word": "성역4"
       },
       {
        "count": 884,
        "new": false,
-       "ratio": 6.5,
+       "ratio": 6.3,
        "word": "글섭"
       },
       {
        "count": 751,
        "new": false,
-       "ratio": 5.5,
+       "ratio": 4.1,
        "word": "이슈"
       },
       {
        "count": 723,
        "new": false,
-       "ratio": 954.1,
+       "ratio": 969.9,
        "word": "달제"
-      },
-      {
-       "count": 703,
-       "new": false,
-       "ratio": 3.2,
-       "word": "아스펠"
       },
       {
        "count": 700,
        "new": false,
-       "ratio": 5.3,
+       "ratio": 4.6,
        "word": "수검호치"
       }
      ],
@@ -3514,7 +3189,7 @@
      "community": "레딧",
      "id": "2026-10-26/reddit/topic_neg:monetization",
      "label": "과금 · 상품 주제의 부정 비율",
-     "level": "높음",
+     "level": "보통",
      "week": "2026-10-26"
     },
     {
@@ -3549,21 +3224,21 @@
      "community": "레딧",
      "id": "2026-10-26/reddit/topic:economy",
      "label": "거래 · 경제 주제",
-     "level": "보통",
+     "level": "관찰",
      "week": "2026-10-26"
     },
     {
      "community": "레딧",
      "id": "2026-10-26/reddit/topic_neg:balance",
      "label": "밸런스 · 직업 주제의 부정 비율",
-     "level": "보통",
+     "level": "높음",
      "week": "2026-10-26"
     },
     {
      "community": "레딧",
      "id": "2026-10-26/reddit/group:작업장 · 매크로",
      "label": "작업장 · 매크로 언급",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-10-26"
     },
     {
@@ -3591,7 +3266,7 @@
      "community": "레딧",
      "id": "2026-10-26/reddit/topic_neg:economy",
      "label": "거래 · 경제 주제의 부정 비율",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-10-26"
     },
     {
@@ -3605,7 +3280,7 @@
      "community": "아카라이브",
      "id": "2026-10-26/arca/topic:operation",
      "label": "운영 · 이벤트 주제",
-     "level": "보통",
+     "level": "관찰",
      "week": "2026-10-26"
     },
     {
@@ -4544,7 +4219,7 @@
      "community": "레딧",
      "id": "2026-11-02/reddit/group:작업장 · 매크로",
      "label": "작업장 · 매크로 언급",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-02"
     },
     {
@@ -4565,21 +4240,21 @@
      "community": "레딧",
      "id": "2026-11-02/reddit/topic:economy",
      "label": "거래 · 경제 주제",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-02"
     },
     {
      "community": "레딧",
      "id": "2026-11-02/reddit/topic_neg:social",
      "label": "파티 · 커뮤니티 주제의 부정 비율",
-     "level": "높음",
+     "level": "보통",
      "week": "2026-11-02"
     },
     {
      "community": "레딧",
      "id": "2026-11-02/reddit/topic:growth",
      "label": "성장 · 강화 주제",
-     "level": "높음",
+     "level": "보통",
      "week": "2026-11-02"
     },
     {
@@ -4614,7 +4289,7 @@
      "community": "아카라이브",
      "id": "2026-11-02/arca/topic:operation",
      "label": "운영 · 이벤트 주제",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-02"
     },
     {
@@ -4726,7 +4401,7 @@
      "community": "레딧",
      "id": "2026-11-09/reddit/topic:economy",
      "label": "거래 · 경제 주제",
-     "level": "높음",
+     "level": "보통",
      "week": "2026-11-09"
     },
     {
@@ -4775,7 +4450,7 @@
      "community": "레딧",
      "id": "2026-11-09/reddit/topic_neg:social",
      "label": "파티 · 커뮤니티 주제의 부정 비율",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-09"
     },
     {
@@ -4796,7 +4471,7 @@
      "community": "인벤",
      "id": "2026-11-09/inven/group:키나 · 거래소",
      "label": "키나 · 거래소 언급",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-09"
     },
     {
@@ -4908,7 +4583,7 @@
      "community": "레딧",
      "id": "2026-11-16/reddit/topic:economy",
      "label": "거래 · 경제 주제",
-     "level": "높음",
+     "level": "보통",
      "week": "2026-11-16"
     },
     {
@@ -4936,14 +4611,14 @@
      "community": "레딧",
      "id": "2026-11-16/reddit/topic_neg:economy",
      "label": "거래 · 경제 주제의 부정 비율",
-     "level": "보통",
+     "level": "관찰",
      "week": "2026-11-16"
     },
     {
      "community": "레딧",
      "id": "2026-11-16/reddit/neg",
      "label": "부정 비율",
-     "level": "높음",
+     "level": "보통",
      "week": "2026-11-16"
     },
     {
@@ -4992,7 +4667,7 @@
      "community": "인벤",
      "id": "2026-11-16/inven/group:1인 던전",
      "label": "1인 던전 언급",
-     "level": "보통",
+     "level": "관찰",
      "week": "2026-11-16"
     },
     {
@@ -5048,7 +4723,7 @@
      "community": "디시인사이드",
      "id": "2026-11-23/dcinside/topic:economy",
      "label": "거래 · 경제 주제",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-23"
     },
     {
@@ -5083,7 +4758,7 @@
      "community": "디시인사이드",
      "id": "2026-11-23/dcinside/group:신뢰도 시스템",
      "label": "신뢰도 시스템 언급",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-23"
     },
     {
@@ -5111,7 +4786,7 @@
      "community": "레딧",
      "id": "2026-11-23/reddit/topic:churn",
      "label": "복귀 · 이탈 주제",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-23"
     },
     {
@@ -5125,7 +4800,7 @@
      "community": "인벤",
      "id": "2026-11-23/inven/group:과금 · 큐나",
      "label": "과금 · 큐나 언급",
-     "level": "관찰",
+     "level": "보통",
      "week": "2026-11-23"
     },
     {
@@ -5162,6 +4837,167 @@
      "label": "밸런스 · 직업 주제",
      "level": "보통",
      "week": "2026-11-23"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:장비 제작",
+     "label": "장비 제작 언급",
+     "level": "관찰",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/topic:growth",
+     "label": "성장 · 강화 주제",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:장신구",
+     "label": "장신구 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:스티그마",
+     "label": "스티그마 언급",
+     "level": "관찰",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:각인 · 조율",
+     "label": "각인 · 조율 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:펫",
+     "label": "펫 언급",
+     "level": "관찰",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:아르카나",
+     "label": "아르카나 언급",
+     "level": "관찰",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:강화 · 돌파 · 계승",
+     "label": "강화 · 돌파 · 계승 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:과금 · 큐나",
+     "label": "과금 · 큐나 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:마이너스 키나",
+     "label": "마이너스 키나 언급",
+     "level": "관찰",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/topic:balance",
+     "label": "밸런스 · 직업 주제",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:어비스 서버 매칭",
+     "label": "어비스 서버 매칭 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-11-30/dcinside/group:멤버십 · 패스",
+     "label": "멤버십 · 패스 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "레딧",
+     "id": "2026-11-30/reddit/topic_neg:operation",
+     "label": "운영 · 이벤트 주제의 부정 비율",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "레딧",
+     "id": "2026-11-30/reddit/group:키나 · 거래소",
+     "label": "키나 · 거래소 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "아카라이브",
+     "id": "2026-11-30/arca/topic_neg:operation",
+     "label": "운영 · 이벤트 주제의 부정 비율",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "아카라이브",
+     "id": "2026-11-30/arca/topic:balance",
+     "label": "밸런스 · 직업 주제",
+     "level": "관찰",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-11-30/inven/group:마이너스 키나",
+     "label": "마이너스 키나 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-11-30/inven/topic:economy",
+     "label": "거래 · 경제 주제",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-11-30/inven/group:과금 · 큐나",
+     "label": "과금 · 큐나 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-11-30/inven/group:키나 · 거래소",
+     "label": "키나 · 거래소 언급",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-11-30/inven/topic_neg:churn",
+     "label": "복귀 · 이탈 주제의 부정 비율",
+     "level": "보통",
+     "week": "2026-11-30"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-11-30/inven/topic:balance",
+     "label": "밸런스 · 직업 주제",
+     "level": "보통",
+     "week": "2026-11-30"
     }
    ],
    "last": "2026-11-30",
@@ -5229,6 +5065,27 @@
      "major": false,
      "neg_diff": -0.03619,
      "posts_ratio": 0.891
+    },
+    {
+     "community": "인벤",
+     "date": "2026-11-25",
+     "major": false,
+     "neg_diff": -0.02276,
+     "posts_ratio": 0.956
+    },
+    {
+     "community": "아카라이브",
+     "date": "2026-11-25",
+     "major": false,
+     "neg_diff": -0.02332,
+     "posts_ratio": 0.897
+    },
+    {
+     "community": "디시인사이드",
+     "date": "2026-11-25",
+     "major": false,
+     "neg_diff": -0.01357,
+     "posts_ratio": 0.742
     }
    ],
    "updates": [
@@ -5261,6 +5118,662 @@
      "date": "2026-11-25",
      "major": false,
      "name": "[안내] 11/25(수) 업데이트 노트"
+    }
+   ]
+  },
+  "2026-12": {
+   "communities": [
+    {
+     "classified": 9167,
+     "classified_share": 1.0,
+     "community": "인벤",
+     "community_id": "inven",
+     "posts": 9167,
+     "posts_change": -0.4537,
+     "posts_per_day": 295.7,
+     "posts_prev": 16779,
+     "region": "국내",
+     "rising": [
+      {
+       "count": 161,
+       "new": false,
+       "ratio": 6.6,
+       "word": "루드라"
+      },
+      {
+       "count": 129,
+       "new": false,
+       "ratio": 33.6,
+       "word": "간담회"
+      },
+      {
+       "count": 89,
+       "new": false,
+       "ratio": 16.8,
+       "word": "엄거래"
+      },
+      {
+       "count": 76,
+       "new": false,
+       "ratio": 3.4,
+       "word": "구원"
+      },
+      {
+       "count": 74,
+       "new": false,
+       "ratio": 406.3,
+       "word": "루챌"
+      },
+      {
+       "count": 69,
+       "new": false,
+       "ratio": 8.8,
+       "word": "제작템"
+      },
+      {
+       "count": 53,
+       "new": false,
+       "ratio": 3.4,
+       "word": "배럭"
+      },
+      {
+       "count": 52,
+       "new": false,
+       "ratio": 6.7,
+       "word": "콜라보"
+      },
+      {
+       "count": 52,
+       "new": false,
+       "ratio": 3.1,
+       "word": "큐나"
+      },
+      {
+       "count": 47,
+       "new": false,
+       "ratio": 3.7,
+       "word": "정령"
+      }
+     ],
+     "sentiment": {
+      "neg": 0.4306,
+      "net": -0.3591,
+      "pos": 0.0716
+     },
+     "sentiment_prev": {
+      "neg": 0.4601,
+      "net": -0.3889,
+      "pos": 0.0711
+     },
+     "strong_neg": [
+      {
+       "n": 188,
+       "name": "복귀 · 이탈",
+       "neg": 0.633,
+       "topic": "churn"
+      },
+      {
+       "n": 171,
+       "name": "버그 · 서버",
+       "neg": 0.6257,
+       "topic": "bug"
+      },
+      {
+       "n": 1288,
+       "name": "파티 · 커뮤니티",
+       "neg": 0.5481,
+       "topic": "social"
+      },
+      {
+       "n": 1053,
+       "name": "운영 · 이벤트",
+       "neg": 0.5261,
+       "topic": "operation"
+      },
+      {
+       "n": 322,
+       "name": "과금 · 상품",
+       "neg": 0.5186,
+       "topic": "monetization"
+      }
+     ],
+     "strong_pos": [
+      {
+       "n": 1531,
+       "name": "컨텐츠 · 업데이트",
+       "pos": 0.1091,
+       "topic": "content"
+      },
+      {
+       "n": 1279,
+       "name": "성장 · 강화",
+       "pos": 0.0837,
+       "topic": "growth"
+      },
+      {
+       "n": 1053,
+       "name": "운영 · 이벤트",
+       "pos": 0.0769,
+       "topic": "operation"
+      },
+      {
+       "n": 1365,
+       "name": "밸런스 · 직업",
+       "pos": 0.0689,
+       "topic": "balance"
+      },
+      {
+       "n": 188,
+       "name": "복귀 · 이탈",
+       "pos": 0.0585,
+       "topic": "churn"
+      }
+     ],
+     "topics": [
+      {
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.167,
+       "share_prev": 0.134,
+       "topic": "content"
+      },
+      {
+       "name": "밸런스 · 직업",
+       "share": 0.1489,
+       "share_prev": 0.2025,
+       "topic": "balance"
+      },
+      {
+       "name": "파티 · 커뮤니티",
+       "share": 0.1405,
+       "share_prev": 0.1162,
+       "topic": "social"
+      },
+      {
+       "name": "성장 · 강화",
+       "share": 0.1395,
+       "share_prev": 0.0801,
+       "topic": "growth"
+      },
+      {
+       "name": "운영 · 이벤트",
+       "share": 0.1149,
+       "share_prev": 0.1769,
+       "topic": "operation"
+      },
+      {
+       "name": "거래 · 경제",
+       "share": 0.0686,
+       "share_prev": 0.0555,
+       "topic": "economy"
+      },
+      {
+       "name": "과금 · 상품",
+       "share": 0.0351,
+       "share_prev": 0.0488,
+       "topic": "monetization"
+      },
+      {
+       "name": "복귀 · 이탈",
+       "share": 0.0205,
+       "share_prev": 0.0315,
+       "topic": "churn"
+      },
+      {
+       "name": "버그 · 서버",
+       "share": 0.0187,
+       "share_prev": 0.0151,
+       "topic": "bug"
+      }
+     ]
+    },
+    {
+     "classified": 4161,
+     "classified_share": 1.0,
+     "community": "아카라이브",
+     "community_id": "arca",
+     "posts": 4161,
+     "posts_change": -0.2884,
+     "posts_per_day": 134.2,
+     "posts_prev": 5847,
+     "region": "국내",
+     "rising": [
+      {
+       "count": 73,
+       "new": false,
+       "ratio": 4.6,
+       "word": "루드라"
+      },
+      {
+       "count": 70,
+       "new": false,
+       "ratio": 7.2,
+       "word": "노이란"
+      },
+      {
+       "count": 31,
+       "new": true,
+       "ratio": null,
+       "word": "루챌"
+      }
+     ],
+     "sentiment": {
+      "neg": 0.3217,
+      "net": -0.1888,
+      "pos": 0.133
+     },
+     "sentiment_prev": {
+      "neg": 0.3417,
+      "net": -0.2166,
+      "pos": 0.1251
+     },
+     "strong_neg": [
+      {
+       "n": 95,
+       "name": "버그 · 서버",
+       "neg": 0.6842,
+       "topic": "bug"
+      },
+      {
+       "n": 204,
+       "name": "과금 · 상품",
+       "neg": 0.4167,
+       "topic": "monetization"
+      },
+      {
+       "n": 229,
+       "name": "밸런스 · 직업",
+       "neg": 0.4148,
+       "topic": "balance"
+      },
+      {
+       "n": 119,
+       "name": "거래 · 경제",
+       "neg": 0.4034,
+       "topic": "economy"
+      },
+      {
+       "n": 331,
+       "name": "운영 · 이벤트",
+       "neg": 0.4018,
+       "topic": "operation"
+      }
+     ],
+     "strong_pos": [
+      {
+       "n": 1086,
+       "name": "컨텐츠 · 업데이트",
+       "pos": 0.186,
+       "topic": "content"
+      },
+      {
+       "n": 67,
+       "name": "복귀 · 이탈",
+       "pos": 0.1343,
+       "topic": "churn"
+      },
+      {
+       "n": 610,
+       "name": "성장 · 강화",
+       "pos": 0.1328,
+       "topic": "growth"
+      },
+      {
+       "n": 229,
+       "name": "밸런스 · 직업",
+       "pos": 0.1179,
+       "topic": "balance"
+      },
+      {
+       "n": 331,
+       "name": "운영 · 이벤트",
+       "pos": 0.1148,
+       "topic": "operation"
+      }
+     ],
+     "topics": [
+      {
+       "name": "컨텐츠 · 업데이트",
+       "share": 0.261,
+       "share_prev": 0.21,
+       "topic": "content"
+      },
+      {
+       "name": "성장 · 강화",
+       "share": 0.1466,
+       "share_prev": 0.1216,
+       "topic": "growth"
+      },
+      {
+       "name": "파티 · 커뮤니티",
+       "share": 0.1036,
+       "share_prev": 0.0766,
+       "topic": "social"
+      },
+      {
+       "name": "운영 · 이벤트",
+       "share": 0.0795,
+       "share_prev": 0.1539,
+       "topic": "operation"
+      },
+      {
+       "name": "밸런스 · 직업",
+       "share": 0.055,
+       "share_prev": 0.0939,
+       "topic": "balance"
+      },
+      {
+       "name": "과금 · 상품",
+       "share": 0.049,
+       "share_prev": 0.0554,
+       "topic": "monetization"
+      },
+      {
+       "name": "거래 · 경제",
+       "share": 0.0286,
+       "share_prev": 0.0287,
+       "topic": "economy"
+      },
+      {
+       "name": "버그 · 서버",
+       "share": 0.0228,
+       "share_prev": 0.0221,
+       "topic": "bug"
+      },
+      {
+       "name": "복귀 · 이탈",
+       "share": 0.0161,
+       "share_prev": 0.028,
+       "topic": "churn"
+      }
+     ]
+    }
+   ],
+   "first": "2026-12-01",
+   "issues": [
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-07/dcinside/group:오드에너지",
+     "label": "오드에너지 언급",
+     "level": "보통",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-07/dcinside/group:마석 · 영석 · 신석",
+     "label": "마석 · 영석 · 신석 언급",
+     "level": "보통",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-07/dcinside/group:펫",
+     "label": "펫 언급",
+     "level": "보통",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-07/dcinside/signal:버그 신호",
+     "label": "버그 신호",
+     "level": "보통",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-07/dcinside/group:장비 제작",
+     "label": "장비 제작 언급",
+     "level": "관찰",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-07/inven/group:오드에너지",
+     "label": "오드에너지 언급",
+     "level": "보통",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-07/inven/topic:growth",
+     "label": "성장 · 강화 주제",
+     "level": "보통",
+     "week": "2026-12-07"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:간담회",
+     "label": "간담회 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:어비스 회랑",
+     "label": "어비스 회랑 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:직업 변경권",
+     "label": "직업 변경권 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:스티그마",
+     "label": "스티그마 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:외형 · 의상",
+     "label": "외형 · 의상 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:강화 · 돌파 · 계승",
+     "label": "강화 · 돌파 · 계승 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:펫",
+     "label": "펫 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-14/dcinside/group:장비 제작",
+     "label": "장비 제작 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "레딧",
+     "id": "2026-12-14/reddit/topic:balance",
+     "label": "밸런스 · 직업 주제",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "아카라이브",
+     "id": "2026-12-14/arca/topic:bug",
+     "label": "버그 · 서버 주제",
+     "level": "관찰",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-14/inven/group:간담회",
+     "label": "간담회 언급",
+     "level": "높음",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-14/inven/group:어비스 회랑",
+     "label": "어비스 회랑 언급",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-14/inven/topic:social",
+     "label": "파티 · 커뮤니티 주제",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-14/inven/topic:bug",
+     "label": "버그 · 서버 주제",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-14/inven/topic_neg:economy",
+     "label": "거래 · 경제 주제의 부정 비율",
+     "level": "보통",
+     "week": "2026-12-14"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-21/dcinside/group:아르카니스 원정",
+     "label": "아르카니스 원정 언급",
+     "level": "높음",
+     "week": "2026-12-21"
+    },
+    {
+     "community": "디시인사이드",
+     "id": "2026-12-21/dcinside/group:장신구",
+     "label": "장신구 언급",
+     "level": "보통",
+     "week": "2026-12-21"
+    },
+    {
+     "community": "아카라이브",
+     "id": "2026-12-21/arca/topic_neg:economy",
+     "label": "거래 · 경제 주제의 부정 비율",
+     "level": "관찰",
+     "week": "2026-12-21"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-21/inven/group:아르카니스 원정",
+     "label": "아르카니스 원정 언급",
+     "level": "관찰",
+     "week": "2026-12-21"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-21/inven/group:장신구",
+     "label": "장신구 언급",
+     "level": "관찰",
+     "week": "2026-12-21"
+    },
+    {
+     "community": "인벤",
+     "id": "2026-12-21/inven/topic:growth",
+     "label": "성장 · 강화 주제",
+     "level": "보통",
+     "week": "2026-12-21"
+    }
+   ],
+   "last": "2026-12-31",
+   "month": "2026-12",
+   "update_effects": [
+    {
+     "community": "인벤",
+     "date": "2026-12-02",
+     "major": false,
+     "neg_diff": -0.00571,
+     "posts_ratio": 0.705
+    },
+    {
+     "community": "아카라이브",
+     "date": "2026-12-02",
+     "major": false,
+     "neg_diff": 0.01948,
+     "posts_ratio": 0.946
+    },
+    {
+     "community": "디시인사이드",
+     "date": "2026-12-02",
+     "major": false,
+     "neg_diff": -0.01882,
+     "posts_ratio": 0.605
+    },
+    {
+     "community": "인벤",
+     "date": "2026-12-09",
+     "major": false,
+     "neg_diff": -0.03451,
+     "posts_ratio": 0.608
+    },
+    {
+     "community": "아카라이브",
+     "date": "2026-12-09",
+     "major": false,
+     "neg_diff": -0.02559,
+     "posts_ratio": 0.828
+    },
+    {
+     "community": "디시인사이드",
+     "date": "2026-12-09",
+     "major": false,
+     "neg_diff": -0.0418,
+     "posts_ratio": 0.724
+    },
+    {
+     "community": "인벤",
+     "date": "2026-12-16",
+     "major": false,
+     "neg_diff": -0.0443,
+     "posts_ratio": 0.661
+    },
+    {
+     "community": "아카라이브",
+     "date": "2026-12-16",
+     "major": false,
+     "neg_diff": -0.0344,
+     "posts_ratio": 0.864
+    },
+    {
+     "community": "디시인사이드",
+     "date": "2026-12-16",
+     "major": false,
+     "neg_diff": -0.0475,
+     "posts_ratio": 0.667
+    }
+   ],
+   "updates": [
+    {
+     "date": "2026-12-02",
+     "major": false,
+     "name": "[안내] 12/2(수) 업데이트 노트 (수정 12/2 09:48)"
+    },
+    {
+     "date": "2026-12-09",
+     "major": false,
+     "name": "[안내] 12/9(수) 업데이트 노트"
+    },
+    {
+     "date": "2026-12-16",
+     "major": false,
+     "name": "[안내] 12/16(수) 업데이트 노트 (수정 12/16 6:23)"
+    },
+    {
+     "date": "2026-12-23",
+     "major": false,
+     "name": "[안내] 12/23(수) 업데이트 노트 (12/23 10:30 수정)"
     }
    ]
   }
